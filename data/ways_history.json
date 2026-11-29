@@ -942,6 +942,123 @@
      "track": "2 stories · 17 entries · 8 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-11-29",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "peak-parasocial-vogue",
+     "title": "Have we hit peak parasocial? An actual magazine asked",
+     "why": "A magazine asking whether the pendulum has swung, and the answer being that there is no pendulum. A framing story about the idol category as a whole, filed on the object it is about.",
+     "href": "radar/peak-parasocial-vogue.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 9 daily cases"
+    },
+    "character": {
+     "kind": "story",
+     "id": "pygmalion-sculptor-illusion",
+     "title": "Pygmalion: the Greek myth that predicted this whole thing",
+     "why": "The myth that named the whole subject two thousand years early. Filed under the figure it is about rather than under the psychology, because the figure is the point.",
+     "href": "radar/pygmalion-sculptor-illusion.html",
+     "meta": "Story · companion",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 9 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "i-tried-replika",
+     "title": "A journalist spent a week with a Replika companion and came back unsettled",
+     "why": "A week with a companion app, reported as unsettlement by a reviewer who understood the appeal. The single most useful kind of story the site can hold, because it is neither enthusiast nor outrage.",
+     "href": "radar/i-tried-replika.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 9 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "binding-is-public",
+     "title": "Binding",
+     "why": "Kempe again. The mechanism is described FROM her case, so it belongs with the addressed divine rather than as a general mechanism about performance.",
+     "href": "encyclopedia/binding-is-public.html",
+     "meta": "Theology / Literature · 1438",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 9 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "idol-economy-four-dollars",
+     "title": "The idol economy: about four dollars a month per artist",
+     "why": "Paid message apps, anniversary counters, and a chat window shaped exactly like the one holding your best friend, at about four dollars a month.",
+     "href": "radar/idol-economy-four-dollars.html",
+     "meta": "Story · idol",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 9 daily cases"
+    },
+    "cosmology": {
+     "kind": "story",
+     "id": "neighbours-grief-study",
+     "title": "Researchers studied Neighbours fans and found the same grief markers as a breakup",
+     "why": "Researchers finding the same grief markers in Neighbours fans as in a breakup. The measurement the archive register rests on, and it is a study of a schedule rather than of a character.",
+     "href": "radar/neighbours-grief-study.html",
+     "meta": "Story · grief",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 9 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-landlord",
+     "title": "The landlord",
+     "why": "A named individual with access to your home, your deposits and your address, met in person, repeatedly, under stress. A duty, a door, and no room in the role for reciprocity.",
+     "href": "encyclopedia/the-landlord.html",
+     "meta": "History · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 9 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "parasocial-problem",
+     "title": "A glimpse mistaken for access",
+     "why": "Millions of viewers take a relationship with an edited construct and treat it as a licence to investigate a real life. The mechanism is the audience, and the target is a person who never agreed to be constructed.",
+     "href": "encyclopedia/parasocial-problem.html",
+     "meta": "Unscripted television · 2026",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 9 daily cases"
+    }
+   }
   }
  ]
 }
