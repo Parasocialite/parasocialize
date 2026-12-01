@@ -172,6 +172,11 @@ def wanted(p: pathlib.Path):
         return False
     if any(part in EXCLUDE_NAMES for part in rel.parts):
         return False
+    # The literature hub offers its extracted text as JSON and its flat table
+    # as CSV. They are site content beside the pages, not build data, and the
+    # extension filter below would otherwise drop them from the deploy.
+    if rel.as_posix() in {"literature/source.json", "literature/source.csv"}:
+        return True
     if rel.parts and rel.parts[0] in INCLUDE_DIRS:
         return True
     # ".html" must come out of "*.html" by dropping the asterisk and nothing

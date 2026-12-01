@@ -57,6 +57,9 @@ SOURCE = [
     ("verify_timeline", ["verify_timeline.py"]),
     ("card_audit", ["card_audit.py"]),
     ("image_audit", ["image_audit.py"]),
+    # The supplied document: the extraction still describes the PDF on disk,
+    # and none of the chat transcript's own voice reached the entries.
+    ("literature --data", ["check_literature.py", "--data"]),
     ("test_front_copy", ["test_front_copy.py"]),
     ("test_editor_rotation", ["test_editor_rotation.py"]),
     ("test_register_rotation", ["test_register_rotation.py"]),
@@ -104,6 +107,9 @@ POST_CHECK = [
     # sitemap URL must exist. Two reader pages were missing and nothing noticed,
     # because the sitemap is built from a hand-written list of remembered URLs.
     ("check_sitemap", ["check_sitemap.py"]),
+    # Every part of the supplied document: a page, the data's blocks, the
+    # anchors, the pager, the download, and the sitemap entry.
+    ("literature --pages", ["check_literature.py", "--pages"]),
     # Every recorded day must have a dated page, eight items, a
     # canonical URL and a link from the calendar.
     ("check_top8_archive", ["check_top8_archive.py"]),
