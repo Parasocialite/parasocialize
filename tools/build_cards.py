@@ -146,7 +146,6 @@ FOOT = """<footer class="footer"><div class="foot-grid">
       <a href="{root}ledger/index.html">Ledger</a>
       <a href="{root}clips/index.html">Clips</a>
       <a href="{root}series/index.html">Series</a>
-      <a href="{root}literature/index.html">Literature</a>
     </div>
     <div class="foot-col">
       <p class="foot-head">Follow</p>
@@ -1517,6 +1516,7 @@ SECTION_MOOD = {
 
 def build_section(a, data, manifest=None):
     r = root(2)
+    further = literature_reading("section/" + a["id"], r)
     col = a.get("colour", "#ffb454")
     manifest = manifest or {"items": []}
     mine = sorted([c for c in data["cards"] if c["section"] == a["id"]],
@@ -1580,6 +1580,8 @@ def build_section(a, data, manifest=None):
   {f'<div class="front">{big}</div>' if big else ''}
   {f'<div class="front" style="margin-top:20px">{rest2}</div>' if rest2 else ''}
 
+  {further}
+
   <p class="kicker" style="margin-top:48px">Other sections</p>
   <div class="chips">{nav}</div>
   <p class="countline"><a href="{r}sections/index.html">See everything, searchable →</a></p>
@@ -1607,6 +1609,7 @@ def build_way(a, tax, enc, data, manifest=None):
     nothing on it says so rather than disappearing.
     """
     r = root(2)
+    further = literature_reading("ways/" + a["id"], r)
     col = a.get("colour", "#ffb454")
     manifest = manifest or {"items": []}
     pla = json.loads((ROOT / "data" / "taxonomy_placements.json")
@@ -1864,6 +1867,8 @@ def build_way(a, tax, enc, data, manifest=None):
   {lead_html}
 
   {''.join(subs)}
+
+  {further}
 
   <p class="kicker" style="margin-top:48px">Other ways</p>
   <div class="chips">{nav}</div>
@@ -3580,24 +3585,65 @@ def _lit_date(iso):
     return f"{d.day} {d.strftime('%B %Y')}"
 
 
+def _literature_doc():
+    try:
+        return json.loads((ROOT / "data" / "literature.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"sections": [], "source": {}}
+
+
+def _literature_placements():
+    try:
+        return json.loads(
+            (ROOT / "data" / "literature_placements.json").read_text(encoding="utf-8")
+        ).get("placements") or []
+    except (OSError, ValueError):
+        return []
+
+
+def literature_reading(surface, r):
+    """The parts of the reading list that belong on this page.
+
+    A part is offered where its subject lives, so a reader meets it beside the
+    material it illuminates rather than in a separate appendix. One line at the
+    foot says where the list came from; the page does not repeat it per item.
+    """
+    doc = _literature_doc()
+    by = {s["slug"]: s for s in doc.get("sections") or []}
+    rows = []
+    for p in _literature_placements():
+        if p.get("surface") != surface:
+            continue
+        sec = by.get(p.get("part"))
+        if not sec:
+            continue
+        n = sum(1 for e in sec["entries"] if not e.get("head"))
+        rows.append(
+            f'<li><a href="{r}literature/{esc(sec["slug"])}/index.html">'
+            f'{esc(sec["title"])}</a>'
+            f'<span>{n} entr{"y" if n == 1 else "ies"}</span></li>')
+    if not rows:
+        return ""
+    return f"""<aside class="further">
+  <p class="kicker">Further reading <a class="further-all" href="{r}literature/index.html">All parts</a></p>
+  <ul class="further-list">{''.join(rows)}</ul>
+  <p class="further-note">Reproduced from a reading list supplied by the author; not independently checked.</p>
+</aside>"""
+
+
 def build_literature(data):
-    """The supplied document: a source, reproduced, with its parts as doors.
+    """A reading list, as a reading list rather than as a source appendix.
 
-    The old page was one wall of 223 entries. This is the index to it: what the
-    document is, its checksum and extraction date, a search across the text,
-    and one card per part. The entries live on the part pages, so the hub is a
-    menu rather than a scroll - the rule the top-8 archive already follows.
-
-    Nothing here is verified. The page says so at the top, in the source panel,
-    and in the footer motto, because a reproduced source and a checked claim
-    are different objects and this site trades on the difference.
+    The pages exist because the list is long, not because it is evidence. The
+    hub is a menu: a search box, one card per part, and one quiet line saying
+    where the list came from. It is linked from the subjects it covers, not
+    from every footer, so it never stands in front of a reader who did not ask
+    for it.
     """
     doc = _literature_doc()
     sections = doc.get("sections") or []
-    src = doc.get("source") or {}
     parts = len(sections)
     entries = sum(1 for s in sections for e in s["entries"] if not e.get("head"))
-    heads = sum(1 for s in sections for e in s["entries"] if e.get("head"))
 
     cards = []
     for i, sec in enumerate(sections, 1):
@@ -3609,39 +3655,23 @@ def build_literature(data):
             f'<span class="lit-part-c">{n} entr{"y" if n == 1 else "ies"}</span>'
             f'</a></li>')
 
-    sha = esc(src.get("sha256", ""))
-    meta = [
-        ("Document", esc(src.get("file", "the supplied file"))),
-        ("Pages", str(src.get("pages", ""))),
-        ("Size", f'{int(src.get("bytes") or 0):,} bytes'),
-        ("Extracted", _lit_date(src.get("extracted"))),
-        ("Status", "Unverified"),
-        ("SHA-256", f'<code class="lit-sha">{sha}</code>'),
-    ]
-    rows = "".join(
-        f'<div class="lit-meta"><span class="lit-lab">{k}</span>'
-        f'<span>{v}</span></div>' for k, v in meta if v)
-
     index_json = json.dumps(
         [{"t": s["title"], "s": s["slug"], "l": e["lead"],
           "x": e.get("note", ""), "a": e["anchor"]}
          for s in sections for e in s["entries"] if not e.get("head")],
         ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
-    pdf = "../assets/" + esc(src.get("file", "parasocial-literature.pdf"))
     r = root(1)
-    desc = (f"A supplied document on parasocial attachment, {entries} entries "
-            f"across {parts} parts, reproduced in its own order and marked "
-            f"unverified.")
+    desc = (f"A reading list on parasocial attachment: {entries} entries across "
+            f"{parts} parts, from Homer to reality TV.")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The literature - Parasocialize</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="alternate" type="application/json" href="source.json" title="The literature, extracted">
 {HEAD.format(site=SITE, path="/literature/", otype="website",
              title="The literature - Parasocialize",
-             desc="A supplied document on parasocial attachment, reproduced and marked unverified.",
+             desc="A reading list on parasocial attachment, in its own order.",
              root=r)}
 </head>
 <body>
@@ -3650,32 +3680,14 @@ def build_literature(data):
 {NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
 <main>
 <section class="section" id="parts">
-  <p class="kicker">A supplied source &middot; {parts} parts &middot; {entries} entries &middot; unverified</p>
+  <p class="kicker">Reading list &middot; {parts} parts &middot; {entries} entries</p>
   <h1 class="h-title">The literature.</h1>
-  <p class="sec-lede" style="max-width:66ch">One supplied document on parasocial
-  attachment, reproduced in its own order. Its headings and entries are here;
-  the framing paragraphs between them are left out. It moves from Homer and the
-  rise of the novel through film, television, art and architecture, theology,
-  children's media, its misuse, the internet, education, talk shows, reality TV,
-  Survivor and Big Brother &mdash; and ends with a ten-slide lecture outline,
-  because that came in the same file. Every date and attribution in these
-  entries is the document's. None of it has been checked at this site, so it
-  stays unverified and stays out of the encyclopedia.</p>
-
-  <div class="lit-source">
-    <p class="lit-lab">The document</p>
-    <div class="lit-meta-grid">{rows}</div>
-    <p class="lit-source-note">A source layer, not a finding. It is reproduced
-    so its claims can be checked against, not so they can be repeated as this
-    site's own. Where the document is wrong, it is reproduced wrong, and that
-    is what an unverified source looks like. {heads} sub-headings sit among
-    the {entries} entries.</p>
-    <p class="lit-actions">
-      <a href="source.json">Structured text (JSON)</a>
-      <a href="source.csv">Table (CSV)</a>
-      <a href="{pdf}" target="_blank" rel="noopener">Original PDF</a>
-    </p>
-  </div>
+  <p class="sec-lede" style="max-width:66ch">A reading list on parasocial
+  attachment, gathered across literature, film and television, art and
+  architecture, theology, children's media, its misuse, the internet,
+  education, talk shows and reality TV &mdash; and ending with a ten-slide
+  lecture outline that came in the same file. Reproduced in the document's own
+  order.</p>
 
   <div class="lit-find">
     <label class="lit-lab" for="lit-q">Search all {entries} entries</label>
@@ -3689,16 +3701,20 @@ def build_literature(data):
 
   <h2 class="lit-parts-h">All {parts} parts</h2>
   <ol class="lit-parts">{''.join(cards)}</ol>
+
+  <p class="lit-colophon">Reproduced from a reading list supplied by the author;
+  not independently checked. <a href="../assets/parasocial-literature.pdf"
+  target="_blank" rel="noopener">The original</a>.</p>
 </section>
 </main>
-{FOOT.format(root=r, sweep=MESSY, motto='A SOURCE, NOT A FINDING.')}
+{FOOT.format(root=r, sweep=MESSY, motto='A READING LIST, KEPT AS A READING LIST.')}
 <script type="application/json" id="lit-index">{index_json}</script>
 <script>{LIT_JS}</script>
 </body></html>"""
 
 
 def build_literature_part(data, sec, index, sections):
-    """One part of the document, with every block anchored and citable."""
+    """One part of the reading list, with its blocks anchored."""
     total = len(sections)
     blocks = []
     for e in sec["entries"]:
@@ -3733,8 +3749,8 @@ def build_literature_part(data, sec, index, sections):
     r = root(2)
     path = f"/literature/{sec['slug']}/"
     title = f'{sec["title"]} - The literature - Parasocialize'
-    desc = (f'Part {index} of {total} of a supplied document on parasocial '
-            f'attachment: {sec["title"]}. Reproduced and marked unverified.')
+    desc = (f'Part {index} of {total} of a reading list on parasocial attachment: '
+            f'{sec["title"]}.')
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -3749,61 +3765,31 @@ def build_literature_part(data, sec, index, sections):
 {NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
 <main>
 <section class="section" id="part">
-  <p class="kicker">The literature &middot; Part {index:02d} of {total:02d} &middot; unverified</p>
+  <p class="kicker">The literature &middot; Part {index:02d} of {total:02d}</p>
   <h1 class="h-title">{esc(sec["title"])}</h1>
-  <p class="sec-lede" style="max-width:66ch">Reproduced from the supplied
-  document. Its own headings and {count} entr{"y" if count == 1 else "ies"}
-  are here in the document's order; the framing paragraphs between them are
-  not. Every date and attribution is the document's. None of it has been
-  checked at this site, and none of it is promoted into the encyclopedia.</p>
+  <p class="sec-lede" style="max-width:66ch">Part {index} of {total} of a reading
+  list on parasocial attachment, reproduced in the document's own order.
+  {count} entr{"y" if count == 1 else "ies"}.</p>
   <p class="lit-actions">
     <a href="../index.html">All {total} parts</a>
-    <a href="{r}assets/parasocial-literature.pdf" target="_blank" rel="noopener">Original PDF</a>
-    <a href="../source.json">Structured text (JSON)</a>
   </p>
 
   {contents}
   <article class="lit-part-body">{''.join(blocks)}</article>
 
-  <nav class="lit-pager" aria-label="Parts of the document">
+  <nav class="lit-pager" aria-label="Parts of the reading list">
     {prev_html}
     <span class="lit-pager-mid">Part {index} of {total}</span>
     {next_html}
   </nav>
 
-  <div class="lit-cite">
-    <p class="lit-lab">Cite this part</p>
-    <p>Parasocialize, <i>The literature</i>, part {index}: &ldquo;{esc(sec["title"])}&rdquo;
-    (supplied document, unverified). {SITE}{path}</p>
-  </div>
+  <p class="lit-colophon">From a reading list supplied by the author; not
+  independently checked. <a href="{r}assets/parasocial-literature.pdf"
+  target="_blank" rel="noopener">The original</a>.</p>
 </section>
 </main>
-{FOOT.format(root=r, sweep=MESSY, motto='A SOURCE, NOT A FINDING.')}
+{FOOT.format(root=r, sweep=MESSY, motto='A READING LIST, KEPT AS A READING LIST.')}
 </body></html>"""
-
-
-def write_literature_exports(doc):
-    """The same text as a machine-readable file, beside the pages.
-
-    The JSON keeps the structure; the CSV is the flat table a reader can sort.
-    Both are generated from the same object as the pages, so the download and
-    the document cannot disagree.
-    """
-    import csv
-    out = ROOT / "literature"
-    out.mkdir(exist_ok=True)
-    (out / "source.json").write_text(
-        json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    with (out / "source.csv").open("w", encoding="utf-8", newline="") as fh:
-        w = csv.writer(fh)
-        w.writerow(["part", "section", "kind", "n", "lead_or_heading", "note"])
-        for i, sec in enumerate(doc.get("sections") or [], 1):
-            for e in sec["entries"]:
-                if e.get("head"):
-                    w.writerow([i, sec["title"], "heading", e["n"], e["head"], ""])
-                else:
-                    w.writerow([i, sec["title"], "entry", e["n"],
-                                e["lead"], e.get("note", "")])
 
 
 def build_series(data):
@@ -7794,7 +7780,6 @@ def main():
             for _f in _d.iterdir():
                 _f.unlink()
             _d.rmdir()
-    write_literature_exports(_lit)
 
     # /desk/ - the signoff queue, from queue.json + sweep.json. Was a
     # client-fetched page pointed at a data/ directory that is never deployed,

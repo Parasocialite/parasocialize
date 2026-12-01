@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""check_literature.py - is the supplied document still the document?
+"""check_literature.py - is the reading list still the list, and is it placed?
 
 Two questions, split by what they need:
 
-  --data   (source tier, no build)  the extracted data still describes the PDF
-                                    on disk, keeps its structure, and contains
-                                    none of the transcript's framing.
-  --pages  (post tier, dist/)       every part has a page, every page says what
-                                    the data says, and the hub, downloads and
-                                    sitemap carry all of them.
+  --data   (source tier, no build)  the extracted text still describes the PDF
+                                    on disk, keeps its structure, and every
+                                    part is either offered somewhere or
+                                    declared unplaced with a reason.
+  --pages  (post tier, dist/)       every part has a page, every placement
+                                    links it from the subject it belongs to,
+                                    and the hub is a menu rather than a source
+                                    appendix.
 
 The PDF is a source, not a finding. This gate can prove that the extracted
 file is the file that was parsed; it cannot prove a date in the document is
-true, and the page says so. That limit is the point of the layer.
+true, and the page says so once. That limit is the point of the layer.
 """
 from __future__ import annotations
 
-import csv
 import hashlib
 import json
 import pathlib
@@ -26,6 +27,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 DATA = ROOT / "data" / "literature.json"
+PLACEMENTS = ROOT / "data" / "literature_placements.json"
 ASSET = ROOT / "assets" / "parasocial-literature.pdf"
 SITE = "https://www.parasocialize.com"
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -35,12 +37,23 @@ FRAMING = ("I apologize", "You're absolutely right", "Thank you for pointing",
 BULLET = ("\u25cf", "\u25cb")
 
 
-def load():
+def load_json(path):
     try:
-        return json.loads(DATA.read_text(encoding="utf-8"))
-    except (OSError, ValueError) as exc:
-        print(f"FAIL: cannot read {DATA.relative_to(ROOT)}: {exc}")
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
         return None
+
+
+def valid_surfaces():
+    """The pages that can carry a reading-list link."""
+    surfaces = set()
+    for kind in ("section", "ways"):
+        base = ROOT / kind
+        if base.is_dir():
+            for d in base.iterdir():
+                if (d / "index.html").is_file():
+                    surfaces.add(f"{kind}/{d.name}")
+    return surfaces
 
 
 def check_data(doc) -> list[str]:
@@ -124,6 +137,34 @@ def check_data(doc) -> list[str]:
     for glyph in BULLET:
         if glyph in text:
             bad.append(f"bullet glyph {glyph!r} reached the text")
+
+    # Where the list is offered, and what is deliberately not offered.
+    pl = load_json(PLACEMENTS)
+    if not isinstance(pl, dict):
+        bad.append("data/literature_placements.json is missing or invalid")
+        return bad
+    by_slug = {s["slug"]: s for s in sections}
+    surfaces = valid_surfaces()
+    placed, pairs = set(), set()
+    for p in pl.get("placements") or []:
+        part, surface = p.get("part"), p.get("surface")
+        if part not in by_slug:
+            bad.append(f"placement names an unknown part: {part}")
+        if surface not in surfaces:
+            bad.append(f"placement names an unknown surface: {surface}")
+        if (part, surface) in pairs:
+            bad.append(f"duplicate placement: {part} on {surface}")
+        pairs.add((part, surface))
+        placed.add(part)
+    unplaced = {u.get("part"): u for u in pl.get("unplaced") or []}
+    for part, rec in unplaced.items():
+        if part not in by_slug:
+            bad.append(f"unplaced names an unknown part: {part}")
+        if not str(rec.get("why") or "").strip():
+            bad.append(f"unplaced part {part} has no reason")
+    for slug in by_slug:
+        if slug not in placed and slug not in unplaced:
+            bad.append(f"part is neither placed nor declared unplaced: {slug}")
     return bad
 
 
@@ -146,6 +187,11 @@ def check_pages(doc) -> list[str]:
         bad.append("hub has no search-result template")
     if 'id="lit-q"' not in hub:
         bad.append("hub has no search field")
+    if "Reproduced from a reading list supplied by the author" not in hub:
+        bad.append("hub has no quiet attribution line")
+    for stale in ("SHA-256", "source.json", "source.csv"):
+        if stale in hub:
+            bad.append(f"hub still carries the source apparatus: {stale}")
     m = re.search(r'id="lit-index">(.*?)</script>', hub, re.S)
     if not m:
         bad.append("hub has no embedded search index")
@@ -155,41 +201,8 @@ def check_pages(doc) -> list[str]:
         except ValueError:
             index = None
             bad.append("embedded search index is not valid JSON")
-        if index is not None:
-            if len(index) != entries:
-                bad.append(f"search index has {len(index)} rows, data has {entries}")
-            for row in index[:1]:
-                for key in ("t", "s", "l", "x", "a"):
-                    if key not in row:
-                        bad.append(f"search row missing {key!r}")
-    for name in ("source.json", "source.csv"):
-        if name not in hub:
-            bad.append(f"hub does not offer {name}")
-
-    # downloads exist and agree with the data
-    sj = DIST / "literature" / "source.json"
-    if not sj.is_file():
-        bad.append("dist/literature/source.json is missing")
-    else:
-        try:
-            copy = json.loads(sj.read_text(encoding="utf-8"))
-        except ValueError:
-            bad.append("dist/literature/source.json is not JSON")
-        else:
-            if copy.get("parts") != doc.get("parts") or \
-                    copy.get("entries") != doc.get("entries"):
-                bad.append("deployed source.json disagrees with data/literature.json")
-    sc = DIST / "literature" / "source.csv"
-    if not sc.is_file():
-        bad.append("dist/literature/source.csv is missing")
-    else:
-        with sc.open(encoding="utf-8", newline="") as fh:
-            rows = list(csv.reader(fh))
-        if not rows or rows[0][:3] != ["part", "section", "kind"]:
-            bad.append("dist/literature/source.csv has an unexpected header")
-        elif len(rows) - 1 != doc.get("entries", 0) + doc.get("subheads", 0):
-            bad.append(f"source.csv has {len(rows) - 1} rows, data has "
-                       f"{doc.get('entries', 0) + doc.get('subheads', 0)} blocks")
+        if index is not None and len(index) != entries:
+            bad.append(f"search index has {len(index)} rows, data has {entries}")
 
     expected_dirs = set()
     for i, sec in enumerate(sections, 1):
@@ -227,15 +240,15 @@ def check_pages(doc) -> list[str]:
             nxt = sections[i]["slug"]
             if f'href="../{nxt}/index.html"' not in html:
                 bad.append(f"literature/{slug}: no link to next part")
-        if "Cite this part" not in html:
-            bad.append(f"literature/{slug}: no citation block")
+        if "supplied by the author" not in html:
+            bad.append(f"literature/{slug}: no quiet attribution line")
 
     if parts:
-        first = (DIST / "literature" / sections[0]["slug"] / "index.html")
+        first = DIST / "literature" / sections[0]["slug"] / "index.html"
         if first.is_file() and 'class="lit-next"' not in first.read_text(
                 encoding="utf-8", errors="replace"):
             bad.append("first part has no next link")
-        last = (DIST / "literature" / sections[-1]["slug"] / "index.html")
+        last = DIST / "literature" / sections[-1]["slug"] / "index.html"
         if last.is_file() and 'class="lit-prev"' not in last.read_text(
                 encoding="utf-8", errors="replace"):
             bad.append("last part has no previous link")
@@ -245,6 +258,28 @@ def check_pages(doc) -> list[str]:
         bad.append(f"stale part page in dist: literature/{extra}/")
     for missing in sorted(expected_dirs - actual_dirs):
         bad.append(f"part directory missing from dist: literature/{missing}/")
+
+    # Every placement is a real link on the page it claims, and at least one of
+    # those pages reaches the hub itself.
+    pl = load_json(PLACEMENTS) or {}
+    by_slug = {s["slug"]: s for s in sections}
+    reaches_hub = False
+    for p in pl.get("placements") or []:
+        part, surface = p.get("part"), p.get("surface")
+        if part not in by_slug:
+            bad.append(f"placement names an unknown part: {part}")
+            continue
+        target = DIST / surface / "index.html"
+        if not target.is_file():
+            bad.append(f"placement surface has no page: {surface}")
+            continue
+        html = target.read_text(encoding="utf-8", errors="replace")
+        if f"literature/{part}/index.html" not in html:
+            bad.append(f"{surface} does not link the part it claims: {part}")
+        if "literature/index.html" in html:
+            reaches_hub = True
+    if not reaches_hub:
+        bad.append("no placed page reaches the reading-list hub")
 
     sm = ROOT / "sitemap.xml"
     sitemap = sm.read_text(encoding="utf-8") if sm.is_file() else ""
@@ -258,8 +293,9 @@ def check_pages(doc) -> list[str]:
 
 
 def main() -> int:
-    doc = load()
+    doc = load_json(DATA)
     if doc is None:
+        print(f"FAIL: cannot read {DATA.relative_to(ROOT)}")
         return 1
     pages = "--pages" in sys.argv
     bad = check_pages(doc) if pages else check_data(doc)
@@ -272,7 +308,7 @@ def main() -> int:
     sections = len(doc.get("sections") or [])
     entries = doc.get("entries", 0)
     heads = doc.get("subheads", 0)
-    where = "deployed pages" if pages else "data and source PDF"
+    where = "deployed pages and placements" if pages else "data, placements and source PDF"
     print(f"literature --{mode}: {where} agree "
           f"({sections} parts, {entries} entries, {heads} sub-headings)")
     return 0

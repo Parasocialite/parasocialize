@@ -2543,18 +2543,9 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
   margin:10px 0 0;padding-left:12px;border-left:2px solid var(--line)}
 .t8-how b{color:var(--dim);font-weight:500}
 
-/* ---------- /literature/: the supplied document ---------- */
-.lit-source{margin:22px 0 8px;padding:18px;border:1px solid var(--line);
-  border-radius:12px;background:var(--bg2)}
-.lit-meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:8px 22px;margin:10px 0 12px}
-.lit-meta{display:flex;flex-direction:column;gap:2px}
+/* ---------- /literature/: the reading list ---------- */
 .lit-lab{font-family:var(--label);font-size:.5rem;letter-spacing:.13em;
   text-transform:uppercase;color:var(--hot);margin:0}
-.lit-meta span:last-child{font-size:.82rem;line-height:1.45;color:var(--dim)}
-.lit-sha{font-size:.68rem;color:var(--dim);overflow-wrap:anywhere;letter-spacing:0}
-.lit-source-note{font-size:.82rem;line-height:1.55;color:var(--dim);
-  max-width:66ch;margin:0 0 10px}
 .lit-actions{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0}
 .lit-actions a{font-family:var(--label);font-size:.54rem;letter-spacing:.1em;
   text-transform:uppercase;color:var(--hot);text-decoration:none;
@@ -2610,10 +2601,10 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
 .lit-pager-mid{font-family:var(--label);font-size:.5rem;letter-spacing:.12em;
   text-transform:uppercase;color:var(--dimmer);align-self:center}
 .lit-pager-gap{display:block}
-.lit-cite{margin:22px 0 0;padding:14px 16px;border-left:2px solid var(--hot);
-  background:var(--bg2)}
-.lit-cite p:last-child{font-size:.8rem;line-height:1.55;color:var(--dim);
-  margin:5px 0 0;max-width:78ch}
+.lit-colophon{font-size:.76rem;line-height:1.55;color:var(--dimmer);
+  margin:26px 0 0;max-width:78ch}
+.lit-colophon a{color:var(--dim)}
+.lit-colophon a:hover{color:var(--hot)}
 @media (max-width:760px){
   .lit-pager{grid-template-columns:1fr}
   .lit-next{text-align:left}
@@ -2629,3 +2620,19 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
 .lit-contents a{font-size:.8rem;line-height:1.4;color:var(--dim);
   text-decoration:none}
 .lit-contents a:hover{color:var(--hot)}
+
+/* ---------- further reading on a subject page ---------- */
+.further{margin:42px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+.further-all{color:var(--hot);text-decoration:none;letter-spacing:.1em}
+.further-all:hover{text-decoration:underline}
+.further-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:2px;
+  max-width:78ch}
+.further-list li{display:flex;justify-content:space-between;align-items:baseline;
+  gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.further-list a{font-size:.9rem;line-height:1.4;color:var(--paper);
+  text-decoration:none}
+.further-list a:hover{color:var(--hot)}
+.further-list span{font-family:var(--label);font-size:.48rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--dimmer);white-space:nowrap}
+.further-note{font-size:.76rem;line-height:1.5;color:var(--dimmer);
+  margin:10px 0 0;max-width:78ch}

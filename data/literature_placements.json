@@ -1,0 +1,31 @@
+{
+ "_note": "Where each part of the supplied reading list is offered to a reader. A part is further reading on the surface whose subject it covers, not a classification of the entries. The last part is a generic lecture outline and is not placed.",
+ "placements": [
+  {"part": "literature-the-first-pass", "surface": "section/character"},
+  {"part": "a-literary-journey-through-parasocial-interaction", "surface": "section/character"},
+  {"part": "a-global-journey-through-parasocial-interaction-in-literature", "surface": "section/crossover"},
+  {"part": "a-flickering-flame-tracking-parasocial-interaction-in-film-and-television", "surface": "section/idol"},
+  {"part": "bridging-the-gap-exploring-parasociality-in-art-and-architecture", "surface": "section/world"},
+  {"part": "a-divine-connection-exploring-parasociality-in-theology", "surface": "ways/divine"},
+  {"part": "growing-up-with-them-tracking-parasocial-interaction-in-children-s-content", "surface": "section/companion"},
+  {"part": "a-darker-side-the-misuse-of-parasocial-interaction", "surface": "ways/predator"},
+  {"part": "a-digital-tapestry-the-parasocial-web-in-the-internet-age", "surface": "section/creator"},
+  {"part": "under-the-spotlight-the-evolution-of-parasociality-in-talk-shows-and-news", "surface": "ways/persona"},
+  {"part": "kindling-the-flame-the-power-of-parasociality-in-education", "surface": "ways/officer"},
+  {"part": "masters-of-connection-historical-figures-remembered-for-parasocial-prowess", "surface": "section/idol"},
+  {"part": "queens-of-connection-powerful-women-in-the-parasocial-age", "surface": "section/idol"},
+  {"part": "kings-of-connection-powerful-men-in-the-parasocial-age", "surface": "section/idol"},
+  {"part": "charisma-for-malevolence-the-dark-side-of-parasociality", "surface": "ways/predator"},
+  {"part": "parasocial-puppets-contemporary-villains-who-exploit-connection", "surface": "ways/predator"},
+  {"part": "the-blurring-line-abuses-of-parasociality-in-the-last-two-decades", "surface": "ways/predator"},
+  {"part": "parasocial-abuses-news-government-and-entertainment-2004-2024", "surface": "ways/institution"},
+  {"part": "the-evolution-of-parasociality-in-reality-tv-from-connection-to-obsession", "surface": "section/contest"},
+  {"part": "from-wannabes-to-war-rooms-the-evolution-of-parasociality-in-competition-reality-tv", "surface": "section/contest"},
+  {"part": "island-fever-and-fan-frenzy-the-evolution-of-parasociality-in-us-survivor", "surface": "section/contest"},
+  {"part": "survivor-masters-of-the-one-sided-relationship", "surface": "section/contest"},
+  {"part": "big-brother-us-a-history-of-parasocial-masters", "surface": "section/contest"}
+ ],
+ "unplaced": [
+  {"part": "a-ten-slide-powerpoint-for-a-speech-100-course", "why": "a generic lecture outline, not a subject the site covers"}
+ ]
+}
