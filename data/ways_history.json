@@ -942,6 +942,123 @@
      "track": "2 stories · 17 entries · 8 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-01",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "dolly-parton-lowest-point",
+     "title": "Fans called Dolly Parton's death the lowest point of 2026",
+     "why": "Fans calling a death the lowest point of the year, which is a category error the story is about. The object is the idol; the register is archive.",
+     "href": "radar/dolly-parton-lowest-point.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 9 daily cases"
+    },
+    "character": {
+     "kind": "story",
+     "id": "characters-we-keep",
+     "title": "Why fiction sticks when nothing else does",
+     "why": "Shipping, kinning, comfort watches, and the safest place on earth to find out what you actually feel. The entry is about fiction as a rehearsal room, which is the fictional-protagonist case in its clearest form.",
+     "href": "radar/characters-we-keep.html",
+     "meta": "Story · character",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 9 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "character-ai-settlement",
+     "title": "Character.AI settled the teen-safety suits",
+     "why": "Four states, under-18s off open chat. The line the industry drew in public, and it was drawn by a court rather than by the company.",
+     "href": "radar/character-ai-settlement.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 9 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "grief",
+     "title": "Grieving a person you never met",
+     "why": "Grieving a person you never met. The nearest attachment target is the one who is gone and still addressed - the saint and the ancestor. The register is archive; the object is the departed.",
+     "href": "encyclopedia/grief.html",
+     "meta": "History · 1970",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 9 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "youtubetv-living-room",
+     "title": "The living room is now a comment section",
+     "why": "Creator posts and remote comments built for the TV, so the sofa is a forum. The reciprocal edge arriving on the largest screen in the house.",
+     "href": "radar/youtubetv-living-room.html",
+     "meta": "Story · brand",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 9 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "death-in-family",
+     "title": "Robin died by 72 votes",
+     "why": "Filed cosmology/canon, on the shelf's test: \"Would the attachment survive losing everybody in it?\" The world here is the DC franchise, which outlasts every participant: the poll decided not a plot point but the permanent standing of a character inside a canon that predates and outlives the voters.",
+     "href": "encyclopedia/death-in-family.html",
+     "meta": "Comics · 1988",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 9 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-coach",
+     "title": "The coach",
+     "why": "An adult with authority over a child for years, remembered partly by how they made them feel at nine. The compulsory version of the same attachment as the teacher, and the entry that shows the category is about asymmetry of power rather than about proximity.",
+     "href": "encyclopedia/the-coach.html",
+     "meta": "Sport · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 9 daily cases"
+    },
+    "predator": {
+     "kind": "story",
+     "id": "sasaeng-jungkook-conviction",
+     "title": "A fan was convicted of stalking Jungkook. Twenty-two visits. One hundred and thirty-three doorbell rings",
+     "why": "Twenty-two visits and a hundred and thirty-three doorbell rings, ending in a conviction. The line between the anniversary counter and this doorbell, and it is not blurry for the person on the other side of it.",
+     "href": "radar/sasaeng-jungkook-conviction.html",
+     "meta": "Story · danger",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 9,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 9 daily cases"
+    }
+   }
   }
  ]
 }

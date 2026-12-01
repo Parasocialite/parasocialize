@@ -251,6 +251,24 @@
   {
    "date": "2026-11-28",
    "register": "archive"
+  },
+  {
+   "date": "2026-11-29",
+   "register": "bond",
+   "reconstructed": true,
+   "reconstructed_on": "2026-12-01",
+   "inputs_sha256": "2fad4881fdfd"
+  },
+  {
+   "date": "2026-11-30",
+   "register": "cog",
+   "reconstructed": true,
+   "reconstructed_on": "2026-12-01",
+   "inputs_sha256": "2fad4881fdfd"
+  },
+  {
+   "date": "2026-12-01",
+   "register": "contest"
   }
  ]
 }

@@ -4378,13 +4378,9 @@ def parasocialite_of_day(roster=None, today=None):
     advances to the next unused member. With 48 selectable members and a
     30-day window the window can never exhaust the bank.
     """
+    bank = (roster or parasocialite_roster()).get("members") or []
     iso = str(today or
               datetime.datetime.now(datetime.timezone.utc).date().isoformat())[:10]
-    ed = _editorial_today()
-    if str(ed.get("date")) == iso and isinstance(ed.get("figure"), dict):
-        return ed["figure"]
-
-    bank = (roster or parasocialite_roster()).get("members") or []
     # A day already in the record names its figure. A rebuild must no-op, not
     # rotate away from the day the page actually showed.
     try:
@@ -4393,9 +4389,25 @@ def parasocialite_of_day(roster=None, today=None):
                 mid = str(d.get("member"))
                 for m in bank:
                     if m.get("id") == mid:
-                        return m
+                        # Keep the edition's "why today" when it names the
+                        # same figure; otherwise say plainly that this is the
+                        # rotation's turn, because the wire that set the
+                        # edition is about a different person.
+                        out = dict(m)
+                        ed2 = _editorial_today()
+                        fig2 = ed2.get("figure") if str(ed2.get("date")) == iso else None
+                        if isinstance(fig2, dict) and fig2.get("id") == mid:
+                            out.update({k: v for k, v in fig2.items() if v})
+                        if not out.get("why_today"):
+                            out["why_today"] = ("Today's figure in the daily "
+                                                "rotation.")
+                        return out
     except (OSError, ValueError):
         pass
+
+    ed = _editorial_today()
+    if str(ed.get("date")) == iso and isinstance(ed.get("figure"), dict):
+        return ed["figure"]
 
     members = [m for m in bank if m.get("selectable", True)]
     if not members:
@@ -4448,6 +4460,45 @@ def record_parasocialite_day(today=None):
     iso = str(today or
               datetime.datetime.now(datetime.timezone.utc).date().isoformat())[:10]
     entry = {"date": iso, "member": member.get("id", "")}
+
+    # ---- the no-repeat guard, at the point of writing --------------------
+    # The rotation excludes the last 30 days, and the editor excludes the last
+    # 30 days, but those are two different code paths and a figure could still
+    # arrive twice: an edition written before the window changed, a roster
+    # edit, a backfilled day. The record is the one place that must be true, so
+    # the check lives here too. A repeat is replaced with the next unused
+    # member after it in the bank, which keeps the choice deterministic and
+    # marks the row so the substitution is visible rather than silent.
+    day = None
+    try:
+        day = datetime.date.fromisoformat(iso)
+    except ValueError:
+        day = None
+    if day and PARASOCIALITE_HISTORY.exists():
+        try:
+            prior = json.loads(PARASOCIALITE_HISTORY.read_text(encoding="utf-8")).get("days", [])
+        except (OSError, ValueError):
+            prior = []
+        recent = set()
+        for rec in prior:
+            try:
+                when = datetime.date.fromisoformat(str(rec.get("date"))[:10])
+            except ValueError:
+                continue
+            if 0 < (day - when).days <= 30:
+                recent.add(str(rec.get("member")))
+        if entry["member"] in recent:
+            bank = [m for m in (parasocialite_roster().get("members") or [])
+                    if m.get("selectable", True)]
+            ids = [m.get("id") for m in bank]
+            if ids:
+                start = ids.index(entry["member"]) if entry["member"] in ids else -1
+                for k in range(1, len(ids) + 1):
+                    cand = ids[(start + k) % len(ids)]
+                    if cand not in recent:
+                        entry["member"] = cand
+                        entry["reassigned_from"] = member.get("id", "")
+                        break
     if PARASOCIALITE_HISTORY.exists():
         hist = json.loads(PARASOCIALITE_HISTORY.read_text(encoding="utf-8"))
     else:
