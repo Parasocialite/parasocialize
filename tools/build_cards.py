@@ -146,6 +146,7 @@ FOOT = """<footer class="footer"><div class="foot-grid">
       <a href="{root}ledger/index.html">Ledger</a>
       <a href="{root}clips/index.html">Clips</a>
       <a href="{root}series/index.html">Series</a>
+      <a href="{root}literature/index.html">Literature</a>
     </div>
     <div class="foot-col">
       <p class="foot-head">Follow</p>
@@ -3517,6 +3518,100 @@ def series_band():
 </section>"""
 
 
+def build_literature(data):
+    """The supplied PDF, reproduced part by part in its own order.
+
+    The file is not one clean reading list: it is a collected document that
+    moves from literature through film, art, theology, children's media, its
+    misuse, the internet, education, talk shows and reality TV, and ends with
+    a ten-slide lecture outline someone asked for. It is a source, not a
+    finding: every date, title and attribution in it is the document's, nobody
+    here has checked them, and the page says so once at the top rather than
+    pretending the material is the site's own. Nothing in it is promoted into
+    the encyclopedia.
+    """
+    try:
+        doc = json.loads((ROOT / "data" / "literature.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        doc = {"sections": [], "source": ""}
+    sections = doc.get("sections") or []
+    entries = sum(1 for s in sections for e in s["entries"] if not e.get("head"))
+
+    toc = []
+    body = []
+    for n, sec in enumerate(sections, 1):
+        sid = f"lit-{n:02d}"
+        title = sec["title"] or "Opening"
+        toc.append(f'<li><a href="#{sid}">{esc(title)}</a></li>')
+        rows = []
+        for e in sec["entries"]:
+            if e.get("head"):
+                rows.append(f'<h3 class="lit-sub">{esc(e["head"])}</h3>')
+            else:
+                note = (f'<p class="lit-note">{esc(e["note"])}</p>'
+                        if e.get("note") else "")
+                rows.append(f'<div class="lit-item"><p class="lit-lead">'
+                            f'{esc(e["lead"])}</p>{note}</div>')
+        body.append(
+            f'<section class="lit-sec" id="{sid}">'
+            f'<h2 class="lit-sec-title">{esc(title)}</h2>'
+            f'{"".join(rows)}</section>')
+
+    r = root(1)
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The literature - Parasocialize</title>
+<meta name="description" content="A supplied document on parasocial attachment, {entries} entries across {len(sections)} parts, reproduced in its own order and marked unverified.">
+{HEAD.format(site=SITE, path="/literature/", otype="website",
+             title="The literature - Parasocialize",
+             desc="A supplied document on parasocial attachment, reproduced and marked unverified.",
+             root=r)}
+<style>
+.lit-toc{{list-style:none;margin:20px 0 34px;padding:0;display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 22px}}
+.lit-toc a{{font-family:var(--label);font-size:.6rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--dim);text-decoration:none;
+  display:block;padding:4px 0;border-bottom:1px solid var(--line)}}
+.lit-toc a:hover{{color:var(--hot)}}
+.lit-sec{{margin:0 0 40px;scroll-margin-top:80px}}
+.lit-sec-title{{font-family:var(--serif);font-size:1.18rem;line-height:1.3;
+  margin:0 0 8px;padding-bottom:7px;border-bottom:1px solid var(--line)}}
+.lit-sub{{font-family:var(--label);font-size:.56rem;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--hot);margin:18px 0 6px}}
+.lit-item{{margin:0 0 10px;max-width:78ch}}
+.lit-lead{{font-size:.9rem;line-height:1.45;color:var(--ink);margin:0;
+  font-weight:600}}
+.lit-note{{font-size:.9rem;line-height:1.55;color:var(--dim);margin:2px 0 0}}
+@media (max-width:560px){{.lit-lead,.lit-note{{font-size:.86rem}}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the list</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main>
+<section class="section" id="list">
+  <p class="kicker">A supplied source &middot; {len(sections)} parts &middot; {entries} entries &middot; unverified</p>
+  <h1 class="h-title">The literature.</h1>
+  <p class="sec-lede" style="max-width:66ch">One supplied document on parasocial
+  attachment, reproduced in its own order. It moves from Homer and the rise of
+  the novel through film, television, art and architecture, theology, children's
+  media, its misuse, the internet, education, talk shows, reality TV, Survivor
+  and Big Brother &mdash; and ends with a ten-slide lecture outline, because
+  that came in the same file. Every date and attribution in these entries is
+  the document's. None of it has been checked at this site, so it stays
+  unverified and stays out of the encyclopedia. The original is
+  <a href="../assets/parasocial-literature.pdf" target="_blank"
+  rel="noopener" style="color:var(--hot)">here</a>.</p>
+  <ol class="lit-toc">{''.join(toc)}</ol>
+  {''.join(body)}
+</section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='A SOURCE, NOT A FINDING.')}
+</body></html>"""
+
+
 def build_series(data):
     """The author's series plates, one gallery.
 
@@ -6871,6 +6966,7 @@ def build_sitemap(data):
     urls.append((f"{SITE}/ledger/", "0.5", "weekly"))
     urls.append((f"{SITE}/clips/", "0.5", "weekly"))
     urls.append((f"{SITE}/series/", "0.5", "monthly"))
+    urls.append((f"{SITE}/literature/", "0.5", "monthly"))
     urls.append((f"{SITE}/timeline/corpus/", "0.5", "monthly"))
     urls.append((f"{SITE}/timeline/future/", "0.5", "monthly"))
     for a in data["sections"]:
@@ -7479,6 +7575,9 @@ def main():
     (ROOT / "series").mkdir(exist_ok=True)
     (ROOT / "series" / "index.html").write_text(
         build_series(data), encoding="utf-8")
+    (ROOT / "literature").mkdir(exist_ok=True)
+    (ROOT / "literature" / "index.html").write_text(
+        build_literature(data), encoding="utf-8")
 
     # /desk/ - the signoff queue, from queue.json + sweep.json. Was a
     # client-fetched page pointed at a data/ directory that is never deployed,
