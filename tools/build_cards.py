@@ -4418,18 +4418,24 @@ def parasocialite_of_day(roster=None, today=None):
     except ValueError:
         d = datetime.datetime.now(datetime.timezone.utc).date()
 
-    # the last 30 DAYS, by date, not the last 10 records
-    recent = set()
+    # Never used before, in bank order; then the entry absent longest.
+    last_use = {}
     try:
         for rec in json.loads(PARASOCIALITE_HISTORY.read_text(encoding="utf-8")).get("days", []):
             try:
                 when = datetime.date.fromisoformat(str(rec.get("date"))[:10])
             except ValueError:
                 continue
-            if 0 < (d - when).days <= 30:
-                recent.add(str(rec.get("member")))
+            mid = str(rec.get("member"))
+            if mid not in last_use or when > last_use[mid]:
+                last_use[mid] = when
     except (OSError, ValueError):
-        recent = set()
+        last_use = {}
+    fresh = [m for m in members if str(m.get("id")) not in last_use]
+    if fresh:
+        return fresh[d.toordinal() % len(fresh)]
+    oldest = min(members, key=lambda m: last_use.get(str(m.get("id")), datetime.date.min))
+    return oldest
 
     n = len(members)
     start_i = d.toordinal() % n
@@ -4462,13 +4468,12 @@ def record_parasocialite_day(today=None):
     entry = {"date": iso, "member": member.get("id", "")}
 
     # ---- the no-repeat guard, at the point of writing --------------------
-    # The rotation excludes the last 30 days, and the editor excludes the last
-    # 30 days, but those are two different code paths and a figure could still
-    # arrive twice: an edition written before the window changed, a roster
-    # edit, a backfilled day. The record is the one place that must be true, so
-    # the check lives here too. A repeat is replaced with the next unused
-    # member after it in the bank, which keeps the choice deterministic and
-    # marks the row so the substitution is visible rather than silent.
+    # A figure must not appear twice until the bank has been through once.
+    # "Used in the last 30 days" was the earlier rule and it still allowed a
+    # repeat at 32 days, which is what a reader noticed. The record is the one
+    # place that must be true, so the check lives here: an already-used figure
+    # is replaced by the first unused member in bank order, and when the bank
+    # is exhausted the entry with the oldest last use starts the next cycle.
     day = None
     try:
         day = datetime.date.fromisoformat(iso)
@@ -4479,26 +4484,30 @@ def record_parasocialite_day(today=None):
             prior = json.loads(PARASOCIALITE_HISTORY.read_text(encoding="utf-8")).get("days", [])
         except (OSError, ValueError):
             prior = []
-        recent = set()
+        last_use = {}
         for rec in prior:
+            # the day being written is not a prior use of its own figure, or
+            # every rebuild would reassign itself and a same-day build would
+            # stop being a no-op
+            if str(rec.get("date"))[:10] == iso:
+                continue
             try:
                 when = datetime.date.fromisoformat(str(rec.get("date"))[:10])
             except ValueError:
                 continue
-            if 0 < (day - when).days <= 30:
-                recent.add(str(rec.get("member")))
-        if entry["member"] in recent:
-            bank = [m for m in (parasocialite_roster().get("members") or [])
+            mid = str(rec.get("member"))
+            if mid not in last_use or when > last_use[mid]:
+                last_use[mid] = when
+        bank_ids = [m.get("id") for m in (parasocialite_roster().get("members") or [])
                     if m.get("selectable", True)]
-            ids = [m.get("id") for m in bank]
-            if ids:
-                start = ids.index(entry["member"]) if entry["member"] in ids else -1
-                for k in range(1, len(ids) + 1):
-                    cand = ids[(start + k) % len(ids)]
-                    if cand not in recent:
-                        entry["member"] = cand
-                        entry["reassigned_from"] = member.get("id", "")
-                        break
+        if entry["member"] in last_use and bank_ids:
+            unused = [mid for mid in bank_ids if mid not in last_use]
+            if unused:
+                entry["member"] = unused[0]
+            else:
+                oldest = min(bank_ids, key=lambda mid: last_use.get(mid, datetime.date.min))
+                entry["member"] = oldest
+            entry["reassigned_from"] = member.get("id", "")
     if PARASOCIALITE_HISTORY.exists():
         hist = json.loads(PARASOCIALITE_HISTORY.read_text(encoding="utf-8"))
     else:
