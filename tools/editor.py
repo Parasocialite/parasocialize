@@ -385,8 +385,17 @@ def choose_figure(figures, news, theme, days, today):
             yesterday = str(d.get("member"))
             break
 
+    # A used figure cannot come back until the bank has cycled, so the news
+    # match has to run inside the unused pool. Scoring used figures down by a
+    # few points was not enough: a direct headline hit (12) beat an unused
+    # candidate (0), the editor picked the repeat, and the record's own guard
+    # then substituted somebody else - which is how the page ended up with a
+    # figure nobody had chosen for that day's news.
+    unused = [m for m in psotd if str(m.get("id")) not in used]
+    pool = unused or psotd
+
     best = None
-    for m in psotd:
+    for m in pool:
         direct, source = 0, None
         for n in news:
             text = (n["title"] + " " + n.get("publisher", "")).lower()
@@ -404,8 +413,6 @@ def choose_figure(figures, news, theme, days, today):
         theme_hits = len(set(m.get("tags") or []) &
                          set((theme.get("tags") or []) + (theme.get("keywords") or [])))
         score = direct * 12 + theme_hits * 1.5
-        if m["id"] in used:
-            score -= 4
         if m["id"] == yesterday:
             score -= 2
         score += stable(today, m["id"]) * 0.01
