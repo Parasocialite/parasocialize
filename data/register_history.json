@@ -269,6 +269,10 @@
   {
    "date": "2026-12-01",
    "register": "contest"
+  },
+  {
+   "date": "2026-12-02",
+   "register": "encounter"
   }
  ]
 }

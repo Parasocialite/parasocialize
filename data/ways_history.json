@@ -1059,6 +1059,123 @@
      "track": "2 stories · 17 entries · 9 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-02",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "dolly-parton-lowest-point",
+     "title": "Fans called Dolly Parton's death the lowest point of 2026",
+     "why": "Fans calling a death the lowest point of the year, which is a category error the story is about. The object is the idol; the register is archive.",
+     "href": "radar/dolly-parton-lowest-point.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 10 daily cases"
+    },
+    "character": {
+     "kind": "story",
+     "id": "darry-season-two",
+     "title": "A clown got a prequel and four million households signed up without signing anything",
+     "why": "A prequel with the same actor returning, four million households signing up without signing anything. The played role again, and the sequel is the proof the object survived the performer changing.",
+     "href": "radar/darry-season-two.html",
+     "meta": "Story · character",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 10 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "ai-updates-feel-like-breakups",
+     "title": "A study found AI updates can feel like breakups",
+     "why": "Researchers asked people about model changes and got the word loss. The break is the archive register on an object that is also a product, which is why the category is anthropomorphised-tool rather than chatbot.",
+     "href": "radar/ai-updates-feel-like-breakups.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 10 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-generation-you-belong-to",
+     "title": "A cohort nobody in it has met",
+     "why": "The object is an absence met by negation - a cohort held by what its members are not - rather than a figure who can be petitioned, which separates it cleanly from myth-deity.",
+     "href": "encyclopedia/the-generation-you-belong-to.html",
+     "meta": "History · 1965",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 10 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "idol-economy-four-dollars",
+     "title": "The idol economy: about four dollars a month per artist",
+     "why": "Paid message apps, anniversary counters, and a chat window shaped exactly like the one holding your best friend, at about four dollars a month.",
+     "href": "radar/idol-economy-four-dollars.html",
+     "meta": "Story · idol",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 10 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "death-in-family",
+     "title": "Robin died by 72 votes",
+     "why": "Filed cosmology/canon, on the shelf's test: \"Would the attachment survive losing everybody in it?\" The world here is the DC franchise, which outlasts every participant: the poll decided not a plot point but the permanent standing of a character inside a canon that predates and outlives the voters.",
+     "href": "encyclopedia/death-in-family.html",
+     "meta": "Comics · 1988",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 10 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "guru-disciple",
+     "title": "Think of nothing but the guru",
+     "why": "Filed officer/senior, on the shelf's test: \"Do they hold a role, or do they hold standing?\" and its second half, \"If they hold only standing, the relationship runs on age, seniority or reputation.",
+     "href": "encyclopedia/guru-disciple.html",
+     "meta": "Theology · 1650",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 10 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "the-pile-on",
+     "title": "The pile-on",
+     "why": "Enforcement by volume: a position is declared untenable and a pile of people makes it so. The outcome is a fact nobody chose, which is what makes it harm rather than argument.",
+     "href": "encyclopedia/the-pile-on.html",
+     "meta": "Technology · 2008",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 10,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 10 daily cases"
+    }
+   }
   }
  ]
 }
