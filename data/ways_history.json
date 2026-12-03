@@ -1176,6 +1176,123 @@
      "track": "2 stories · 17 entries · 10 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-03",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "aoc-and-parasocial-politics",
+     "title": "AOC and the parasocial nature of politics",
+     "why": "A term coined for soap opera characters applied to a member of Congress, and the interesting part is that it works. Attachment to a person holding an office.",
+     "href": "radar/aoc-and-parasocial-politics.html",
+     "meta": "Story · crossover",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 11 daily cases"
+    },
+    "character": {
+     "kind": "story",
+     "id": "pygmalion-sculptor-illusion",
+     "title": "Pygmalion: the Greek myth that predicted this whole thing",
+     "why": "The myth that named the whole subject two thousand years early. Filed under the figure it is about rather than under the psychology, because the figure is the point.",
+     "href": "radar/pygmalion-sculptor-illusion.html",
+     "meta": "Story · companion",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 11 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "i-tried-replika",
+     "title": "A journalist spent a week with a Replika companion and came back unsettled",
+     "why": "A week with a companion app, reported as unsettlement by a reviewer who understood the appeal. The single most useful kind of story the site can hold, because it is neither enthusiast nor outrage.",
+     "href": "radar/i-tried-replika.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 11 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "gobekli-tepe",
+     "title": "Eleven thousand years of pillars",
+     "why": "Provisional, and deliberately so. The pillars are anthropomorphic and the UNESCO nomination reads them as 'ancestors, perhaps even incipient deities', but nobody has settled it and other readings make them protective or totemic figures.",
+     "href": "encyclopedia/gobekli-tepe.html",
+     "meta": "History · 9500 BC–8200 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 11 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "youtube-shorts-episodic",
+     "title": "YouTube is turning Shorts into episodic television",
+     "why": "Microdramas with arcs built for a phone, assembling in public. The platform as the thing producing the canon rather than merely carrying it.",
+     "href": "radar/youtube-shorts-episodic.html",
+     "meta": "Story · world",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 11 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "anime-import",
+     "title": "The anime import boom",
+     "why": "The subject is a body of work crossing a border and acquiring a fandom that then organises around it. The attachment is to a canon with no author present, which is what makes the transnational part matter.",
+     "href": "encyclopedia/anime-import.html",
+     "meta": "Scripted television / Comics · 1998",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 11 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-absent-sage",
+     "title": "The craft of the sage Adapa",
+     "why": "A sage whose teaching reaches a reader intact and whose person never does - standing without a role and without a meeting. The same gap that produced this shelf for the Greek erastes produces it again here, two centuries earlier and in writing rather than in life.",
+     "href": "encyclopedia/the-absent-sage.html",
+     "meta": "History · 660 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 11 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fandom-wars",
+     "title": "Fandom wars",
+     "why": "Organised conflict between fanbases with brigading, ratioing and coalition behaviour, conducted with the grammar of war. Two attachments turned on each other, which is the only new thing the contest register does.",
+     "href": "encyclopedia/fandom-wars.html",
+     "meta": "Games · 2012",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 11,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 11 daily cases"
+    }
+   }
   }
  ]
 }
