@@ -1779,6 +1779,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-04-reality-tv",
+   "title": "Top 8: The Person You Watched Into Being",
+   "home_title": "The Person You Watched",
+   "home_hook": "They agreed to be seen. The edit did the rest.",
+   "dek": "The genre that sells a person as a story and then asks them to live in it. Ranked by how much of the self was produced for the camera.",
+   "kicker": "Daily edition · 04 DEC 2026 · Reality TV",
+   "image": null,
+   "law": 3,
+   "standfirst": "Reality television is the industrial form of the parasocial bond: cast, edit, broadcast, then let the audience decide who the person is. The eight below are the record of what happens to the people who are chosen, and what the choosing does to the ones who watch.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The confessional that became a convention",
+     "show": "Unscripted television · 1992",
+     "what": "In 1992 MTV's The Real World gave reality television its least-questioned convention: a person alone in a room, speaking to a camera about what everyone just saw.",
+     "why": "A soap opera that could not afford writers invented a confidante instead. The Real World began as MTV's attempt at a scripted show for a younger audience; without a writers' budget, the plan became gathering seven strangers in one house and editing the resulting footage.",
+     "law": 3,
+     "entry": "the-confessional-booth",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "A slightly more awkward version of himself",
+     "show": "Scripted television / Unscripted television · 2013",
+     "what": "A comedian who stages real situations for people who have not read the script, and performs a slightly more awkward version of himself inside them - the manufacturing is the show, and the audience has been told so from the beginning.",
+     "why": "The figure the audience attaches to is a written character performed by its author, and the show says so in its own premise. Nathan for You (2013-2017) is the show in which he \"portrays a slightly more awkward version of himself, who offers advice to struggling businesses\", built on him \"playing a persona loosely based on himself\" for local small businesses.",
+     "law": 3,
+     "entry": "nathan-fielder",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Say, kids, what time is it?",
+     "show": "Unscripted television · 1947–1960",
+     "what": "The first television character to be answered by name. Children three to eight shouted its name back at the screen every afternoon for thirteen years, and the puppet it was played by was recorded before the broadcast.",
+     "why": "The template for every children's presenter since, and the purest mechanism on this site: a figure that talks to you, built by somebody else, delivered from tape.",
+     "law": 3,
+     "entry": "howdy-doody",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The figure you buy",
+     "show": "Literature / Unscripted television · 1971",
+     "what": "A fictional figure whose NAME is the product: the bond is with a person who was invented so that the relationship can never fail.",
+     "why": "The inverse of the-brand-as-character, and the sharper version of it. There the company came first and was given a personality; here the personality came first and the company took the name.",
+     "law": 3,
+     "entry": "the-figure-you-buy",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "A glimpse mistaken for access",
+     "show": "Unscripted television · 2026",
+     "what": "A season of a reality format and a global sporting event produce millions of viewers who then investigate the participants' personal lives. A relationship with an edited construct becomes a licence to intervene in a real life.",
+     "why": "The whole mechanism in one summer: visibility mistaken for access, and access mistaken for entitlement. What the audience actually had was an eight-week window onto a version of a person that producers cut down to a confessional and got paid for. The gap between the two is invisible from inside the eight weeks.",
+     "law": 3,
+     "entry": "parasocial-problem",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The local news anchor",
+     "show": "Unscripted television · 1950",
+     "what": "One person on your own television, in your own town, for twenty years, who is leaving and everybody is upset.",
+     "why": "Rubin's longitudinal work is on exactly this bond. When a local anchor retires the grief is measurable and there is no word for it, because a parasocial relationship with a local figure is assumed to be about the news rather than about the person.",
+     "law": 3,
+     "entry": "the-local-anchor",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "YouTube launches",
+     "show": "Unscripted television · 2005",
+     "what": "Uploads become trivially cheap and the audience begins to attach to individuals rather than channels.",
+     "why": "Attachment shifts from institutions to people at exactly the point the distribution cost goes to zero. The broadcaster's ten-year relationship with a channel becomes a viewer's ten-year relationship with a face.",
+     "law": 3,
+     "entry": "youtube-launch",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Webcasting",
+     "show": "Unscripted television · 1997",
+     "what": "Streaming video over a network, at first unbroadcast and unproduced, from a bedroom or a desk.",
+     "why": "The medium that removed the gatekeeper before it removed the schedule. Everything a creator economy is today existed in this form first, badly, and was not interesting to anybody.",
+     "law": 3,
+     "entry": "webcasting",
+     "stage": "featured"
+    }
+   ],
+   "theme": "reality-tv",
+   "released": "2026-12-04",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Three spectacular Christmas shows are coming to Vue Barrow",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORURJVDdieV90TktFYVB1eHRlbGZQWmhVM19iSjI1WllUbVdlQjRKV2F2OWljZDRvNl9vNEtqcXhGczRiQ0pzamZ1WTA0Q25oaXQzTGJHZ203VVlnVDVtY3NwYXpBTjFiOXRDenMydkVPRlo1dk1BZ01iLW9WUXV4c3JRYUJCT29lcUszaHpvMlM?oc=5",
+     "publisher": "NW Mail",
+     "at": "2026-12-04T06:00:00+00:00"
+    },
+    {
+     "title": "HYBE's Pop-Up Shows 1,200 Light Sticks From 14 Acts, Including BTS, NewJeans, SEVENTEEN",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xc05DNkVpenE0c2ZMV05iaUtybkRlLTJSMmJDdkZpa2RCbnliRUhzN3VLeUtubXRTR3A3dndjR1pHSnRVeXRqZHBzMnJsZGN4b0w5YUtR?oc=5",
+     "publisher": "매일경제",
+     "at": "2026-12-04T01:14:12+00:00"
+    },
+    {
+     "title": "The bill for sports’ ignorance of reality keeps getting passed on to fans",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXlOYVVpVlRjMnRoeWdhX0Y0Um8tRXR1MXpwWUdWYXVId3ljZi1rdjFuQ0JYTmJsYkFYVUIxZ29tbVktZE1xZjFBTzNRd012MjFOSTQyekY4cXJOYXV3N3dIVzZRbnJ6bjhFNW9FOHUyOTV4ejVLX2ItMjJUR29UUlVmbGpDeXpNR1pQcU9Ba0k2U256aFRTZ3JtSUxIQms4dzVn?oc=5",
+     "publisher": "New York Post",
+     "at": "2026-12-04T00:04:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

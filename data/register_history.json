@@ -277,6 +277,10 @@
   {
    "date": "2026-12-03",
    "register": "harm"
+  },
+  {
+   "date": "2026-12-04",
+   "register": "reciprocal-edge"
   }
  ]
 }

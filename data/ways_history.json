@@ -1293,6 +1293,129 @@
      "track": "2 stories · 17 entries · 11 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-04",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "fearne-cotton-free-tv",
+     "title": "A wellness podcast just became a television channel",
+     "why": "A podcast becoming a television channel, so the host finally has the thing the listeners already had. The daily creator moving toward the presenter, and the gap between them is the story.",
+     "href": "radar/fearne-cotton-free-tv.html",
+     "meta": "Story · creator",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 12 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "elvis-hologram",
+     "title": "Elvis, in a hologram, from Hawaii",
+     "why": "Filmed in a two-dimensional process that placed an apparently three-dimensional Elvis on stage, in a scene where real people were supposed to react to him. A likeness with no continuity, reaching half the planet - the archive register performed as technology.",
+     "href": "encyclopedia/elvis-hologram.html",
+     "meta": "Scripted television · 1973",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 12,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "‘Hawaii Five-0’ actor Chi McBride reached settlement in massive debt lawsuit just a month before his death at 65",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEhsX0tkTmROdjhNUTAzVFBlX1B3bmZEWnpZR2RnZVJXM0pNUnJmT3FwZUZILTZGcHhmdzFDVmlaVUNFTlVBaFhWNmJRa3dUT0x0ZDJEbklFdTFOMzZYTVp1UER3UXZMVEM4dFVXODRqWUNrRkV3dWpHV1BZRWFKVXBBZ1pHU1BYaFFsbXRwYXNVempZZkl2ZFJLSTdnT1I2ck94Q3lfSXFzS0lpN0RNNA?oc=5",
+       "publisher": "Yahoo"
+      }
+     ],
+     "track": "6 stories · 45 entries · 12 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "casper",
+     "title": "Not all ghosts are bad",
+     "why": "A ghost, and the reason the haunted member exists: belief in presence with nothing to verify it. Filed social-agent rather than object because he is addressed, not used.",
+     "href": "encyclopedia/casper.html",
+     "meta": "Comics · 1945",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 12 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "our-lady-of-guadalupe",
+     "title": "Am I not here, I who am your mother?",
+     "why": "Addressed, never met: nobody in the record meets her, and the other end is understood to hear - the founding sentence of the devotion is her answer to a worried man.",
+     "href": "encyclopedia/our-lady-of-guadalupe.html",
+     "meta": "Visual art / Theology · 1531",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 12 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "edgic",
+     "title": "The forum that scored the edit",
+     "why": "Filed institution/fandom-body, on the shelf's test: \"Does the group have rules that are not the platform's, and can it act on somebody who is not a member?\" Edgic answers both halves from the entry: the rating key - invisible, under the radar, middle of the road, complex personality, over the top.",
+     "href": "encyclopedia/edgic.html",
+     "meta": "Unscripted television · 2002",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 12 daily cases"
+    },
+    "cosmology": {
+     "kind": "story",
+     "id": "neighbours-kids-and-finale",
+     "title": "The Neighbours finale broke something in the schedule",
+     "why": "Not just grief: the shape of a whole country's week rearranged around a soap ending. The clearest documented case that the slot can matter more than the thing in it.",
+     "href": "radar/neighbours-kids-and-finale.html",
+     "meta": "Story · world",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 12 daily cases"
+    },
+    "officer": {
+     "kind": "story",
+     "id": "hugh-jackman-divorce",
+     "title": "A 27-year marriage ends and the coverage is about what the public felt",
+     "why": "A 27-year marriage ends and the coverage is about what the public felt, with readers asked to be honest about it. A person known as a neighbour rather than as a performer, which is why this is the local officer case and not the idol one.",
+     "href": "radar/hugh-jackman-divorce.html",
+     "meta": "Story · crossover",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 12 daily cases"
+    },
+    "predator": {
+     "kind": "story",
+     "id": "sasaeng-jungkook-conviction",
+     "title": "A fan was convicted of stalking Jungkook. Twenty-two visits. One hundred and thirty-three doorbell rings",
+     "why": "Twenty-two visits and a hundred and thirty-three doorbell rings, ending in a conviction. The line between the anniversary counter and this doorbell, and it is not blurry for the person on the other side of it.",
+     "href": "radar/sasaeng-jungkook-conviction.html",
+     "meta": "Story · danger",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 12,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 12 daily cases"
+    }
+   }
   }
  ]
 }
