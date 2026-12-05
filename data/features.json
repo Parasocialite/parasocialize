@@ -1898,6 +1898,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-05-literature",
+   "title": "Top 8: The Voice That Waits in the Book",
+   "home_title": "The Voice That Waits",
+   "home_hook": "It has been waiting for you since before you were born.",
+   "dek": "The book is the slowest reply and the longest relationship. Ranked by how completely the reader supplied the other end.",
+   "kicker": "Daily edition · 05 DEC 2026 · Books",
+   "image": null,
+   "law": 6,
+   "standfirst": "A novel can be put down and picked up for years, and the figure inside it never changes while the reader does. The eight below are the record of what that does: the character who becomes a companion, the author who becomes a face, the diary addressed to somebody who cannot write back.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Johann Wolfgang von Goethe",
+     "show": "Literature · 1749–1832",
+     "what": "Author of Werther, and of the observation that people keep making the same mistakes, which is arguably the first great novel to describe a reader being changed by a book.",
+     "why": "Wrote the most influential suicide in European literature and then spent his life doing the opposite of his character.",
+     "law": 6,
+     "entry": "goethe",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Virtue rewarded",
+     "show": "Literature · 1740",
+     "what": "The novel that turned its readers into a correspondent. Pamela Andrews writes home about her master's pursuit, and the reader takes the seat of the parents - receiving every letter, sending none.",
+     "why": "The form is a correspondence the reader reads from the far end of. Richardson was a printer who took a commission in 1739 to compile a volume of model \"familiar letters\" for people too unskilled to write their own, and the germ of Pamela was a short run of letters from a servant daughter asking her father's advice about her master's advances.",
+     "law": 6,
+     "entry": "pamela",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Werther",
+     "show": "Literature · 1774",
+     "what": "The young man of Goethe's novel who reads too much, loves a woman who does not love him back, and kills himself, in a book that made that behaviour fashionable across Europe for a decade.",
+     "why": "The prototype of the reader who goes looking for a character in order to feel something, and then brings the feeling home. Published in 1774; within two years the resulting condition had a name, Wertherfieber, and ministers of religion were issuing warnings about it.",
+     "law": 6,
+     "entry": "werther",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "I hope the feeling is mutual",
+     "show": "Literature · 1942–1947",
+     "what": "Two years of letters to a listener who could not answer, written by a thirteen-year-old who said out loud that she hoped the feeling was mutual.",
+     "why": "The purest instance of an undemanded tie on this site, and the only place in the corpus where somebody living inside a parasocial relationship states its definition. Anne Frank wrote to Kitty - \"Dear Kitty... I like writing to you most, you know that don't you, and I hope the feeling is mutual\" - and there was no circumstance in which it could be returned.",
+     "law": 6,
+     "entry": "dear-kitty",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Somebody always wrote back",
+     "show": "Literature · 1930–1984",
+     "what": "Fifty-four years of letters to a fictional detective, answered by an office that had chosen not to have a face.",
+     "why": "The archive is the evidence here, not a metaphor.",
+     "law": 6,
+     "entry": "nancy-drew",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The wall exists to keep you out",
+     "show": "Film / Literature · 1758",
+     "what": "Diderot invented the wall in 1758 for the purpose of stopping the audience noticing. Every breach since - a wink, a clap, a lecture - is that convention failing on purpose, and it is the only time the far side admits you are there.",
+     "why": "The convention is an engineering specification for invisibility, and this entire site is about what happens on the far side of it. Diderot put it exactly where it belongs in 1758: actors and writers should \"imagine a huge wall across the front of the stage, separating you from the audience, and behave exactly as if the curtain had never risen\".",
+     "law": 6,
+     "entry": "the-fourth-wall",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Miguel de Cervantes",
+     "show": "Literature · 1547–1616",
+     "what": "Author of Don Quixote, and of a narrator who keeps having to explain away the reality of what his character is doing.",
+     "why": "Wrote the book in which the gap between a fictional world and a real one is argued out loud, by the person best placed to know.",
+     "law": 6,
+     "entry": "cervantes",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Am I really like that?",
+     "show": "Literature · 1890",
+     "what": "The painter stands in front of the figure he made and asks whether the man is really like it. He is. And it will never alter, which is the only thing about it anybody wanted.",
+     "why": "The purest statement of the mirrored case ever written, and it is four lines of dialogue rather than an argument.",
+     "law": 6,
+     "entry": "dorian-gray",
+     "stage": "featured"
+    }
+   ],
+   "theme": "literature",
+   "released": "2026-12-05",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Adam Sandler’s History With Taylor Swift and Travis Kelce Over the Years: Wedding Officiant, More",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRmEwVncxc0ZxbVhneUlCR1JNVDdEVjdPYjhvdURVbm5ZRHRZbDhwY1FBZ05ZRDRZMVJ2NHJlMVZQdXVVeXZIWmRvQUZGaWVETXI1dEd4X2JsZkExdENEaWRtczREWWx5YkF2WVJZSjZOazh6UE8yMzFkTWpCSkRnU3hxWVJFMkhBRC1PZjVNa2c1cjV3aTM5aGZzZWdtcWhCc1ZNakVEUQ?oc=5",
+     "publisher": "Us Weekly",
+     "at": "2026-12-05T05:29:24+00:00"
+    },
+    {
+     "title": "“What Has the NFL Become?”: Fans React as Ulta Beauty Makes History as League’s First Official Beauty Retail Partner",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUlJmbEhIV2dFMXd5ekJLYXRBWDFPZ3N5N21oaC1TenlCN2hKRUgwdE83LUZNZ0xnamttN2EwNWFmMHNYa3JDREhiVndQUHNsMjQyR3pzR1BnSWxjZlg4RTZGNHNWZVpfZ1pRTzU2OENSeGZTcU1paUZsbnFGTUg0VGVLZjAzcjljclJGV011SzVoY2J3R0E?oc=5",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-05T05:01:00+00:00"
+    },
+    {
+     "title": "Where to find books, little libraries, and the book club in GTA 6",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4V3RVNWh6bE1VQ3lBUlA4ZHdYREpvaVVrZ1pRQkFxR2NGMEZNMW1RbUJFTWJhaWowQmU4Ql95YjRPdVl3TGRKMmcwcVdqNy1MX1FnX1Q4bkJ1dHMwOFBaQUJYMzhReWlwZHc?oc=5",
+     "publisher": "Mashable",
+     "at": "2026-12-04T23:20:48+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

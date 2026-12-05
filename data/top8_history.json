@@ -372,6 +372,21 @@
     "youtube-launch",
     "webcasting"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "list": "top8-2026-12-05-literature",
+   "theme": "literature",
+   "items": [
+    "goethe",
+    "pamela",
+    "werther",
+    "dear-kitty",
+    "nancy-drew",
+    "the-fourth-wall",
+    "cervantes",
+    "dorian-gray"
+   ]
   }
  ]
 }

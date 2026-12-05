@@ -1416,6 +1416,134 @@
      "track": "2 stories · 17 entries · 12 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "agei-imaginary-friends",
+     "title": "An economics think tank argues parasocial relationships are just imaginary friends for adults",
+     "why": "An economics think tank calling parasocial relationships imaginary friendship, using Farrah Fawcett posters. The object is a celebrity and the framing is the hostile one the entry says is the most useful.",
+     "href": "radar/agei-imaginary-friends.html",
+     "meta": "Story · idol",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 13 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "marvel-club",
+     "title": "Entitled to the adulation of all lesser mortals",
+     "why": "Filed character/fictional-protagonist - \"somebody described in a book and therefore available to an unlimited number of people at once\" - which is where nancy-drew also sits, and the pairing is deliberate: one written character reached by letter for fifty-four years, one reached by club membership.",
+     "href": "encyclopedia/marvel-club.html",
+     "meta": "Comics · 1940",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 13 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "eu-kids-act-companion-chatbots",
+     "title": "The EU is about to rewrite what a companion app is allowed to do to a child",
+     "why": "Rules that would bar AI companions from building emotional attachment with minors, at 6% of global revenue. The only story in the set that is a rule rather than a report, and it is a rule about the attachment specifically.",
+     "href": "radar/eu-kids-act-companion-chatbots.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 13,
+     "wire_count": 2,
+     "wires": [
+      {
+       "title": "Missouri bill would bar minors from AI companion chatbots",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1VTdDI3M1JUZXR3Zk1YX2NiLVpfM2tEUHliOU5XQ0RrbjV1aHRHcDBUZk9ZX2NnZUpQNXJjdTFKM3hLa08xM1Y2S0ZWMGpfdjJzVEk3Znk2N1VJSXYxSUxMWnllbWpzZ3NPZy1VOHNiRERUNWlucDF5LTh0SXNHWHU2VGJFQ1hmd2tnb1ZDdWc4NGVYVl9jSUlFQQ?oc=5",
+       "publisher": "KFVS12"
+      },
+      {
+       "title": "Missouri lawmaker pre-files bill to block minors from AI companion chatbots",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQktSNGp6YXVWSGU2ckNqbHNkQklhR2tPZEdUR2FzWkczTkRuNVNSQms3cmw0WUhOOGw4OVlwUlViU3VhTHJ5MTM3Q1dQQmhKUTM0MkpmNHZoa2g0TUR0YW13N3RoWVNDU2FtelFUU3lnaUhmb1VWQ3pDQ0lQTEdpRjB2MUlzYWcxdHZLcmRPaU1VbXBvTVl3TkdCRjZUZ3NoXzZ5SGhvRnIwdk9XcXc?oc=5",
+       "publisher": "Superpower Daily"
+      }
+     ],
+     "track": "7 stories · 35 entries · 13 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-icon",
+     "title": "The icon answers nothing",
+     "why": "Filed divine/christ, on the shelf's own test: \"Is the relationship expressed by being addressed rather than by being watched, and is the other end understood to hear?\" The icon is not watched; it is venerated, kissed, carried in procession and censed.",
+     "href": "encyclopedia/the-icon.html",
+     "meta": "Visual art / Theology · 787",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 13 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "marvel-letters-page",
+     "title": "The reply that was printed",
+     "why": "Filed institution/platform, on the shelf's test: \"Is somebody other than you and the performer in a position to change what happens between you?\" The letters page was the machinery between reader and writer: an office chose which letters to print, an editor wrote the answers.",
+     "href": "encyclopedia/marvel-letters-page.html",
+     "meta": "Comics · 1962",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 13 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "cliffhanger",
+     "title": "The cliffhanger",
+     "why": "End before the answer, fix the slot, leave the question open. The mechanism is the schedule, and the schedule is the thing the bond is actually made of - which is the claim continuity below then dismantles.",
+     "href": "encyclopedia/cliffhanger.html",
+     "meta": "Scripted television · 1930",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 13 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-deaf-beloved",
+     "title": "Shag-eared and deaf",
+     "why": "The shelf this entry opened. The erastes holds no office and runs no institution: his authority is personal, age-based and wholly unaccountable, which is why the tie is unprotected. Filed under officer/teacher it would have looked tidier and been false, because a teacher has duties and he has none.",
+     "href": "encyclopedia/the-deaf-beloved.html",
+     "meta": "Literature · 370 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 13 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fan-injury",
+     "title": "The crowd injury",
+     "why": "Fans injured or killed attempting to get closer to a performer, in volume, repeatedly, for years. Not one person harming one other: a crowd, and the attachment as the mechanism.",
+     "href": "encyclopedia/fan-injury.html",
+     "meta": "Music · 2005",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 13,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 13 daily cases"
+    }
+   }
   }
  ]
 }
