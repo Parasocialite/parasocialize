@@ -295,6 +295,11 @@
   {
    "date": "2026-12-06",
    "member": "peter-pan"
+  },
+  {
+   "date": "2026-12-07",
+   "member": "nathan-fielder",
+   "reassigned_from": "nathan-fielder"
   }
  ]
 }

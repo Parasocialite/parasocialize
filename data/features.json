@@ -2136,6 +2136,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-07-streaming",
+   "title": "Top 8: The Reply That Feels Real",
+   "home_title": "The Reply That Feels Real",
+   "home_hook": "A host says your name. The wall looks like a window.",
+   "dek": "The first medium where the reply is fast enough to feel reciprocal. Ranked by how much of the warmth was a product decision.",
+   "kicker": "Daily edition · 07 DEC 2026 · Streaming",
+   "image": null,
+   "law": 5,
+   "standfirst": "A streamer can answer a message in seconds, which is more than most television ever managed. The eight below are the record of what that speed does: the subscription, the shout-out, the moderation queue, the parasocial bond sold as a monthly tier.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The platform executive and the creator, same stage",
+     "show": "Technology · 2026",
+     "what": "VidSummit 2026 bills Dan Clancy, chief executive of Twitch, and SSSniperWolf - thirty-five million subscribers - on the same programme.",
+     "why": "The executive who sets the terms and the person who lives under them, speaking at the same trade fair, to the same room. Neither of them is there with the people watching.",
+     "law": 5,
+     "entry": "twitch-500m",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Live chat, two-way",
+     "show": "Technology · 2015",
+     "what": "A live stream with a visible comment feed, where the creator can read the room while the room watches itself. The first mass parasocial environment where the one-sided bond visibly, continuously, acknowledges you.",
+     "why": "It solved a problem nobody had been able to solve: making the one-sided bond feel reciprocal without the labour of a real relationship. A creator glancing at your comment costs them nothing and lands like recognition. It is also the exact mechanism monetised two years later by the gifting economy.",
+     "law": 5,
+     "entry": "live-commentary",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Justin.tv becomes Twitch",
+     "show": "Unscripted television · 2011",
+     "what": "Streaming gets a category, a vocabulary, a schedule, and a professional class of people who stream full time.",
+     "why": "The first platform to treat a live one-sided relationship as a category worth designing for deliberately rather than tolerating incidentally.",
+     "law": 5,
+     "entry": "twitch-launch",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The talent agency that is not an agency",
+     "show": "Unscripted television · 2022",
+     "what": "A high-profile streaming collective, featuring several women who had left other setups, collapses publicly and in litigation.",
+     "why": "The most significant parasocial litigation of the streaming era, and it turned on precisely this site's question: who holds the relationship, and what are the terms. The answer turned out to be documented and not what the audience assumed.",
+     "law": 5,
+     "entry": "vshojo",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The subscription tier",
+     "show": "Technology · 2015",
+     "what": "A monthly payment that buys recognition, and a chat in which the size of that payment is the mechanism for being noticed. Gifting, tiers, emotes, raids.",
+     "why": "It solved the problem nobody had been able to solve: making a one-sided bond feel reciprocal without the labour of an actual relationship. A glance at your comment costs the creator nothing and lands like recognition. It also means the amount of money is now the amount of personhood, which is a strange thing to be true about somebody's evening.",
+     "law": 5,
+     "entry": "twitch-subs",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The creator joins the living room",
+     "show": "Unscripted television · 2026",
+     "what": "Creator posts and viewer comments are built for the television set, putting a two-way channel on the biggest screen in the house.",
+     "why": "The living room becomes a comment section. Nothing was added except a comment box, and everything changed, because the comment box is the whole architecture of a parasocial relationship and it is now on the main screen.",
+     "law": 5,
+     "entry": "creator-on-tv",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The Bieber effect",
+     "show": "Unscripted television · 2009",
+     "what": "A performer with no media infrastructure becomes a global star through a video-sharing platform alone.",
+     "why": "The first and clearest demonstration that a parasocial bond could be formed and monetised with no gatekeeper whatsoever. The platform was fourteen years old and the attachment was five.",
+     "law": 5,
+     "entry": "bieber-effect",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Fighting about a stranger in a reply section",
+     "show": "Technology · 2005",
+     "what": "A disagreement conducted entirely in good faith about a person none of the participants have met, using the vocabulary of a personal grievance.",
+     "why": "A parasocial relationship conducted in public with a complete stranger, and the argument is never about the stranger. The people with the strongest feelings are the most likely to be drawn in, which is the same property that makes fandoms work.",
+     "law": 5,
+     "entry": "contest",
+     "stage": "featured"
+    }
+   ],
+   "theme": "streaming",
+   "released": "2026-12-07",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVlBCcjkwTGtsa0ExZVp1S0dVNGFaOHlmeldGTlNvb21NMXZoTGZGcHUwRXRibXdqTXdWS3ZJaW9IT25mWFBoU25fcm9jNi1SU1JsbGFfTDhIUmVrV2duTk9UQTJRVF91anoxSFJHdTE5SXJEN3p1VnBkcWhJNHp0WklRR3ByUlE3aFE?oc=5",
+     "publisher": "AOL.co.uk",
+     "at": "2026-12-06T22:09:28+00:00"
+    },
+    {
+     "title": "Kim Mulkey Delivers the ‘Assist of a Lifetime’ as LSU Fan Gets Surprise Christmas Parade Proposal",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR2tXcU5mM1ZwRktZUlljV05IaG5SVDZsbGJfTGNNNk1qcWlaNTVHbW1WZ2RDTTRLX090N21GN3FPVE0yRmNnM1djSEhWZHpCR3hJTHNVN296U3lHYzBJMDN2S2RCTzdHTnRrVlY5TlB3MHFkZEFwWWM4YWVJYktvWkw5TFMzRmVHRDNINHlqbjhiQ1g1UzJ3WXA3UmUweFRWMEtfeUIyZlcxamtybWtiUnd5RTlPQndob0swX3JVaHBOeTh3cHNVbkdqdlZIWERTdU02QmlVejkzWGdvNGlLTWRrWGVPMVhLenkxT2ozRmVBOGNkSm1r?oc=5",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "at": "2026-12-06T18:27:53+00:00"
+    },
+    {
+     "title": "How a Streamer’s Death Hoax Reached His 8-Year-Old Niece—and Triggered a Real Family Call",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVngzNGxuazhVd0NfMUFLbjg4dks2QjdJT3VFQXRnQWVsV2J5YmVaMDVXNEQ4c3ZsdE5ua2pkRGJuSEo0Q0dvMzFKa0JrQnI4Ukp2Q2ExTmlrQ2NUZDgwWG1pMzdJbFdFcWV6VU5ra0RoRjd0UTczeGdJRUhkNm9tMVhLZHdQbDlhUFhGRnZLM2xpaUo1S2NxNks4Qmh2a08t?oc=5",
+     "publisher": "Yahoo",
+     "at": "2026-12-06T17:54:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

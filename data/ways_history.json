@@ -1661,6 +1661,129 @@
      "track": "2 stories · 17 entries · 14 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-07",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "podcast-listeners-study",
+     "title": "Podcast listeners score suspiciously high on parasocial attachment",
+     "why": "Podcast listeners scoring high on parasocial attachment - and so do people who like novelty and good conversation, which undercuts the exotic reading. The measurement that makes the creator category ordinary.",
+     "href": "radar/podcast-listeners-study.html",
+     "meta": "Story · creator",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 15 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "nancy-drew",
+     "title": "Somebody always wrote back",
+     "why": "Filed character/fictional-protagonist because that shelf's definition is almost a transcription of the case: \"Somebody described in a book and therefore available to an unlimited number of people at once\".",
+     "href": "encyclopedia/nancy-drew.html",
+     "meta": "Literature · 1930–1984",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 15 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "neuro-sama-tops-twitch",
+     "title": "An AI is Twitch's most subscribed channel and nobody blinked",
+     "why": "296k subscribers for an AI streamer who plays osu!, sings and thanks her creator on stream, and nobody blinked. The social agent case: a persistent identity with an audience that gathered under a name.",
+     "href": "radar/neuro-sama-tops-twitch.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 15 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "neanderthal-burial",
+     "title": "The dead kept in the cave",
+     "why": "The dead treated as somewhere you go rather than something you leave. Placed under the ancestor shelf rather than the myth shelf because nobody wrote the myth down: there is a pit, a scoop, stones, and a repeated return - the address is in the archaeology.",
+     "href": "encyclopedia/neanderthal-burial.html",
+     "meta": "History · 70000 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 15 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "customer-obsession-model",
+     "title": "The business press has started writing about parasocial attachment and calling it customer obsession",
+     "why": "The business press inventing a name for attachment so it can be managed. Four components of a model, which is what an institution does with a relationship it wants to keep.",
+     "href": "radar/customer-obsession-model.html",
+     "meta": "Story · brand",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 15,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "Which Is the Best AI Companion for Creative Writing If You Plot by Talking It Out?",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DbTVsT1JyaGZ1VHlRanZybnBOcWZuUWVRaG9OMmdySzlNd0Nac2g1S2ZvMG14Y0s0S0VYeHN3aklVMmZIRWVzYnRrdXhTbFlBb1VQa0FQTWpybHBMRHpOV2VFXzU3M08yZ19wVmZXVnFCbXBESTNFQzRpb0JkNEU?oc=5",
+       "publisher": "BBN Times"
+      }
+     ],
+     "track": "10 stories · 49 entries · 15 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "radio-serials",
+     "title": "Radio and the soap",
+     "why": "Broadcast drama on a fixed daily slot, written for an audience with nowhere else to be at that hour. The slot is the technology, and it is the same one the cliffhanger entry describes from the other end.",
+     "href": "encyclopedia/radio-serials.html",
+     "meta": "Radio · 1930",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 15 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-landlord",
+     "title": "The landlord",
+     "why": "A named individual with access to your home, your deposits and your address, met in person, repeatedly, under stress. A duty, a door, and no room in the role for reciprocity.",
+     "href": "encyclopedia/the-landlord.html",
+     "meta": "History · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 15 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "parasocial-problem",
+     "title": "A glimpse mistaken for access",
+     "why": "Millions of viewers take a relationship with an edited construct and treat it as a licence to investigate a real life. The mechanism is the audience, and the target is a person who never agreed to be constructed.",
+     "href": "encyclopedia/parasocial-problem.html",
+     "meta": "Unscripted television · 2026",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 15,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 15 daily cases"
+    }
+   }
   }
  ]
 }
