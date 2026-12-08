@@ -1784,6 +1784,123 @@
      "track": "2 stories · 17 entries · 15 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "peak-parasocial-vogue",
+     "title": "Have we hit peak parasocial? An actual magazine asked",
+     "why": "A magazine asking whether the pendulum has swung, and the answer being that there is no pendulum. A framing story about the idol category as a whole, filed on the object it is about.",
+     "href": "radar/peak-parasocial-vogue.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 16 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "american-gothic",
+     "title": "Your face is too well known",
+     "why": "Filed character/historic-as-character - \"a real person who has been flattened into a type\" - and the placement is contestable, so it is recorded as contestable.",
+     "href": "encyclopedia/american-gothic.html",
+     "meta": "Visual art · 1930",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 16 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "characterai",
+     "title": "Character.AI",
+     "why": "User-created characters at scale, with a gallery and a feed organised around personas. The difference from a comic-book character is that it talks back, and that is what makes it a companion rather than a mascot.",
+     "href": "encyclopedia/characterai.html",
+     "meta": "Artificial intelligence · 2022",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 16 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-book-of-my-first-showings",
+     "title": "The Book of My First Showings",
+     "why": "Dictated by Margery Kempe describing her experiences of Christ's love, her suffering, and her certainty that she had been chosen. The oldest surviving parasocial document on the site, and the reason DIVINE had to be built.",
+     "href": "encyclopedia/the-book-of-my-first-showings.html",
+     "meta": "Theology / Literature · 1438",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 16 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "youtube-patreon-membership-spaces",
+     "title": "YouTube added paid membership spaces and is fighting Patreon for them",
+     "why": "The platform that built the parasocial relationship now selling a room inside it. The clearest instance of the reciprocal edge with a price on the door.",
+     "href": "radar/youtube-patreon-membership-spaces.html",
+     "meta": "Story · brand",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 16 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "rocky-horror",
+     "title": "The audience became the show",
+     "why": "Filed cosmology/myth-system, on the shelf's own test: \"Is the story collective, and is it retold rather than read?",
+     "href": "encyclopedia/rocky-horror.html",
+     "meta": "Stage / Film · 1976",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 16 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-neighbour",
+     "title": "The neighbour",
+     "why": "Someone whose kitchen light you can see, whose bin day you know, whose life you have tracked for years without ever having asked. Proximity without duty, which makes it the purest local case on the site.",
+     "href": "encyclopedia/the-neighbour.html",
+     "meta": "History · 1950",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 16 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "stalker-law",
+     "title": "The stalker statute",
+     "why": "Anti-stalking legislation in several jurisdictions, defining unwanted repeated contact as a criminal offence. The category's boundary written into statute, and the fact that it took legislation says what the rest of the site argues.",
+     "href": "encyclopedia/stalker-law.html",
+     "meta": "History · 1990",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 16,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 16 daily cases"
+    }
+   }
   }
  ]
 }

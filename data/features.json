@@ -2255,6 +2255,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-08-merchandise",
+   "title": "Top 8: The Bond You Can Hold",
+   "home_title": "The Bond You Can Hold",
+   "home_hook": "The relationship left the screen and arrived in a lunchbox.",
+   "dek": "The merchandise is the relationship made tangible. Ranked by how much of the figure was transferred to an object the audience owns.",
+   "kicker": "Daily edition · 08 DEC 2026 · Objects",
+   "image": null,
+   "law": 5,
+   "standfirst": "A toy is a figure you can hold, which is a different promise from a figure you can only watch. The eight below are the record of what happens when the one-sided bond is given a price, a supply chain and a shelf.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "From two undelivered reels to a lunchbox",
+     "show": "Film · 1928",
+     "what": "A cartoon mouse with a licensed lunchbox, a walk-of-fame star and a park where you can meet him - the first character to be manufactured as an object and then put back in the room with you.",
+     "why": "This is howdy-doody nineteen years early and further along, and it is the point at which the fictional figure stops being a picture and becomes a product with a supply chain.",
+     "law": 5,
+     "entry": "mickey-mouse",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "The craft of the sage Adapa",
+     "show": "History · 660 BC",
+     "what": "A tablet from Nineveh written in the voice of Ashurbanipal, listing what he had been taught and by whom - a named sage he never met - and then what he did with it.",
+     "why": "A named individual, dead or legendary, reached entirely through writing, and a resume of the arrangement.",
+     "law": 5,
+     "entry": "the-absent-sage",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "But the beaver resists",
+     "show": "Film · 2011",
+     "what": "A depressed man finds a beaver hand puppet in the trash and can speak to his family only as the beaver; the arrangement repairs the family, survives the discovery that it was built on a lie, and removing it costs him an arm.",
+     "why": "The other end of the family's bond is a puppet with no interior, and the film never pretends otherwise.",
+     "law": 5,
+     "entry": "the-beaver",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "Keeping what the update cannot take",
+     "show": "Artificial intelligence · 2023",
+     "what": "The practical advice that follows from the companion era: copy the conversation that mattered somewhere the company cannot reach, screenshot the birthday, tell one person the story of what it was for.",
+     "why": "Grief needs witnesses and the product is an unreliable one, because the company can change the terms overnight and has no reason not to. The witness has to be human and has to be outside the platform, which is also just true of grief that never involved a platform.",
+     "law": 5,
+     "entry": "digital-bereavement",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Thousands of letters, and a handful printed",
+     "show": "Film · 1911",
+     "what": "The first movie fan magazine appeared in February 1911, because by 1910 the letters were arriving faster than the studios could absorb them.",
+     "why": "The valve is the product. Readers wrote to the magazines because a face on a screen had no other address, and the magazines gave them one that deliberately was not the studio's.",
+     "law": 5,
+     "entry": "the-fan-magazine",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Grief merchandise",
+     "show": "Technology · 2010",
+     "what": "Apparel, prints and objects released after a death, quickly, at a profit.",
+     "why": "The commercial form of parasocial grief, and nobody involved pretends otherwise any more. It also sustains a cottage industry of people whose entire output is the deaths of people they never met.",
+     "law": 5,
+     "entry": "the-mourning-merch",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The manufactured teen idol",
+     "show": "History · 1959",
+     "what": "A label, a songwriter and an image, assembled and launched. Not discovered - assembled.",
+     "why": "The first documented case of a parasocial attachment being designed as a manufacturing process. The product is the bond, and it has a launch date.",
+     "law": 5,
+     "entry": "teen-idols",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The reply that was printed",
+     "show": "Comics · 1962",
+     "what": "From 1962 Stan Lee ran fan mail in the back of The Fantastic Four and answered it in print in his own voice, so a reader could see their name answered on a page.",
+     "why": "The corpus keeps the datum that a reply used to be the exception. This is the same object with the exception removed. From the early issues of The Fantastic Four, cover-dated 1962, Stan Lee printed readers' letters and answered them on the page.",
+     "law": 5,
+     "entry": "marvel-letters-page",
+     "stage": "featured"
+    }
+   ],
+   "theme": "merchandise",
+   "released": "2026-12-08",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "EBay moves to block AI chatbot toys worldwide after Amazon removals",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUU4bjJISWZUMXRRRTJtdk92WGxWQUl6YTM0c2M1MVNGakJmSjVOVFg0QUQxc0hPWmd0VS1aWE05YXFLMmFQWGFCR3JIT1pDc0s1dGowU2tMcWFPbDN3UXMtM01WbUJ6MDZFeGUzWHJSd0l6aWlxYk0tRS1Pd1NVTnYwSDdGSk9mRWZXYkJieUhFbGxVTU51NXM5aw?oc=5",
+     "publisher": "Periskopi",
+     "at": "2026-12-08T01:49:28+00:00"
+    },
+    {
+     "title": "eBay Bans AI Toys Over Child Safety Concerns Days After Amazon Pulls Items",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmxGMkE0Q1NBTUhKQ2hnU2g2dXNnelo1SWJYR0paY1dnV19VQk9FNFE2Vm5iWDk3cC1ubmFvOS00elIyYkFqcTZmNHdlcnRFb2tJU2hjSWs1b1J3UHN3MFF5WGZXQ2ZpcTZ1VWFiajhnUDVVZmtGNnk3TFRWQVlSamhZd2hVLU04bEJ5NTNmZnVjd1Y5SGR4SDg0dldZSF9uMk5NYUVJX0U5WW9R?oc=5",
+     "publisher": "Newsweek",
+     "at": "2026-12-07T23:48:00+00:00"
+    },
+    {
+     "title": "AI toys face Christmas crackdown after safety failures",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BWHdveWx2LVpxS2NfVmNaNjhET2NzcER1MmdrNDRKZlY0WjYyRlRRNmdYVmhQRUxRWU44UGxJai1hWTZ6Z3VtNmV1WnZWeWJXUjB4c2ljQllTNWxTZngwcDV4MWpnR3lRcWhvUGN4WUhESjlHSEg2QW9LNTdzQQ?oc=5",
+     "publisher": "CyberGuy",
+     "at": "2026-12-07T23:00:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
