@@ -2374,6 +2374,119 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-09-politics",
+   "title": "Top 8: The Leader Who Knows Your Name",
+   "home_title": "The Leader Who Knows",
+   "home_hook": "A face on a screen asks for your trust and your vote.",
+   "dek": "The leader is a figure with an office and an audience. Ranked by how much of the relationship is the office talking.",
+   "kicker": "Daily edition · 09 DEC 2026 · Power",
+   "image": null,
+   "law": 1,
+   "standfirst": "Political attachment is the parasocial bond with a budget and a police force. The eight below are the record of what happens when the figure who addresses you from a screen also has the power to change the room you are watching from.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The face he painted for the army was his own",
+     "show": "Visual art · 1917",
+     "what": "James Montgomery Flagg drew the most famous recruiting poster in the world and modelled the figure from a mirror - so the finger points at you with the artist's own face.",
+     "why": "The mechanism is the address: three words, second person, no name. 'I Want YOU for U.S. Army.' The image began as the cover of Leslie's Weekly on 6 July 1916, titled 'What Are You Doing for Preparedness?', while America argued about the war in Europe.",
+     "law": 1,
+     "entry": "i-want-you",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "The narrator is Tyler Durden, and he is not told",
+     "show": "Film · 1999",
+     "what": "Two hours of a man telling you about his best friend. The friend does not exist, the man telling you does not know it, and you are being addressed by somebody who is also being lied to.",
+     "why": "The sharper version of the mirrored case, and sharper than Dorian Gray because the split is not between an image and a man but inside a single voice.",
+     "law": 1,
+     "entry": "fight-club",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The band played without him",
+     "show": "Music · 1944",
+     "what": "The most popular bandleader in America gave up the job to enlist, took his orchestra to England, and vanished over the Channel on a small plane to Paris - while the band played on.",
+     "why": "He was at the top of the business, and he gave the business up to put on a uniform.",
+     "law": 1,
+     "entry": "glenn-miller",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "As if he had joined them in their living rooms",
+     "show": "Radio · 1933",
+     "what": "Franklin Roosevelt talked to the radio as if the listener were already in the room, and he did it often enough between March 1933 and June 1944 that the habit became a form - one he did not name.",
+     "why": "The informality was written into the text, which is the thing to keep. Roosevelt did not happen to sound relaxed; the speeches were built so that he would.",
+     "law": 1,
+     "entry": "fireside-chats",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The political parasocial",
+     "show": "History · 1960",
+     "what": "Support for a politician structured as a personal bond rather than a policy preference, in a way that transfers poorly across candidates.",
+     "why": "The oldest public parasocial bond is the sovereign, and it is the one the field has consistently declined to study. A stadium and a parliament are the same room with different seating plans.",
+     "law": 1,
+     "entry": "the-politician",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The audience organised against the show",
+     "show": "Radio · 1928",
+     "what": "Two white broadcasters voiced two fictional black men from March 1928, and at its peak about forty million listeners a night followed their fortunes - half the nation's radios, by one estimate.",
+     "why": "The audience that loved the show most was the one it caricatured, and that audience organised. Amos 'n' Andy began on WMAQ in Chicago on 19 March 1928, created, written and voiced by two white performers, Freeman Gosden and Charles Correll, playing two fictional black men.",
+     "law": 1,
+     "entry": "amos-n-andy",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Your face is too well known",
+     "show": "Visual art · 1930",
+     "what": "A dentist and a painter's sister were made into a national type on purpose, and one of them denied it for five years.",
+     "why": "The model denied it for five years, and the denial is what the press covered when it ended. Dr Byron McKeeby, a Cedar Rapids dentist, \"didn't want to be famous. He shied away from artist Grant Wood's initial offer\" to be the male model. He eventually posed in overalls holding a theatre prop pitchfork, painted in Wood's dental office, at 62.",
+     "law": 1,
+     "entry": "american-gothic",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The audience became the show",
+     "show": "Stage / Film · 1976",
+     "what": "Launched as a small London stage musical in 1973, filmed in 1975, and from 1976 screened at midnight before a room that shouted back: The Rocky Horror Picture Show ran while its audience performed it, wearing the costumes.",
+     "why": "The subject here is not the film; it is the room it ran in. The Rocky Horror Show that Richard O'Brien wrote opened at the Royal Court Theatre Upstairs in London on 19 June 1973, and the remembered film version arrived in 1975. Then, in 1976, one Manhattan cinema, the Waverly, began showing it after midnight.",
+     "law": 1,
+     "entry": "rocky-horror",
+     "stage": "featured"
+    }
+   ],
+   "theme": "politics",
+   "released": "2026-12-09",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "'Offed': Harry's bombshell admission about Diana's death and Royal Family",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcThtSlh0Z3VhYmx2Y0w4aVdhYzdvbldtNHpxNGlTVmxSNjRXaFJyd2M0b2Z4SHRweFpqUFdTdUpSQldpLXJ4ZHZnX1QwZXE4b3RDMHhCSkhuRlBkMlpvbS10Ykp2UUhRX2dfMXR6WlZhUVVaU3FpeFZ4SXRtbzhaMU5fcGNibER3ZFUtQ3VIZzdPc0xPYS1fY3Q4VnVWSkN2ai01WEEyd240YmxNLWpmUS15dzRNb2dOVnVkcmZGMVZUdWZqMVdnVkxqdGhDVXdfUW0tQ0Y0aGVicTFaRjlVV3pYWW1fWXBITndMT2ZJR1ozLXNZWVJ0c3pna1NyMG12MWQyemRnMzJQcl9mRzAxLXVPOXhyYldCS2lEaEdfMllXTEdKSGhuM0U0eHR4d1RGeGVlc2daTHl2NVp6UDI1ZHU1ZHJhVGJuTFE?oc=5",
+     "publisher": "Sky News Australia",
+     "at": "2026-12-09T01:29:42+00:00"
+    },
+    {
+     "title": "Prince Harry 'thought about' royal family's possible involvement in Diana's death",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTdNdUlMb1BUU3NzVzdrOThEVGJjYTdrOV82TzZCc2tvZmZpakd0cmRnZmRBOThZUjNZUS1LQmtVOHY0alRBM0Y0X2R1bnhiRUltcXQ0dlZGZnhhU2J3RWh4TDhIQ0xBQXpKWTY1RGw5TWxrMXdCNy1Xdk4ydmVQc2hwalhwaEF6azZDNXlEejhERkJDdVlMc1ktVHdvRG5ncXRvZDV2ZFd4Y2QtNmfSAbMBQVVfeXFMT2JIczEzZHdZelNiNmhFN3JlSnVRc05kSFdqMHdBYUl1RHV0TGQwVEFuNkdfeVhxcFg0bm12ZTFIdGlZTW1WZGxscGJsdkpiYWs4aFV6M3JKS0szSHJLTjZRVHR5RDU1dVhpVmRLV0VnUDlyaDdacTViVVNzQkRObk1ZRTBQVktoVmt2WnNRU1ZxRU52RDVmd0pQVnBmd3d0SVY5Z2dIZTNJcldHb1ByQzBXZW8?oc=5",
+     "publisher": "Daily Express US",
+     "at": "2026-12-08T21:43:58+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
