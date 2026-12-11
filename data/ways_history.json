@@ -2135,6 +2135,123 @@
      "track": "2 stories · 17 entries · 18 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-11",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "liam-payne-generation",
+     "title": "A 31-year-old's death became a generation's first real loss",
+     "why": "A 31-year-old's death as a generation's first real loss, and the specific weight of losing someone you grew up with at sixteen. The idol case where the fan relationship began before the person was famous.",
+     "href": "radar/liam-payne-generation.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 19 daily cases"
+    },
+    "character": {
+     "kind": "story",
+     "id": "pygmalion-sculptor-illusion",
+     "title": "Pygmalion: the Greek myth that predicted this whole thing",
+     "why": "The myth that named the whole subject two thousand years early. Filed under the figure it is about rather than under the psychology, because the figure is the point.",
+     "href": "radar/pygmalion-sculptor-illusion.html",
+     "meta": "Story · companion",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 19 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "i-tried-replika",
+     "title": "A journalist spent a week with a Replika companion and came back unsettled",
+     "why": "A week with a companion app, reported as unsettlement by a reviewer who understood the appeal. The single most useful kind of story the site can hold, because it is neither enthusiast nor outrage.",
+     "href": "radar/i-tried-replika.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 19 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "margery-kempe",
+     "title": "Margery Kempe",
+     "why": "Described an unbreakable bond with Jesus, was mocked for it, was reviled by her family, and in 1438 dictated a book that persuaded other women to do the same. She is the founding document of the site and she fits nowhere in a taxonomy built around performers, which is why DIVINE exists.",
+     "href": "encyclopedia/margery-kempe.html",
+     "meta": "Theology / Literature · 1373–1448",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 19 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "youtube-shorts-episodic",
+     "title": "YouTube is turning Shorts into episodic television",
+     "why": "Microdramas with arcs built for a phone, assembling in public. The platform as the thing producing the canon rather than merely carrying it.",
+     "href": "radar/youtube-shorts-episodic.html",
+     "meta": "Story · world",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 19 daily cases"
+    },
+    "cosmology": {
+     "kind": "story",
+     "id": "neighbours-grief-study",
+     "title": "Researchers studied Neighbours fans and found the same grief markers as a breakup",
+     "why": "Researchers finding the same grief markers in Neighbours fans as in a breakup. The measurement the archive register rests on, and it is a study of a schedule rather than of a character.",
+     "href": "radar/neighbours-grief-study.html",
+     "meta": "Story · grief",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 19 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-absent-sage",
+     "title": "The craft of the sage Adapa",
+     "why": "A sage whose teaching reaches a reader intact and whose person never does - standing without a role and without a meeting. The same gap that produced this shelf for the Greek erastes produces it again here, two centuries earlier and in writing rather than in life.",
+     "href": "encyclopedia/the-absent-sage.html",
+     "meta": "History · 660 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 19 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fandom-wars",
+     "title": "Fandom wars",
+     "why": "Organised conflict between fanbases with brigading, ratioing and coalition behaviour, conducted with the grammar of war. Two attachments turned on each other, which is the only new thing the contest register does.",
+     "href": "encyclopedia/fandom-wars.html",
+     "meta": "Games · 2012",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 19,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 19 daily cases"
+    }
+   }
   }
  ]
 }
