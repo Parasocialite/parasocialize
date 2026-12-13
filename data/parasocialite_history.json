@@ -325,6 +325,11 @@
    "date": "2026-12-12",
    "member": "the-shadow",
    "reassigned_from": "sarah-bernhardt"
+  },
+  {
+   "date": "2026-12-13",
+   "member": "mickey-mouse",
+   "reassigned_from": "rin-tin-tin"
   }
  ]
 }

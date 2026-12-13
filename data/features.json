@@ -2825,6 +2825,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-13-letters-to-nobody",
+   "title": "Top 8: The Letter Nobody Answered",
+   "home_title": "The Letter Nobody Answered",
+   "home_hook": "The reply never came. The writing continued.",
+   "dek": "The tie that asked for nothing and was answered by nobody. Ranked by how much the near side did on its own.",
+   "kicker": "Daily edition · 13 DEC 2026 · Letters",
+   "image": null,
+   "law": 4,
+   "standfirst": "Most of this site is about a figure who cannot answer. These eight are the purest form: no institution, no product, no reply, and still a relationship. The near side writes, waits, keeps the object and carries on.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Doxxing the person, not the character",
+     "show": "Technology · 2005",
+     "what": "The jump from disliking a fictional portrayal to locating and publishing a real person's address. The word had to be invented for a grievance that used to be settled by writing a letter.",
+     "why": "The escalation everyone predicted and nobody predicted the timing of. Note what the parasocial frame does here: the audience is not attached to the person being targeted, they are attached to somebody playing them. The harm lands on a human who did not choose to be a character.",
+     "law": 4,
+     "entry": "doxxing",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Shag-eared and deaf",
+     "show": "Literature · 370 BC",
+     "what": "Plato describes an older man in love with a boy who is compared, in the text, to a hunting animal that is deaf. The animal's ears are the point: the love is addressed to someone who cannot hear it, and the whole scene turns on that.",
+     "why": "The earliest surviving description of this site's subject written down by someone who was inside the institution rather than looking at it from outside, and it is startling how modern the anatomy is.",
+     "law": 4,
+     "entry": "the-deaf-beloved",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Will you help me?",
+     "show": "Scripted television · 1996",
+     "what": "Blue's Clues premiered in 1996 and built its method out of a pause: the host looks into the camera, asks the child a question, waits through a silence written into the script, and then behaves as though an answer arrived.",
+     "why": "The pause is the product, and the research of the period says so in its own terms.",
+     "law": 4,
+     "entry": "blues-clues",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "He knows you are there and it is not in the script",
+     "show": "Film · 2016",
+     "what": "A character whose defining trait is looking at you, taken from the comics rather than invented for the film - and on a fifty-eight million dollar budget the address turned out to be the marketing.",
+     "why": "The fourth-wall breach here is not a director's device, and that is what makes it worth an entry.",
+     "law": 4,
+     "entry": "deadpool",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "You within sound of my voice",
+     "show": "Radio · 1935",
+     "what": "A gong, a wheel and a mailbag turned amateur acts into a national radio ritual - while telling everyone listening at home that they were part of the show and could vote its acts out.",
+     "why": "The machine was a gong, a wheel and a mailbag, and the point of the address was the second person.",
+     "law": 4,
+     "entry": "the-amateur-hour",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Not all ghosts are bad",
+     "show": "Comics · 1945",
+     "what": "Made to answer a four-year-old's fear of the dark, by a man who made a cardboard cutout and hung it in a tree. Two men then claimed to have invented him.",
+     "why": "The haunted shelf opened by the reason the shelf exists.",
+     "law": 4,
+     "entry": "casper",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "A cohort nobody in it has met",
+     "show": "History · 1965",
+     "what": "An attachment to a large group defined by a shared period, held from the inside, with no member of it able to represent it.",
+     "why": "The abstract absolute is met by negating what it is rather than petitioning anybody, and a generational cohort is its secular form. It has no character, cannot be addressed, and is defined entirely by what its members are not - and every individual in it is simultaneously one of its members and unable to act on its behalf.",
+     "law": 4,
+     "entry": "the-generation-you-belong-to",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The strip about unrequited love",
+     "show": "Comics · 1950",
+     "what": "Peanuts began on 2 October 1950 with a strip whose first line - 'Good ol' CharlieBrown... How I hate him!' - announced the subject: affection that cannot be returned.",
+     "why": "The first strip made the subject legal tender. Peanuts debuted on 2 October 1950, syndicated by United Feature, and the opening panel was a small boy walking past Charlie Brown with the line 'Good ol' CharlieBrown... How I hate him!' - unrequited feeling in the form of a neighbour who cannot be placated, which is where the strip stayed for fifty years.",
+     "law": 4,
+     "entry": "peanuts",
+     "stage": "featured"
+    }
+   ],
+   "theme": "letters-to-nobody",
+   "released": "2026-12-13",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Man Buys Boxes of Old Memorabilia—Then a Handwritten Letter Stops Him Cold",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSE53TlVqTzhYMXVKOEVqNDExcVEtOGdJZjBua0l1aXgtbjRHSVFvRXk2UGdIWVJvMThoTEtRaUN6MW4zS3ZsQWlKM21vajNjQlBfLVN5MEpwMFUyQ2lkUWE2Q0hlOGhiSldjQ2NFT3EtcWQ5ZGJRMG5RWTBkNlBvdUw1RmRvdHU2TVdMV2pRazJNd0RGQW11Zzh2ZWVfWXBDZ01MelZ3Mzl5N0dT?oc=5",
+     "publisher": "Newsweek",
+     "at": "2026-12-13T11:30:00+00:00"
+    },
+    {
+     "title": "Fan Letters: When Will Sunderland’s Injury Crisis Ease?",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTUt2ZlNfLWd6dWdsM0hnSUZlckNLTEdwQ3Zic01zS2tXR3l6ZHRTWmVwV081RGk3NFhIbkxhRTZLZ05JckNGM3VRcmRCTm1taUc3U0daaUZPYmRrY0lMY25hQzQ5OFJ0Mk5TNHJuelEtOFZ4dGZmbG5xQXR4OWEzUDdWZUUwa1FuUllwYlZLUVA2R0JPb2pn?oc=5",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-13T06:00:00+00:00"
+    },
+    {
+     "title": "Nebraska Volleyball Drew 10,497 Fans and Nobody in College Sports Is Ready For That Atmosphere",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZ05peXRoNDcxQlluY3VvQ0Rud0x6VmtzN1BfclpReEVyOXRYc1RnVWp4emUyQmhOb0dMT2VJSUNMXy1vY2c1VWRkcTZWU01TazZISnV2aWpjWEQyUEdBZkxDMW4zX1A3ZlpGbGJST0JzZmRxMy1VNVJ5YnMtdndlNkFaaGIyaHpWd2NDbC1xakhwRUMwUFZnM1A2ejE4NDJ6WEd0TFB1bkFicThtcWlDUDR5SE0wYjJJQ0dkelQ1M3BPOVh1YlBKU2ZEZUJmdUJ1a3h6NFFfdDFhRXpJOUMxeFhmSG5pY1V1WU9LejRTSWY?oc=5",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "at": "2026-12-13T02:14:31+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
