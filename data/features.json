@@ -2944,6 +2944,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-14-ancient-bonds",
+   "title": "Top 8: The First Person We Kept",
+   "home_title": "The First Person We Kept",
+   "home_hook": "Before writing, somebody carried a body into a cave.",
+   "dek": "The oldest evidence that a relationship can be one-sided. Ranked by how much of it survives in the ground.",
+   "kicker": "Daily edition · 14 DEC 2026 · Deep time",
+   "image": null,
+   "law": 4,
+   "standfirst": "The site's argument is not modern. The eight below are the archaeological and early textual record: a body carried into a cave, a face carved in ivory, a mask walked through a funeral, a beloved who never learned the terms. The bond is older than the vocabulary.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The dead kept in the cave",
+     "show": "History · 70000 BC",
+     "what": "Neanderthals repeatedly carried their dead into one cave in northern Iraq and put them down in the floor.",
+     "why": "The oldest evidence on this site of people treating the dead as somewhere you go, rather than something you leave behind. It sits about fifty-five thousand years before the dog, which settles an argument this site was getting wrong: one-sided attachment to a non-human does not begin with a domesticated animal. It is also the discipline case.",
+     "law": 4,
+     "entry": "neanderthal-burial",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Eleven thousand years of pillars",
+     "show": "History · 9500 BC–8200 BC",
+     "what": "Round enclosures on a hillside in Anatolia holding T-shaped pillars carved to suggest human figures, built by people who had not yet domesticated a single animal - used for over a thousand years, then deliberately filled in and built over.",
+     "why": "The oldest thing on this site with a claim to be about figures, and the interpretation is genuinely open, which is the point.",
+     "law": 4,
+     "entry": "gobekli-tepe",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The carved animals",
+     "show": "History · 40000 BC",
+     "what": "Upper Paleolithic carvers in Europe made small figures of animals and people from mammoth ivory from about forty thousand years ago.",
+     "why": "This is what the dog entry used to deny. Animals carrying human qualities were being made, kept and shown to other people tens of thousands of years before the dog: the grooming gesture is specifically human, and somebody carved it in antler on purpose.",
+     "law": 4,
+     "entry": "paleolithic-figures",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The priest",
+     "show": "Theology · 100",
+     "what": "A person who hears the specifics, performs the ritual, and knows the family history, on a repeating cycle.",
+     "why": "The most complete parasocial arrangement available and it includes a uniform, a script and a confession. It is also the arrangement the most people are inside of, which is the strongest evidence that the form is universal rather than a symptom.",
+     "law": 4,
+     "entry": "the-priest",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The story told again",
+     "show": "History · 800 BC",
+     "what": "Myths are not stories people tell once. They are stories with a fixed shape that get told to the same audience on a schedule.",
+     "why": "The oldest parasocial structure there is: fixed, repeatable, known in advance, and useless for anything except the purpose it was made for. Everything after is a variant.",
+     "law": 4,
+     "entry": "myth-and-ritual",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The dog",
+     "show": "History · 15000 BC",
+     "what": "A species that has spent fifteen thousand years being selected partly for forming attachment to one particular ape.",
+     "why": "The original transparasocial relationship, and the only one that has reliably worked. Everything invented since is a worse version with better latency, and the reason it is compared to this constantly is that the comparison is fair.",
+     "law": 4,
+     "entry": "the-dog",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The congregation",
+     "show": "Theology · 200 BC",
+     "what": "A regular assembled audience for a figure who addresses them, in a building, on a schedule, for years.",
+     "why": "The largest organised parasocial arrangement in history, and the one the field has never taken seriously as one. It has a leader, a schedule, a building, an emotional register, an exegesis tradition and a revenue model.",
+     "law": 4,
+     "entry": "congregation",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Eight thousand faces, all facing outward",
+     "show": "History · 210 BC",
+     "what": "Eight thousand life-size soldiers, each with a face and ears no other has, buried in battle order facing the enemy with the emperor behind them - made from the likenesses of real men so the substitute army would stand where the real one cou.",
+     "why": "This site's structure with the arrow turned round. Everywhere else here, one person attaches to another who cannot answer. Here eight thousand specific likenesses were manufactured so that a single man would never be without an army, and every figure faces away from him.",
+     "law": 4,
+     "entry": "the-clay-army",
+     "stage": "featured"
+    }
+   ],
+   "theme": "ancient-bonds",
+   "released": "2026-12-14",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Journey drummer Deen Castronovo dead at 62",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGtrbzY4WU1sMTRWbGdRbGtuMUN4U3lFR0xIcndFN2FLRUFsYURDWmVZRW1YR2FjTWEyeVNOZWNyeHl1M0FheV9WbzFwcVBLLUNNMFFJY05teVBTS2xZZjFLSUUtOU5hVGtfY21zbXRDbHBMRGZWdzZVSmhwU3loM1docFVqVFFvSXBUVlFyVWtYeGJaY3A0SjFpM3JxczFSUlU1XzBVclhmdU9BVHFtWmM3bGlybDdtYlpEVmxCcldBUQ?oc=5",
+     "publisher": "Yahoo",
+     "at": "2026-12-13T23:02:56+00:00"
+    },
+    {
+     "title": "Survivor Alum Jamie Newton Dead at 45",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUYxMGFKSTVpOU9tM0N4ZDhDODBMV1pVWHl0V3RCZm4tMklxU1JkRlBuSEU1Y0RKbjl1Ul96eHhvTVJxNkpPa0xlMWNrbVNVWlNScTRQNXpLemcxT2hVb1M3Wm5ZdXhoakcwX2JFeGtWTGtyaWdvbmIxa2dMRC1OVGNwNDM2SzB0eWc2TFFXMVllbjNzY05BRXppSmlyZjZmZ1VNWG9vaVk1TkFpZ2NmLW9rSQ?oc=5",
+     "publisher": "Yahoo",
+     "at": "2026-12-13T21:58:46+00:00"
+    },
+    {
+     "title": "Lee Majors, 'The Fall Guy' and 'The Six Million Dollar Man' star, dead at 87",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTnFDRjNJUVg5WXdrQXBGQ0xzM0ZQWFZoRmg2QlhGV0NPZVVWSlRENjJJckhvb25teEYtQldVY2lBVGRrVmVZVlNNU1UtSXBaNFdMQTcyb2pYNDRaQ3ZpSlVES2p1UXF0Uld6aG1qTDFYbTlrMjMyZ294S2EzdGtabEJfbVlkZnNzX1h5UVJtQXJfZDRSM0hMWUVldmVVRU1WZUp5ckVOUk5TQlJGOVFZX1F0NU1Sck0w?oc=5",
+     "publisher": "Yahoo",
+     "at": "2026-12-13T21:13:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
