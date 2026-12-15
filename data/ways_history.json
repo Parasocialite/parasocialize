@@ -2626,6 +2626,140 @@
      "track": "2 stories · 17 entries · 22 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-15",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "podcast-listeners-study",
+     "title": "Podcast listeners score suspiciously high on parasocial attachment",
+     "why": "Podcast listeners scoring high on parasocial attachment - and so do people who like novelty and good conversation, which undercuts the exotic reading. The measurement that makes the creator category ordinary.",
+     "href": "radar/podcast-listeners-study.html",
+     "meta": "Story · creator",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 23,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 23 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "saturday-cartoons-top8",
+     "title": "The NEST letter",
+     "why": "A child writes to a magazine about a fictional brand of baby food. The brand never appears, the letter is never answered, and the episode ends - an attachment to a mascot held by a five-year-old with no reciprocity available at all.",
+     "href": "encyclopedia/saturday-cartoons-top8.html",
+     "meta": "Scripted television · 1991",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 23,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 23 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "eu-kids-act-companion-chatbots",
+     "title": "The EU is about to rewrite what a companion app is allowed to do to a child",
+     "why": "Rules that would bar AI companions from building emotional attachment with minors, at 6% of global revenue. The only story in the set that is a rule rather than a report, and it is a rule about the attachment specifically.",
+     "href": "radar/eu-kids-act-companion-chatbots.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 23,
+     "wire_count": 2,
+     "wires": [
+      {
+       "title": "Jinxin Technology reports RMB 22M GMV for AI companion product By Investing.com",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbkR0VGdYWktac3luS3FhWklEUXJxbm9EM2RRcnVaazZGSENVY1hiUVZITDFsYTVyU281bzJnYndyUEJwVTZBZHVJRHhNZVpOTWhvZVF1WHlCUkdHNy14TmllUHp5TVVjSGdkRnktUTktTDRGZzI1WmE4dl80bkxjaXphLUp4bmZWb0x5anhGbGpFZ0Y3UEVqYXZlZGdCcXpiUzlsWVRmUUNCUl9qSlhfcHl1OVBTOVpQSzVXMEhrb2k?oc=5",
+       "publisher": "Investing.com Canada"
+      },
+      {
+       "title": "ElliQ To Demonstrate AI Companion For Older Adults At CES 2027",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDlrTXNkNDN2ZGZMamVtQkY1RWh4STE0aFF2b1NwNHRXei03R25ia3ZIZHdncDNxQm54U2hwZE8yeTZ2RlZMd0tmdjNDSkE1R3ZFVi10a29PWWFrLWFTQ29mM0xIb0ZqU1l2elRPNnk0ZWk5amFkbWtCSkM0c2h4ZkFhSTlXRkZ6NnhRbzI2c3dGYXdPNmVRMF9fQ21Sdw?oc=5",
+       "publisher": "CES | Twice"
+      }
+     ],
+     "track": "7 stories · 35 entries · 23 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "neanderthal-burial",
+     "title": "The dead kept in the cave",
+     "why": "The dead treated as somewhere you go rather than something you leave. Placed under the ancestor shelf rather than the myth shelf because nobody wrote the myth down: there is a pit, a scoop, stones, and a repeated return - the address is in the archaeology.",
+     "href": "encyclopedia/neanderthal-burial.html",
+     "meta": "History · 70000 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 23,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 23 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "creator-on-tv",
+     "title": "The creator joins the living room",
+     "why": "Creator posts and viewer comments built for the largest screen in the house, putting a two-way channel on it. The reciprocal edge, arriving through the television rather than away from it.",
+     "href": "encyclopedia/creator-on-tv.html",
+     "meta": "Unscripted television · 2026",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 23,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "How A ‘Beauty Maxxing’ Creator Turned Her Comment Section Into A Paid Bootcamp",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUdSand3SmYycmpRbmNjd3gxODhzbXJjR3ZPbUhlaGRrT3o4RkpkYUk3ZEsyd3pPUGE5RktrWlJMVTF2ODBlUHRvWVhJMW56akZWY1djcHMzUjk2MmNXNlRsTjgwNkNmSjZMT2llOVVBLTJNNDh4a0dRSjRhdEVRRGg0ckp6d3RIRHpPMEVfUy00OGp2UkRET2lQRGhpcXlNd2lfTEtNdW1CRjA?oc=5",
+       "publisher": "Net Influencer"
+      }
+     ],
+     "track": "10 stories · 49 entries · 23 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "edwin-drood",
+     "title": "Vote for the murderer",
+     "why": "Filed cosmology/canon, on the shelf's test: \"Would the attachment survive losing everybody in it?\" Drood is the rare case where the answer is on the poster: the story's end is not carried by a fixed text but is created nightly by the audience's vote.",
+     "href": "encyclopedia/edwin-drood.html",
+     "meta": "Stage · 1985",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 23,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 23 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-deaf-beloved",
+     "title": "Shag-eared and deaf",
+     "why": "The shelf this entry opened. The erastes holds no office and runs no institution: his authority is personal, age-based and wholly unaccountable, which is why the tie is unprotected. Filed under officer/teacher it would have looked tidier and been false, because a teacher has duties and he has none.",
+     "href": "encyclopedia/the-deaf-beloved.html",
+     "meta": "Literature · 370 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 23,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 23 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "parasocial-problem",
+     "title": "A glimpse mistaken for access",
+     "why": "Millions of viewers take a relationship with an edited construct and treat it as a licence to investigate a real life. The mechanism is the audience, and the target is a person who never agreed to be constructed.",
+     "href": "encyclopedia/parasocial-problem.html",
+     "meta": "Unscripted television · 2026",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 23,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 23 daily cases"
+    }
+   }
   }
  ]
 }

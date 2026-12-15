@@ -335,6 +335,11 @@
    "date": "2026-12-14",
    "member": "dorian-gray",
    "reassigned_from": "rudolph-valentino"
+  },
+  {
+   "date": "2026-12-15",
+   "member": "deadpool",
+   "reassigned_from": "mickey-mouse"
   }
  ]
 }

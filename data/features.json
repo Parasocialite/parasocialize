@@ -3063,6 +3063,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-15-brand-mascots",
+   "title": "Top 8: The Logo That Loves You Back",
+   "home_title": "The Logo That Loves You",
+   "home_hook": "A company needed a face. The face outlived the company.",
+   "dek": "The brand-as-character and the character-as-product. Ranked by how completely the affection was routed through a purchase.",
+   "kicker": "Daily edition · 15 DEC 2026 · Brands",
+   "image": null,
+   "law": 5,
+   "standfirst": "A mascot is a figure with a legal owner. That is the whole difference from a character: the warmth is licensed, the appearances are audited and the name can be sold to somebody who has never met you. These eight are the record of what a bond looks like when it has a trademark.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The brand that has a personality",
+     "show": "Technology · 1995",
+     "what": "Corporations given a voice, a face, a founder narrative, and a tone, so that a customer relationship has a subject.",
+     "why": "The final move of the parasocial relationship into commerce: the thing you have feelings about is a legal person. Brands now do this deliberately and in the open, and it is the completion of a process that started with a singer.",
+     "law": 5,
+     "entry": "the-brand-as-character",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Green Shield Stamps",
+     "show": "History · 1958",
+     "what": "A national loyalty scheme in Britain, redeemed for goods, with a book of stamps kept in the house.",
+     "why": "The first loyalty programme most families would have lived with for a generation, and a physical object in the home. The customer's book of stamps is an account balance that lives in a cupboard, which is a genius piece of interface design that nobody has beaten.",
+     "law": 5,
+     "entry": "green-shield",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The stalker statute",
+     "show": "History · 1990",
+     "what": "Anti-stalking legislation passed in several jurisdictions, defining unwanted repeated contact as a criminal offence.",
+     "why": "The first point at which the law acknowledged a parasocial bond can be dangerous to the person at the other end. The offence is about contact, not feeling, which is the correct boundary and the one most online argument resists.",
+     "law": 5,
+     "entry": "stalker-law",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "Paid intimacy",
+     "show": "Technology · 2010",
+     "what": "Paid message apps where a window shaped exactly like the one holding your best friend costs about four dollars a month per artist.",
+     "why": "The lane where the feeling is genuine and the design is not accidental. Every mechanism here was tested, found to work, and shipped. The person is not being scammed, which is exactly what makes it difficult - the affection is real and so is the invoice, and the industry is extremely good at keeping those two facts in separate mental drawers.",
+     "law": 5,
+     "entry": "paid-intimacy",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The free trial",
+     "show": "Technology · 2015",
+     "what": "A relationship with a competitor offered free while a subscription relationship is locked in behind the same login.",
+     "why": "Platforms discovered that a user will defend the platform they have a relationship with against the platform offering them a better deal. The parasocial bond is now a competitive moat, and it is documented as such in the filings.",
+     "law": 5,
+     "entry": "free-trial-bait",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The distance programme",
+     "show": "History · 1981",
+     "what": "Reward miles accrue against travel with an airline, and status is conferred by volume.",
+     "why": "Status tiers are the parasocial structure with the least romance in it and the most engineering. Tier is a relationship with a company, modelled on rank, and the language of elite is the same language as devotion.",
+     "law": 5,
+     "entry": "airline-miles",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The stamp card",
+     "show": "History · 1990",
+     "what": "Buy nine, get the tenth. A card, a punch, a visible record of loyalty, in the customer's hand.",
+     "why": "The most parasocial object in the world and nobody has ever said so. It is a small, portable, accumulating record that a person chooses to carry around, which is functionally an anniversary counter for a café.",
+     "law": 5,
+     "entry": "coffee-card",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The recurring delivery",
+     "show": "History · 2010",
+     "what": "A monthly box of chosen items, an unboxing ritual, and a personal recommendation from somebody with taste.",
+     "why": "The clerk behind a counter, automated and shipped monthly. The whole appeal is that a person chose this for you, and the whole trick is that the choice was made by a recommendation system.",
+     "law": 5,
+     "entry": "the-subscription-box",
+     "stage": "featured"
+    }
+   ],
+   "theme": "brand-mascots",
+   "released": "2026-12-15",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "America’s oldest brands don’t need K-pop superfans. They need everyone else.",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGltSHRkTmFyOTdna2Y0RDlZd3huUFFlcHVMdmZtMUtFR2xrTE4xNFlOQ2xHdTRlTFVkMnFNclV2OXBpUmZVSHhOU2JOLVRUOXpFeHB5LWVmcU13SHdjekFKYXFhNGl4WEJNRXVWSWVKQkUzX2RUM3hMYXNWVEdDSEkwWWJ2WC1CNVUtUFhpdVBoaVcydlJDTjRhUXBlXzhiZjctYW56VHMwNnhNb0N3U05R?oc=5",
+     "publisher": "Campaign US",
+     "at": "2026-12-15T15:24:05+00:00"
+    },
+    {
+     "title": "Kelly Clarkson Opens Up About Helping Her Kids Navigate Grief After Brandon Blackstock’s Death",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2ZBajRHbGFFRjU2aW1WYWhGcS1pbU9Ra2dOVTJramZHdm56WjNGTER3RE4wLUp4N1lENWVEX04xbk9aVXk3MWRWbzZSV3ZjYzdGVFlJdm5BWVdNRnppWk1rS01PQmlWMElLeWNlb1Uyd1RwRmY1c0czWVdJaUxnTE1XejBobkxHdk9DLTVxVkRoaGx2aXdraTFQUnFYaTVQOUxCc1ZZNA?oc=5",
+     "publisher": "Us Weekly",
+     "at": "2026-12-15T14:56:41+00:00"
+    },
+    {
+     "title": "Jinxin Technology reports RMB 22M GMV for AI companion product By Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbkR0VGdYWktac3luS3FhWklEUXJxbm9EM2RRcnVaazZGSENVY1hiUVZITDFsYTVyU281bzJnYndyUEJwVTZBZHVJRHhNZVpOTWhvZVF1WHlCUkdHNy14TmllUHp5TVVjSGdkRnktUTktTDRGZzI1WmE4dl80bkxjaXphLUp4bmZWb0x5anhGbGpFZ0Y3UEVqYXZlZGdCcXpiUzlsWVRmUUNCUl9qSlhfcHl1OVBTOVpQSzVXMEhrb2k?oc=5",
+     "publisher": "Investing.com Canada",
+     "at": "2026-12-15T14:37:12+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
