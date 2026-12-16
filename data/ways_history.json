@@ -2760,6 +2760,129 @@
      "track": "2 stories · 17 entries · 23 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-16",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "peak-parasocial-vogue",
+     "title": "Have we hit peak parasocial? An actual magazine asked",
+     "why": "A magazine asking whether the pendulum has swung, and the answer being that there is no pendulum. A framing story about the idol category as a whole, filed on the object it is about.",
+     "href": "radar/peak-parasocial-vogue.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 24 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "king-kong",
+     "title": "Nineteen years of the version they were shown",
+     "why": "A gorilla given an interior by the script, acting on it, while the audience that loved him could not reach him - and the version they loved had been cut by a censor.",
+     "href": "encyclopedia/king-kong.html",
+     "meta": "Film · 1933",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 24 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "casper",
+     "title": "Not all ghosts are bad",
+     "why": "A ghost, and the reason the haunted member exists: belief in presence with nothing to verify it. Filed social-agent rather than object because he is addressed, not used.",
+     "href": "encyclopedia/casper.html",
+     "meta": "Comics · 1945",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 24 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-generation-you-belong-to",
+     "title": "A cohort nobody in it has met",
+     "why": "The object is an absence met by negation - a cohort held by what its members are not - rather than a figure who can be petitioned, which separates it cleanly from myth-deity.",
+     "href": "encyclopedia/the-generation-you-belong-to.html",
+     "meta": "History · 1965",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 24 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "transnational-fandom",
+     "title": "Transnational fandom",
+     "why": "Fans organising across national borders around media, with a shared calendar of releases and a shared language. A body that ignores the state, which is why it is institutional rather than a sub-culture.",
+     "href": "encyclopedia/transnational-fandom.html",
+     "meta": "Games · 2001",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 24,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "Qatar Calendar announces multi-fandom event Side Quest",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRWx1OFg0b0x3eFEwSjQyQkRRSVJmUllyWi1oNlhZYV9weDJTMWt3eWMxNTQ1YmVGcHRoaWxicnRjZnkxaEFjNE1HdHVtZG1ZMmpVVGpmbDk0MGJIQVhxS2ViZk1jWTB3a3dRUTB4VnlOdjRHdzRUVDVxVGZCZXFvRnppa0tpWVpsNmZZYVpWOU9SbG83ZFFlVVBnbGEwUEpfNDdYWjdn?oc=5",
+       "publisher": "The Peninsula Qatar"
+      }
+     ],
+     "track": "10 stories · 49 entries · 24 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "anime-import",
+     "title": "The anime import boom",
+     "why": "The subject is a body of work crossing a border and acquiring a fandom that then organises around it. The attachment is to a canon with no author present, which is what makes the transnational part matter.",
+     "href": "encyclopedia/anime-import.html",
+     "meta": "Scripted television / Comics · 1998",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 24 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-landlord",
+     "title": "The landlord",
+     "why": "A named individual with access to your home, your deposits and your address, met in person, repeatedly, under stress. A duty, a door, and no room in the role for reciprocity.",
+     "href": "encyclopedia/the-landlord.html",
+     "meta": "History · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 24 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "stalker-law",
+     "title": "The stalker statute",
+     "why": "Anti-stalking legislation in several jurisdictions, defining unwanted repeated contact as a criminal offence. The category's boundary written into statute, and the fact that it took legislation says what the rest of the site argues.",
+     "href": "encyclopedia/stalker-law.html",
+     "meta": "History · 1990",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 24,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 24 daily cases"
+    }
+   }
   }
  ]
 }

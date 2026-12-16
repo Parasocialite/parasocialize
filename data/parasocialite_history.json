@@ -340,6 +340,11 @@
    "date": "2026-12-15",
    "member": "deadpool",
    "reassigned_from": "mickey-mouse"
+  },
+  {
+   "date": "2026-12-16",
+   "member": "superman",
+   "reassigned_from": "prince"
   }
  ]
 }

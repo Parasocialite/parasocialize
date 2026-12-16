@@ -3182,6 +3182,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-16-music-idols",
+   "title": "Top 8: The Voice in Your Head",
+   "home_title": "The Voice in Your Head",
+   "home_hook": "You know the words. You do not know the person.",
+   "dek": "The oldest mass-production of a person. Ranked by how much of the idol was built by the audience rather than the artist.",
+   "kicker": "Daily edition · 16 DEC 2026 · Music",
+   "image": null,
+   "law": 1,
+   "standfirst": "Music is where the parasocial bond learned to scale: a record travels without the performer, a tour sells proximity, and a death turns the catalogue into an estate. The eight below are the mechanism at different stages, from a fan club to a posthumous release.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Kurt Cobain",
+     "show": "Music · 1994",
+     "what": "A death broadcast in real time to a generation that had grown up with a songwriter's complaints as a soundtrack.",
+     "why": "Parasocial grief with a specific edge: the person had spent years being public about being miserable, and the audience had been treating it as content. Afterwards, every public complaint became a private grief waiting to happen.",
+     "law": 1,
+     "entry": "cobain",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Nick Drake",
+     "show": "Music · 1948–1974",
+     "what": "Made three records, withdrew from touring, and left behind an audience that argues about what he meant for fifty years.",
+     "why": "The clearest case of the bond forming after the person withdrew from it, and of the work becoming the only place the relationship could continue.",
+     "law": 1,
+     "entry": "nick-drake",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The crowd injury",
+     "show": "Music · 2005",
+     "what": "Fans are injured or killed attempting to get closer to a performer, in volume, repeatedly, for years.",
+     "why": "Direct physical risk from proximity-seeking, and the clearest line where attachment stops being a private matter and becomes somebody else's liability.",
+     "law": 1,
+     "entry": "fan-injury",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The boy band",
+     "show": "Music · 1997",
+     "what": "Bands assembled for a market, with fan clubs, fan voting, fan merchandise and fan-financed releases.",
+     "why": "Fandom reorganised as an economic instrument. The fan stopped being an audience and became a funding mechanism, which is the single most consequential change in the whole file.",
+     "law": 1,
+     "entry": "boybands",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Prince",
+     "show": "Music · 2016",
+     "what": "A death announced through an initialism, and a global response before anybody knew the details.",
+     "why": "Grief engineered to announce itself, and the parasocial bond used deliberately as a broadcast channel by the person who had it.",
+     "law": 1,
+     "entry": "prince",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Michael Jackson",
+     "show": "Music · 2004",
+     "what": "Public mourning in a way that produced its own genre of documentary and speculation.",
+     "why": "The moment grief for a parasocial figure became a media product, with outlets monetising speculation about the death itself. The line between honouring the dead and selling the death is drawn here, and it is not respected here.",
+     "law": 1,
+     "entry": "michael-jackson",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Gigi",
+     "show": "Film · 1943",
+     "what": "The song where the singer pleads to be given the exact shape a man wants: a French phrase, a café in the dark. A whole musical built around wanting to be a specific imaginary person for somebody.",
+     "why": "The template for a large fraction of the twentieth century. Cole Porter did not invent the impulse, he published it, and the song is still the most precise description of the thing that every subsequent song about obsessive attachment is a worse version of.",
+     "law": 1,
+     "entry": "gigi",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The podcast as an intimate medium",
+     "show": "Music · 2014",
+     "what": "A voice in your ear, unedited, twice a week, for years. The most parasocial habit in the English language and rarely discussed as such.",
+     "why": "Nobody wears a costume and nobody mentions the format, so it never got examined. Researchers eventually measured it and found listeners score high on exactly the traits predicted: novelty-seeking, curiosity, and a need for good conversation.",
+     "law": 1,
+     "entry": "podcast-intimacy",
+     "stage": "featured"
+    }
+   ],
+   "theme": "music-idols",
+   "released": "2026-12-16",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Hannah Berner Tears Up Talking About Late Brother-in-Law In First Podcast After His Death, Says Her Husband Encouraged Her to Return to ‘Giggly Squad’",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdmRfeHpBTzgzTU1zZ2I2ckVXWHBRVkJta1dOd2lzYVZ0MmZKcXBQMnN4RFpaSGdzc2t4dngwaFhJVzdkeHVqZTlkLUkzeUJvYlhXU1FlTThIQXB1ZjllMjl1Rkg3eGFCYTNQeGRaNVB0TUlXVllud1g2RjZWV2VUZjFBdC1pRUMzbWxpM1dlNmh1RzlRWkRvbHY4NlRjVXYxZk9JSlozMnpmaVlKWEwxUGhxY0VuWlUxVDNFd05HVTk?oc=5",
+     "publisher": "Yahoo",
+     "at": "2026-12-16T03:25:00+00:00"
+    },
+    {
+     "title": "Why these BTS fans in Singapore spend hundreds making ‘freebies’ to give away at concerts",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd3UyVmhPaFhhLWhwS3o0cENKY09CQVhxZGhUdWxXcmZST1hNRkxIRWUzQ25aUVFzbklSSDRUd0RXUk95M1lmMWZncmtQYnpkaS03NmI4Tk1TN01NZWczWXdwZ3pyYjZpMUJNTWQ3dmVmZzltU19TVlFCNmI2NlFGekhvbTg3MlhaMS1ERlVxYjZycG1zNmxPU0ZpSUdqQ3hMWW05Nkt5U3hlWTlHUElybDBHZVNNZjRjWlNWRko1ZEYyYUhCVl9nZnk1YVBoMzFE?oc=5",
+     "publisher": "The Straits Times",
+     "at": "2026-12-16T00:45:00+00:00"
+    },
+    {
+     "title": "New Details on Chantal Danielle’s Death, Brooke Shields’ Husband’s Arrest and More Top Us Stories",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQnE5eGtxdXZORjVEaVB6cEtkUVNOUHlKZG9uZm1XRnMzQXAteUExZV9SZUMxTlJCUmdMclYzNmZnWWNKQVQ0cVNuV3A5dXVQVWM2emhiR1U5YUlwZnpvRnZiM3J3YWFleENROHhTb19hRGV3a3RYMkF0V2tPTHdmQU5lRVhuNTZieWQyTm9NQWhVbjhPVEtMY0lJRDZ1NGpVSlVOMHdEUWw5Zw?oc=5",
+     "publisher": "Us Weekly",
+     "at": "2026-12-15T23:18:47+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
