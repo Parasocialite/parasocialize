@@ -3301,6 +3301,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-17-childhood",
+   "title": "Top 8: The Friend Your Parents Bought",
+   "home_title": "The Friend Your Parents Bought",
+   "home_hook": "A figure built to be trusted by somebody who cannot read the terms.",
+   "dek": "The audience that cannot consent, and the industry that knows it. Ranked by how much of the relationship was engineered before the child could read.",
+   "kicker": "Daily edition · 17 DEC 2026 · Childhood",
+   "image": null,
+   "law": 6,
+   "standfirst": "Every mechanism on this site looks different when the person on the near side is six years old. The eight below are the record of what childhood fandom built: the puppet, the mascot, the club, the letter, the toy that moved the bond into the child's own hands.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Sixty-five percent by seven",
+     "show": "History · 1934",
+     "what": "A named, described character with an air of reality, kept going by being referred to. Two-thirds of children have one, most of them invisible, and a quarter of those are unknown to their parents.",
+     "why": "The largest single hole in this corpus until it was counted, and the purest instance of the phenomenon the site is about: a specific person who cannot answer, held in place by nothing but consistent attention.",
+     "law": 6,
+     "entry": "the-imaginary-friend",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Won't you be my neighbor?",
+     "show": "Scripted television · 1968",
+     "what": "Fred Rogers went national on public television on 19 February 1968 and spent thirty-three years talking, slowly, into the camera at children aged two to five.",
+     "why": "The address was deliberate, slow and aimed at the youngest viewer, and the show's own research treats the screen as a face. Rogers spoke directly into the lens and, as the show's article records, made a point of behaving \"naturally on camera rather than acting out a character\": \"One of the greatest gifts you can give anybody is the gift of your honest self.",
+     "law": 6,
+     "entry": "mister-rogers",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "So many people want to believe he's real",
+     "show": "Scripted television · 1986–1990",
+     "what": "An alien with a kitchen and a family, performed by a man who refused for four years to say how. Children cried when it ended, and the character was invited to birthday parties.",
+     "why": "The case that proves the third axis needs a rule, because ALF is on two shelves at once and pretending otherwise would be the exact error the axis was built to stop.",
+     "law": 6,
+     "entry": "alf",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The wax masks in the hall",
+     "show": "History · 250 BC–550",
+     "what": "A Roman aristocrat had a wax mask of his own face taken while he was alive - usually in his thirties or forties, on taking office - and it was kept in a cupboard in the entrance hall beside a painted family tree and a label listing his offi.",
+     "why": "The best-documented one-sided attachment in this corpus, and thirteen thousand years later than the dog - which is the point. Everything here is checkable, because it was written down, and what it shows is how completely a bond can be built with someone who cannot answer.",
+     "law": 6,
+     "entry": "roman-imagines",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Entitled to the adulation of all lesser mortals",
+     "show": "Comics · 1940",
+     "what": "A children's comic club that awarded membership badges, and whose membership card was authorised by a character.",
+     "why": "The club exists so that a printed figure will appear to be writing to a child personally, and the child does the work. Captain Marvel debuted on the cover of Whiz Comics #2, cover-dated February 1940, drawn by C. C. Beck from a script by Bill Parker under executive editor Wilford H.",
+     "law": 6,
+     "entry": "marvel-club",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The first superhero",
+     "show": "History · 1938",
+     "what": "A character who cannot die, printed in a newspaper, read by a generation of children on the same day.",
+     "why": "The first parasocial figure with an explicit immortality guarantee, which is the trade being made: I will never get over this, and I will never have to find out. Nobody has ever been made this offer in a relationship.",
+     "law": 6,
+     "entry": "superman-comic",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Thousands came to gawk at the empty wall",
+     "show": "Visual art · 1911",
+     "what": "An Italian workman walked out of the Louvre with the painting under his coat, and the wall it had hung on went on drawing a crowd: four iron hooks, no picture, and thousands of people come to look at the hooks anyway.",
+     "why": "A crowd stood in front of an empty wall, and that is the whole entry. The four hooks were still there and people came to look at them - \"thousands of people came to gawk at the empty wall where the painting had once hung\".",
+     "law": 6,
+     "entry": "mona-lisa-theft",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Registered by the applause meter",
+     "show": "Radio · 1945",
+     "what": "A woman's misfortune told aloud, a crowd's reaction converted into a number, and the number chose her.",
+     "why": "A machine returned the verdict on somebody's life. The format that actually broadcast is not the one most people remember.",
+     "law": 6,
+     "entry": "queen-for-a-day",
+     "stage": "featured"
+    }
+   ],
+   "theme": "childhood",
+   "released": "2026-12-17",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Parents should 'think twice' about AI companion toys for kids this Christmas",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOGF2anFFeG4zcG9sc2dhS3NHWjZ4V0hmUmhZNW5VN3QzczU0RUdGNmZjekVDeWpEcWJiMVZBYzdiWVp5Z0FKUTB4X0Q0TVpMODlGWXlNTjdVcEloanltNW1nWTJHNktSaC03X0g4VWRHazctNG1oU2FiLXpVdXM?oc=5",
+     "publisher": "Medical Xpress",
+     "at": "2026-12-16T23:30:13+00:00"
+    },
+    {
+     "title": "Influencers Told to Take Down Ads for Online Public School Giant",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFdPbnBlUllEZEF5SE1vOENqbllCaTZIOE1BSFZlRHhrWURmXzlFUXp4a0hVZnQ5QlFFRG0zdVF5d2FjMmtSUG9BcEpZaDNyUFdRakV0Tm9EUldJRk5sUHRuclNMS1VCRnljSkZXVXNkUEcwcEhtLWxSd250eGJQdHY2ZHBGa3pfenhFYjNrWEZSNXdaRW1vM0ZMMFZVTlNOQWJPcjFVdjIybmZVdVp4ekNrdFdBQQ?oc=5",
+     "publisher": "Bloomberg",
+     "at": "2026-12-16T17:44:51+00:00"
+    },
+    {
+     "title": "Kelly Clarkson makes rare comments on helping kids navigate grief after ex Brandon Blackstock’s death",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3JlU1IzSmFCV2pmMEhkWDZQdmhna3AxMTdjTmloQk9FUkFGLWhGTjU0Z004XzMxN2xyRXlWSUplMjQzUXR1akN5Y2VTY3QtbTd5VGJzUUZTZTkxbGdBYXQ3NzZ2SWg5YTNYcEoyNmFSc3lOcVF1Vnc3dERNWFNNYkFRY0h3V3JPMmpmekhUOWxJcjkxbVVtRUd0SXZTM0IxUDVmV2JhSmZMUTMz?oc=5",
+     "publisher": "Entertainment Weekly",
+     "at": "2026-12-16T17:38:34+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

@@ -345,6 +345,11 @@
    "date": "2026-12-16",
    "member": "superman",
    "reassigned_from": "prince"
+  },
+  {
+   "date": "2026-12-17",
+   "member": "king-kong",
+   "reassigned_from": "howdy-doody"
   }
  ]
 }
