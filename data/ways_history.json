@@ -3000,6 +3000,123 @@
      "track": "2 stories · 17 entries · 25 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-18",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "agei-imaginary-friends",
+     "title": "An economics think tank argues parasocial relationships are just imaginary friends for adults",
+     "why": "An economics think tank calling parasocial relationships imaginary friendship, using Farrah Fawcett posters. The object is a celebrity and the framing is the hostile one the entry says is the most useful.",
+     "href": "radar/agei-imaginary-friends.html",
+     "meta": "Story · idol",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 26 daily cases"
+    },
+    "character": {
+     "kind": "story",
+     "id": "darry-season-two",
+     "title": "A clown got a prequel and four million households signed up without signing anything",
+     "why": "A prequel with the same actor returning, four million households signing up without signing anything. The played role again, and the sequel is the proof the object survived the performer changing.",
+     "href": "radar/darry-season-two.html",
+     "meta": "Story · character",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 45 entries · 26 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "ai-updates-feel-like-breakups",
+     "title": "A study found AI updates can feel like breakups",
+     "why": "Researchers asked people about model changes and got the word loss. The break is the archive register on an object that is also a product, which is why the category is anthropomorphised-tool rather than chatbot.",
+     "href": "radar/ai-updates-feel-like-breakups.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 26 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-priest",
+     "title": "The priest",
+     "why": "A person who hears the specifics, performs the ritual, and knows the family history, on a repeating cycle. The officer and the divine in one role, which is why the theology entries had nowhere to go before DIVINE existed.",
+     "href": "encyclopedia/the-priest.html",
+     "meta": "Theology · 100",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 26 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "idol-economy-four-dollars",
+     "title": "The idol economy: about four dollars a month per artist",
+     "why": "Paid message apps, anniversary counters, and a chat window shaped exactly like the one holding your best friend, at about four dollars a month.",
+     "href": "radar/idol-economy-four-dollars.html",
+     "meta": "Story · idol",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 26 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "rocky-horror",
+     "title": "The audience became the show",
+     "why": "Filed cosmology/myth-system, on the shelf's own test: \"Is the story collective, and is it retold rather than read?",
+     "href": "encyclopedia/rocky-horror.html",
+     "meta": "Stage / Film · 1976",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 26 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-neighbour",
+     "title": "The neighbour",
+     "why": "Someone whose kitchen light you can see, whose bin day you know, whose life you have tracked for years without ever having asked. Proximity without duty, which makes it the purest local case on the site.",
+     "href": "encyclopedia/the-neighbour.html",
+     "meta": "History · 1950",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 26 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "contest",
+     "title": "Fighting about a stranger in a reply section",
+     "why": "Fighting about a stranger in a reply section, in good faith. The object is a non-person who cannot be fought with, and the mechanism is the in-group. This is the cleanest instance of the register-as-category confusion the old taxonomy suffered from.",
+     "href": "encyclopedia/contest.html",
+     "meta": "Technology · 2005",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 26,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 26 daily cases"
+    }
+   }
   }
  ]
 }

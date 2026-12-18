@@ -3420,6 +3420,119 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-18-visual-art",
+   "title": "Top 8: The Face That Can't Leave",
+   "home_title": "The Face That Can't Leave",
+   "home_hook": "A person sat for it. Then the image took over.",
+   "dek": "The portrait is a figure made to be looked at. Ranked by what the looking did to the person who sat for it.",
+   "kicker": "Daily edition · 18 DEC 2026 · Art",
+   "image": null,
+   "law": 6,
+   "standfirst": "A painting can outlast the sitter, travel without them and be reproduced until the face belongs to everybody. The eight below are the record of what happens when a real person becomes an image that other people own.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Trying to live up to the standard of his girls",
+     "show": "Visual art · 1890",
+     "what": "A pen-and-ink standard of American womanhood, sold through the magazines and advertisements of the 1890s, that thousands of real women were documented trying to live up to - and that could never be disappointed.",
+     "why": "She was a drawing, and the labour of living up to her was real. The Gibson Girl - the character created by Charles Dana Gibson in the 1890s for advertisements, run through the magazines of the Gilded Age - had no body, no biography and no lines.",
+     "law": 6,
+     "entry": "gibson-girl",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Known to more people than any other woman in history",
+     "show": "Film · 1914",
+     "what": "The first film performer whose value could be counted instead of guessed.",
+     "why": "The fan worship is in the contract. St. John's line, as the American Experience page quotes it, is the scale the entry works from: Pickford was \"known to more people and loved by more people than any other woman that has been in all history.\" Reach was the asset, and reach was countable.",
+     "law": 6,
+     "entry": "mary-pickford",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Let alone, not alone",
+     "show": "Film · 1932",
+     "what": "In Grand Hotel (1932) Greta Garbo said 'I want to be alone', and the line became her biography: the press called her the Swedish Sphinx and MGM capitalised on the mystery.",
+     "why": "The line belonged to a ballerina, and then it belonged to her. As Grusinskaya in Grand Hotel (1932) Garbo says 'I want to be alone' - once, then 'I just want to be alone', then again in conversation with the Baron - and the picture won that year's Academy Award for Best Picture.",
+     "law": 6,
+     "entry": "greta-garbo",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "Ninety-three pieces, and a name",
+     "show": "History · 1150–1200",
+     "what": "Walrus-ivory chess pieces from around 1150, buried on the Isle of Lewis and dug up in 1831, now divided between two museums and at least four incomplete sets.",
+     "why": "The one case on this site where the attachment and its object are both fully documented, from twelfth-century Norway to a museum curator writing in 2012.",
+     "law": 6,
+     "entry": "lewis-chessmen",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "He did not ask to be buried as Dracula",
+     "show": "Film · 1956",
+     "what": "The most reproduced image in the horror canon - a man interred in his character's cape - is true, and the story that he chose it is false. His mother chose it.",
+     "why": "A small correction with a large afterlife, and the reason this entry exists: the most famous single image in horror fandom is a document about the gap between an audience's picture of somebody and the person.",
+     "law": 6,
+     "entry": "lugosi-burial",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Your face is too well known",
+     "show": "Visual art · 1930",
+     "what": "A dentist and a painter's sister were made into a national type on purpose, and one of them denied it for five years.",
+     "why": "The model denied it for five years, and the denial is what the press covered when it ended. Dr Byron McKeeby, a Cedar Rapids dentist, \"didn't want to be famous. He shied away from artist Grant Wood's initial offer\" to be the male model. He eventually posed in overalls holding a theatre prop pitchfork, painted in Wood's dental office, at 62.",
+     "law": 6,
+     "entry": "american-gothic",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Thousands came to gawk at the empty wall",
+     "show": "Visual art · 1911",
+     "what": "An Italian workman walked out of the Louvre with the painting under his coat, and the wall it had hung on went on drawing a crowd: four iron hooks, no picture, and thousands of people come to look at the hooks anyway.",
+     "why": "A crowd stood in front of an empty wall, and that is the whole entry. The four hooks were still there and people came to look at them - \"thousands of people came to gawk at the empty wall where the painting had once hung\".",
+     "law": 6,
+     "entry": "mona-lisa-theft",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Fifty copies of a face",
+     "show": "Visual art · 1962",
+     "what": "Warhol's 1962 double panel repeats one publicity still of Marilyn Monroe fifty times: colour on the left, draining to monochrome on the right, taken from Gene Kornman's Niagara photograph.",
+     "why": "The diptych is a piece of mourning with the mourner deleted. Andy Warhol's two-panel silkscreen is made of fifty copies of one publicity photograph - taken by Gene Kornman for the 1953 film Niagara - twenty-five in colour on the left and twenty-five fading to a grey ghost on the right. Monroe died in August 1962.",
+     "law": 6,
+     "entry": "marilyn-diptych",
+     "stage": "featured"
+    }
+   ],
+   "theme": "visual-art",
+   "released": "2026-12-18",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Donnie Wahlberg Mourns ‘Blue Bloods’ Makeup Artist Who Died After Breast Cancer",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd0ZIZ3VaOHFFYnZvMm5wSU0xdzhJdXg3OW9fQi1wbDVScDV5dV93WVlWWVFKX1BjQkVCMzJ0bkl6OTFZMnBtampNa3lSeTItT0VrbVR1VkxMUkQtcUFFT3BnUG9ja21GVnoyUG1XMVNzUy1GRWMxNVNENmdNTVZpeVlLQWlBdFRtNjVxNC05S1VFVlFBand1amVDTjVLWlBWcWhuZHgyZng?oc=5",
+     "publisher": "People.com",
+     "at": "2026-12-17T21:38:13+00:00"
+    },
+    {
+     "title": "‘The Hunting Wives’ Makeup Artist Nicole Cerro Dies at 37",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdnFpcjBwVmUxb2NHM0tmaHpya3NWMGE2U0Jwb0FIbHlDaUpDQjhEZ21HVXNaN0YzaUcyR0t4eUF6UG9kSGRpaVRMM1ZvX0tzR21TcGgzMDFZaUdhenhocUUzSUhHSkkxQzV4WnROWl9ZRk5JNlhuVHhGZGZ3QWxXT1duSmNlT0F5V3hIU044SUZLRXh4dmU5djhtazRjMjBwSjBtd3NhSWZNQUd6WGZpOC1yX1c5X3FOTlVQR0tmMA?oc=5",
+     "publisher": "Yahoo",
+     "at": "2026-12-17T20:32:09+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
