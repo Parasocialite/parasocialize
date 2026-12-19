@@ -169,17 +169,15 @@ def fetch(owner: str, name: str) -> int:
             "upvotes": int(n.get("upvoteCount") or 0),
             "answered": bool(n.get("isAnswered")),
         })
-    doc = {
-        "_note": ("Snapshot of the repository's public GitHub Discussions, "
-                  "written by tools/commons.py --fetch. Threads are readers' "
-                  "own words, not the encyclopedia's claims; nothing here is "
-                  "part of the record and no post is promoted without a "
-                  "source. The page prints the fetch time rather than "
-                  "pretending the list is live."),
+    # The content of the snapshot is everything except the time it was taken.
+    # `fetched` only moves when this content moves: a scheduled refresh that
+    # finds the same threads, counts and categories writes nothing, so the
+    # daily loop stays a no-op instead of committing a new timestamp every
+    # three hours. The page's printed date is therefore the date of the
+    # snapshot's content, which errs older rather than newer.
+    content = {
         "repo": f"{owner}/{name}",
         "url": f"https://github.com/{owner}/{name}/discussions",
-        "fetched": datetime.datetime.now(datetime.timezone.utc).strftime(
-            "%Y-%m-%dT%H:%M:%SZ"),
         "total_threads": int(conn.get("totalCount") or len(threads)),
         "categories": [
             {"name": c["name"], "slug": c["slug"],
@@ -188,9 +186,34 @@ def fetch(owner: str, name: str) -> int:
             for c in repo["discussionCategories"]["nodes"]],
         "threads": threads,
     }
+    replies = sum(t["replies"] for t in threads)
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {}
+    if old.get("fetched") and all(old.get(k) == v for k, v in content.items()):
+        print(f"commons fetch: {len(threads)} threads, {replies} replies, "
+              f"unchanged -> {OUT.relative_to(ROOT)} "
+              f"(snapshot stays {old['fetched']})")
+        return 0
+    doc = {
+        "_note": ("Snapshot of the repository's public GitHub Discussions, "
+                  "written by tools/commons.py --fetch. Threads are readers' "
+                  "own words, not the encyclopedia's claims; nothing here is "
+                  "part of the record and no post is promoted without a "
+                  "source. The page prints the snapshot's fetch time rather "
+                  "than pretending the list is live; `fetched` moves only "
+                  "when this content does."),
+        "repo": content["repo"],
+        "url": content["url"],
+        "fetched": datetime.datetime.now(datetime.timezone.utc).strftime(
+            "%Y-%m-%dT%H:%M:%SZ"),
+        "total_threads": content["total_threads"],
+        "categories": content["categories"],
+        "threads": content["threads"],
+    }
     OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8")
-    replies = sum(t["replies"] for t in threads)
     print(f"commons fetch: {len(threads)} threads, {replies} replies -> "
           f"{OUT.relative_to(ROOT)}")
     return 0
