@@ -21,7 +21,7 @@ important it feels:
   post     needs dist/, no browser     build_cards, plate, build_deploy
                                       --no-build, then check_css --orphans,
                                       verify_findable, verify_landmarks,
-                                      md_leak, check_heads
+                                      verify_commons, md_leak, check_heads
   visual   needs Chrome and pixels     verify_narrow, probe_nav --check,
                                       probe_hub_contrast
 
@@ -119,6 +119,9 @@ POST_CHECK = [
     ("verify_findable", ["verify_findable.py"]),
     ("verify_landmarks", ["verify_landmarks.py"]),
     ("verify_ways", ["verify_ways.py"]),
+    # The Commons: the Discussions snapshot rendered on /commons/, the front
+    # band, hero and footer doors, the entry-page link, and the workflow fetch.
+    ("verify_commons", ["verify_commons.py"]),
     ("md_leak", ["md_leak.py"]),
     # Internal vocabulary in reader-visible prose. Added after /ledger/ shipped
     # reading "...and AGENTS is explicit that this is not a gap" - AGENTS.md is

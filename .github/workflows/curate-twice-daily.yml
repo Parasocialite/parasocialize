@@ -40,6 +40,10 @@ on:
 
 permissions:
   contents: write
+  # Read public threads from the repository's GitHub Discussions so the
+  # Commons feed can be refreshed at build time. Nothing writes to Discussions
+  # here; the snapshot is committed with the rest of the day's build.
+  discussions: read
 
 concurrency:
   # Shared with the hourly counter, because both jobs commit and push the same
@@ -57,6 +61,7 @@ jobs:
       CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT || 'parasocialize' }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
@@ -71,6 +76,13 @@ jobs:
         run: |
           python -c "import datetime; print('utc', datetime.datetime.now(datetime.timezone.utc).isoformat())"
           python tools/archive.py --check || true   # before the build today is legitimately missing
+
+      - name: Refresh the Commons feed
+        # A GitHub outage must not stop the daily edition: this step may fail
+        # and is marked a warning, while the page prints the snapshot's own
+        # fetch time rather than claiming a stale list is live.
+        continue-on-error: true
+        run: python tools/commons.py --fetch
 
       - name: Daily build, record, gates and package
         run: >

@@ -1,0 +1,30 @@
+{
+ "_note": "Opening prompts for the Commons, posted once by the maintainer account when the space opens. Each is a real discussion; replies, if any, are readers' own and are never part of the record. Seed by category slug; rerunning --seed skips titles that already exist.",
+ "threads": [
+  {
+   "category": "announcements",
+   "title": "Welcome to the Commons",
+   "body": "This is the conversation side of Parasocialize.\n\nThe main site is a record: every claim carries a source, and the ones nobody has opened say so. The Commons is where readers talk back — celebrating the one-sided ties that hold, asking about the entries, and checking each other's sources.\n\nHouse rules, in short:\n\n- **Celebrate the tie, not a demand on the person at the far end.** No contacting, tracking, doxxing or harassing real people; no private details about them; nothing sexual involving minors.\n- **The record stays sourced.** Label what is your reading and bring a source, not a hunch. A thread here never becomes an encyclopedia claim; a source does.\n- **Be kind to the other people in the thread.** Nobody here is the clerk of your attachments.\n\nWhere things go:\n\n- **Show and tell** — the one-sided tie you are keeping.\n- **General** — sightings, open conversation, and the corrections desk.\n- **Q&A** — ask the clerk about an entry, a term or a shelf.\n- **Ideas** — what the record should hold next.\n- **Polls** — community votes, when someone brings one.\n- **Announcements** — updates from the maintainer.\n\nThe record is at https://www.parasocialize.com/ and its standard is at https://www.parasocialize.com/ledger/."
+  },
+  {
+   "category": "show-and-tell",
+   "title": "What one-sided tie are you celebrating today?",
+   "body": "Name the figure or thing, in a sentence or two: why does the tie matter to you, and what does it give you without asking anything back?\n\nAll kinds welcome — a character, a dead author, a god, a band, a shop mascot, an imaginary friend. Real people are welcome too, with one limit: keep it to what is published and safe. No private details, no attempts to reach them, no campaign. The tie to celebrate is the one on your side of the screen."
+  },
+  {
+   "category": "general",
+   "title": "Sightings: where did a one-way tie show up this week?",
+   "body": "A piece of news, a scene in a film, a label in a shop, a paragraph in a book — anything that made the structure visible.\n\nIf it is about a real person, link the published thing and keep it to their work. Mark spoilers and bring the source. Corrections to the record are welcome here too: say what is wrong and where to look."
+  },
+  {
+   "category": "q-a",
+   "title": "Ask the clerk about the record",
+   "body": "Why is something filed on one shelf and not another? What does a term mean here? How was a date chosen?\n\nAsk in this category; answers stay visible for the next reader. The record does not change because a thread says so — if an answer turns into a correction, it goes in with a source and a locator like any other."
+  },
+  {
+   "category": "ideas",
+   "title": "What is missing from the record?",
+   "body": "Nominate a person, work, event, shelf or question. Say what the tie is, what makes it one-sided, and where you saw it written down if you saw it somewhere.\n\nA nomination is the start of looking, not a source. If it can be verified, it becomes an entry; if it cannot, the gap stays visible."
+  }
+ ]
+}

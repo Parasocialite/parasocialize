@@ -145,6 +145,7 @@ FOOT = """<footer class="footer"><div class="foot-grid">
       <a href="{root}credits/index.html">About</a>
       <a href="{root}tip/index.html">Contact</a>
       <a href="{root}top8/archive/index.html">Archive</a>
+      <a href="{root}commons/index.html">Commons</a>
       <a href="{root}ledger/index.html">Ledger</a>
       <a href="{root}clips/index.html">Clips</a>
       <a href="{root}series/index.html">Series</a>
@@ -2249,6 +2250,218 @@ def deck(take, words=20):
     return s.rstrip(" ,;-—") + ("." if s else "")
 
 
+COMMONS = ROOT / "data" / "commons.json"
+COMMONS_REPO = "Parasocialite/parasocialize"
+COMMONS_URL = f"https://github.com/{COMMONS_REPO}/discussions"
+COMMONS_NEW = COMMONS_URL + "/new"
+COMMONS_CAT_ROLE = {
+    "show-and-tell": ("Celebrations", "The one-sided tie you are keeping, in a sentence or two."),
+    "general": ("Sightings & open conversation", "Where a one-way tie showed up, or a correction to the record."),
+    "q-a": ("Ask the clerk", "A term, a shelf, a date: questions about the record."),
+    "ideas": ("What the record should hold next", "Nominate a person, work, event or shelf."),
+    "polls": ("Community votes", "When someone brings a poll."),
+    "announcements": ("Announcements", "Updates from the maintainer."),
+}
+COMMONS_CAT_ORDER = ["show-and-tell", "general", "q-a", "ideas", "polls",
+                     "announcements"]
+
+
+def _commons_doc():
+    try:
+        return json.loads(COMMONS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _commons_when(iso, with_time=True):
+    try:
+        d = datetime.datetime.strptime(str(iso)[:19], "%Y-%m-%dT%H:%M:%S")
+    except ValueError:
+        return str(iso or "")[:10]
+    if not with_time:
+        return f"{d.day} {d.strftime('%B %Y')}"
+    return f"{d.day} {d.strftime('%B %Y')}, {d:%H:%M} UTC"
+
+
+def _commons_rows(threads, limit=30):
+    rows = []
+    for t in (threads or [])[:limit]:
+        title = str(t.get("title") or "").strip()
+        url = str(t.get("url") or "").strip()
+        if not title or not url:
+            continue
+        slug = str(t.get("category_slug") or "")
+        role, _desc = COMMONS_CAT_ROLE.get(slug, (str(t.get("category") or "Discussion"), ""))
+        author = str(t.get("author") or "").strip()
+        when = _commons_when(t.get("updated") or t.get("created"), with_time=False)
+        replies = int(t.get("replies") or 0)
+        reply_lab = f"{replies} repl{'y' if replies == 1 else 'ies'}"
+        upvotes = int(t.get("upvotes") or 0)
+        meta = [x for x in ((f"@{author}" if author else ""), when,
+                            reply_lab,
+                            (f"{upvotes} upvote{'s' if upvotes != 1 else ''}" if upvotes else "")) if x]
+        rows.append(
+            f'<li class="commons-thread" data-cat="{esc(slug)}">'
+            f'<a href="{esc(url)}" target="_blank" rel="noopener">'
+            f'<span class="commons-cat">{esc(role)}</span>'
+            f'<b class="commons-thread-title">{esc(title)}</b>'
+            f'<span class="commons-thread-meta">{esc(" · ".join(meta))} '
+            f'<span aria-hidden="true">&#8599;</span></span></a></li>')
+    return rows
+
+
+def build_commons(data):
+    """The Commons: the conversation side, hosted on GitHub Discussions.
+
+    No server lives in this repository. The page renders a snapshot of the
+    repository's public discussions (data/commons.json), prints when it was
+    fetched, and links every thread out. Posts are readers' own words and never
+    enter the record; the page says both things rather than implying the
+    discussion is part of the encyclopedia.
+    """
+    doc = _commons_doc()
+    threads = doc.get("threads") or []
+    total = int(doc.get("total_threads") or len(threads))
+    fetched = _commons_when(doc.get("fetched")) if doc.get("fetched") else "not yet fetched"
+    rows = _commons_rows(threads)
+    if rows:
+        thread_html = f'<ol class="commons-threads">{"".join(rows)}</ol>'
+    else:
+        thread_html = (
+            '<p class="commons-empty">No threads have been opened yet. '
+            'The first one can be yours — <a href="' + esc(COMMONS_NEW) +
+            '" target="_blank" rel="noopener">start a thread on GitHub</a>.</p>')
+
+    cats = {c.get("slug"): c for c in (doc.get("categories") or [])
+            if c.get("slug")}
+    order = [s for s in COMMONS_CAT_ORDER if s in cats]
+    order += [s for s in cats if s not in order]
+    if not order:
+        order = list(COMMONS_CAT_ORDER)
+    cat_items = []
+    for slug in order:
+        role, desc = COMMONS_CAT_ROLE.get(
+            slug, (str((cats.get(slug) or {}).get("name") or slug.replace("-", " ").title()),
+                   str((cats.get(slug) or {}).get("description") or "")))
+        cat_items.append(
+            f'<li><a href="{esc(COMMONS_URL)}/categories/{esc(slug)}" '
+            f'target="_blank" rel="noopener">{esc(role)} '
+            f'<span aria-hidden="true">&#8599;</span></a>'
+            f'<span>{esc(desc)}</span></li>')
+
+    r = root(1)
+    desc = ("The Commons: a place to celebrate one-sided ties safely, ask "
+            "about the record and check a source. Hosted on GitHub Discussions.")
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The commons - Parasocialize</title>
+<meta name="description" content="{esc(desc)}">
+{HEAD.format(site=SITE, path="/commons/", otype="website",
+             title="The commons - Parasocialize",
+             desc="The conversation side of the record.", root=r)}
+</head>
+<body>
+<a class="skip" href="#threads">Skip to the threads</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main>
+<section class="section commons-hero">
+  <p class="kicker">The commons &middot; {total} thread{"" if total == 1 else "s"} &middot; GitHub Discussions</p>
+  <h1 class="h-title">The commons.</h1>
+  <p class="sec-lede" style="max-width:66ch">The conversation side of the
+  record. A place to celebrate a one-sided tie safely, ask about an entry,
+  and check a source. Threads live on GitHub Discussions, where every post
+  is a real public one with a real account behind it. Posts are readers' own
+  words and never become encyclopedia claims without a source.</p>
+  <div class="commons-join">
+    <a class="btn btn-solid" href="{esc(COMMONS_URL)}" target="_blank" rel="noopener">Open the Commons <span aria-hidden="true">&#8599;</span></a>
+    <a class="commons-start" href="{esc(COMMONS_NEW)}" target="_blank" rel="noopener">Start a thread</a>
+    <span class="commons-host">Hosted on GitHub Discussions</span>
+  </div>
+</section>
+
+<section class="section" id="threads" style="padding-top:8px">
+  <div class="commons-grid">
+    <div>
+      <p class="kicker">Latest threads &middot; snapshot {esc(fetched)}</p>
+      {thread_html}
+      <p class="commons-more"><a href="{esc(COMMONS_URL)}" target="_blank" rel="noopener">Every thread on GitHub &rarr;</a></p>
+    </div>
+    <aside class="commons-side">
+      <p class="kicker">Where to post</p>
+      <ul class="commons-cats">{''.join(cat_items)}</ul>
+      <p class="kicker" style="margin-top:26px">Before you post</p>
+      <ol class="commons-rules">
+        <li><b>Celebrate the tie, not a demand on the person at the far end.</b>
+        No contacting, tracking, doxxing or harassing real people; no private
+        details about them; nothing sexual involving minors.</li>
+        <li><b>The record stays sourced.</b> Label what is your reading; bring a
+        source, not a hunch. A thread is not a citation. The encyclopedia
+        changes when a source does.</li>
+        <li><b>Be kind to the other people in the thread.</b> Nobody here is
+        the clerk of your attachments.</li>
+        <li><b>Corrections go to General with a source.</b> &ldquo;I cannot find
+        it&rdquo; is a useful report too.</li>
+      </ol>
+      <p class="commons-side-note">Posts are public and hosted on GitHub
+      Discussions under the repository's moderation and GitHub's terms.
+      Nothing in the Commons is part of the record unless it goes through a
+      source. The record is at the <a href="{r}encyclopedia/index.html">encyclopedia</a>
+      and its standard at the <a href="{r}ledger/index.html">ledger</a>.</p>
+    </aside>
+  </div>
+</section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='ONE-WAY CONNECTED.<br>BE KIND IN THE THREAD.')}
+</body></html>"""
+
+
+def commons_band():
+    """The front-page door to the Commons: latest real threads, or the open one."""
+    doc = _commons_doc()
+    threads = doc.get("threads") or []
+    total = int(doc.get("total_threads") or len(threads))
+    fetched = _commons_when(doc.get("fetched")) if doc.get("fetched") else ""
+    items = []
+    for t in threads[:3]:
+        title = str(t.get("title") or "").strip()
+        url = str(t.get("url") or "").strip()
+        if not title or not url:
+            continue
+        role, _ = COMMONS_CAT_ROLE.get(str(t.get("category_slug") or ""),
+                                       (str(t.get("category") or "Discussion"), ""))
+        replies = int(t.get("replies") or 0)
+        items.append(
+            f'<li><a class="commons-band-thread" href="{esc(url)}" target="_blank" rel="noopener">'
+            f'<span class="commons-cat">{esc(role)}</span>'
+            f'<b>{esc(title)}</b>'
+            f'<span>{replies} repl{"y" if replies == 1 else "ies"} &middot; GitHub Discussions</span>'
+            f'</a></li>')
+    if items:
+        listing = f'<ol class="commons-band-list">{"".join(items)}</ol>'
+    else:
+        listing = ('<p class="commons-empty">No threads yet. '
+                   f'<a href="{esc(COMMONS_NEW)}" target="_blank" rel="noopener">'
+                   'Open the first one.</a></p>')
+    foot = (f'Snapshot {esc(fetched)} &middot; hosted on GitHub Discussions'
+            if fetched else 'Hosted on GitHub Discussions')
+    return f"""<section class="section commons-band" id="commons">
+  <div class="commons-band-grid">
+    <div class="commons-band-copy">
+      <p class="kicker">The commons &middot; {total} thread{"" if total == 1 else "s"}</p>
+      <h2>The conversation side of the record.</h2>
+      <p class="commons-band-lede">A place to celebrate a one-sided tie
+      safely, ask about an entry, and check a source. Posts are readers' own;
+      the record only changes when a source does.</p>
+      <p><a class="btn btn-solid" href="commons/index.html">Join the Commons <span aria-hidden="true">&rarr;</span></a></p>
+    </div>
+    {listing}
+  </div>
+  <p class="commons-band-foot">{foot}.</p>
+</section>"""
+
+
 def build_front(data, feat=None, manifest=None, hist=None):
     sections, laws, shelf, cards = data["sections"], data["laws"], data["shelf"], data["cards"]
     feat = feat or {"lists": [], "moments": [], "figures": []}
@@ -2647,6 +2860,8 @@ def build_front(data, feat=None, manifest=None, hist=None):
         <a href="timeline/index.html">The timeline</a>
         <span aria-hidden="true">&middot;</span>
         <a href="top8/index.html">Today's top 8</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="commons/index.html">The commons</a>
       </p>
     </div>
     {clip_card("")}
@@ -2683,6 +2898,8 @@ def build_front(data, feat=None, manifest=None, hist=None):
   </div>
   <div class="hubs">{''.join(tiles)}</div>
 </section>
+
+{commons_band()}
 
 {series_band()}
 
@@ -6699,6 +6916,7 @@ def build_entry(ent, enc, data, manifest=None):
 
   <p class="kicker" style="margin-top:40px">It sits in</p>
   <div class="chips">{sec_html}{other_secs}</div>
+  <p class="ent-commons"><a href="{r}commons/index.html">Bring this one to the Commons &rarr;</a></p>
   <p class="countline" style="margin-top:20px">
     <a href="{r}timeline/index.html">The full timeline →</a> ·
     <a href="{r}encyclopedia/index.html">The database →</a> ·
@@ -7212,6 +7430,7 @@ def build_sitemap(data):
     urls.append((f"{SITE}/clips/", "0.5", "weekly"))
     urls.append((f"{SITE}/series/", "0.5", "monthly"))
     urls.append((f"{SITE}/literature/", "0.5", "monthly"))
+    urls.append((f"{SITE}/commons/", "0.7", "daily"))
     try:
         _lit = json.loads((ROOT / "data" / "literature.json")
                           .read_text(encoding="utf-8"))
@@ -7824,6 +8043,9 @@ def main():
     (ROOT / "clips").mkdir(exist_ok=True)
     (ROOT / "clips" / "index.html").write_text(
         build_clips_page(data), encoding="utf-8")
+    (ROOT / "commons").mkdir(exist_ok=True)
+    (ROOT / "commons" / "index.html").write_text(
+        build_commons(data), encoding="utf-8")
     (ROOT / "series").mkdir(exist_ok=True)
     (ROOT / "series" / "index.html").write_text(
         build_series(data), encoding="utf-8")

@@ -260,3 +260,10 @@ The answers to 1–4 change the architecture. 5–8 change the cadence.
 - `js/vitality.js` links hover/focus on Top 8 cards and `/top8/` items to their node on the cover (verified in browser).
 - Front-page eight-ways tiles now show the day's editorial pick (`hub-today`), read from `editorial_today.json` when its date matches UTC today.
 - `verify_visuals.py` extended to cover motion rules, JS hook, interactive nodes and daily picks; red/green tested.
+
+## 13. Commons pass, 20 December 2026 (UTC still 19 December)
+
+- /commons/ renders a real GitHub Discussions snapshot (`data/commons.json`, 5 seed threads, 0 replies) with rules, categories, open/start links and the fetch time.
+- Front page band (latest 3 threads + total + time), hero door, footer link, and an entry-page CTA on all 255 entries.
+- `tools/commons.py --fetch` runs in the daily workflow with `discussions: read` and is allowed to fail without stopping the daily edition.
+- `tools/verify_commons.py` (post tier) compares the built page, band and entry links to the snapshot; red/green confirmed. No new raster files.

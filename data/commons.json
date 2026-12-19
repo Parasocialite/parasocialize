@@ -1,0 +1,112 @@
+{
+ "_note": "Snapshot of the repository's public GitHub Discussions, written by tools/commons.py --fetch. Threads are readers' own words, not the encyclopedia's claims; nothing here is part of the record and no post is promoted without a source. The page prints the fetch time rather than pretending the list is live.",
+ "repo": "Parasocialite/parasocialize",
+ "url": "https://github.com/Parasocialite/parasocialize/discussions",
+ "fetched": "2026-12-19T16:23:50Z",
+ "total_threads": 5,
+ "categories": [
+  {
+   "name": "Announcements",
+   "slug": "announcements",
+   "description": "Updates from maintainers",
+   "answerable": false
+  },
+  {
+   "name": "General",
+   "slug": "general",
+   "description": "Chat about anything and everything here",
+   "answerable": false
+  },
+  {
+   "name": "Ideas",
+   "slug": "ideas",
+   "description": "Share ideas for new features",
+   "answerable": false
+  },
+  {
+   "name": "Polls",
+   "slug": "polls",
+   "description": "Take a vote from the community",
+   "answerable": false
+  },
+  {
+   "name": "Q&A",
+   "slug": "q-a",
+   "description": "Ask the community for help",
+   "answerable": true
+  },
+  {
+   "name": "Show and tell",
+   "slug": "show-and-tell",
+   "description": "Show off something you've made",
+   "answerable": false
+  }
+ ],
+ "threads": [
+  {
+   "title": "What is missing from the record?",
+   "url": "https://github.com/Parasocialite/parasocialize/discussions/5",
+   "number": 5,
+   "category": "Ideas",
+   "category_slug": "ideas",
+   "author": "Parasocialite",
+   "created": "2026-12-19T16:21:47Z",
+   "updated": "2026-12-19T16:21:47Z",
+   "replies": 0,
+   "upvotes": 1,
+   "answered": false
+  },
+  {
+   "title": "Ask the clerk about the record",
+   "url": "https://github.com/Parasocialite/parasocialize/discussions/4",
+   "number": 4,
+   "category": "Q&A",
+   "category_slug": "q-a",
+   "author": "Parasocialite",
+   "created": "2026-12-19T16:21:46Z",
+   "updated": "2026-12-19T16:21:46Z",
+   "replies": 0,
+   "upvotes": 1,
+   "answered": false
+  },
+  {
+   "title": "Sightings: where did a one-way tie show up this week?",
+   "url": "https://github.com/Parasocialite/parasocialize/discussions/3",
+   "number": 3,
+   "category": "General",
+   "category_slug": "general",
+   "author": "Parasocialite",
+   "created": "2026-12-19T16:21:45Z",
+   "updated": "2026-12-19T16:21:45Z",
+   "replies": 0,
+   "upvotes": 1,
+   "answered": false
+  },
+  {
+   "title": "What one-sided tie are you celebrating today?",
+   "url": "https://github.com/Parasocialite/parasocialize/discussions/2",
+   "number": 2,
+   "category": "Show and tell",
+   "category_slug": "show-and-tell",
+   "author": "Parasocialite",
+   "created": "2026-12-19T16:21:45Z",
+   "updated": "2026-12-19T16:21:45Z",
+   "replies": 0,
+   "upvotes": 1,
+   "answered": false
+  },
+  {
+   "title": "Welcome to the Commons",
+   "url": "https://github.com/Parasocialite/parasocialize/discussions/1",
+   "number": 1,
+   "category": "Announcements",
+   "category_slug": "announcements",
+   "author": "Parasocialite",
+   "created": "2026-12-19T16:21:44Z",
+   "updated": "2026-12-19T16:21:44Z",
+   "replies": 0,
+   "upvotes": 1,
+   "answered": false
+  }
+ ]
+}
