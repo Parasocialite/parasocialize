@@ -143,7 +143,7 @@ if f'<p class="t8front-hook">{bc.esc(want_hook)}</p>' not in doc_html:
 cta = ("View Full Top 8 Analysis &amp; Archive History &rarr;")
 if f'href="top8/index.html">{cta}</a>' not in doc_html:
     sys.exit("FAIL: the full Top 8 CTA is missing")
-cards = re.findall(r'<a class="t8card" href="top8/index\.html#([^"]+)">(.*?)</a>',
+cards = re.findall(r'<a class="t8card" href="top8/index\.html#([^"]+)"[^>]*>(.*?)</a>',
                    doc_html, re.S)
 if len(cards) != 8:
     sys.exit(f"FAIL: the front page has {len(cards)} top 8 cards, expected 8")

@@ -253,3 +253,10 @@ The answers to 1–4 change the architecture. 5–8 change the cadence.
 - All eight way pages carry the daily eight-ways ribbon (`way_mark`, current outlined).
 - `tools/verify_visuals.py` in the post tier asserts covers, 8 marks per list, 39 archive/record stripes, 8 ribbons, and the determinism/variation of the functions.
 - Still open: raster OG covers, timeline era bands, literature grid, motion loops.
+
+## 12. Vitality pass, 20 December 2026 (UTC still 19 December)
+
+- Slow CSS motion on cover nodes, dashed link, mark motifs and sigil orbit; paused under `prefers-reduced-motion`.
+- `js/vitality.js` links hover/focus on Top 8 cards and `/top8/` items to their node on the cover (verified in browser).
+- Front-page eight-ways tiles now show the day's editorial pick (`hub-today`), read from `editorial_today.json` when its date matches UTC today.
+- `verify_visuals.py` extended to cover motion rules, JS hook, interactive nodes and daily picks; red/green tested.

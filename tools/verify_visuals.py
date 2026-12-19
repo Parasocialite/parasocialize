@@ -15,6 +15,7 @@ It is in the post tier because it reads dist/, after the build that emits it.
 """
 from __future__ import annotations
 
+import datetime
 import json
 import pathlib
 import re
@@ -64,6 +65,22 @@ def main() -> int:
             bad.append("front page has no cover container")
         if not (count_class(t, "psotd-sigil") or count_class(t, "psotd-artimg")):
             bad.append("front page figure has neither a sigil field nor an image")
+        if count_class(t, "viz-node") != 8:
+            bad.append(f"front page cover has {count_class(t, 'viz-node')} interactive nodes, expected 8")
+        if "js/vitality" not in t:
+            bad.append("front page does not load the vitality script")
+        try:
+            _ed = json.loads((ROOT / "data" / "editorial_today.json")
+                             .read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _ed = {}
+        _utc = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+        want_picks = (sum(1 for p in (_ed.get("ways") or {}).values()
+                          if p.get("title"))
+                      if str(_ed.get("date")) == _utc else 0)
+        got_picks = count_class(t, "hub-today")
+        if got_picks != want_picks:
+            bad.append(f"front page carries {got_picks} daily way picks, expected {want_picks}")
 
     # --- /top8/ ----------------------------------------------------------
     top = DIST / "top8" / "index.html"
@@ -77,6 +94,10 @@ def main() -> int:
             bad.append(f"/top8/ has {count_class(t, 'viz-mark')} moment marks, expected 8")
         if count_class(t, "t8-rank") != 8:
             bad.append(f"/top8/ has {count_class(t, 't8-rank')} rank tiles, expected 8")
+        if count_class(t, "viz-node") != 8:
+            bad.append(f"/top8/ cover has {count_class(t, 'viz-node')} interactive nodes, expected 8")
+        if "js/vitality" not in t:
+            bad.append("/top8/ does not load the vitality script")
 
     # --- archive index ---------------------------------------------------
     ai = DIST / "top8" / "archive" / "index.html"
@@ -111,6 +132,8 @@ def main() -> int:
             continue
         if count_class(read(page), "viz-cover") < 1:
             bad.append(f"{p.name}: archive day page has no cover")
+        if "js/vitality" not in read(page):
+            bad.append(f"{p.name}: archive day page does not load the vitality script")
 
     # --- ways ribbon -----------------------------------------------------
     tax = json.loads((ROOT / "data" / "taxonomy.json").read_text(encoding="utf-8"))
@@ -127,6 +150,17 @@ def main() -> int:
             bad.append(f"ways/{cid}: ribbon has {count_class(t, 'way-ribbon-cell')} cells, expected 8")
         if count_class(t, "viz-waymark") != 8:
             bad.append(f"ways/{cid}: ribbon has {count_class(t, 'viz-waymark')} marks, expected 8")
+
+    # --- motion and interaction -----------------------------------------
+    css_text = "".join(p.read_text(encoding="utf-8", errors="replace")
+                       for p in (DIST / "css").glob("*.css"))
+    for needle in ("prefers-reduced-motion", "vz-pulse", "vz-flow", "vz-breathe", "vz-spin"):
+        if needle not in css_text:
+            bad.append(f"stylesheet lost the {needle} motion rule")
+    js_text = "".join(p.read_text(encoding="utf-8", errors="replace")
+                      for p in (DIST / "js").glob("*.js"))
+    if "viz-node[data-node]" not in js_text:
+        bad.append("vitality.js lost the card-to-node hook")
 
     # --- the functions themselves ---------------------------------------
     e = [{"entry": "replika"}, {"entry": "tay"}]
