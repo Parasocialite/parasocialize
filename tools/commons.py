@@ -23,6 +23,7 @@ import argparse
 import datetime
 import json
 import pathlib
+import re
 import subprocess
 import sys
 import urllib.error
@@ -60,7 +61,27 @@ query($owner:String!, $name:String!, $n:Int!) {
         isAnswered
         author { login }
         category { name slug }
-        comments { totalCount }
+        bodyText
+        comments(last:3) {
+          totalCount
+          nodes {
+            author { login }
+            bodyText
+            createdAt
+            url
+            isAnswer
+            replyTo { author { login } }
+            replies(last:3) {
+              totalCount
+              nodes {
+                author { login }
+                bodyText
+                createdAt
+                url
+              }
+            }
+          }
+        }
       }
     }
   }
@@ -146,6 +167,20 @@ def seed(owner: str, name: str) -> int:
     return 0
 
 
+def _excerpt(text: str, limit: int = 180) -> str:
+    """One readable line from a discussion body or comment; never mid-word."""
+    s = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(s) <= limit:
+        return s
+    cut = s[:limit]
+    ends = [m.end() for m in re.finditer(r"[.!?](?=\s)", cut)]
+    if ends and ends[-1] >= int(limit * 0.55):
+        return cut[:ends[-1]]
+    if " " in cut:
+        cut = cut[:cut.rfind(" ")]
+    return cut.rstrip(" ,;:-") + "\u2026"
+
+
 def fetch(owner: str, name: str) -> int:
     repo = repo_view(owner, name)
     if not repo.get("hasDiscussionsEnabled"):
@@ -155,25 +190,49 @@ def fetch(owner: str, name: str) -> int:
     conn = data["repository"]["discussions"]
     nodes = conn["nodes"]
     threads = []
+    reply_by_url = {}
     for n in nodes:
+        title = n.get("title") or ""
+        url = n.get("url") or ""
+        comments = n.get("comments") or {}
+        # `comments(last:3)` holds the latest top-level comments; each may have
+        # up to three nested replies. Flatten both, keyed by comment URL so a
+        # comment reached twice still appears once.
+        for cm in (comments.get("nodes") or []):
+            for rc in [cm] + list(((cm.get("replies") or {}).get("nodes") or [])):
+                rurl = rc.get("url") or ""
+                if not rurl or rurl in reply_by_url:
+                    continue
+                reply_by_url[rurl] = {
+                    "author": (rc.get("author") or {}).get("login") or "",
+                    "created": rc.get("createdAt") or "",
+                    "url": rurl,
+                    "body": _excerpt(rc.get("bodyText") or "", 170),
+                    "thread_title": title,
+                    "thread_url": url,
+                    "answer": bool(rc.get("isAnswer")),
+                }
         threads.append({
-            "title": n.get("title") or "",
-            "url": n.get("url") or "",
+            "title": title,
+            "url": url,
             "number": n.get("number"),
             "category": (n.get("category") or {}).get("name") or "",
             "category_slug": (n.get("category") or {}).get("slug") or "",
             "author": (n.get("author") or {}).get("login") or "",
             "created": n.get("createdAt") or "",
             "updated": n.get("updatedAt") or "",
-            "replies": int((n.get("comments") or {}).get("totalCount") or 0),
+            "replies": int(comments.get("totalCount") or 0),
             "upvotes": int(n.get("upvoteCount") or 0),
             "answered": bool(n.get("isAnswered")),
+            "excerpt": _excerpt(n.get("bodyText") or "", 180),
         })
+    latest_replies = sorted(reply_by_url.values(),
+                            key=lambda r: r["created"], reverse=True)[:6]
     # The content of the snapshot is everything except the time it was taken.
     # `fetched` only moves when this content moves: a scheduled refresh that
-    # finds the same threads, counts and categories writes nothing, so the
-    # daily loop stays a no-op instead of committing a new timestamp every
-    # three hours. The page's printed date is therefore the date of the
+    # finds the same threads, counts, replies and categories writes nothing,
+    # so the daily loop stays a no-op instead of committing a new timestamp
+    # every three hours. The page's printed date is therefore the date of the
     # snapshot's content, which errs older rather than newer.
     content = {
         "repo": f"{owner}/{name}",
@@ -185,6 +244,7 @@ def fetch(owner: str, name: str) -> int:
              "answerable": bool(c.get("isAnswerable"))}
             for c in repo["discussionCategories"]["nodes"]],
         "threads": threads,
+        "latest_replies": latest_replies,
     }
     replies = sum(t["replies"] for t in threads)
     try:
@@ -198,12 +258,12 @@ def fetch(owner: str, name: str) -> int:
         return 0
     doc = {
         "_note": ("Snapshot of the repository's public GitHub Discussions, "
-                  "written by tools/commons.py --fetch. Threads are readers' "
-                  "own words, not the encyclopedia's claims; nothing here is "
-                  "part of the record and no post is promoted without a "
-                  "source. The page prints the snapshot's fetch time rather "
-                  "than pretending the list is live; `fetched` moves only "
-                  "when this content does."),
+                  "written by tools/commons.py --fetch. Threads and replies "
+                  "are readers' own words, not the encyclopedia's claims; "
+                  "nothing here is part of the record and no post is promoted "
+                  "without a source. The page prints the snapshot's fetch "
+                  "time rather than pretending the list is live; `fetched` "
+                  "moves only when this content does."),
         "repo": content["repo"],
         "url": content["url"],
         "fetched": datetime.datetime.now(datetime.timezone.utc).strftime(
@@ -211,11 +271,12 @@ def fetch(owner: str, name: str) -> int:
         "total_threads": content["total_threads"],
         "categories": content["categories"],
         "threads": content["threads"],
+        "latest_replies": content["latest_replies"],
     }
     OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8")
-    print(f"commons fetch: {len(threads)} threads, {replies} replies -> "
-          f"{OUT.relative_to(ROOT)}")
+    print(f"commons fetch: {len(threads)} threads, {replies} replies, "
+          f"{len(latest_replies)} recent comment(s) -> {OUT.relative_to(ROOT)}")
     return 0
 
 

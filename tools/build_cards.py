@@ -2264,6 +2264,10 @@ COMMONS_CAT_ROLE = {
 }
 COMMONS_CAT_ORDER = ["show-and-tell", "general", "q-a", "ideas", "polls",
                      "announcements"]
+# Categories a reader is invited to open a new thread in. Announcements are the
+# maintainer's noticeboard and Polls is a "when someone brings one" shelf, so
+# neither gets a start link; they remain reachable from the category list.
+COMMONS_START_CATS = ("show-and-tell", "general", "q-a", "ideas")
 
 
 def _commons_doc():
@@ -2300,12 +2304,39 @@ def _commons_rows(threads, limit=30):
         meta = [x for x in ((f"@{author}" if author else ""), when,
                             reply_lab,
                             (f"{upvotes} upvote{'s' if upvotes != 1 else ''}" if upvotes else "")) if x]
+        prompt = str(t.get("excerpt") or "").strip()
+        prompt_html = (f'<span class="commons-thread-prompt">{esc(prompt)}</span>'
+                       if prompt else "")
         rows.append(
             f'<li class="commons-thread" data-cat="{esc(slug)}">'
             f'<a href="{esc(url)}" target="_blank" rel="noopener">'
             f'<span class="commons-cat">{esc(role)}</span>'
             f'<b class="commons-thread-title">{esc(title)}</b>'
+            f'{prompt_html}'
             f'<span class="commons-thread-meta">{esc(" · ".join(meta))} '
+            f'<span aria-hidden="true">&#8599;</span></span></a></li>')
+    return rows
+
+
+def _commons_replies(replies, limit=4):
+    """The latest real comments from the snapshot, as cards linking to them."""
+    rows = []
+    for r in (replies or [])[:limit]:
+        body = str(r.get("body") or "").strip()
+        url = str(r.get("url") or "").strip()
+        title = str(r.get("thread_title") or "").strip()
+        if not body or not url:
+            continue
+        author = str(r.get("author") or "").strip()
+        when = _commons_when(r.get("created"), with_time=False)
+        meta = [x for x in ((f"@{author}" if author else ""), when) if x]
+        ans = ('<span class="commons-answer">Answer</span>'
+               if r.get("answer") else "")
+        rows.append(
+            f'<li class="commons-reply"><a href="{esc(url)}" target="_blank" rel="noopener">'
+            f'<span class="commons-reply-meta">{ans}{esc(" · ".join(meta))}</span>'
+            f'<p class="commons-reply-body">{esc(body)}</p>'
+            f'<span class="commons-reply-on">on <b>{esc(title)}</b> '
             f'<span aria-hidden="true">&#8599;</span></span></a></li>')
     return rows
 
@@ -2329,8 +2360,22 @@ def build_commons(data):
     else:
         thread_html = (
             '<p class="commons-empty">No threads have been opened yet. '
-            'The first one can be yours — <a href="' + esc(COMMONS_NEW) +
+            'The first one can be yours &mdash; <a href="' + esc(COMMONS_NEW) +
             '" target="_blank" rel="noopener">start a thread on GitHub</a>.</p>')
+
+    recent = _commons_replies(doc.get("latest_replies") or [])
+    if recent:
+        replies_html = ('<div class="commons-activity">'
+                        '<p class="kicker">Latest replies</p>'
+                        f'<ol class="commons-replies">{"".join(recent)}</ol>'
+                        '</div>')
+    else:
+        replies_html = (
+            '<p class="commons-quiet">No replies yet. The first one can be '
+            'yours &mdash; pick a thread below, or open one of your own.</p>')
+
+    shown_note = (f' &middot; showing the latest {len(rows)} of {total}'
+                  if total > len(rows) else '')
 
     cats = {c.get("slug"): c for c in (doc.get("categories") or [])
             if c.get("slug")}
@@ -2343,11 +2388,49 @@ def build_commons(data):
         role, desc = COMMONS_CAT_ROLE.get(
             slug, (str((cats.get(slug) or {}).get("name") or slug.replace("-", " ").title()),
                    str((cats.get(slug) or {}).get("description") or "")))
+        start = ""
+        if slug in COMMONS_START_CATS:
+            start = (f'<a class="commons-cat-start" '
+                     f'href="{esc(COMMONS_NEW)}?category={esc(slug)}" '
+                     f'target="_blank" rel="noopener">Start a thread '
+                     f'<span aria-hidden="true">&#8599;</span></a>')
         cat_items.append(
             f'<li><a href="{esc(COMMONS_URL)}/categories/{esc(slug)}" '
             f'target="_blank" rel="noopener">{esc(role)} '
             f'<span aria-hidden="true">&#8599;</span></a>'
-            f'<span>{esc(desc)}</span></li>')
+            f'<span class="commons-cat-desc">{esc(desc)}</span>{start}</li>')
+
+    # The eight ways, from the classification the encyclopedia is filed on,
+    # as a strip of the site's own generated marks. This is what roots the
+    # room in the lore: a reader picks the shelf their tie belongs to before
+    # they pick a folder on GitHub.
+    try:
+        _tax = json.loads((ROOT / "data" / "taxonomy.json")
+                          .read_text(encoding="utf-8"))
+        _ways = _tax.get("attachment") or []
+    except (OSError, ValueError):
+        _ways = []
+    way_cards = []
+    for a in _ways:
+        cid = str(a.get("id") or "")
+        if not cid:
+            continue
+        way_cards.append(
+            f'<a class="commons-way" href="../ways/{esc(cid)}/index.html" '
+            f'style="--c:{esc(way_colour(cid))}">'
+            f'<span class="commons-way-mark">{way_mark(cid, None, "")}</span>'
+            f'<b>{esc(a.get("sign") or cid.upper())}</b></a>')
+    ways_html = ""
+    if way_cards:
+        ways_html = f"""<section class="section commons-ways-sec" aria-labelledby="commons-ways-h">
+  <p class="kicker">Rooted in the record &middot; the eight ways</p>
+  <h2 class="commons-ways-h" id="commons-ways-h">What kind of tie is it?</h2>
+  <p class="commons-ways-lede">Every one-sided tie in the encyclopedia files
+  on one of eight ways. Browse the shelf that fits yours, then bring it to
+  the Commons.</p>
+  <nav class="commons-ways" aria-label="The eight ways it shows up">{''.join(way_cards)}</nav>
+</section>
+"""
 
     r = root(1)
     desc = ("The Commons: a place to celebrate one-sided ties safely, ask "
@@ -2381,10 +2464,13 @@ def build_commons(data):
   </div>
 </section>
 
+{ways_html}
+
 <section class="section" id="threads" style="padding-top:8px">
   <div class="commons-grid">
     <div>
-      <p class="kicker">Latest threads &middot; snapshot {esc(fetched)}</p>
+      {replies_html}
+      <p class="kicker">Latest threads &middot; snapshot {esc(fetched)}{shown_note}</p>
       {thread_html}
       <p class="commons-more"><a href="{esc(COMMONS_URL)}" target="_blank" rel="noopener">Every thread on GitHub &rarr;</a></p>
     </div>
@@ -2394,8 +2480,9 @@ def build_commons(data):
       <p class="kicker" style="margin-top:26px">Before you post</p>
       <ol class="commons-rules">
         <li><b>Celebrate the tie, not a demand on the person at the far end.</b>
-        No contacting, tracking, doxxing or harassing real people; no private
-        details about them; nothing sexual involving minors.</li>
+        Keep real people to what is published; no contacting, tracking,
+        doxxing or harassing; no private details; nothing sexual involving
+        minors.</li>
         <li><b>The record stays sourced.</b> Label what is your reading; bring a
         source, not a hunch. A thread is not a citation. The encyclopedia
         changes when a source does.</li>
@@ -2404,11 +2491,12 @@ def build_commons(data):
         <li><b>Corrections go to General with a source.</b> &ldquo;I cannot find
         it&rdquo; is a useful report too.</li>
       </ol>
-      <p class="commons-side-note">Posts are public and hosted on GitHub
-      Discussions under the repository's moderation and GitHub's terms.
-      Nothing in the Commons is part of the record unless it goes through a
-      source. The record is at the <a href="{r}encyclopedia/index.html">encyclopedia</a>
-      and its standard at the <a href="{r}ledger/index.html">ledger</a>.</p>
+      <p class="commons-side-note">Posts are public, need a free GitHub
+      account, and are hosted on GitHub Discussions under the repository's
+      moderation and GitHub's terms. Nothing in the Commons is part of the
+      record unless it goes through a source. The record is at the
+      <a href="{r}encyclopedia/index.html">encyclopedia</a> and its standard
+      at the <a href="{r}ledger/index.html">ledger</a>.</p>
     </aside>
   </div>
 </section>

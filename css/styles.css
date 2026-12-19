@@ -2803,3 +2803,51 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
 @media (max-width:600px){
   .commons-thread-meta > span{display:none}
 }
+
+/* ---------- /commons/ audit pass: activity, prompts, ways, start links ---------- */
+.commons-thread-prompt{display:block;font-size:.86rem;line-height:1.5;
+  color:var(--dim);margin-top:5px}
+.commons-quiet{font-size:.86rem;line-height:1.5;color:var(--dim);
+  margin:2px 0 20px;padding-left:11px;border-left:2px solid var(--line)}
+.commons-activity{margin:0 0 22px}
+.commons-replies{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.commons-reply a{display:block;padding:12px 14px;border:1px solid var(--line);
+  border-left:2px solid var(--hot);border-radius:10px;background:var(--bg2);
+  text-decoration:none;transition:border-color .18s,transform .18s}
+.commons-reply a:hover{border-color:var(--hot);transform:translateY(-1px)}
+.commons-reply-meta{display:block;font-family:var(--label);font-size:.48rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--dimmer)}
+.commons-answer{display:inline-block;margin-right:6px;padding:1px 5px;
+  border:1px solid var(--line);border-radius:3px;color:var(--hot)}
+.commons-reply-body{margin:5px 0 4px;font-size:.9rem;line-height:1.5;
+  color:var(--paper)}
+.commons-reply-on{display:block;font-family:var(--label);font-size:.5rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--dimmer)}
+.commons-reply-on b{color:var(--dim);font-weight:600}
+.commons-cats a.commons-cat-start{display:inline-block;margin-top:5px;
+  font-family:var(--label);font-size:.5rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--hot);text-decoration:none;
+  border-bottom:1px solid var(--line);padding-bottom:2px}
+.commons-cats a.commons-cat-start:hover{color:var(--paper);border-color:var(--hot)}
+.commons-ways-sec{padding-top:16px;padding-bottom:26px;border-top:1px solid var(--line)}
+.commons-ways-h{font-family:var(--serif);font-weight:900;
+  font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.02em;line-height:1.1;
+  margin:4px 0 6px}
+.commons-ways-lede{font-size:.94rem;line-height:1.55;color:var(--dim);
+  max-width:62ch;margin:0 0 18px}
+.commons-ways{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.commons-way{display:flex;flex-direction:column;align-items:center;gap:8px;
+  text-align:center;padding:12px 6px 11px;border:1px solid var(--line);
+  border-radius:12px;background:var(--bg2);text-decoration:none;
+  transition:border-color .18s,transform .18s}
+.commons-way:hover{border-color:var(--c);transform:translateY(-1px)}
+.commons-way-mark{display:block;width:54px;height:54px}
+.commons-way-mark svg{display:block;width:54px;height:54px}
+.commons-way b{font-family:var(--label);font-size:.5rem;letter-spacing:.1em;
+  color:var(--paper);font-weight:600}
+@media (max-width:980px){
+  .commons-ways{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .commons-way b{font-size:.46rem;letter-spacing:.07em}
+}

@@ -1,8 +1,8 @@
 {
- "_note": "Snapshot of the repository's public GitHub Discussions, written by tools/commons.py --fetch. Threads are readers' own words, not the encyclopedia's claims; nothing here is part of the record and no post is promoted without a source. The page prints the fetch time rather than pretending the list is live.",
+ "_note": "Snapshot of the repository's public GitHub Discussions, written by tools/commons.py --fetch. Threads and replies are readers' own words, not the encyclopedia's claims; nothing here is part of the record and no post is promoted without a source. The page prints the snapshot's fetch time rather than pretending the list is live; `fetched` moves only when this content does.",
  "repo": "Parasocialite/parasocialize",
  "url": "https://github.com/Parasocialite/parasocialize/discussions",
- "fetched": "2026-12-19T16:36:57Z",
+ "fetched": "2026-12-19T16:50:08Z",
  "total_threads": 5,
  "categories": [
   {
@@ -54,7 +54,8 @@
    "updated": "2026-12-19T16:21:47Z",
    "replies": 0,
    "upvotes": 1,
-   "answered": false
+   "answered": false,
+   "excerpt": "Nominate a person, work, event, shelf or question. Say what the tie is, what makes it one-sided, and where you saw it written down if you saw it somewhere."
   },
   {
    "title": "Ask the clerk about the record",
@@ -67,7 +68,8 @@
    "updated": "2026-12-19T16:21:46Z",
    "replies": 0,
    "upvotes": 1,
-   "answered": false
+   "answered": false,
+   "excerpt": "Why is something filed on one shelf and not another? What does a term mean here? How was a date chosen? Ask in this category; answers stay visible for the next reader."
   },
   {
    "title": "Sightings: where did a one-way tie show up this week?",
@@ -80,7 +82,8 @@
    "updated": "2026-12-19T16:21:45Z",
    "replies": 0,
    "upvotes": 1,
-   "answered": false
+   "answered": false,
+   "excerpt": "A piece of news, a scene in a film, a label in a shop, a paragraph in a book — anything that made the structure visible."
   },
   {
    "title": "What one-sided tie are you celebrating today?",
@@ -93,7 +96,8 @@
    "updated": "2026-12-19T16:21:45Z",
    "replies": 0,
    "upvotes": 1,
-   "answered": false
+   "answered": false,
+   "excerpt": "Name the figure or thing, in a sentence or two: why does the tie matter to you, and what does it give you without asking anything back?"
   },
   {
    "title": "Welcome to the Commons",
@@ -106,7 +110,9 @@
    "updated": "2026-12-19T16:21:44Z",
    "replies": 0,
    "upvotes": 1,
-   "answered": false
+   "answered": false,
+   "excerpt": "This is the conversation side of Parasocialize. The main site is a record: every claim carries a source, and the ones nobody has opened say so."
   }
- ]
+ ],
+ "latest_replies": []
 }

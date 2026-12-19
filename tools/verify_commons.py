@@ -11,18 +11,28 @@ being true, and none of them is visible from any other gate:
   - the deployed page exists, names the snapshot's real thread count, prints
     the snapshot's fetch time, and links every thread the snapshot carries;
   - the categories, the rules and the "start a thread" / "open" doors are on
-    the page, so a reader can actually get to GitHub and post;
+    the page, so a reader can actually get to GitHub and post; the four topic
+    categories link straight to GitHub's `new?category=` form and the
+    announcement/poll shelves do not;
+  - each thread row shows the snapshot's opening excerpt and real counts; when
+    the snapshot carries comments, the page renders the latest replies as
+    cards linking to those comments, and when it carries none, the page says
+    so instead of hiding the room's silence;
+  - a snapshot with more threads than the 30 the page renders says how many
+    it is showing;
+  - the eight attachment ways are a strip of marks linking to `/ways/<id>/`;
   - the front page carries the band, the hero door and the footer link, and
     every encyclopedia entry offers the Commons from its own page;
-  - the scheduled workflow actually refreshes the snapshot (`--fetch`) and has
-    the `discussions: read` permission to do it.
+  - the scheduled workflow actually refreshes the snapshot (`--fetch`), allows
+    that step to fail without stopping the edition, and has the
+    `discussions: read` permission to do it.
 
 An empty snapshot is a legitimate state (a fresh clone before the first
 fetch): the page then has to show its honest empty line, not a fabricated
 thread. Both states are checked.
 
-Reads dist/, data/commons.json, data/encyclopedia.json and the workflow, so it
-belongs in the post tier after the build.
+Reads dist/, data/commons.json, data/taxonomy.json, data/encyclopedia.json and
+the workflow, so it belongs in the post tier after the build.
 """
 import datetime
 import html
@@ -37,6 +47,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 REPO = "Parasocialite/parasocialize"
 BASE = f"https://github.com/{REPO}/discussions"
+START_CATS = ("show-and-tell", "general", "q-a", "ideas")
 
 
 def read(p):
@@ -80,6 +91,10 @@ def main():
         total = len(threads)
     if doc.get("url") != BASE:
         failures.append(f"commons.json: url is {doc.get('url')!r}, expected {BASE!r}")
+    latest_replies = doc.get("latest_replies")
+    if not isinstance(latest_replies, list):
+        failures.append("commons.json: `latest_replies` is not a list")
+        latest_replies = []
     for i, t in enumerate(threads):
         url = str(t.get("url") or "")
         if not url.startswith(BASE + "/"):
@@ -87,6 +102,20 @@ def main():
                             f"Commons: {url!r}")
         if not str(t.get("title") or "").strip():
             failures.append(f"commons.json: thread {i} has no title")
+        if not isinstance(t.get("excerpt"), str):
+            failures.append(f"commons.json: thread {i} has no string excerpt")
+    for i, r in enumerate(latest_replies):
+        if not str(r.get("body") or "").strip():
+            failures.append(f"commons.json: reply {i} has no body")
+        if not str(r.get("url") or "").startswith(BASE + "/"):
+            failures.append(f"commons.json: reply {i} url is not on the "
+                            f"Commons: {r.get('url')!r}")
+        try:
+            when(r.get("created") or "")
+        except ValueError:
+            failures.append(f"commons.json: reply {i} has no valid created time")
+        if not str(r.get("thread_title") or "").strip():
+            failures.append(f"commons.json: reply {i} names no thread")
 
     # ---- /commons/ ----------------------------------------------------------
     page = DIST / "commons" / "index.html"
@@ -122,13 +151,16 @@ def main():
             r'<li class="commons-thread" data-cat="([^"]*)"><a href="([^"]+)"[^>]*>'
             r'<span class="commons-cat">([^<]*)</span>'
             r'<b class="commons-thread-title">([^<]*)</b>'
+            r'(?:<span class="commons-thread-prompt">([^<]*)</span>)?'
             r'<span class="commons-thread-meta">([^<]*)<span', body)
-        shown = threads[:30]
+        shown = [t for t in threads[:30]
+                 if str(t.get("title") or "").strip()
+                 and str(t.get("url") or "").strip()]
         if len(rows) != len(shown):
             failures.append(f"/commons/: renders {len(rows)} thread rows, "
-                            f"snapshot holds {len(threads)} (showing up to 30)")
+                            f"expected {len(shown)} (latest 30 at most)")
         for i, (t, row) in enumerate(zip(shown, rows)):
-            cat, href, _role, title, meta = row
+            cat, href, _role, title, prompt, meta = row
             if href != str(t.get("url")):
                 failures.append(f"/commons/: thread {i} links {href!r}, "
                                 f"snapshot has {t.get('url')!r}")
@@ -136,6 +168,9 @@ def main():
                 failures.append(f"/commons/: thread {i} title differs from snapshot")
             if cat != str(t.get("category_slug") or ""):
                 failures.append(f"/commons/: thread {i} category differs from snapshot")
+            if html.unescape(prompt or "") != str(t.get("excerpt") or ""):
+                failures.append(f"/commons/: thread {i} opening excerpt differs "
+                                f"from the snapshot")
             replies = int(t.get("replies") or 0)
             reply_lab = f"{replies} repl{'y' if replies == 1 else 'ies'}"
             if reply_lab not in html.unescape(meta):
@@ -147,17 +182,94 @@ def main():
             failures.append("/commons/: empty snapshot but no honest empty state")
         if threads and "No threads have been opened yet" in body:
             failures.append("/commons/: says no threads exist while rendering threads")
+        if total > len(shown):
+            note = f"showing the latest {len(shown)} of {total}"
+            if note not in body:
+                failures.append(f"/commons/: total is {total} but the page does "
+                                f"not say it is {note!r}")
+
+        # ---- latest replies, or the honest statement that there are none ----
+        want_replies = [r for r in latest_replies[:4]
+                        if str(r.get("body") or "").strip()
+                        and str(r.get("url") or "").strip()]
+        if want_replies:
+            reply_rows = re.findall(
+                r'<li class="commons-reply"><a href="([^"]+)"[^>]*>'
+                r'<span class="commons-reply-meta">'
+                r'((?:<span class="commons-answer">Answer</span>)?[^<]*)</span>'
+                r'<p class="commons-reply-body">([^<]*)</p>'
+                r'<span class="commons-reply-on">on <b>([^<]*)</b>', body)
+            if len(reply_rows) != len(want_replies):
+                failures.append(f"/commons/: renders {len(reply_rows)} reply "
+                                f"cards, expected {len(want_replies)}")
+            for i, (r, row) in enumerate(zip(want_replies, reply_rows)):
+                rhref, rmeta, rbody, rtitle = row
+                if rhref != str(r.get("url")):
+                    failures.append(f"/commons/: reply {i} links {rhref!r}, "
+                                    f"snapshot has {r.get('url')!r}")
+                if html.unescape(rbody) != str(r.get("body") or ""):
+                    failures.append(f"/commons/: reply {i} body differs from snapshot")
+                if html.unescape(rtitle) != str(r.get("thread_title") or ""):
+                    failures.append(f"/commons/: reply {i} names the wrong thread")
+                plain = html.unescape(rmeta)
+                author = str(r.get("author") or "").strip()
+                if author and f"@{author}" not in plain:
+                    failures.append(f"/commons/: reply {i} hides its author @{author}")
+                try:
+                    day = when(r.get("created")).split(",")[0]
+                    if day not in plain:
+                        failures.append(f"/commons/: reply {i} does not print {day!r}")
+                except ValueError:
+                    pass
+                if ("commons-answer" in rmeta) != bool(r.get("answer")):
+                    failures.append(f"/commons/: reply {i} answer badge disagrees "
+                                    f"with the snapshot")
+            if "No replies yet" in body or 'class="commons-quiet"' in body:
+                failures.append("/commons/: says no replies exist while rendering replies")
+        else:
+            if 'class="commons-replies"' in body:
+                failures.append("/commons/: renders reply cards while the snapshot has none")
+            if 'class="commons-quiet"' not in body or "No replies yet" not in body:
+                failures.append("/commons/: zero replies in the snapshot but the "
+                                "page does not say so")
 
         cats = [c for c in (doc.get("categories") or []) if c.get("slug")]
         if not cats:
             cats = [{"slug": s} for s in ("show-and-tell", "general", "q-a",
                                           "ideas", "polls", "announcements")]
+        cat_slugs = [c["slug"] for c in cats]
         for c in cats:
             slug = c["slug"]
             if f'{BASE}/categories/{slug}"' not in body:
                 failures.append(f"/commons/: no link to the category {slug!r}")
         if '<ul class="commons-cats">' not in body:
             failures.append("/commons/: no category list")
+        want_start = [s for s in START_CATS if s in cat_slugs]
+        for slug in want_start:
+            if f'href="{BASE}/new?category={slug}"' not in body:
+                failures.append(f"/commons/: no direct start-thread link for {slug!r}")
+        n_start = len(re.findall(r'class="commons-cat-start"', body))
+        if n_start != len(want_start):
+            failures.append(f"/commons/: {n_start} start-thread links, expected "
+                            f"{len(want_start)}")
+        for slug in ("polls", "announcements"):
+            if slug in cat_slugs and f'/new?category={slug}"' in body:
+                failures.append(f"/commons/: invites new threads in the "
+                                f"{slug!r} shelf")
+        if not re.search(r"free\s+GitHub\s+account", body):
+            failures.append("/commons/: does not say posting needs a GitHub account")
+
+        # ---- the eight ways strip --------------------------------------------
+        tax = json.loads(read(ROOT / "data" / "taxonomy.json"))
+        way_ids = [str(a["id"]) for a in (tax.get("attachment") or [])
+                   if a.get("id")]
+        way_hrefs = re.findall(
+            r'<a class="commons-way" href="\.\./ways/([a-z-]+)/index\.html"', body)
+        if way_hrefs != way_ids:
+            failures.append(f"/commons/: ways strip links {way_hrefs}, expected "
+                            f"{way_ids}")
+        if way_ids and body.count("viz-waymark") < len(way_ids):
+            failures.append("/commons/: ways strip marks are missing")
 
     sitemap = read(DIST / "sitemap.xml")
     if "/commons/" not in sitemap:
@@ -214,6 +326,10 @@ def main():
     wf = read(ROOT / ".github" / "workflows" / "curate-twice-daily.yml")
     if "tools/commons.py --fetch" not in wf:
         failures.append("daily workflow: no `tools/commons.py --fetch` step")
+    if not re.search(r'Refresh the Commons feed[\s\S]{0,400}?continue-on-error:\s*true',
+                     wf):
+        failures.append("daily workflow: the Commons refresh may not fail "
+                        "without stopping the edition")
     if not re.search(r'^\s*discussions:\s*read\s*$', wf, re.M):
         failures.append("daily workflow: missing `discussions: read` permission")
     if "GH_TOKEN: ${{ github.token }}" not in wf:
@@ -225,7 +341,10 @@ def main():
             print(" ", f)
         return 1
     state = f"{len(threads)} thread{'s' if len(threads) != 1 else ''}"
-    print(f"ok · /commons/ · {state} (total {total}) · {len(cats)} categories · "
+    nr = len(latest_replies)
+    print(f"ok · /commons/ · {state} (total {total}) · {nr} recent "
+          f"repl{'y' if nr == 1 else 'ies'} · {len(cats)} categories · "
+          f"{len(want_start)} start links · {len(way_ids)} way marks · "
           f"{len(ent['entries'])} entry links · front band, hero, footer · "
           f"sitemap · workflow fetch")
     return 0
