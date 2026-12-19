@@ -355,6 +355,11 @@
    "date": "2026-12-18",
    "member": "babe-ruth",
    "reassigned_from": "dorian-gray"
+  },
+  {
+   "date": "2026-12-19",
+   "member": "hitchcock",
+   "reassigned_from": "mickey-mouse"
   }
  ]
 }
