@@ -2607,15 +2607,18 @@ def build_front(data, feat=None, manifest=None, hist=None):
         for _i, en in enumerate(L["entries"], 1):
             _anchor = t8_anchor(L, en)
             _hook = t8_hook(en)
+            _pic = img_for(manifest, en.get("image") or en.get("entry"), 0)
+            _art = (f'<span class="t8card-art"><img src="{esc(_pic["path"])}" '
+                    f'alt="" loading="lazy"></span>' if _pic else "")
             rows.append(
-                f'<a class="t8card" href="top8/index.html#{_anchor}" data-rank="{_i}">'
+                f'<a class="t8card{" has-art" if _pic else ""}" href="top8/index.html#{_anchor}" data-rank="{_i}">'
                 f'<span class="t8card-rank">{moment_mark(en, _i)}<b>{_i:02d}</b></span>'
                 f'<span class="t8card-body">'
                 f'<span class="t8card-tag">{esc(en.get("show", ""))}</span>'
                 f'<b>{esc(en["name"])}</b>'
                 f'<span class="t8card-hook">{esc(_hook)}</span>'
                 f'<span class="t8card-go">Read this entry &rarr;</span>'
-                f'</span></a>')
+                f'</span>{_art}</a>')
         # one line, on the front page, because the photographs are of the fans
         # rather than of the cartoons and that is worth saying before somebody
         # wonders why a list about cartoons is illustrated with a toy
@@ -3538,7 +3541,12 @@ def t8_entry(en, i, laws, manifest, depth, one_law, anchor=""):
     paragraphs, and the second and third mostly restated the first. It is now a
     rank, a name, where it is from, one sentence, and the door to the entry.
     """
-    f = img_for(manifest, en.get("image"), depth)
+    # Sourced photographs and generated simulacra both live in the manifest
+    # under the encyclopedia id; older hand-built lists carry an explicit
+    # `image` id. Daily editions name their entry ids, so the lookup must fall
+    # back to `entry` or the eight cards would stay text while the entry pages
+    # are illustrated.
+    f = img_for(manifest, en.get("image") or en.get("entry"), depth)
     if f:
         im = (f'<figure class="t8-fig"><img src="{esc(f["path"])}" alt="" loading="lazy">'
               f'<figcaption>{esc(f["caption"])} &middot; '
@@ -3600,7 +3608,8 @@ def t8_frame_note(L, entries, manifest):
         return ""
     if "{blank}" in body or "{total}" in body:
         n_blank = sum(1 for en in entries
-                      if not img_for(manifest, en.get("image"), 1))
+                      if not img_for(manifest,
+                                     en.get("image") or en.get("entry"), 1))
         body = (body.replace("{blank}", str(n_blank))
                     .replace("{total}", str(len(entries))))
     paras = "".join(f"<p>{emph(p)}</p>" for p in body.split("\n\n")

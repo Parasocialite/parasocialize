@@ -267,3 +267,11 @@ The answers to 1–4 change the architecture. 5–8 change the cadence.
 - Front page band (latest 3 threads + total + time), hero door, footer link, and an entry-page CTA on all 255 entries.
 - `tools/commons.py --fetch` runs in the daily workflow with `discussions: read` and is allowed to fail without stopping the daily edition.
 - `tools/verify_commons.py` (post tier) compares the built page, band and entry links to the snapshot; red/green confirmed. No new raster files.
+
+## 14. Image engines built in, 20 December 2026
+
+- **Sourced layer:** `tools/image_scout.py` searches Commons (REST search + batched imageinfo), enforces free licences and must-terms, stages candidates in gitignored `research-cache/image-scout/`, queues metadata in `data/image_scout.json`, and accepts only into `unchecked` + `look.py`. 25 entries gained real sourced photographs.
+- **Generative layer:** `tools/gen_simulacrum.py` + `data/simulacrum_prompts.json` render agent-written, entry-specific scenes on local FLUX.1-schnell (ComfyUI, RTX 5070 Ti, ~3 s/frame). 31 generated illustrations accepted after review; frames with people, animals, clocks, lettering, logos or marks were withdrawn and re-prompted. Generated records are always `illustrative` (never `exact`) and say "Generated illustration, not a photograph" in the caption.
+- **Coverage:** encyclopedia entries with a local image 47 -> **99 of 255** (32 sourced, 67 generated). Daily Top 8 cards on the front, `/top8/` and archive now resolve entry images; all eight live cards and the Parasocialite photo are images.
+- **Gate:** `tools/check_image_pipeline.py` (source tier) plus extended `test_front_copy.py`; `image_audit.py` green; `gates.py --all` green.
+- **Budget:** deploy 972 files / 31.9 MB; 28 files headroom under the 1,000 cap, so the next batch needs cleanup or a cap decision. ComfyUI stopped.

@@ -2138,38 +2138,6 @@
    "look_reason": "A blue-grey gradient field with a thin pale horizon line and one tiny dark speck left of centre. No faces, animals, objects, architecture or legible lettering; a faint mark at the lower right is not readable as text. Generated atmosphere, not a depiction."
   },
   {
-   "slug": "the-shadow",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/the-shadow.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261011,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame shows a wall clock with Roman numerals: countable and identifiable, outside the atmosphere policy for generated art. Withheld, not published.",
-   "look_reason": "Generated frame shows a wall clock with Roman numerals: countable and identifiable, outside the atmosphere policy for generated art. Withheld, not published."
-  },
-  {
    "slug": "aimee-semple-mcpherson",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
@@ -2197,134 +2165,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A wall sconce with a warm bulb and dark fitting against a teal wall. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "babe-ruth",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: floodlit open air, empty ground, long shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/babe-ruth.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261025,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: floodlit open air, empty ground, long shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a standing human silhouette. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a standing human silhouette. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "charlie-chaplin",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/charlie-chaplin.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261032,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "mary-pickford",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/mary-pickford.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261039,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette in a light shaft. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette in a light shaft. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "rudolph-valentino",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/rudolph-valentino.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261046,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette against a wall. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette against a wall. People are never generated on this site; withheld."
   },
   {
    "slug": "betty-crocker",
@@ -2357,38 +2197,6 @@
    "looked": "2026-10-05",
    "withdrawn_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld.",
    "look_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "rin-tin-tin",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/rin-tin-tin.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261060,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette and a copyright-like mark at the lower right; both outside the atmosphere policy. Withheld.",
-   "look_reason": "Generated frame renders a human silhouette and a copyright-like mark at the lower right; both outside the atmosphere policy. Withheld."
   },
   {
    "slug": "prince",
@@ -2748,38 +2556,6 @@
    "look_reason": "A teal room with a glowing screen on a stand and a bright curved wall; two tiny dark specks on the floor are not identifiable as people or animals. No lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "don-quixote",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/don-quixote.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261151,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. warm low sun, dust and stone, printed-paper texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette among stones. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette among stones. People are never generated on this site; withheld."
-  },
-  {
    "slug": "werther",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
@@ -2960,38 +2736,6 @@
    "look_reason": "A warm yellow light beam across a yellow floor and wall. No people, animals, objects, lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "nathan-fielder",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: flat cool studio light, glossy screen reflection, set walls.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/nathan-fielder.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261032,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: flat cool studio light, glossy screen reflection, set walls. cool electric light, glass and plastic, faint screen glow. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette in a blue room. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette in a blue room. People are never generated on this site; withheld."
-  },
-  {
    "slug": "nick-drake",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
@@ -3019,38 +2763,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "An empty dark hall with a single orange spotlight and a lit floor. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "hitchcock",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/hitchcock.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261046,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette in a yellow room. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette in a yellow room. People are never generated on this site; withheld."
   },
   {
    "slug": "dickens-miss-havisham",
@@ -3114,262 +2826,6 @@
    "look_reason": "A pale field with a few small dark stones or specks and a faint horizon. No people, animals, lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "peter-pan",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: soft even light, unremarkable surfaces.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/peter-pan.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261067,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: soft even light, unremarkable surfaces. flat overcast light, plaster and metal, halftone print texture. an object made by hand, repeated many times, identical. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a distinct capsule-shaped object and a small signature-like mark at the lower right. Objects and marks are outside the atmosphere policy. Withheld.",
-   "look_reason": "Generated frame renders a distinct capsule-shaped object and a small signature-like mark at the lower right. Objects and marks are outside the atmosphere policy. Withheld."
-  },
-  {
-   "slug": "elvis",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/elvis.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261074,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette in a desert and a signature-like mark at the lower right. People and marks are outside the atmosphere policy. Withheld.",
-   "look_reason": "Generated frame renders a human silhouette in a desert and a signature-like mark at the lower right. People and marks are outside the atmosphere policy. Withheld."
-  },
-  {
-   "slug": "greta-garbo",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/greta-garbo.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261081,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "glenn-miller",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/glenn-miller.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261088,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette on a stage. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette on a stage. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "cervantes",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/cervantes.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20278108,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. warm low sun, dust and stone, printed-paper texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette and a small object on a plain. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette and a small object on a plain. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "dickens",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/dickens.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20344559,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "will-rogers",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/will-rogers.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20354629,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a wall clock with numerals, an oil derrick and a human silhouette. People and countable objects are outside the atmosphere policy. Withheld.",
-   "look_reason": "Generated frame renders a wall clock with numerals, an oil derrick and a human silhouette. People and countable objects are outside the atmosphere policy. Withheld."
-  },
-  {
-   "slug": "theda-bara",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/theda-bara.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20342967,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld."
-  },
-  {
    "slug": "vera-lynn",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
@@ -3399,70 +2855,6 @@
    "look_reason": "An empty hall with three warm spotlights and rows of dark doors. No people, animals, lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "florence-lawrence",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/florence-lawrence.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20281841,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld."
-  },
-  {
-   "slug": "murrow",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/murrow.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20281670,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame shows a wall clock with numerals. Countable and datable objects are outside the atmosphere policy. Withheld.",
-   "look_reason": "Generated frame shows a wall clock with numerals. Countable and datable objects are outside the atmosphere policy. Withheld."
-  },
-  {
    "slug": "margery-kempe",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: candlelight, worn stone, deep shadow.",
@@ -3490,93 +2882,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A lit candle on stone steps beside rocks under an orange light shaft. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "replika",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "illustrative",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": "img/generated/replika-8af35284723b.png",
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/replika.html"
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20271712,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
-    "final": "1152x560"
-   },
-   "looked": "2026-12-19",
-   "look_reason": "A glowing pale rectangle on a blue wall above a lit blue floor. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "tay",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "illustrative",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": "img/generated/tay-18e1cffe0dcb.png",
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/tay.html"
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20338209,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a space recently emptied. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
-    "final": "1152x560"
-   },
-   "looked": "2026-12-19",
-   "look_reason": "An empty blue room with a soft rectangular wall and three ceiling lights. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "eliza",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "illustrative",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": "img/generated/eliza-0a5f8bc261ca.png",
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/eliza.html"
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20266834,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
-    "final": "1152x560"
-   },
-   "looked": "2026-12-19",
-   "look_reason": "A blue gradient field with a bright horizontal band low in the frame. No people, animals, objects, lettering or numerals. Atmosphere only."
   },
   {
    "slug": "ai-companion",
@@ -3783,35 +3088,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A warm yellow-white light gradient across a plain field. No people, animals, objects, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "chatterbots",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "illustrative",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": "img/generated/chatterbots-5ad427e58862.png",
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned. Generated, not a third-party work.",
-    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/chatterbots.html"
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20344880,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
-    "final": "1152x560"
-   },
-   "looked": "2026-12-19",
-   "look_reason": "A mottled blue field with soft bands and no distinct objects. No people, animals, lettering or numerals. Atmosphere only."
   },
   {
    "slug": "cliffhanger",
@@ -4053,6 +3329,1567 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A deep blue gradient field. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "dickens",
+   "for": "encyclopedia",
+   "caption": "A painted portrait of a bearded man seated at a desk with books and papers.",
+   "q": "Charles Dickens portrait",
+   "must": [
+    "dickens"
+   ],
+   "kind": "illustrative",
+   "note": "Identity and date rest on the Commons record; the frame establishes only the seated sitter and the desk.",
+   "local": "img/editorial/dickens-99ea8c1fe637.jpg",
+   "src": {
+    "title": "Charles Dickens by Frith 1859 (2).jpg",
+    "author": "William Powell Frith",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Frith_1859_(2).jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Painted portrait of a bearded man in a dark coat seated in a chair at a desk, with books and a dark green curtain behind him."
+  },
+  {
+   "slug": "goethe",
+   "for": "encyclopedia",
+   "caption": "A seated man with grey hair in a dark coat holds a sheet of paper against a dark background.",
+   "q": "Johann Wolfgang von Goethe portrait",
+   "must": [
+    "goethe"
+   ],
+   "kind": "illustrative",
+   "note": "Identity and date rest on the Commons record.",
+   "local": "img/editorial/goethe-d11541112375.jpg",
+   "src": {
+    "title": "Goethe (Stieler 1828).jpg",
+    "author": "Joseph Karl Stieler",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Half-length painted portrait of a grey-haired man in a dark coat, holding a white sheet of paper; dark background."
+  },
+  {
+   "slug": "cervantes",
+   "for": "encyclopedia",
+   "caption": "An oval engraved portrait of a bearded man wearing a high ruff collar, set in a plain brown surround.",
+   "q": "Miguel de Cervantes portrait",
+   "must": [
+    "cervantes"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rest on the Commons record; the frame is an engraved portrait, not a photograph.",
+   "local": "img/editorial/cervantes-f3bc85670a74.jpg",
+   "src": {
+    "title": "Miguel cervantes de saavedra.jpg",
+    "author": "Wikimedia Commons contributor",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Miguel_cervantes_de_saavedra.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Oval engraved portrait of a bearded man in a high ruff collar, set inside a brown rectangular field; lettering in the rim is too small to read."
+  },
+  {
+   "slug": "charlie-chaplin",
+   "for": "encyclopedia",
+   "caption": "A man in a bowler hat, tight jacket and small moustache sits on a stone step beside a small child in a dark coat.",
+   "q": "Charlie Chaplin portrait",
+   "must": [
+    "chaplin"
+   ],
+   "kind": "illustrative",
+   "note": "Identity and film title rest on the Commons record.",
+   "local": "img/editorial/charlie-chaplin-a2f7c83166e6.jpg",
+   "src": {
+    "title": "Chaplin The Kid edit.jpg",
+    "author": "Unknown photographer",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid_edit.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white film still: a man in a bowler hat, tight dark jacket and small moustache sits on a doorstep next to a small child."
+  },
+  {
+   "slug": "mary-pickford",
+   "for": "encyclopedia",
+   "caption": "A black-and-white studio portrait of a young woman with long curled hair, looking toward the camera.",
+   "q": "Mary Pickford portrait",
+   "must": [
+    "pickford"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/mary-pickford-c585baab978d.jpg",
+   "src": {
+    "title": "Mary Pickford cph.3c17995u.jpg",
+    "author": "Rufus Porter Moody",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Mary_Pickford_cph.3c17995u.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white head-and-shoulders studio portrait of a young woman with long ringlets against a dark background."
+  },
+  {
+   "slug": "greta-garbo",
+   "for": "encyclopedia",
+   "caption": "A black-and-white close portrait of a woman with swept-back hair, her hand raised under her chin.",
+   "q": "Greta Garbo portrait",
+   "must": [
+    "garbo"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/greta-garbo-63a440541b7f.jpg",
+   "src": {
+    "title": "Greta Garbo in 1931 by Clarence Sinclair Bull.jpg",
+    "author": "Clarence Sinclair Bull",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Greta_Garbo_in_1931_by_Clarence_Sinclair_Bull.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Close black-and-white portrait of a woman with swept-back hair, one hand lifted beneath her chin, against a dark ground."
+  },
+  {
+   "slug": "hitchcock",
+   "for": "encyclopedia",
+   "caption": "A black-and-white photograph of an older man in a dark suit and tie, smiling toward the camera.",
+   "q": "Alfred Hitchcock portrait",
+   "must": [
+    "hitchcock"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/hitchcock-3a6e256608a8.jpg",
+   "src": {
+    "title": "Alfred Hitchcock NYWTS.jpg",
+    "author": "Fred Palumbo",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_NYWTS.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white photograph of an older man in a dark suit and tie, smiling and turned slightly toward the camera."
+  },
+  {
+   "slug": "elvis",
+   "for": "encyclopedia",
+   "caption": "A black-and-white studio photograph of a young man in a dark jacket standing in front of a barred set, hands at his lapels.",
+   "q": "Elvis Presley 1950s",
+   "must": [
+    "elvis"
+   ],
+   "kind": "illustrative",
+   "note": "Identity and session rest on the Commons record.",
+   "local": "img/editorial/elvis-881074cd389d.jpg",
+   "src": {
+    "title": "Elvis Presley promoting Jailhouse Rock (hq).jpg",
+    "author": "w:Globo Play Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock_(hq).jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Full-length black-and-white studio photograph of a young man in a dark jacket and neckerchief standing legs apart before a barred backdrop."
+  },
+  {
+   "slug": "kobe",
+   "for": "encyclopedia",
+   "caption": "A basketball player in a yellow jersey holds a ball in both hands at the free-throw line.",
+   "q": "Kobe Bryant",
+   "must": [
+    "kobe"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record; the photograph is credited to a U.S. Army photographer.",
+   "local": "img/editorial/kobe-e8aab2e769a1.jpg",
+   "src": {
+    "title": "Kobe Bryant 7144 adjusted.jpg",
+    "author": "Sgt. Joseph A. Lee",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_7144_adjusted.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "A basketball player in a yellow jersey holds a ball at chest height on a court, with a blurred crowd behind him."
+  },
+  {
+   "slug": "babe-ruth",
+   "for": "encyclopedia",
+   "caption": "A black-and-white full-length photograph of a man in a light baseball uniform holding a bat.",
+   "q": "Babe Ruth portrait",
+   "must": [
+    "ruth"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/babe-ruth-cae164ca0223.jpg",
+   "src": {
+    "title": "Babe Ruth2.jpg",
+    "author": "Irwin, La Broad, & Pudlin.",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Full-length black-and-white studio photograph of a man in a light uniform gripping a baseball bat, with a painted backdrop."
+  },
+  {
+   "slug": "mister-rogers",
+   "for": "encyclopedia",
+   "caption": "A black-and-white photograph of a man in a cardigan and tie sitting behind a model trolley, hands folded.",
+   "q": "Fred Rogers",
+   "must": [
+    "rogers"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/mister-rogers-23ea5596d38a.jpg",
+   "src": {
+    "title": "Fred Rogers and Neighborhood Trolley.jpg",
+    "author": "Walt Seng; Distributed by PBS",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Fred_Rogers_and_Neighborhood_Trolley.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white photograph of a man in a cardigan and tie seated at a table with a wooden trolley model behind his folded hands."
+  },
+  {
+   "slug": "murrow",
+   "for": "encyclopedia",
+   "caption": "A black-and-white photograph of four men standing outdoors in bright sun beside a low building; the white-haired man at right is seen in profile.",
+   "q": "Edward R. Murrow See It Now",
+   "must": [
+    "murrow"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons description, which names the four men; the frame shows four figures.",
+   "local": "img/editorial/murrow-5f7796631e03.jpg",
+   "src": {
+    "title": "Murrow israel.jpg",
+    "author": "Israeli GPO photographer",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Murrow_israel.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white outdoor photograph of four men standing together in bright sun; the white-haired man at right is in profile, facing the others."
+  },
+  {
+   "slug": "will-rogers",
+   "for": "encyclopedia",
+   "caption": "A black-and-white ink drawing of a grinning man's face, with dark hair and a broad jaw; a signature sits at the lower right.",
+   "q": "Will Rogers",
+   "must": [
+    "will",
+    "rogers"
+   ],
+   "kind": "illustrative",
+   "note": "The signature is part of the drawing; identity rests on the Commons record.",
+   "local": "img/editorial/will-rogers-424c60db16e8.png",
+   "src": {
+    "title": "Will Rogers-Edwin Marcus.png",
+    "author": "Edwin Marcus, NY Times cartooonist",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Will_Rogers-Edwin_Marcus.png"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white ink caricature of a grinning man with sharply parted dark hair and a broad jaw, with a vertical signature at lower right."
+  },
+  {
+   "slug": "glenn-miller",
+   "for": "encyclopedia",
+   "caption": "A black-and-white photograph of a large band arranged on a curved studio stage with music stands and a standing figure at centre.",
+   "q": "Glenn Miller Band",
+   "must": [
+    "miller"
+   ],
+   "kind": "illustrative",
+   "note": "Which band members are present rests on the Commons record.",
+   "local": "img/editorial/glenn-miller-73a475e6b242.jpg",
+   "src": {
+    "title": "Glenn Miller Band.jpg",
+    "author": "Unknown, 1940-1941",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Glenn_Miller_Band.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white photograph of a large band on a curved stage, some seated and some standing, with music stands and a conductor at centre."
+  },
+  {
+   "slug": "rudolph-valentino",
+   "for": "encyclopedia",
+   "caption": "A black-and-white portrait of a dark-haired man in an open-collared white shirt against a grey backdrop.",
+   "q": "Rudolph Valentino",
+   "must": [
+    "valentino"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/rudolph-valentino-f1cb9c2c8192.jpg",
+   "src": {
+    "title": "Rudolph Valentino (2).jpg",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Rudolph_Valentino_(2).jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white head-and-shoulders portrait of a dark-haired man in an open-collared white shirt, looking at the camera."
+  },
+  {
+   "slug": "theda-bara",
+   "for": "encyclopedia",
+   "caption": "A black-and-white portrait of a woman wearing a flowered headdress and a dark beaded costume, looking at the camera.",
+   "q": "Theda Bara",
+   "must": [
+    "bara"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/theda-bara-a2060f93b3e6.jpg",
+   "src": {
+    "title": "ThedaBara.jpg",
+    "author": "Wikimedia Commons contributor",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:ThedaBara.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white portrait of a woman in a flowered headdress and beaded costume, facing the camera against a dark ground."
+  },
+  {
+   "slug": "rin-tin-tin",
+   "for": "encyclopedia",
+   "caption": "A black-and-white profile photograph of a large dog with pointed ears against a pale sky.",
+   "q": "Rin Tin Tin",
+   "must": [
+    "tin"
+   ],
+   "kind": "illustrative",
+   "note": "The dog's name and the film career rest on the Commons record.",
+   "local": "img/editorial/rin-tin-tin-55fdae45e71d.jpg",
+   "src": {
+    "title": "Rin Tin Tin 1929.JPG",
+    "author": "Warner Brothers",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Rin_Tin_Tin_1929.JPG"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white profile photograph of a large dog with pointed ears, head turned to the right against a pale background."
+  },
+  {
+   "slug": "florence-lawrence",
+   "for": "encyclopedia",
+   "caption": "A black-and-white portrait of a woman with short wavy hair, looking to the left.",
+   "q": "Florence Lawrence",
+   "must": [
+    "lawrence"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/florence-lawrence-f5fc4a5b1eee.jpg",
+   "src": {
+    "title": "Florence Lawrence (1908).jpg",
+    "author": "Unknown author Unknown author",
+    "licence": "CC0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Florence_Lawrence_(1908).jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Black-and-white head-and-shoulders portrait of a woman with wavy hair, turned toward the left against a grey ground."
+  },
+  {
+   "slug": "don-quixote",
+   "for": "encyclopedia",
+   "caption": "A black-and-white engraving of an armoured rider on horseback charging across a hillside with a lance and shield, a second figure on a donkey behind him and a windmill on the horizon.",
+   "q": "Don Quixote illustration Dore",
+   "must": [
+    "quixote"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record (Dore illustration for Don Quixote).",
+   "local": "img/editorial/don-quixote-d4e7fdad5edc.jpg",
+   "src": {
+    "title": "Don Quixote 8.jpg",
+    "author": "Wikimedia Commons contributor",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_8.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Engraving of an armoured rider on a horse galloping downhill with lance and shield, a man on a donkey behind him and a distant windmill."
+  },
+  {
+   "slug": "lewis-chessmen",
+   "for": "encyclopedia",
+   "caption": "A printed plate showing six carved chess pieces in two rows of three, with fine line hatching.",
+   "q": "Lewis chessmen",
+   "must": [
+    "chessmen"
+   ],
+   "kind": "illustrative",
+   "note": "The plate is a printed reproduction; the objects' identification rests on the Commons record.",
+   "local": "img/editorial/lewis-chessmen-99b0d8964094.jpg",
+   "src": {
+    "title": "Lewis chessmen pictured in Dalton, 1909.jpg",
+    "author": "Author of book, Ormonde Maddock, does not attribute the photographer.",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Lewis_chessmen_pictured_in_Dalton,_1909.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Cream book plate showing six carved chess pieces arranged two rows of three, with hatching and small printed captions."
+  },
+  {
+   "slug": "mona-lisa-theft",
+   "for": "encyclopedia",
+   "caption": "A half-length painted portrait of a seated woman with folded hands, dark hair and a faint smile against a dark landscape.",
+   "q": "Mona Lisa",
+   "must": [
+    "mona"
+   ],
+   "kind": "illustrative",
+   "note": "The painting's identity rests on the Commons record.",
+   "local": "img/editorial/mona-lisa-theft-276868845c54.jpg",
+   "src": {
+    "title": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+    "author": "Leonardo da Vinci",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Painted half-length portrait of a seated woman with folded hands and long dark hair against a muted landscape."
+  },
+  {
+   "slug": "the-aten-that-was-removed",
+   "for": "encyclopedia",
+   "caption": "A carved stone relief showing a seated figure, a queen and small children beneath a sun disc whose rays end in hands.",
+   "q": "Akhenaten relief",
+   "must": [
+    "akhenaten"
+   ],
+   "kind": "illustrative",
+   "note": "The figures' names and date rest on the Commons record.",
+   "local": "img/editorial/the-aten-that-was-removed-ea71254d1602.jpg",
+   "src": {
+    "title": "Relief of Akhenaten, Nefertiti and three daughers beneath the Aten (Ägyptisches Museum Berlin).jpg",
+    "author": "Unknown author Unknown author",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Akhenaten,_Nefertiti_and_three_daughers_beneath_the_Aten_(%C3%84gyptisches_Museum_Berlin).jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Sand-coloured carved relief of figures seated beneath a sun disc with rays ending in hands, with carved signs above."
+  },
+  {
+   "slug": "peter-pan",
+   "for": "encyclopedia",
+   "caption": "A bronze statue of a small figure standing atop a tall stone base covered in sculpted animals, surrounded by trees.",
+   "q": "Peter Pan statue Kensington",
+   "must": [
+    "peter"
+   ],
+   "kind": "illustrative",
+   "note": "Identity and location rest on the Commons record.",
+   "local": "img/editorial/peter-pan-462990607d05.jpg",
+   "src": {
+    "title": "The Peter Pan Statue in Kensington Gardens, London 2018-10-24.jpg",
+    "author": "carlfbagge",
+    "licence": "CC BY 2.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Peter_Pan_Statue_in_Kensington_Gardens,_London_2018-10-24.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Outdoor photograph of a dark bronze statue of a child on a tall stone base with sculpted animals, among trees."
+  },
+  {
+   "slug": "the-clay-army",
+   "for": "encyclopedia",
+   "caption": "A pit filled with rows of life-size grey terracotta figures of armoured soldiers.",
+   "q": "Terracotta Army",
+   "must": [
+    "terracotta"
+   ],
+   "kind": "illustrative",
+   "note": "The site's identity rests on the Commons record.",
+   "local": "img/editorial/the-clay-army-4ee4f656d87d.jpg",
+   "src": {
+    "title": "Qin Terracotta Army, Pit 1 16.jpg",
+    "author": "Gary Lee Todd, Ph.D.",
+    "licence": "CC0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_16.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Photograph of an excavation pit packed with grey terracotta figures of armoured soldiers standing in rows."
+  },
+  {
+   "slug": "nathan-fielder",
+   "for": "encyclopedia",
+   "caption": "A man with short dark hair in a black jacket photographed against a Canadian flag.",
+   "q": "Nathan Fielder",
+   "must": [
+    "fielder"
+   ],
+   "kind": "illustrative",
+   "note": "Identity rests on the Commons record.",
+   "local": "img/editorial/nathan-fielder-9244be11a18c.jpg",
+   "src": {
+    "title": "Nathan Fielder.jpg",
+    "author": "Northwest",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg"
+   },
+   "cached": "2026-12-20",
+   "looked": "2026-12-20",
+   "look_reason": "Head-and-shoulders colour photograph of a man with short dark hair in a dark jacket, in front of a red-and-white Canadian flag."
+  },
+  {
+   "slug": "shrlu",
+   "for": "encyclopedia",
+   "caption": "A red cube, a green pyramid, a blue arch and plain blocks on a wooden tabletop under a desk lamp.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/shrlu-f80aac9d6cd5.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/shrlu.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20341411,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A wooden tabletop world of plain painted blocks and simple geometric shapes, a red cube, a green pyramid and a blue arch, with a small mechanical gripper arm at the edge of frame, single warm desk lamp in a dark room, painterly cinematic still life, rich texture, amber and teal palette, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A wooden tabletop still life with a red cube, green pyramid, blue arch, teal and orange blocks and a lit desk lamp; no people, animals, clocks, text or brand marks.",
+   "caption_corrected": {
+    "from": "A tabletop arrangement of simple painted blocks and geometric shapes under a desk lamp, with a mechanical arm at the edge of the frame. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A wooden tabletop still life with a red cube, green pyramid, blue arch, teal and orange blocks and a lit desk lamp; no people, animals, clocks, text or brand marks."
+   }
+  },
+  {
+   "slug": "anita-wozniak-replika",
+   "for": "encyclopedia",
+   "caption": "A smartphone glowing on a dark bedside table beside a glass of water and rumpled linen. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/anita-wozniak-replika-c7ecc7401ff3.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/anita-wozniak-replika.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20266683,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A plain dark smartphone lying face-up on a bedside table at night, its screen glowing with soft blue-white light onto crumpled white linen, a glass of water beside it, curtained window dark behind, painterly cinematic still life, muted teal and warm brown, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A dark bedside scene with a smartphone glowing cyan on rumpled sheets beside a glass of water; no people, animals, clocks, text or marks."
+  },
+  {
+   "slug": "characterai-lawsuits",
+   "for": "encyclopedia",
+   "caption": "An open laptop on a courtroom table with a wooden gavel resting on its keyboard and a stack of books beside it.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/characterai-lawsuits-bbffe9437b26.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/characterai-lawsuits.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20285417,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A polished wooden judge's gavel resting on a closed dark laptop on a heavy courtroom table, a stack of bound papers beside it, dim warm light from a tall window, painterly cinematic still life, deep shadow, muted amber and teal, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A wooden gavel on the keyboard of an open laptop on a long wooden table, with stacked books and tall windows behind; screen blank, no people, animals, clocks, text or brand marks.",
+   "caption_corrected": {
+    "from": "A wooden gavel resting on a closed dark laptop on a courtroom table beside a stack of papers. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A wooden gavel on the keyboard of an open laptop on a long wooden table, with stacked books and tall windows behind; screen blank, no people, animals, clocks, text or brand marks."
+   }
+  },
+  {
+   "slug": "the-ai-assistant",
+   "for": "encyclopedia",
+   "caption": "A dark cylindrical speaker with a glowing amber ring on a kitchen counter beside a mug.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-ai-assistant-725bbe52f83a.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-ai-assistant.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20305843,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small plain cylindrical speaker made of glass and brushed metal on a kitchen counter at night, its top glowing softly, dark kitchen window and tiled wall behind, a mug beside it, painterly cinematic still life, warm brown and cool blue light, shallow depth of field, unpeopled, no logos, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A dark cylindrical speaker with a glowing amber ring on its top standing on a kitchen counter next to a brown mug, blue-tiled wall and window behind; no people, animals, clocks, text or brand marks.",
+   "caption_corrected": {
+    "from": "A small cylindrical glass-and-metal speaker glowing on a dark kitchen counter beside a mug. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A dark cylindrical speaker with a glowing amber ring on its top standing on a kitchen counter next to a brown mug, blue-tiled wall and window behind; no people, animals, clocks, text or brand marks."
+   }
+  },
+  {
+   "slug": "dear-kitty",
+   "for": "encyclopedia",
+   "caption": "An open diary with a ribbon bookmark and a fountain pen on a wooden desk beside a brass lamp and a curtained window. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/dear-kitty-28b675d65390.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/dear-kitty.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20330649,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An open diary with a ribbon bookmark lying on a wooden desk beside a fountain pen, a small brass lamp and a curtained window with evening light, a few blank pages fanning out, painterly cinematic still life, warm amber lamplight, deep shadow, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An open diary with ribbon bookmark and illegible handwriting on a wooden desk, fountain pen and pen rest beside it, brass lamp and window behind; no people, animals, clocks, readable text or marks."
+  },
+  {
+   "slug": "krapp-last-tape",
+   "for": "encyclopedia",
+   "caption": "An old reel-to-reel tape recorder with two reels on a cluttered wooden desk beside a brass lamp and boxes of tapes. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/krapp-last-tape-195b90970dd8.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/krapp-last-tape.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20282096,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An old reel-to-reel tape recorder with two large reels on a wooden desk beside a brass lamp, scattered papers, a half-full glass and a cardboard storage box of tapes, dim warm lamplight in a dark room, painterly cinematic still life, rich texture, amber and deep teal, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A reel-to-reel tape recorder with two reels on a cluttered wooden desk with a paper-shaded lamp, loose papers, a glass and a box of tapes in a dark room; no people, animals, clocks, readable text or marks."
+  },
+  {
+   "slug": "the-fourth-wall",
+   "for": "encyclopedia",
+   "caption": "A closed red velvet stage curtain framed by a gilded proscenium arch, lit from above, with dark rows of empty seats in front.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-fourth-wall-1b3c8a0938dd.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-fourth-wall.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20305746,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An empty theatre stage seen from the dark auditorium, heavy crimson velvet curtains parted beneath a gilded proscenium arch, a single pool of warm light on the bare wooden boards, rows of empty seat backs in shadow in the foreground, painterly cinematic, rich texture, deep red and amber, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An ornate theatre proscenium with closed red velvet curtains lit from above and rows of empty dark seats in the foreground; no people, animals, clocks, text or marks.",
+   "caption_corrected": {
+    "from": "An empty stage with crimson curtains and a gilded proscenium arch, lit by a single warm pool of light above dark rows of seats. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "An ornate theatre proscenium with closed red velvet curtains lit from above and rows of empty dark seats in the foreground; no people, animals, clocks, text or marks."
+   }
+  },
+  {
+   "slug": "the-audience",
+   "for": "encyclopedia",
+   "caption": "Rows of empty red velvet seats in a dark ornate auditorium facing a distant curtained stage.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-audience-0db8a389982e.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-audience.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20285217,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Rows of empty red velvet theatre seats in a dark auditorium facing a brightly lit stage far ahead, warm glow and dust in the air, ornate ceiling silhouettes, painterly cinematic, rich texture, deep red and amber, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "Rows of empty red velvet seats receding toward a distant stage under warm wall lights in an ornate dark auditorium; no people, animals, clocks, text or marks.",
+   "caption_corrected": {
+    "from": "Rows of empty red velvet seats in a dark auditorium facing a lit stage. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "Rows of empty red velvet seats receding toward a distant stage under warm wall lights in an ornate dark auditorium; no people, animals, clocks, text or marks."
+   }
+  },
+  {
+   "slug": "the-clerk",
+   "for": "encyclopedia",
+   "caption": "A shop counter with a brass cash register, a silver service bell, stacked books, cups of pencils and a lit hanging lamp.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-clerk-90c372bf9456.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-clerk.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20285937,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small shop counter at night with an old brass cash register, a silver service bell, paper bags stacked in a wooden rack, a jar of pencils and a single warm hanging lamp above the worn counter, painterly cinematic still life, muted amber and teal, rich wood texture, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A wooden shop counter with a brass cash register, a small silver bell, stacked books and papers, cups of pencils and a pendant lamp; framed paper on the wall is illegible; no people, animals, clocks, readable text or brand marks.",
+   "caption_corrected": {
+    "from": "A small shop counter with a brass cash register, a silver service bell and paper bags under a hanging lamp. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A wooden shop counter with a brass cash register, a small silver bell, stacked books and papers, cups of pencils and a pendant lamp; framed paper on the wall is illegible; no people, animals, clocks, readable text or brand marks."
+   }
+  },
+  {
+   "slug": "the-archivist",
+   "for": "encyclopedia",
+   "caption": "Tall shelves of plain archive boxes behind a wooden table with a green banker's lamp and an open book.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-archivist-3eb43eeb74e2.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-archivist.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20356866,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Tall wooden shelves filled with plain archive boxes receding into a dim room, a green glass banker's lamp on a wooden reading table in the foreground with a single open folder, dust in a shaft of light from a high window, painterly cinematic, warm amber and olive shadow, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A room lined with tall shelves of archive boxes, a wide wooden table with a green glass banker's lamp and an open book; no people, animals, clocks, readable text or marks.",
+   "caption_corrected": {
+    "from": "Tall shelves of plain archive boxes behind a wooden table with a green banker's lamp and an open folder. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A room lined with tall shelves of archive boxes, a wide wooden table with a green glass banker's lamp and an open book; no people, animals, clocks, readable text or marks."
+   }
+  },
+  {
+   "slug": "siri",
+   "for": "encyclopedia",
+   "caption": "A plain dark smartphone lying on a car dashboard behind a rain-streaked windshield with blurred streetlights beyond.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/siri-ecf6bef8779e.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/siri.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20328896,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A plain dark smartphone resting on a car dashboard near a rain-streaked windshield at dusk, its screen glowing with a soft ring of coloured light, blurred streetlights and wet road beyond, painterly cinematic still life, cool blue and amber, shallow depth of field, unpeopled, no logos, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A dark smartphone on a car dashboard behind a rain-streaked windshield with blurred coloured streetlights; no people, animals, clocks, text or brand marks.",
+   "caption_corrected": {
+    "from": "A plain dark smartphone glowing on a car dashboard in front of a rain-streaked windshield at dusk. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A dark smartphone on a car dashboard behind a rain-streaked windshield with blurred coloured streetlights; no people, animals, clocks, text or brand marks."
+   }
+  },
+  {
+   "slug": "the-algorithm-decides",
+   "for": "encyclopedia",
+   "caption": "An empty wooden chair facing a tall cabinet of small blue lights in a bare concrete room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-algorithm-decides-7718a5942d61.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-algorithm-decides.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20350627,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A single empty wooden chair facing a tall dark server rack with small glowing blue lights in a bare concrete room, cold light spilling across the floor, long shadow, faint haze, painterly cinematic, teal and deep shadow, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An empty wooden chair facing a tall dark cabinet dotted with small blue lights in a bare concrete room lit in cold blue; no people, animals, clocks, text or marks.",
+   "caption_corrected": {
+    "from": "An empty wooden chair facing a tall rack of small blue lights in a bare concrete room. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "An empty wooden chair facing a tall dark cabinet dotted with small blue lights in a bare concrete room lit in cold blue; no people, animals, clocks, text or marks."
+   }
+  },
+  {
+   "slug": "the-reply-heres-watching",
+   "for": "encyclopedia",
+   "caption": "An old computer monitor glowing on a dark desk beside a lamp and keyboard, with an empty chair. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-reply-heres-watching-1afa515616ff.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-reply-heres-watching.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20287982,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An old bulky computer monitor glowing in a dark home study at night, keyboard and a single desk lamp beside it, an empty chair, warm and teal light, screen filled with a soft abstract glow rather than readable content, painterly cinematic still life, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A bulky CRT monitor glowing with an abstract blue-green image on a dark desk beside a lamp and keyboard, with an empty dark chair; no people, animals, clocks, readable text or marks."
+  },
+  {
+   "slug": "the-teacher",
+   "for": "encyclopedia",
+   "caption": "An empty classroom of wooden desks facing a green chalkboard in slanting afternoon light. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-teacher-d774bef5a8a0.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-teacher.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20315098,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An empty classroom with rows of wooden desks and chairs, a large green chalkboard covered in faint chalk smudges, afternoon sun slanting through tall windows across the floor, dust in the air, painterly cinematic, warm amber and forest green, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An empty classroom with rows of wooden desks, green chalkboards with faint chalk marks too faint to read, and low afternoon sun through tall windows; no people, animals, clocks or readable text."
+  },
+  {
+   "slug": "the-coach",
+   "for": "encyclopedia",
+   "caption": "An empty sports field at dusk under floodlights, with training cones and a ball on the grass. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-coach-24c23b923289.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-coach.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20340443,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An empty sports field at dusk seen from the bleachers, white chalk lines on grass, a single bank of floodlights just switched on, scattered training cones and one worn leather ball on the turf, painterly cinematic, cool blue and warm floodlight amber, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An empty sports field at dusk under floodlights, with white chalk lines, four orange cones and a worn ball in the foreground; no people, animals, clocks, text or marks."
+  },
+  {
+   "slug": "the-shadow",
+   "for": "encyclopedia",
+   "caption": "A vintage chrome microphone on a wooden desk under a cone of warm light in a dark studio. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-shadow-142ab8c518b0.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-shadow.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20325060,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A vintage chrome radio microphone on a dark wooden desk in a 1930s broadcast studio, a single cone of warm light cutting through haze, coiled cables and a shadow falling across the wall, painterly cinematic still life, amber and deep brown, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A chrome microphone on a wooden desk with a coiled cable, a warm lamp flare and a dark radio cabinet behind; no people, animals, clocks, readable text or marks."
+  },
+  {
+   "slug": "the-book-of-my-first-showings",
+   "for": "encyclopedia",
+   "caption": "An open medieval manuscript with gilded borders on a wooden stand beside lit candles in a stone room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-book-of-my-first-showings-d902d3f6197b.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-book-of-my-first-showings.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20338672,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An open medieval illuminated manuscript resting on a wooden lectern in a dim stone room, candlelight gleaming on gold leaf borders and small painted scenes, a wax candle beside it, painterly cinematic still life, warm amber and deep brown, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An open illuminated manuscript with gilded borders and tiny illegible script on a wooden stand, lit candles beside it and a leaded window behind in a stone room; no people, animals, clocks or readable words.",
+   "caption_corrected": {
+    "from": "An open medieval manuscript with gilded borders on a wooden lectern beside a lit candle in a stone room. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "An open illuminated manuscript with gilded borders and tiny illegible script on a wooden stand, lit candles beside it and a leaded window behind in a stone room; no people, animals, clocks or readable words."
+   }
+  },
+  {
+   "slug": "the-icon",
+   "for": "encyclopedia",
+   "caption": "A dim church interior with a wall of gold-backed icons and a rack of lit candles in the foreground. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-icon-338202a53fc8.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-icon.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20274031,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dim empty Orthodox church interior with a wall of gold-backed icons and a rack of thin lit beeswax candles in the foreground, warm candle glow on dark painted walls and a stone floor, painterly cinematic, gold and deep shadow, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A dark church interior with a wall of gold-backed icon panels and a rack of tall lit candles in the foreground; no people, animals, clocks or readable lettering."
+  },
+  {
+   "slug": "our-lady-of-guadalupe",
+   "for": "encyclopedia",
+   "caption": "A draped embroidered mantle hanging beneath a stone niche above roses and lit votive candles. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/our-lady-of-guadalupe-957ae73f2c75.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/our-lady-of-guadalupe.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20268785,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A sunlit stone wall with a draped embroidered mantle hanging beneath a small arched niche, clusters of roses and lit votive candles at its base, warm golden light and lacy shadow, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A sunlit stone wall with an arched niche, a draped embroidered cloth hanging inside it, and small vases of flowers and candles below; no people, animals, clocks or lettering."
+  },
+  {
+   "slug": "the-parrot-that-repeats",
+   "for": "encyclopedia",
+   "caption": "A brass phonograph with a large horn on a dusty wooden table in an empty room with curtained light. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-parrot-that-repeats-beb75a3ace73.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-parrot-that-repeats.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20327552,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A vintage brass phonograph with a large curved horn sitting on a dusty wooden table in an empty room, morning light through a curtain falling across peeling wallpaper, painterly cinematic still life, warm amber and faded teal, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A brass phonograph with a large horn on a wooden table beside a bright curtained window, floral wallpaper behind; no people, animals, clocks, text or marks."
+  },
+  {
+   "slug": "the-device-with-a-pet",
+   "for": "encyclopedia",
+   "caption": "A small egg-shaped electronic toy with a blank screen on a bedside table beside a lamp and a glass of water. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-device-with-a-pet-b21a5e477e77.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-device-with-a-pet.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20336293,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small plain egg-shaped electronic toy with a tiny blank screen sitting on a child's bedside table beside a small lamp and a glass of water, soft evening light on a quilted bed behind, painterly cinematic still life, warm amber and pale blue, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A small egg-shaped white device with a blank blue screen on a bedside table beside a lamp, a glass of water and rumpled white bedding; no people, animals, clocks, text or marks."
+  },
+  {
+   "slug": "the-person-you-remember",
+   "for": "encyclopedia",
+   "caption": "An empty worn armchair with a folded blanket beside a rain-streaked window, with two cups and an open magazine on a side table.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-person-you-remember-b175062b5478.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-person-you-remember.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20343281,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A worn empty armchair beside a rain-streaked window at dusk, a folded knitted blanket over the arm, a closed photo album and a cooling cup of tea on a side table, warm lamp glow and cool window light, painterly cinematic still life, amber and grey blue, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An empty armchair with a knitted blanket beside a rain-streaked window, a small round table with two cups and an open magazine, a lamp at right; no people, animals, clocks, readable text or marks.",
+   "caption_corrected": {
+    "from": "An empty worn armchair by a rain-streaked window with a folded blanket, closed album and cup of tea. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "An empty armchair with a knitted blanket beside a rain-streaked window, a small round table with two cups and an open magazine, a lamp at right; no people, animals, clocks, readable text or marks."
+   }
+  },
+  {
+   "slug": "the-character-you-invented",
+   "for": "encyclopedia",
+   "caption": "An open sketchbook with a small pencil figure on a wooden desk under a warm lamp, with pencils beside it.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-character-you-invented-d52932ead575.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-character-you-invented.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20304931,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An open sketchbook on a wooden desk with a pencil drawing of a simple caped figure on the page, a pencil and eraser beside it, warm desk lamp in a late-night room, painterly cinematic still life, amber and deep brown, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "An open sketchbook on a wooden desk showing a small pencil-drawn figure, two pencils an eraser beside it under a lamp; no people, animals, clocks, readable text or brand marks.",
+   "caption_corrected": {
+    "from": "An open sketchbook with a pencil drawing of a caped figure on a wooden desk under a lamp. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "An open sketchbook on a wooden desk showing a small pencil-drawn figure, two pencils an eraser beside it under a lamp; no people, animals, clocks, readable text or brand marks."
+   }
+  },
+  {
+   "slug": "the-team-built-to-answer-a-rival",
+   "for": "encyclopedia",
+   "caption": "Two vintage wind-up tin robots facing each other across a wooden table under a single lamp. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-team-built-to-answer-a-rival-b3a3b3314516.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-team-built-to-answer-a-rival.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20336104,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Two vintage wind-up tin robots facing each other across a worn wooden table in a dim room, a single warm lamp overhead, soft dust in the air, painterly cinematic still life, amber and deep teal, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "Two wind-up tin toy robots, one dark and one orange, facing each other across a wooden table under a hanging lamp in a dim room; no people, animals, clocks, readable text or brand marks."
+  },
+  {
+   "slug": "the-death-they-scheduled",
+   "for": "encyclopedia",
+   "caption": "A brass hourglass on a dark desk beside a folded newspaper and a smoking extinguished candle in cold window light. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/the-death-they-scheduled-16401c6511aa.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-death-they-scheduled.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20309262,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A brass hourglass on a dark wooden desk beside a folded newspaper and an extinguished candle with a curl of smoke, cold blue light from a tall window on the wall behind, painterly cinematic still life, muted amber and slate blue, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A brass hourglass on a dark wooden desk by a window, beside two lit candles and a folded newspaper, in cold blue light; no people, animals, clocks, readable text or marks."
+  },
+  {
+   "slug": "the-fan-magazine",
+   "for": "encyclopedia",
+   "caption": "A tall stack of plain blank folded booklets beside a vintage typewriter with a blank sheet on a wooden workbench under a desk lamp. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; typewriter keys are scattered single letters, not words.",
+   "local": "img/generated/the-fan-magazine-bcfb2076da8b.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-fan-magazine.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20305487,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An overhead still life of a tall stack of plain blank folded paper booklets beside a vintage mechanical typewriter holding a blank sheet of paper, a scatter of rubber bands, a pair of scissors and an ink pad on a worn wooden workbench, warm desk-lamp light in a dark room, painterly cinematic, amber and teal, shallow depth of field, unpeopled, every surface blank with no lettering or labels.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "Overhead view of a tall stack of blank paper booklets, a vintage green typewriter with a blank sheet, scissors, rubber bands and a closed plain device on a wooden workbench; typewriter keys show scattered single letters but no words; no people, animals, clocks or brand marks."
+  },
+  {
+   "slug": "war-of-the-worlds",
+   "for": "encyclopedia",
+   "caption": "A wooden cathedral-style radio with a glowing amber cloth grille and three round knobs on a lace-covered side table in a dark living room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/war-of-the-worlds-d3de3b159c68.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/war-of-the-worlds.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20285550,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1930s wooden cathedral-style radio set with a glowing amber fabric speaker grille and two small plain round knobs, sitting on a lace-covered side table in a dark living room, edge of an armchair and curtained window behind, the radio has no clock or dial face, painterly cinematic still life, warm amber and deep blue shadow, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A wooden cathedral-style radio with a glowing amber cloth grille and three plain round knobs on a lace-covered table beside an armchair and curtains; no clock face, people, animals, text or marks.",
+   "caption_corrected": {
+    "from": "A wooden cathedral-style radio with a glowing amber cloth grille and two round knobs on a lace-covered side table in a dark living room. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A wooden cathedral-style radio with a glowing amber cloth grille and three plain round knobs on a lace-covered table beside an armchair and curtains; no clock face, people, animals, text or marks."
+   }
+  },
+  {
+   "slug": "replika",
+   "for": "encyclopedia",
+   "caption": "A small glowing rose-gold heart floating above a dark smartphone on rumpled bedsheets at night.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/replika-65a11b5db374.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/replika.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20312905,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small warm rose-gold glowing heart-shaped light hovering just above a plain dark smartphone lying on rumpled navy-blue bedsheets at night, soft rose light on the folds, dark bedroom curtains behind, painterly cinematic still life, amber and deep blue, shallow depth of field, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A small neon heart outline glowing rose-gold above a dark smartphone on rumpled blue bedsheets in a dark bedroom; no people, animals, clocks, text or brand marks.",
+   "caption_corrected": {
+    "from": "A small glowing rose-gold heart floating above a dark smartphone on rumpled bedsheets at night. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A small neon heart outline glowing rose-gold above a dark smartphone on rumpled blue bedsheets in a dark bedroom; no people, animals, clocks, text or brand marks."
+   }
+  },
+  {
+   "slug": "tay",
+   "for": "encyclopedia",
+   "caption": "A softly glowing pale-blue computer mouse on a mousepad beside a spiral-bound notebook on a dark wooden desk at night.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/tay-87aa772dac11.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/tay.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20283175,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark wooden desk at night with a plain glowing pale-blue computer mouse on a mousepad and a spiral-bound notebook with blank pages, soft blue light spilling onto the wood, blurred warm lamp glow in the background, painterly cinematic still life, shallow depth of field, unpeopled, blank surfaces, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A pale-blue lit computer mouse on a dark mousepad beside a spiral-bound notebook and pen on a wooden desk, a warm lamp blurred behind; no people, animals, clocks, readable text or brand marks.",
+   "caption_corrected": {
+    "from": "A softly glowing pale-blue computer mouse on a mousepad beside a spiral-bound notebook on a dark wooden desk at night. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A pale-blue lit computer mouse on a dark mousepad beside a spiral-bound notebook and pen on a wooden desk, a warm lamp blurred behind; no people, animals, clocks, readable text or brand marks."
+   }
+  },
+  {
+   "slug": "eliza",
+   "for": "encyclopedia",
+   "caption": "A green banker's lamp, a white mug and a curling roll of blank paper with reading glasses on a wooden desk beside a rainy window.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/eliza-93e751937852.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/eliza.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20319631,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A white ceramic mug and a glowing green glass banker's lamp on a wooden desk beside a curling roll of blank white paper, a pencil and reading glasses, dark rainy window behind, warm amber and green light, painterly cinematic still life, shallow depth of field, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A green glass banker's lamp, white mug, curling roll of blank paper with reading glasses, pencil and a small tray on a wooden desk before a rain-streaked window; no people, animals, clocks, readable text or brand marks.",
+   "caption_corrected": {
+    "from": "A green banker's lamp, a white mug and a curling roll of blank paper on a wooden desk beside a dark rainy window. Generated illustration, not a photograph.",
+    "date": "2026-12-20",
+    "why": "A green glass banker's lamp, white mug, curling roll of blank paper with reading glasses, pencil and a small tray on a wooden desk before a rain-streaked window; no people, animals, clocks, readable text or brand marks."
+   }
+  },
+  {
+   "slug": "chatterbots",
+   "for": "encyclopedia",
+   "caption": "A row of soft-focus glowing teal screens reflected in the polished top of a dark wooden table, with keyboards and a warm lamp far off. Generated illustration, not a photograph.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no visible people, animals, clocks, readable lettering or brand marks.",
+   "local": "img/generated/chatterbots-f105eeda9f3a.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/chatterbots.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20292084,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark room with a long polished wooden table and a row of six soft-focus glowing teal monitor screens reflected in the glossy tabletop, the screens out of focus in the background, keyboards and cables, a warm desk lamp in the distance, painterly cinematic still life, shallow depth of field, unpeopled, no visible logos, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-20",
+   "look_reason": "A dim room with a long wooden table, glowing teal monitors along both sides reflected in the glossy surface, keyboards and mouse, and a warm lamp in the distance; no people, animals, clocks, readable text or brand marks."
   }
  ]
 }

@@ -143,7 +143,7 @@ if f'<p class="t8front-hook">{bc.esc(want_hook)}</p>' not in doc_html:
 cta = ("View Full Top 8 Analysis &amp; Archive History &rarr;")
 if f'href="top8/index.html">{cta}</a>' not in doc_html:
     sys.exit("FAIL: the full Top 8 CTA is missing")
-cards = re.findall(r'<a class="t8card" href="top8/index\.html#([^"]+)"[^>]*>(.*?)</a>',
+cards = re.findall(r'<a class="t8card(?: has-art)?" href="top8/index\.html#([^"]+)"[^>]*>(.*?)</a>',
                    doc_html, re.S)
 if len(cards) != 8:
     sys.exit(f"FAIL: the front page has {len(cards)} top 8 cards, expected 8")
@@ -162,6 +162,16 @@ for i, (anchor, body) in enumerate(cards, 1):
     ):
         if needle not in body:
             sys.exit(f"FAIL: card {i} has no {label}")
+    # A card shows a thumbnail exactly when its entry resolves an image; the
+    # front grid and the entry page cannot disagree about which entries have one.
+    _man = json.loads((ROOT / "data" / "images.json").read_text(encoding="utf-8"))
+    for i, (anchor, body) in enumerate(cards, 1):
+        en = shown["entries"][i - 1]
+        want_art = bool(bc.img_for(_man, en.get("image") or en.get("entry"), 0))
+        has_art = 'class="t8card-art"' in body
+        if want_art != has_art:
+            sys.exit(f"FAIL: card {i} ({en.get('name')!r}) image state "
+                     f"{has_art} disagrees with images.json ({want_art})")
 t8page = (ROOT / "top8" / "index.html").read_text(encoding="utf-8")
 ids = set(re.findall(r'<li class="t8-item" id="([^"]+)"', t8page))
 missing = [a for a in want_anchors if a not in ids]
@@ -169,6 +179,15 @@ if missing:
     sys.exit(f"FAIL: {len(missing)} front-page anchors are not on /top8/: {missing}")
 if len(ids) != 8:
     sys.exit(f"FAIL: /top8/ carries {len(ids)} anchored entries, expected 8")
+# The /top8/ page must show a figure with caption/credit for exactly the live
+# entries that resolve an image; a card without one stays typographic.
+_want_figs = [bc.img_for(_man, en.get("image") or en.get("entry"), 1)
+              for en in shown["entries"]]
+_want_figs = [f["path"] for f in _want_figs if f]
+_got_figs = re.findall(r'<figure class="t8-fig"><img src="([^"]+)"', t8page)
+if _got_figs != _want_figs:
+    sys.exit(f"FAIL: /top8/ shows {len(_got_figs)} figures {_got_figs}, "
+             f"expected {len(_want_figs)} from images.json")
 if "Eight of " in doc_html:
     sys.exit("FAIL: the ambiguous top-8 counter is back on the front page")
 print("  ok   live top 8 title, hook, eight anchored cards and the full-list CTA")

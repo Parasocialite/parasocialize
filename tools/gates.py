@@ -57,6 +57,7 @@ SOURCE = [
     ("verify_timeline", ["verify_timeline.py"]),
     ("card_audit", ["card_audit.py"]),
     ("image_audit", ["image_audit.py"]),
+    ("check_image_pipeline", ["check_image_pipeline.py"]),
     # The supplied document: the extraction still describes the PDF on disk,
     # and none of the chat transcript's own voice reached the entries.
     ("literature --data", ["check_literature.py", "--data"]),

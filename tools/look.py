@@ -179,6 +179,8 @@ if not APPLY:
     print("\n(dry run - pass --apply to write)")
     sys.exit(0)
 
-MAN.write_text(json.dumps(man, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+# data/images.json is indent=1; look.py used indent=2 and reformatted the whole
+# manifest on every finding. Write it back in the file's own formatting.
+MAN.write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 n = sum(1 for i in items if i.get("looked"))
 print(f"\nwritten. looked: {n} of {len(items)}")

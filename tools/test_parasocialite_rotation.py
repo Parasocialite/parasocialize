@@ -17,6 +17,7 @@ the new contract instead:
 import datetime
 import json
 import pathlib
+import re
 import subprocess
 import sys
 import tempfile
@@ -189,7 +190,7 @@ if 'class="psotd-why"' not in page:
     fail("the spotlight does not state why the figure is today's")
 if 'id="psotd-record"' not in page:
     fail("the record is not under the spotlight")
-if 'class="t8card"' not in page:
+if not re.search(r'class="t8card(?: has-art)?"', page):
     fail("the daily top 8 did not reach the front page")
 t8 = (ROOT / "top8" / "index.html").read_text(encoding="utf-8")
 if "Read the entry" not in t8:

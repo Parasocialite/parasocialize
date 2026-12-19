@@ -1,0 +1,1692 @@
+{
+ "_note": "Agentic image-scout queue written by tools/image_scout.py. Candidate files are staged in research-cache/image-scout/ (not deployed) and were found through the Wikimedia Commons search API with free-licence and must-term filters. A candidate is not an encyclopedia image until --accept copies it into img/editorial/ as `unchecked`, and it is not `illustrative` or `exact` until tools/look.py records what the frame showed.",
+ "entries": {
+  "dickens": {
+   "query": "Charles Dickens portrait",
+   "must": [
+    "dickens"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Charles Dickens",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/dickens/00_e02460c3fed4.jpg",
+     "title": "Hogarth-dickens.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Hogarth-dickens.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hogarth-dickens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknwn",
+     "licence": "Public domain",
+     "w": 1183,
+     "h": 1577,
+     "bytes": 1063833,
+     "status": "open",
+     "note": "",
+     "description": "Dickens with family and friends on the porch at Gad's Hill Place in 1862, w:Henry Fothergill Chorley , Kate Dickens , w:Mary Dickens , w:Charles Dickens , w:Charles Allston Collins and w:Georgina Hogarth"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/dickens/01_99ea8c1fe637.jpg",
+     "title": "Charles Dickens by Frith 1859 (2).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Frith_1859_(2).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Charles_Dickens_by_Frith_1859_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "William Powell Frith",
+     "licence": "Public domain",
+     "w": 1391,
+     "h": 1742,
+     "bytes": 1057942,
+     "status": "accepted",
+     "note": "",
+     "description": "",
+     "accepted_local": "img/editorial/dickens-99ea8c1fe637.jpg"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/dickens/02_493e94786f1d.jpg",
+     "title": "Portrait of Charles Dickens (4671094).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_Dickens_(4671094).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Portrait_of_Charles_Dickens_%284671094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 967,
+     "h": 1332,
+     "bytes": 134327,
+     "status": "open",
+     "note": "",
+     "description": "A portrait from the Welsh Portrait Collection at the National Library of Wales. Depicted person: Charles Dickens – English novelist and social critic (1812–1870)"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/dickens/03_3a4de240631a.jpg",
+     "title": "Charles Dickens sketch 1842.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_sketch_1842.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Charles_Dickens_sketch_1842.jpg/1920px-Charles_Dickens_sketch_1842.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2639,
+     "bytes": 1476724,
+     "status": "open",
+     "note": "",
+     "description": "Sketch of Dickens in 1842 during American Tour. Sketch of Dickens's sister Fanny, bottom left"
+    }
+   ]
+  },
+  "goethe": {
+   "query": "Johann Wolfgang von Goethe portrait",
+   "must": [
+    "goethe"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Johann Wolfgang von Goethe",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/goethe/00_78a1a7a37dbc.jpg",
+     "title": "Joseph Karl Stieler portrait de Johann Wolfgang von Goethe.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler_portrait_de_Johann_Wolfgang_von_Goethe.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Joseph_Karl_Stieler_portrait_de_Johann_Wolfgang_von_Goethe.jpg/1920px-Joseph_Karl_Stieler_portrait_de_Johann_Wolfgang_von_Goethe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Joseph Karl Stieler",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2296,
+     "bytes": 1000477,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/goethe/01_b2ad612888dd.jpg",
+     "title": "Johann Heinrich Wilhelm Tischbein - Goethe in der roemischen Campagna.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Wilhelm_Tischbein_-_Goethe_in_der_roemischen_Campagna.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Johann_Heinrich_Wilhelm_Tischbein_-_Goethe_in_der_roemischen_Campagna.jpg/1920px-Johann_Heinrich_Wilhelm_Tischbein_-_Goethe_in_der_roemischen_Campagna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Johann Heinrich Wilhelm Tischbein",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 1508,
+     "bytes": 533758,
+     "status": "open",
+     "note": "",
+     "description": "لوحة غوتة في ريف روما بريشة الألماني فيلهيلم تيشباين - 1787"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/goethe/02_d11541112375.jpg",
+     "title": "Goethe (Stieler 1828).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Goethe_%28Stieler_1828%29.jpg/1920px-Goethe_%28Stieler_1828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Joseph Karl Stieler",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2368,
+     "bytes": 729817,
+     "status": "accepted",
+     "note": "",
+     "description": "",
+     "accepted_local": "img/editorial/goethe-d11541112375.jpg"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/goethe/03_836fde4b60f4.jpg",
+     "title": "Gerhard von Kügelgen (1772-1820) (after) - Johann Wolfgang von Goethe (1749–1832) - KCL019 - King's College London.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gerhard_von_K%C3%BCgelgen_(1772-1820)_(after)_-_Johann_Wolfgang_von_Goethe_(1749%E2%80%931832)_-_KCL019_-_King%27s_College_London.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Gerhard_von_K%C3%BCgelgen_%281772-1820%29_%28after%29_-_Johann_Wolfgang_von_Goethe_%281749%E2%80%931832%29_-_KCL019_-_King%27s_College_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Gerhard von Kügelgen",
+     "licence": "Public domain",
+     "w": 770,
+     "h": 944,
+     "bytes": 55420,
+     "status": "open",
+     "note": "",
+     "description": ""
+    }
+   ]
+  },
+  "cervantes": {
+   "query": "Miguel de Cervantes portrait",
+   "must": [
+    "cervantes"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Miguel de Cervantes",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/cervantes/00_9790614ff617.jpg",
+     "title": "Miguel de Cervantes portrait and inscription in the Plaza Mayor, Salamanca.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Miguel_de_Cervantes_portrait_and_inscription_in_the_Plaza_Mayor,_Salamanca.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Miguel_de_Cervantes_portrait_and_inscription_in_the_Plaza_Mayor%2C_Salamanca.jpg/1920px-Miguel_de_Cervantes_portrait_and_inscription_in_the_Plaza_Mayor%2C_Salamanca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "ΣΙΤ",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 2560,
+     "bytes": 1351365,
+     "status": "open",
+     "note": "",
+     "description": "Painted portrait, signature, and literary quote of Miguel de Cervantes from \"La tía fingida\" on a stone pillar of the Plaza Mayor in Salamanca, Spain."
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/cervantes/01_f3bc85670a74.jpg",
+     "title": "Miguel cervantes de saavedra.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Miguel_cervantes_de_saavedra.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Miguel_cervantes_de_saavedra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 1368,
+     "h": 1710,
+     "bytes": 586101,
+     "status": "accepted",
+     "note": "",
+     "description": "",
+     "accepted_local": "img/editorial/cervantes-f3bc85670a74.jpg"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/cervantes/02_37ad2692df6b.jpg",
+     "title": "Cervantes Jáuregui.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Cervantes_J%C3%A1uregui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Attributed to Juan de Jáuregui",
+     "licence": "Public domain",
+     "w": 1443,
+     "h": 1893,
+     "bytes": 423402,
+     "status": "open",
+     "note": "",
+     "description": "Portrait of Miguel de Cervantes Saavedra commonly said to be that which, according to the prologue to Cervantes' \"Exemplary Novels\", was painted by Juan de Jáuregui. Modern scholarship does not accept this, or any other graphic representati"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/cervantes/03_8e1a2b2dc5c3.jpg",
+     "title": "Miguel de Cervantes por el pintor Alejandro Cabeza.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Miguel_de_Cervantes_por_el_pintor_Alejandro_Cabeza.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Miguel_de_Cervantes_por_el_pintor_Alejandro_Cabeza.jpg/1920px-Miguel_de_Cervantes_por_el_pintor_Alejandro_Cabeza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Nepomuceni",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 2573,
+     "bytes": 1034928,
+     "status": "open",
+     "note": "",
+     "description": "Retrato al óleo de Miguel de Cervantes por el Pintor Alejandro Cabeza. Colección permanente del Museo Nacional del Teatro"
+    }
+   ]
+  },
+  "charlie-chaplin": {
+   "query": "Charlie Chaplin portrait",
+   "must": [
+    "chaplin"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "A doodle of you used as your address",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/charlie-chaplin/00_a2f7c83166e6.jpg",
+     "title": "Chaplin The Kid edit.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chaplin_The_Kid_edit.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chaplin_The_Kid_edit.jpg/1920px-Chaplin_The_Kid_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown photographer",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2596,
+     "bytes": 719761,
+     "status": "accepted",
+     "note": "",
+     "description": "Publicity photo from Charlie Chaplin's 1921 movie \" The Kid \". Pictured are Charlie Chaplin (left) and Jackie Coogan (right). This photograph has been edited by the uploader to reduce JPEG artefacts and remove some dust and scratches",
+     "accepted_local": "img/editorial/charlie-chaplin-a2f7c83166e6.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/charlie-chaplin/01_7e2f6eaffb97.jpg",
+     "title": "Charlie Chaplin in unknown year.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_in_unknown_year.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Charlie_Chaplin_in_unknown_year.jpg/1920px-Charlie_Chaplin_in_unknown_year.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2968,
+     "bytes": 477541,
+     "status": "open",
+     "note": "",
+     "description": "A photograph of Charlie Chaplin made ​​in the United States during his youth."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/charlie-chaplin/02_065f1fc95eef.jpg",
+     "title": "Charlie Chaplin circa 1916 colorized.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_circa_1916_colorized.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Charlie_Chaplin_circa_1916_colorized.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown photographer",
+     "licence": "Public domain",
+     "w": 784,
+     "h": 1024,
+     "bytes": 188910,
+     "status": "open",
+     "note": "",
+     "description": "A colorized photographic portrait of Charlie Chaplin as a young man, Hollywood, taken around 1916."
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/charlie-chaplin/03_460b12978fc8.jpg",
+     "title": "Albert Einstein and Charlie Chaplin - 1931.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_and_Charlie_Chaplin_-_1931.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Albert_Einstein_and_Charlie_Chaplin_-_1931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Publisher: Photoplay Publishing page 2",
+     "licence": "Public domain",
+     "w": 1138,
+     "h": 1288,
+     "bytes": 464453,
+     "status": "open",
+     "note": "",
+     "description": "Modified version of same PD image . Photo of Albert Einstein and Charlie Chaplin at the Los Angeles premiere of the film City Lights . Einstein said Chaplin was the only person in Hollywood he wanted to meet . The Chaplins played host to th"
+    }
+   ]
+  },
+  "mary-pickford": {
+   "query": "Mary Pickford portrait",
+   "must": [
+    "pickford"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Known to more people than any other woman in history",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/mary-pickford/00_c585baab978d.jpg",
+     "title": "Mary Pickford cph.3c17995u.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mary_Pickford_cph.3c17995u.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mary_Pickford_cph.3c17995u.jpg/1920px-Mary_Pickford_cph.3c17995u.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Rufus Porter Moody",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2438,
+     "bytes": 521233,
+     "status": "accepted",
+     "note": "",
+     "description": "Mary Pickford, head-and-shoulders portrait, facing front / Moody, N.Y.",
+     "accepted_local": "img/editorial/mary-pickford-c585baab978d.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/mary-pickford/01_701be05e717c.jpg",
+     "title": "Portrait of Mary Pickford, signed (CHS-2292) digital restoration.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mary_Pickford,_signed_(CHS-2292)_digital_restoration.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Portrait_of_Mary_Pickford%2C_signed_%28CHS-2292%29_digital_restoration.jpg/1920px-Portrait_of_Mary_Pickford%2C_signed_%28CHS-2292%29_digital_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2482,
+     "bytes": 730807,
+     "status": "open",
+     "note": "",
+     "description": "Portrait of Mary Pickford, signed. Restored version, removing several white dots, probably created from wear and tear on the negative. See full archive record at File:Portrait of Mary Pickford, signed (CHS-2292).jpg . The signature: To the "
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/mary-pickford/02_edfa49a56e1f.png",
+     "title": "Mary Pickford with Camera2.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Mary_Pickford_with_Camera2.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mary_Pickford_with_Camera2.png/1920px-Mary_Pickford_with_Camera2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Mary_Pickford_with_Camera.jpg : Unknown author Unknown author derivative work: Mvuijlst...",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2537,
+     "bytes": 2193751,
+     "status": "open",
+     "note": "",
+     "description": "Mary Pickford, half-length portrait, standing, facing slightly left, with motion picture camera, on beach (restored version of Mary Pickford with Camera.jpg : dust and scratches removed, some sharpening, curves"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/mary-pickford/03_3744730e5733.jpg",
+     "title": "Mary Pickford original.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mary_Pickford_original.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mary_Pickford_original.jpg/1920px-Mary_Pickford_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2391,
+     "bytes": 530565,
+     "status": "open",
+     "note": "",
+     "description": "Original copy of photograph cropped and touched up at File:Mary Pickford cph.3c17995u.jpg"
+    }
+   ]
+  },
+  "greta-garbo": {
+   "query": "Greta Garbo portrait",
+   "must": [
+    "garbo"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Let alone, not alone",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/greta-garbo/00_63a440541b7f.jpg",
+     "title": "Greta Garbo in 1931 by Clarence Sinclair Bull.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Greta_Garbo_in_1931_by_Clarence_Sinclair_Bull.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Greta_Garbo_in_1931_by_Clarence_Sinclair_Bull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Clarence Sinclair Bull",
+     "licence": "Public domain",
+     "w": 1050,
+     "h": 1321,
+     "bytes": 109622,
+     "status": "accepted",
+     "note": "",
+     "description": "MATA HARI, GRETA GARBO, PORTRAIT BY CLARENCE SINCLAIR BULL, 1931",
+     "accepted_local": "img/editorial/greta-garbo-63a440541b7f.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/greta-garbo/01_bf30fd967394.jpg",
+     "title": "Greta Garbo 1925 by Genthe.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Greta_Garbo_1925_by_Genthe.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Greta_Garbo_1925_by_Genthe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Arnold Genthe",
+     "licence": "Public domain",
+     "w": 901,
+     "h": 1178,
+     "bytes": 630270,
+     "status": "open",
+     "note": "",
+     "description": "Greta Garbo , actress."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/greta-garbo/02_c1daa3fba843.jpg",
+     "title": "Greta Garbo 1924 2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Greta_Garbo_1924_2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Greta_Garbo_1924_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Henry B. Goodwin",
+     "licence": "Public domain",
+     "w": 1126,
+     "h": 1365,
+     "bytes": 223531,
+     "status": "open",
+     "note": "",
+     "description": "Greta Garbo photographed in 1924"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/greta-garbo/03_824e90348c31.jpg",
+     "title": "Greta Garbo - Ivory Black.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Greta_Garbo_-_Ivory_Black.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Greta_Garbo_-_Ivory_Black.jpg/1920px-Greta_Garbo_-_Ivory_Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Screenland",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2469,
+     "bytes": 718205,
+     "status": "open",
+     "note": "",
+     "description": "Included in the set of Rolf Armstrong's 16 screen beauties."
+    }
+   ]
+  },
+  "hitchcock": {
+   "query": "Alfred Hitchcock portrait",
+   "must": [
+    "hitchcock"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Alfred Hitchcock",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/hitchcock/00_26430012c23c.jpg",
+     "title": "Young Alfred Hitchcock in early 1920s.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Young_Alfred_Hitchcock_in_early_1920s.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Young_Alfred_Hitchcock_in_early_1920s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1147,
+     "h": 1600,
+     "bytes": 455796,
+     "status": "open",
+     "note": "",
+     "description": "Portrait of young English film director Alfred Hitchcock in early 1920s."
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/hitchcock/01_3a6e256608a8.jpg",
+     "title": "Alfred Hitchcock NYWTS.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_NYWTS.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Alfred_Hitchcock_NYWTS.jpg/1920px-Alfred_Hitchcock_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Fred Palumbo",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2481,
+     "bytes": 436790,
+     "status": "accepted",
+     "note": "",
+     "description": "Alfred Hitchcock , head-and-shoulders portrait, facing right",
+     "accepted_local": "img/editorial/hitchcock-3a6e256608a8.jpg"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/hitchcock/02_c0c803adac9d.jpg",
+     "title": "Photo Bologna, Portrait of American director Alfred Hitchcock during his visit to the exhibition of Unearthed Padane Cities held in the halls of the Archiginnasio 1960 - Touring Club Italiano 11 5376.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Photo_Bologna,_Portrait_of_American_director_Alfred_Hitchcock_during_his_visit_to_the_exhibition_of_Unearthed_Padane_Cities_held_in_the_halls_of_the_Archiginnasio_1960_-_Touring_Club_Italiano_11_5376.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Photo_Bologna%2C_Portrait_of_American_director_Alfred_Hitchcock_during_his_visit_to_the_exhibition_of_Unearthed_Padane_Cities_held_in_the_halls_of_the_Archiginnasio_1960_-_Touring_Club_Italiano_11_5376.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 2539,
+     "bytes": 767697,
+     "status": "open",
+     "note": "",
+     "description": "Bologna. Portrait of American director Alfred Hitchcock during his visit to the exhibition of Unearthed Padane Cities held in the halls of the Archiginnasio."
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/hitchcock/03_79ccf06bf0fa.jpg",
+     "title": "Alfred Hitchcock as a baby in 1899.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alfred_Hitchcock_as_a_baby_in_1899.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Alfred_Hitchcock_as_a_baby_in_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1000,
+     "h": 702,
+     "bytes": 188848,
+     "status": "open",
+     "note": "",
+     "description": "A baby resembling English film director Alfred Hitchcock ."
+    }
+   ]
+  },
+  "elvis": {
+   "query": "Elvis Presley 1950s",
+   "must": [
+    "elvis"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Elvis Presley",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/elvis/00_23aa625fbf01.jpg",
+     "title": "Elvis Presley promoting Jailhouse Rock.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/1920px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2477,
+     "bytes": 761649,
+     "status": "open",
+     "note": "",
+     "description": "A photograph promoting the film Jailhouse Rock depicts singer Elvis Presley ."
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/elvis/01_a4124b73d989.webp",
+     "title": "Brenda Lee with Elvis Presley in 1957.webp",
+     "page": "https://commons.wikimedia.org/wiki/File:Brenda_Lee_with_Elvis_Presley_in_1957.webp",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Brenda_Lee_with_Elvis_Presley_in_1957.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "The University of Georgia's Hargrett Rare Book & Manuscript Library",
+     "licence": "Public domain",
+     "w": 704,
+     "h": 991,
+     "bytes": 57926,
+     "status": "open",
+     "note": "",
+     "description": "Brenda Lee with Elvis Presley in 1957"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/elvis/02_7f8c84b5a1eb.jpg",
+     "title": "Elvis Presley promoting Jailhouse Rock (cropped1).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock_(cropped1).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Elvis_Presley_promoting_Jailhouse_Rock_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+     "licence": "Public domain",
+     "w": 607,
+     "h": 810,
+     "bytes": 255295,
+     "status": "open",
+     "note": "",
+     "description": "A photograph promoting the film Jailhouse Rock depicts singer Elvis Presley ."
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/elvis/03_881074cd389d.jpg",
+     "title": "Elvis Presley promoting Jailhouse Rock (hq).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock_(hq).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Elvis_Presley_promoting_Jailhouse_Rock_%28hq%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "w:Globo Play Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+     "licence": "Public domain",
+     "w": 1751,
+     "h": 2340,
+     "bytes": 481904,
+     "status": "accepted",
+     "note": "",
+     "description": "A photograph promoting the film Jailhouse Rock depicts singer Elvis Presley .",
+     "accepted_local": "img/editorial/elvis-881074cd389d.jpg"
+    }
+   ]
+  },
+  "kobe": {
+   "query": "Kobe Bryant",
+   "must": [
+    "kobe"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Kobe Bryant",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/kobe/00_e8aab2e769a1.jpg",
+     "title": "Kobe Bryant 7144 adjusted.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_7144_adjusted.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kobe_Bryant_7144_adjusted.jpg/1920px-Kobe_Bryant_7144_adjusted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sgt. Joseph A. Lee",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2880,
+     "bytes": 818025,
+     "status": "accepted",
+     "note": "",
+     "description": "Kobe Bryant, Lakers shooting guard, stands ready to shoot a free throw during Tuesday night’s pre-season game against the Golden State Warriors. Bryant was essential in bringing together a large point gap late in the second quarter, after t",
+     "accepted_local": "img/editorial/kobe-e8aab2e769a1.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/kobe/01_295be55dbf1e.jpg",
+     "title": "Kobe Bryant 8.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_8.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kobe_Bryant_8.jpg/1920px-Kobe_Bryant_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Kobe_Bryant_7144.jpg : Sgt. Joseph A. Lee derivative work: JoeJohnson2 ( talk )",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2867,
+     "bytes": 974458,
+     "status": "open",
+     "note": "",
+     "description": "Kobe Bryant, Lakers shooting guard, stands ready to shoot a free throw during Tuesday nights pre-season game against the Golden State Warriors. Bryant was essential in bringing together a large point gap late in the second quarter, after th"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/kobe/02_176cd8525b4c.jpg",
+     "title": "Kobe Bryant 2015.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_2015.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Kobe_Bryant_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Keith Allison from Hanover, MD, USA",
+     "licence": "CC BY-SA 2.0",
+     "w": 806,
+     "h": 1165,
+     "bytes": 336202,
+     "status": "open",
+     "note": "",
+     "description": "Kobe Bryant of Los Angeles Lakers"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/kobe/03_124fed0a7505.jpg",
+     "title": "Kobe Bryant 2014.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_2014.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kobe_Bryant_2014.jpg/1920px-Kobe_Bryant_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Keith Allison",
+     "licence": "CC BY-SA 2.0",
+     "w": 1920,
+     "h": 1830,
+     "bytes": 651793,
+     "status": "open",
+     "note": "",
+     "description": "Lakers at Wizards 12/3/14"
+    }
+   ]
+  },
+  "babe-ruth": {
+   "query": "Babe Ruth portrait",
+   "must": [
+    "ruth"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "The baseball the papers built",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/babe-ruth/00_cae164ca0223.jpg",
+     "title": "Babe Ruth2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/1920px-Babe_Ruth2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Irwin, La Broad, & Pudlin.",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2530,
+     "bytes": 638616,
+     "status": "accepted",
+     "note": "",
+     "description": "Babe Ruth , full-length portrait, standing, facing slightly right, in baseball uniform, holding baseball bat. Facsimile signature on image: \"Yours truly \"Babe\" Ruth.\"",
+     "accepted_local": "img/editorial/babe-ruth-cae164ca0223.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/babe-ruth/01_03aebb2958f6.jpg",
+     "title": "Babe Ruth by Bain, 1919.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_by_Bain,_1919.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Babe_Ruth_by_Bain%2C_1919.jpg/1920px-Babe_Ruth_by_Bain%2C_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "George Grantham Bain",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 1409,
+     "bytes": 712097,
+     "status": "open",
+     "note": "",
+     "description": "Photograph Babe Ruth"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/babe-ruth/02_b2b7cfa84f88.jpg",
+     "title": "1915 Babe Ruth.jpeg",
+     "page": "https://commons.wikimedia.org/wiki/File:1915_Babe_Ruth.jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/1915_Babe_Ruth.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "unattributed",
+     "licence": "Public domain",
+     "w": 1754,
+     "h": 2378,
+     "bytes": 666535,
+     "status": "open",
+     "note": "",
+     "description": "Rookie-era photograph of Babe Ruth"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/babe-ruth/03_e17de75f22f9.jpg",
+     "title": "Babe Ruth Red Sox 1918.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_Red_Sox_1918.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Babe_Ruth_Red_Sox_1918.jpg/1920px-Babe_Ruth_Red_Sox_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "National Photo Company",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 1396,
+     "bytes": 442055,
+     "status": "open",
+     "note": "",
+     "description": "American baseball player Babe Ruth, publicity photo, 1919, Boston Red Sox"
+    }
+   ]
+  },
+  "mister-rogers": {
+   "query": "Fred Rogers",
+   "must": [
+    "rogers"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Won't you be my neighbor?",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/mister-rogers/00_23ea5596d38a.jpg",
+     "title": "Fred Rogers and Neighborhood Trolley.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fred_Rogers_and_Neighborhood_Trolley.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fred_Rogers_and_Neighborhood_Trolley.jpg/1920px-Fred_Rogers_and_Neighborhood_Trolley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Walt Seng; Distributed by PBS",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2085,
+     "bytes": 515413,
+     "status": "accepted",
+     "note": "",
+     "description": "Fred Rogers and the Neighborhood Trolley.",
+     "accepted_local": "img/editorial/mister-rogers-23ea5596d38a.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/mister-rogers/01_8904cec34e1c.jpg",
+     "title": "Fred Rogers in \"Divorce\" Press Photo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fred_Rogers_in_%22Divorce%22_Press_Photo.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Fred_Rogers_in_%22Divorce%22_Press_Photo.jpg/1920px-Fred_Rogers_in_%22Divorce%22_Press_Photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Walt Seng (given in \"Worthpoint\")",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2116,
+     "bytes": 578670,
+     "status": "open",
+     "note": "",
+     "description": "Fred Rogers (far right) in a press photo for \"Divorce\", a series of five programs of Mister Rogers' Neighborhood dealing with divorce. The series debuted from February 16 to February 20, 1981 ."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/mister-rogers/02_e96b51972b0f.jpg",
+     "title": "Fred Rogers and Johnny Costa.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fred_Rogers_and_Johnny_Costa.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Fred_Rogers_and_Johnny_Costa.jpg/1920px-Fred_Rogers_and_Johnny_Costa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2156,
+     "bytes": 443585,
+     "status": "open",
+     "note": "",
+     "description": "Fred Rogers (left) and Johnny Costa"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/mister-rogers/03_3063c33d0be9.jpg",
+     "title": "Fred Rogers and Tatiana Vedeneyeva on Set of Mister Rogers' Neighborhood.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fred_Rogers_and_Tatiana_Vedeneyeva_on_Set_of_Mister_Rogers%27_Neighborhood.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fred_Rogers_and_Tatiana_Vedeneyeva_on_Set_of_Mister_Rogers%27_Neighborhood.jpg/1920px-Fred_Rogers_and_Tatiana_Vedeneyeva_on_Set_of_Mister_Rogers%27_Neighborhood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2096,
+     "bytes": 529475,
+     "status": "open",
+     "note": "",
+     "description": "Fred Rogers and Tatiana Vedeneyeva on set of Mister Rogers' Neighborhood ."
+    }
+   ]
+  },
+  "murrow": {
+   "query": "Edward R. Murrow See It Now",
+   "must": [
+    "murrow"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "This is London",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/murrow/00_a06a3f596052.jpg",
+     "title": "Dan Rather speaks at the 2007 Edward R. Murrow Forum on Issues in Journalism.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dan_Rather_speaks_at_the_2007_Edward_R._Murrow_Forum_on_Issues_in_Journalism.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dan_Rather_speaks_at_the_2007_Edward_R._Murrow_Forum_on_Issues_in_Journalism.jpg/1920px-Dan_Rather_speaks_at_the_2007_Edward_R._Murrow_Forum_on_Issues_in_Journalism.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "John Ciampa",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 1268,
+     "bytes": 313934,
+     "status": "open",
+     "note": "",
+     "description": "Former CBS News anchor Dan Rather speaks at the 2007 Edward R. Murrow Forum on Issues in Journalism at Tufts University titled “What Would Murrow See Now? How the Press Covers War and Conflict.”"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/murrow/01_5f7796631e03.jpg",
+     "title": "Murrow israel.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Murrow_israel.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Murrow_israel.jpg/1920px-Murrow_israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Israeli GPO photographer",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 1526,
+     "bytes": 704295,
+     "status": "accepted",
+     "note": "",
+     "description": "(r-l) prime minister David Ben Gurion, spokesperson Moshe Pearlman, pm's secretary Yitzhak Navon and American journalist Ed Murrow, in Sdeh Boker.",
+     "accepted_local": "img/editorial/murrow-5f7796631e03.jpg"
+    }
+   ]
+  },
+  "will-rogers": {
+   "query": "Will Rogers",
+   "must": [
+    "will",
+    "rogers"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "The most widely known citizen",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/will-rogers/00_295f4e710f3a.jpg",
+     "title": "Los Angeles (California, USA), Santa Monica Beach, Will Rogers Monument -- 2012 -- 5306.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Santa_Monica_Beach,_Will_Rogers_Monument_--_2012_--_5306.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Los_Angeles_%28California%2C_USA%29%2C_Santa_Monica_Beach%2C_Will_Rogers_Monument_--_2012_--_5306.jpg/1920px-Los_Angeles_%28California%2C_USA%29%2C_Santa_Monica_Beach%2C_Will_Rogers_Monument_--_2012_--_5306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Dietmar Rabich",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 1332,
+     "bytes": 1360952,
+     "status": "open",
+     "note": "",
+     "description": "Will Rogers Monument in Los Angeles /St Monica California , USA"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/will-rogers/01_dd68dae68cdc.jpg",
+     "title": "Will Rogers Auditorium.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Will_Rogers_Auditorium.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Will_Rogers_Auditorium.jpg/1920px-Will_Rogers_Auditorium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "CivitasNocturna",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 1442,
+     "bytes": 786822,
+     "status": "open",
+     "note": "",
+     "description": "Will Rogers Auditorium, Rogers State University, Claremore, OK."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/will-rogers/02_b198b3df8245.jpg",
+     "title": "Will Rogers Turnpike.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Will_Rogers_Turnpike.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Will_Rogers_Turnpike.jpg/1920px-Will_Rogers_Turnpike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Wikimedia Commons contributor",
+     "licence": "CC BY-SA 3.0",
+     "w": 1920,
+     "h": 1440,
+     "bytes": 737752,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/will-rogers/03_424c60db16e8.png",
+     "title": "Will Rogers-Edwin Marcus.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Will_Rogers-Edwin_Marcus.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Will_Rogers-Edwin_Marcus.png/1920px-Will_Rogers-Edwin_Marcus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Edwin Marcus, NY Times cartooonist",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2258,
+     "bytes": 1796131,
+     "status": "accepted",
+     "note": "",
+     "description": "Caption text says \"Will Rogers, After a Hollywood Year, Returns on Tuesday Night to the Open Spaces of the 'Follies'",
+     "accepted_local": "img/editorial/will-rogers-424c60db16e8.png"
+    }
+   ]
+  },
+  "glenn-miller": {
+   "query": "Glenn Miller Band",
+   "must": [
+    "miller"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "The band played without him",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/glenn-miller/00_4a0341f72735.png",
+     "title": "Glenn Miller Band (numbered).png",
+     "page": "https://commons.wikimedia.org/wiki/File:Glenn_Miller_Band_(numbered).png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Glenn_Miller_Band_%28numbered%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown, 1940-1941",
+     "licence": "Public domain",
+     "w": 970,
+     "h": 768,
+     "bytes": 754834,
+     "status": "open",
+     "note": "",
+     "description": "Glenn Miller Orchestra, 1940-41 From Ray Anthony's website (who is still alive!)"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/glenn-miller/01_73a475e6b242.jpg",
+     "title": "Glenn Miller Band.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Glenn_Miller_Band.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Glenn_Miller_Band.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown, 1940-1941",
+     "licence": "Public domain",
+     "w": 970,
+     "h": 768,
+     "bytes": 203938,
+     "status": "accepted",
+     "note": "",
+     "description": "Glenn Miller Orchestra, 1940-41 From Ray Anthony's website (who is still alive!)",
+     "accepted_local": "img/editorial/glenn-miller-73a475e6b242.jpg"
+    }
+   ]
+  },
+  "rudolph-valentino": {
+   "query": "Rudolph Valentino",
+   "must": [
+    "valentino"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "They were not his, and they had never been",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/rudolph-valentino/00_932711714bba.jpg",
+     "title": "Pola Negri and Rudolph Valentino by Federico Beltrán Masses.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pola_Negri_and_Rudolph_Valentino_by_Federico_Beltr%C3%A1n_Masses.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pola_Negri_and_Rudolph_Valentino_by_Federico_Beltr%C3%A1n_Masses.jpg/1920px-Pola_Negri_and_Rudolph_Valentino_by_Federico_Beltr%C3%A1n_Masses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Federico Beltrán Masses",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2432,
+     "bytes": 900758,
+     "status": "open",
+     "note": "",
+     "description": "Pola Negri and Rudolph Valentino , depicting an elegant woman in a dark gown and headscarf holding red flowers beside a seated man under moonlight with sailing ships in the background"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/rudolph-valentino/01_6630f7ecc16a.jpg",
+     "title": "The Sheik - Rudolph Valentino and Agnes Ayres.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Sheik_-_Rudolph_Valentino_and_Agnes_Ayres.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_Sheik_-_Rudolph_Valentino_and_Agnes_Ayres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Guil2027",
+     "licence": "Public domain",
+     "w": 1560,
+     "h": 1045,
+     "bytes": 391070,
+     "status": "open",
+     "note": "",
+     "description": "Rudolph Valentino et Agnes Ayres dans Le Cheik ."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/rudolph-valentino/02_f1cb9c2c8192.jpg",
+     "title": "Rudolph Valentino (2).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rudolph_Valentino_(2).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rudolph_Valentino_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 670,
+     "h": 900,
+     "bytes": 99087,
+     "status": "accepted",
+     "note": "",
+     "description": "Rudolph Valentino",
+     "accepted_local": "img/editorial/rudolph-valentino-f1cb9c2c8192.jpg"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/rudolph-valentino/03_acbb238ae396.jpg",
+     "title": "Rudolph-Valentino-1916.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rudolph-Valentino-1916.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rudolph-Valentino-1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 821,
+     "h": 1011,
+     "bytes": 205684,
+     "status": "open",
+     "note": "",
+     "description": "This portrait is inscribed to socialite Mrs. Aimee (Crocker) Gouraud on April 3, 1916, using his real name Rodolfo Guglielmi."
+    }
+   ]
+  },
+  "theda-bara": {
+   "query": "Theda Bara",
+   "must": [
+    "bara"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Anagram of Arab death",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/theda-bara/00_82d3e1c5268c.jpg",
+     "title": "Manuel Rosenberg portrait of Theda Bara.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Manuel_Rosenberg_portrait_of_Theda_Bara.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Manuel_Rosenberg_portrait_of_Theda_Bara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Manuel Rosenberg",
+     "licence": "Public domain",
+     "w": 1588,
+     "h": 2014,
+     "bytes": 1090064,
+     "status": "open",
+     "note": "",
+     "description": "Manuel Rosenberg portrait of Theda Bara that was published in the Cincinnati Post during her performance in Milwaukee"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/theda-bara/01_a2060f93b3e6.jpg",
+     "title": "ThedaBara.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ThedaBara.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/ThedaBara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 1103,
+     "h": 1436,
+     "bytes": 377060,
+     "status": "accepted",
+     "note": "",
+     "description": "",
+     "accepted_local": "img/editorial/theda-bara-a2060f93b3e6.jpg"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/theda-bara/02_46a5cf591f48.jpg",
+     "title": "ThedaBara-Cleopatra.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ThedaBara-Cleopatra.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/ThedaBara-Cleopatra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 854,
+     "h": 655,
+     "bytes": 158955,
+     "status": "open",
+     "note": "",
+     "description": "Cleopatra as portrayed by Theda Bara in the American film Cleopatra (1917), in a costume of dubious historical accuracy."
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/theda-bara/03_1ab3583e7445.jpg",
+     "title": "ThedaBaraCleopatraLarge.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ThedaBaraCleopatraLarge.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/ThedaBaraCleopatraLarge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 918,
+     "h": 705,
+     "bytes": 126895,
+     "status": "open",
+     "note": "",
+     "description": ""
+    }
+   ]
+  },
+  "rin-tin-tin": {
+   "query": "Rin Tin Tin",
+   "must": [
+    "tin"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Most faithfully, Rin Tin Tin",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/rin-tin-tin/00_f13d28ed0962.jpg",
+     "title": "Rin Tin Tin star (Hollywood Walk of Fame star).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rin_Tin_Tin_star_(Hollywood_Walk_of_Fame_star).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Rin_Tin_Tin_star_%28Hollywood_Walk_of_Fame_star%29.jpg/1920px-Rin_Tin_Tin_star_%28Hollywood_Walk_of_Fame_star%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Alexis Doine",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 1833,
+     "bytes": 1297647,
+     "status": "open",
+     "note": "",
+     "description": "Rin Tin Tin star (Hollywood Walk of Fame star)."
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/rin-tin-tin/01_55fdae45e71d.jpg",
+     "title": "Rin Tin Tin 1929.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Rin_Tin_Tin_1929.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rin_Tin_Tin_1929.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Warner Brothers",
+     "licence": "Public domain",
+     "w": 747,
+     "h": 923,
+     "bytes": 98579,
+     "status": "accepted",
+     "note": "",
+     "description": "Photo of Rin Tin Tin from the 1929 film Frozen River . This is the original Rin Tin Tin pictured.",
+     "accepted_local": "img/editorial/rin-tin-tin-55fdae45e71d.jpg"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/rin-tin-tin/02_bdf23c395295.jpg",
+     "title": "Rin Tin Tin 1930.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rin_Tin_Tin_1930.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Rin_Tin_Tin_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Chappel Bros. Inc, Rockford, IL. They were the makers of Ken-L Ration dog food at that...",
+     "licence": "Public domain",
+     "w": 748,
+     "h": 1143,
+     "bytes": 173018,
+     "status": "open",
+     "note": "",
+     "description": "Promotional photo of Rin-Tin-Tin. The photo is dated 1930 and signed by his owner. This was a promotional photo for a dog food company."
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/rin-tin-tin/03_62b2160dfa99.jpg",
+     "title": "Rin Tin Tin television promotional photo.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Rin_Tin_Tin_television_promotional_photo.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Rin_Tin_Tin_television_promotional_photo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "ABC Television",
+     "licence": "Public domain",
+     "w": 1461,
+     "h": 1896,
+     "bytes": 400100,
+     "status": "open",
+     "note": "",
+     "description": "Promotional photo of Rin Tin Tin and actress Jana Lund reminding people that Daylight Saving Time would soon begin and also to promote the children's television program."
+    }
+   ]
+  },
+  "florence-lawrence": {
+   "query": "Florence Lawrence",
+   "must": [
+    "lawrence"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "They killed her in the papers",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/florence-lawrence/00_f5fc4a5b1eee.jpg",
+     "title": "Florence Lawrence (1908).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Florence_Lawrence_(1908).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Florence_Lawrence_%281908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Unknown author Unknown author",
+     "licence": "CC0",
+     "w": 1328,
+     "h": 1592,
+     "bytes": 1314309,
+     "status": "accepted",
+     "note": "",
+     "description": "Florence Lawrence",
+     "accepted_local": "img/editorial/florence-lawrence-f5fc4a5b1eee.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/florence-lawrence/01_d0c16bdf2e96.jpg",
+     "title": "Florence Lawrence in Ingomar the barbarian 1908.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Florence_Lawrence_in_Ingomar_the_barbarian_1908.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Florence_Lawrence_in_Ingomar_the_barbarian_1908.jpg/1920px-Florence_Lawrence_in_Ingomar_the_barbarian_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 1419,
+     "bytes": 1379433,
+     "status": "open",
+     "note": "",
+     "description": "Florence Lawrence in 'Ingomar the barbarian' (1908)"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/florence-lawrence/02_195caa0290a6.jpg",
+     "title": "Arthur Johnson and Florence Lawrence in Resurrection 1909.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Arthur_Johnson_and_Florence_Lawrence_in_Resurrection_1909.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Arthur_Johnson_and_Florence_Lawrence_in_Resurrection_1909.jpg/1920px-Arthur_Johnson_and_Florence_Lawrence_in_Resurrection_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 1332,
+     "bytes": 1201928,
+     "status": "open",
+     "note": "",
+     "description": "Arthur Johnson and Florence Lawrence in 'Resurrection' (1909)"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/florence-lawrence/03_14ddee8ec9d6.jpg",
+     "title": "Advertisement for Florence Lawrence in The Broken Oath.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Advertisement_for_Florence_Lawrence_in_The_Broken_Oath.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Advertisement_for_Florence_Lawrence_in_The_Broken_Oath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "The Billboard magazine (1910).",
+     "licence": "Public domain",
+     "w": 409,
+     "h": 965,
+     "bytes": 99582,
+     "status": "open",
+     "note": "",
+     "description": "An advertisement in the motion-picture trade magazine, The Billboard, promotes the appearance of Florence Lawrence (previously known as \"The Biograph Girl). The film's producer, Carl Laemmle, had spread the false rumor that she was killed a"
+    }
+   ]
+  },
+  "don-quixote": {
+   "query": "Don Quixote illustration Dore",
+   "must": [
+    "quixote"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Don Quixote",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/don-quixote/00_d7c986160c30.jpg",
+     "title": "Don Quixote 13.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_13.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Don_Quixote_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 958,
+     "h": 1210,
+     "bytes": 354673,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/don-quixote/01_fe9fcec7a35a.jpg",
+     "title": "Don Quixote 9.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_9.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Don_Quixote_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 957,
+     "h": 1210,
+     "bytes": 376401,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/don-quixote/02_7cb0cd8b3454.jpg",
+     "title": "Don Quixote 19.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_19.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Don_Quixote_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 956,
+     "h": 1210,
+     "bytes": 399766,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/don-quixote/03_d4e7fdad5edc.jpg",
+     "title": "Don Quixote 8.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Don_Quixote_8.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Don_Quixote_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "Public domain",
+     "w": 1210,
+     "h": 958,
+     "bytes": 375730,
+     "status": "accepted",
+     "note": "",
+     "description": "",
+     "accepted_local": "img/editorial/don-quixote-d4e7fdad5edc.jpg"
+    }
+   ]
+  },
+  "lewis-chessmen": {
+   "query": "Lewis chessmen",
+   "must": [
+    "chessmen"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Ninety-three pieces, and a name",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/lewis-chessmen/00_99b0d8964094.jpg",
+     "title": "Lewis chessmen pictured in Dalton, 1909.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lewis_chessmen_pictured_in_Dalton,_1909.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Lewis_chessmen_pictured_in_Dalton%2C_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Author of book, Ormonde Maddock, does not attribute the photographer.",
+     "licence": "Public domain",
+     "w": 1200,
+     "h": 1920,
+     "bytes": 844359,
+     "status": "accepted",
+     "note": "",
+     "description": "Lewis chessmen pictured in Dalton, 1909. Six kings",
+     "accepted_local": "img/editorial/lewis-chessmen-99b0d8964094.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/lewis-chessmen/01_fe04338f274f.jpg",
+     "title": "Lewis chessmen pictured in Dalton, 1909. Plate XLVII.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lewis_chessmen_pictured_in_Dalton,_1909._Plate_XLVII.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lewis_chessmen_pictured_in_Dalton%2C_1909._Plate_XLVII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Author of book, Ormonde Maddock, does not attribute the photographer.",
+     "licence": "Public domain",
+     "w": 1200,
+     "h": 1920,
+     "bytes": 866906,
+     "status": "open",
+     "note": "",
+     "description": "Lewis chessmen pictured in Dalton, 1909. Ten warders"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/lewis-chessmen/02_0d0e124cd5bc.jpg",
+     "title": "Lewis chessmen pictured in Dalton, 1909. Plate XL.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lewis_chessmen_pictured_in_Dalton,_1909._Plate_XL.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lewis_chessmen_pictured_in_Dalton%2C_1909._Plate_XL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Author of book, Ormonde Maddock, does not attribute the photographer.",
+     "licence": "Public domain",
+     "w": 1200,
+     "h": 1920,
+     "bytes": 705086,
+     "status": "open",
+     "note": "",
+     "description": "Lewis chessmen pictured in Dalton, 1909. Five queens"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/lewis-chessmen/03_16d8e1b82420.jpg",
+     "title": "Lewis chessmen pictured in Dalton, 1909. Plate XLII.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lewis_chessmen_pictured_in_Dalton,_1909._Plate_XLII.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lewis_chessmen_pictured_in_Dalton%2C_1909._Plate_XLII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Author of book, Ormonde Maddock, does not attribute the photographer.",
+     "licence": "Public domain",
+     "w": 1200,
+     "h": 1920,
+     "bytes": 857397,
+     "status": "open",
+     "note": "",
+     "description": "Lewis chessmen pictured in Dalton, 1909. Eight bishops"
+    }
+   ]
+  },
+  "mona-lisa-theft": {
+   "query": "Mona Lisa",
+   "must": [
+    "mona"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Thousands came to gawk at the empty wall",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/mona-lisa-theft/00_276868845c54.jpg",
+     "title": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Leonardo da Vinci",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2861,
+     "bytes": 2379957,
+     "status": "accepted",
+     "note": "",
+     "description": "",
+     "accepted_local": "img/editorial/mona-lisa-theft-276868845c54.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/mona-lisa-theft/01_7dcafd61444d.jpg",
+     "title": "Mona Lisa.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mona_Lisa.jpg/1920px-Mona_Lisa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Leonardo da Vinci",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2905,
+     "bytes": 1520318,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/mona-lisa-theft/02_4beb03f4f774.jpg",
+     "title": "Mona Lisa headcrop.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_headcrop.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mona_Lisa_headcrop.jpg/1920px-Mona_Lisa_headcrop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Leonardo da Vinci",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 2394,
+     "bytes": 1031337,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/mona-lisa-theft/03_73e9c8b85aa2.jpg",
+     "title": "Mona Lisa in the Louvre.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_in_the_Louvre.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Mona_Lisa_in_the_Louvre.jpg/1920px-Mona_Lisa_in_the_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Leonardo da Vinci / Wilfredo Rodríguez (Wilfredor)",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 2831,
+     "bytes": 1115129,
+     "status": "open",
+     "note": "",
+     "description": "Mona Lisa by Leonardo da Vinci - The Louvre, Paris"
+    }
+   ]
+  },
+  "the-aten-that-was-removed": {
+   "query": "Akhenaten relief",
+   "must": [
+    "akhenaten"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "The god whose cult was dismantled from above",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/the-aten-that-was-removed/00_ea71254d1602.jpg",
+     "title": "Relief of Akhenaten, Nefertiti and three daughers beneath the Aten (Ägyptisches Museum Berlin).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Akhenaten,_Nefertiti_and_three_daughers_beneath_the_Aten_(%C3%84gyptisches_Museum_Berlin).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Relief_of_Akhenaten%2C_Nefertiti_and_three_daughers_beneath_the_Aten_%28%C3%84gyptisches_Museum_Berlin%29.jpg/1920px-Relief_of_Akhenaten%2C_Nefertiti_and_three_daughers_beneath_the_Aten_%28%C3%84gyptisches_Museum_Berlin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Unknown author Unknown author",
+     "licence": "Public domain",
+     "w": 1920,
+     "h": 1202,
+     "bytes": 846825,
+     "status": "accepted",
+     "note": "",
+     "description": "A house altar showing Akhenaten, Nefertiti and three of their daughters. 18th dynasty, reign of Akhenaten",
+     "accepted_local": "img/editorial/the-aten-that-was-removed-ea71254d1602.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/the-aten-that-was-removed/01_9f31551a2fad.jpg",
+     "title": "Alabaster Akhenaten relief Cairo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Alabaster_Akhenaten_relief_Cairo.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Alabaster_Akhenaten_relief_Cairo.jpg/1920px-Alabaster_Akhenaten_relief_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Merytat3n",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 2560,
+     "bytes": 1038119,
+     "status": "open",
+     "note": "",
+     "description": "Alabaster relief depicting Akhenaten under the rays of the Aten. He wears a tall crown topped with rams horns, a solar disc, and two tall feathers. Displayed in the Egyptian Museum, Cairo."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/the-aten-that-was-removed/02_a135c5207595.jpg",
+     "title": "Relief of Akhenaten, probably from a parapet MET 66.99.41.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Akhenaten,_probably_from_a_parapet_MET_66.99.41.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Relief_of_Akhenaten%2C_probably_from_a_parapet_MET_66.99.41.jpg/1920px-Relief_of_Akhenaten%2C_probably_from_a_parapet_MET_66.99.41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Wikimedia Commons contributor",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 2778,
+     "bytes": 1631519,
+     "status": "open",
+     "note": "",
+     "description": "Relief, Akhenaten, parapet"
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/the-aten-that-was-removed/03_329d21c93282.jpg",
+     "title": "Relief of Akhenaten, probably from a parapet MET 66.99.41 01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Akhenaten,_probably_from_a_parapet_MET_66.99.41_01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Relief_of_Akhenaten%2C_probably_from_a_parapet_MET_66.99.41_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "CC0",
+     "w": 1462,
+     "h": 2000,
+     "bytes": 873605,
+     "status": "open",
+     "note": "",
+     "description": "Relief, Akhenaten, parapet"
+    }
+   ]
+  },
+  "peter-pan": {
+   "query": "Peter Pan statue Kensington",
+   "must": [
+    "peter"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "If you believe, clap your hands",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/peter-pan/00_462990607d05.jpg",
+     "title": "The Peter Pan Statue in Kensington Gardens, London 2018-10-24.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Peter_Pan_Statue_in_Kensington_Gardens,_London_2018-10-24.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_Peter_Pan_Statue_in_Kensington_Gardens%2C_London_2018-10-24.jpg/1920px-The_Peter_Pan_Statue_in_Kensington_Gardens%2C_London_2018-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "carlfbagge",
+     "licence": "CC BY 2.0",
+     "w": 1920,
+     "h": 2880,
+     "bytes": 2825105,
+     "status": "accepted",
+     "note": "",
+     "description": "en.wikipedia.org/wiki/Peter_Pan_statue",
+     "accepted_local": "img/editorial/peter-pan-462990607d05.jpg"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/peter-pan/01_46b45ea6a90b.jpg",
+     "title": "Angibous-Esnault devant la statue de Peter Pan.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Angibous-Esnault_devant_la_statue_de_Peter_Pan.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Angibous-Esnault_devant_la_statue_de_Peter_Pan.jpg/1920px-Angibous-Esnault_devant_la_statue_de_Peter_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jogd75",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 2560,
+     "bytes": 1697005,
+     "status": "open",
+     "note": "",
+     "description": "Christiane Angibous-Esnault in front of the Peter Pan statue in Kensington Gardens, London."
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/peter-pan/02_8cc2973d9d7b.jpg",
+     "title": "Peter-Pan.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Peter-Pan.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Peter-Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Wikimedia Commons contributor",
+     "licence": "CC BY-SA 3.0",
+     "w": 900,
+     "h": 600,
+     "bytes": 217417,
+     "status": "open",
+     "note": "",
+     "description": ""
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/peter-pan/03_cade899fd7ef.jpg",
+     "title": "London - Hyde Park - View ESE towards Peter Pan Statue 1912 by George J Frampton.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:London_-_Hyde_Park_-_View_ESE_towards_Peter_Pan_Statue_1912_by_George_J_Frampton.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/London_-_Hyde_Park_-_View_ESE_towards_Peter_Pan_Statue_1912_by_George_J_Frampton.jpg/1920px-London_-_Hyde_Park_-_View_ESE_towards_Peter_Pan_Statue_1912_by_George_J_Frampton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Txllxt TxllxT",
+     "licence": "CC BY-SA 4.0",
+     "w": 1920,
+     "h": 2869,
+     "bytes": 2024584,
+     "status": "open",
+     "note": "",
+     "description": "London - Hyde Park - View ESE towards Peter Pan Statue 1912 by George J Frampton"
+    }
+   ]
+  },
+  "the-clay-army": {
+   "query": "Terracotta Army",
+   "must": [
+    "terracotta"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "Eight thousand faces, all facing outward",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/the-clay-army/00_b814f2d39e3a.jpg",
+     "title": "Qin Terracotta Army, Pit 1 03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_03.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Qin_Terracotta_Army%2C_Pit_1_03.jpg/1920px-Qin_Terracotta_Army%2C_Pit_1_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Gary Lee Todd, Ph.D.",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 2880,
+     "bytes": 1080771,
+     "status": "open",
+     "note": "",
+     "description": "2011 visit. Complete indexed photo collection at www.WorldHistoryPics.com."
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/the-clay-army/01_4ee4f656d87d.jpg",
+     "title": "Qin Terracotta Army, Pit 1 16.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_16.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Qin_Terracotta_Army%2C_Pit_1_16.jpg/1920px-Qin_Terracotta_Army%2C_Pit_1_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Gary Lee Todd, Ph.D.",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 2880,
+     "bytes": 1090162,
+     "status": "accepted",
+     "note": "",
+     "description": "2011 visit. Complete indexed photo collection at www.WorldHistoryPics.com.",
+     "accepted_local": "img/editorial/the-clay-army-4ee4f656d87d.jpg"
+    },
+    {
+     "n": 2,
+     "file": "research-cache/image-scout/the-clay-army/02_6e85e10967b7.jpg",
+     "title": "Qin Terracotta Army, Pit 1 07.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_07.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Qin_Terracotta_Army%2C_Pit_1_07.jpg/1920px-Qin_Terracotta_Army%2C_Pit_1_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Gary Lee Todd, Ph.D.",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 2880,
+     "bytes": 1096985,
+     "status": "open",
+     "note": "",
+     "description": "2011 visit. Complete indexed photo collection at www.WorldHistoryPics.com."
+    },
+    {
+     "n": 3,
+     "file": "research-cache/image-scout/the-clay-army/03_314e6019cd1c.jpg",
+     "title": "Qin Terracotta Army, Pit 1 04.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_04.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Qin_Terracotta_Army%2C_Pit_1_04.jpg/1920px-Qin_Terracotta_Army%2C_Pit_1_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Gary Lee Todd, Ph.D.",
+     "licence": "CC0",
+     "w": 1920,
+     "h": 2880,
+     "bytes": 1126920,
+     "status": "open",
+     "note": "",
+     "description": "2011 visit. Complete indexed photo collection at www.WorldHistoryPics.com."
+    }
+   ]
+  },
+  "nathan-fielder": {
+   "query": "Nathan Fielder",
+   "must": [
+    "fielder"
+   ],
+   "searched": "2026-12-20",
+   "entry_title": "A slightly more awkward version of himself",
+   "candidates": [
+    {
+     "n": 0,
+     "file": "research-cache/image-scout/nathan-fielder/00_59c59c409775.jpg",
+     "title": "Nathan Fielder (cropped).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nathan_Fielder_(cropped).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nathan_Fielder_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Northwest",
+     "licence": "CC BY-SA 4.0",
+     "w": 860,
+     "h": 1147,
+     "bytes": 136737,
+     "status": "open",
+     "note": "",
+     "description": "Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017"
+    },
+    {
+     "n": 1,
+     "file": "research-cache/image-scout/nathan-fielder/01_9244be11a18c.jpg",
+     "title": "Nathan Fielder.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nathan_Fielder.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nathan_Fielder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Northwest",
+     "licence": "CC BY-SA 4.0",
+     "w": 1224,
+     "h": 1632,
+     "bytes": 222310,
+     "status": "accepted",
+     "note": "",
+     "description": "Nathan Fielder at a Summit Ice pop-up store in Vancouver, British Columbia on March 26, 2017",
+     "accepted_local": "img/editorial/nathan-fielder-9244be11a18c.jpg"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-19T17:12:02Z"
+}

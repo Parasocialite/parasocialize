@@ -24,3 +24,7 @@ episode/*/.chrome/
 episode/.chrome/
 episode/*/scenes/*.html
 episode/*/frames.txt
+
+# Agentic image sourcing staging: candidate downloads live here while an agent
+# reviews them; the tracked queue and sources are in data/image_scout.json.
+research-cache/image-scout/
