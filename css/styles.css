@@ -2676,13 +2676,13 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
 .ent-hero .ent-by{white-space:normal;overflow-wrap:anywhere}
 
 /* ---------- dynamic enhancement: stripes, ribbons, archive marks ---------- */
-.viz-stripe{display:block;width:100%;height:10px}
+.viz-stripe{display:block;width:100%;height:8px}
 .viz-waymark{display:block;width:100%;height:100%}
 .t8cal-stripe{display:block;margin-top:5px}
-.t8rec-head .viz-stripe{width:72px;height:9px;flex:none}
+.t8rec-head .viz-stripe{width:72px;height:7px;flex:none}
 .t8rec-stripe{display:inline-flex;width:72px;flex:none;align-self:center}
 .t8menu-stripe{display:block;margin:2px 0 2px}
-.t8menu-stripe .viz-stripe{height:9px}
+.t8menu-stripe .viz-stripe{height:7px}
 .way-ribbon{margin:26px 0 22px;padding:14px;border:1px solid var(--line);
   border-radius:12px;background:var(--bg2)}
 .way-ribbon-cap{font-family:var(--label);font-size:.52rem;letter-spacing:.14em;
@@ -2693,10 +2693,11 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
   text-decoration:none;background:rgba(255,255,255,.015);
   transition:border-color .18s,transform .18s}
 .way-ribbon-cell:hover{border-color:var(--c);transform:translateY(-2px)}
-.way-ribbon-cell.is-current{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.way-ribbon-cell.is-current{border-color:var(--hot);box-shadow:inset 0 0 0 1px var(--hot)}
 .way-ribbon-mark{display:block;width:38px;height:38px}
 .way-ribbon-name{font-family:var(--label);font-size:.5rem;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--c)}
+  text-transform:uppercase;color:var(--dim)}
+.way-ribbon-cell.is-current .way-ribbon-name{color:var(--hot)}
 .way-ribbon-pick{font-size:.68rem;line-height:1.3;color:var(--dim);
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:1000px){.way-ribbon-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}

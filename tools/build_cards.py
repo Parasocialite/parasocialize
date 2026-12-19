@@ -16,7 +16,7 @@ from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 from visuals import (moment_mark, edition_cover, figure_sigil, way_field,
-                     day_stripe, way_mark)
+                     day_stripe, way_mark, way_colour)
 ENC_BY_ID = {}
 SHOP = ROOT / "data" / "shop.json"
 SITE = "https://www.parasocialize.com"
@@ -1621,7 +1621,7 @@ def way_ribbon(tax, ed, today_iso, current_id):
         cls = " is-current" if cid == current_id else ""
         cells.append(
             f'<a class="way-ribbon-cell{cls}" href="../{esc(cid)}/index.html" '
-            f'style="--c:{esc(cat.get("colour") or "#ff5a1f")}">'
+            f'style="--c:{esc(way_colour(cid))}">'
             f'<span class="way-ribbon-mark">{mark}</span>'
             f'<span class="way-ribbon-name">{esc(cat.get("sign") or cid)}</span>'
             + (f'<span class="way-ribbon-pick">{esc(title)}</span>' if title else "")

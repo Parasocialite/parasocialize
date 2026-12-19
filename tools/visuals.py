@@ -29,21 +29,31 @@ import pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 _ENC = None
 
-LANE = {"application": "#00e8c0", "consideration": "#ffb300",
-        "manipulation": "#ff2d6f"}
+# Muted on purpose. The site's one hot accent is the interface orange; the
+# generated art is a quiet register behind it. The saturated lane/way colours
+# this module shipped with read as a rainbow across the archive index and the
+# eight-way ribbons - too far for a dark, warm room - so the ids keep their
+# meaning but the fills are desaturated earth/ink tones.
+LANE = {"application": "#3b8f86", "consideration": "#b08a4a",
+        "manipulation": "#a24b61"}
 MEDIUM = {
-    "literature": "#e8c98a", "film": "#ff5a1f", "television_scripted": "#2d8bff",
-    "television_unscripted": "#2d8bff", "music": "#a04dff", "radio": "#ffb300",
-    "games": "#00e8c0", "comics": "#ff2d9e", "technology": "#7ad7ff",
-    "ai": "#7ad7ff", "history": "#c8ff2e", "theology": "#e8c98a",
-    "sport": "#c8ff2e", "stage": "#ff5a1f", "visual_art": "#e8c98a",
-    "brand": "#ff5a1f", "television": "#2d8bff",
+    "literature": "#b8a17c", "film": "#b8603a", "television_scripted": "#4f6f9e",
+    "television_unscripted": "#4f6f9e", "music": "#7b5fa0", "radio": "#a88445",
+    "games": "#3b8f86", "comics": "#9c5577", "technology": "#6b86a0",
+    "ai": "#6b86a0", "history": "#8d9a5a", "theology": "#b8a074",
+    "sport": "#8d9a5a", "stage": "#b8603a", "visual_art": "#b8a17c",
+    "brand": "#b8603a", "television": "#4f6f9e",
 }
-WAY = {"persona": "#ff5a1f", "character": "#a04dff", "companion": "#00e8c0",
-       "divine": "#e8c98a", "institution": "#ff2d9e", "cosmology": "#2d8bff",
-       "officer": "#c8ff2e", "predator": "#ff1744"}
+WAY = {"persona": "#c46a45", "character": "#7b5fa0", "companion": "#3b8f86",
+       "divine": "#b8a074", "institution": "#9c5577", "cosmology": "#56749c",
+       "officer": "#8d9a5a", "predator": "#a34d55"}
 WARM = "#ff5a1f"
 INK = "#120d0a"
+
+
+def way_colour(way_id):
+    """The muted colour used for a way in generated art and rules."""
+    return WAY.get(way_id, WARM)
 
 
 def _enc():
@@ -87,13 +97,13 @@ def _defs(sid, accent, secondary):
     return (
         f'<defs>'
         f'<radialGradient id="{sid}" cx="50%" cy="46%" r="74%">'
-        f'<stop offset="0" stop-color="{accent}" stop-opacity=".30"/>'
-        f'<stop offset=".5" stop-color="{secondary}" stop-opacity=".13"/>'
+        f'<stop offset="0" stop-color="{accent}" stop-opacity=".20"/>'
+        f'<stop offset=".5" stop-color="{secondary}" stop-opacity=".08"/>'
         f'<stop offset="1" stop-color="{INK}" stop-opacity="0"/>'
         f'</radialGradient>'
         f'<linearGradient id="{sid}l" x1="0" y1="0" x2="1" y2="1">'
-        f'<stop offset="0" stop-color="{accent}" stop-opacity=".20"/>'
-        f'<stop offset=".55" stop-color="{secondary}" stop-opacity=".04"/>'
+        f'<stop offset="0" stop-color="{accent}" stop-opacity=".14"/>'
+        f'<stop offset=".55" stop-color="{secondary}" stop-opacity=".03"/>'
         f'<stop offset="1" stop-color="{INK}" stop-opacity="0"/>'
         f'</linearGradient>'
         f'</defs>')
@@ -194,12 +204,12 @@ def moment_mark(en, rank):
         f'{_defs(sid, accent, secondary)}'
         f'<rect width="54" height="54" rx="10" fill="{INK}"/>'
         f'<rect width="54" height="54" rx="10" fill="url(#{sid}l)"/>'
-        f'<g transform="translate(5 5) scale(.46)" opacity=".85">'
+        f'<g transform="translate(5 5) scale(.46)" opacity=".68">'
         f'{_motif(seed, accent, secondary)}</g>'
         f'<circle cx="27" cy="27" r="24.5" fill="none" stroke="{accent}" '
-        f'stroke-opacity=".28" stroke-width="1"/>'
+        f'stroke-opacity=".20" stroke-width="1"/>'
         f'<rect width="54" height="54" rx="10" fill="none" stroke="{accent}" '
-        f'stroke-opacity=".22"/>'
+        f'stroke-opacity=".16"/>'
         f'</svg>')
 
 
@@ -250,9 +260,9 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
          _defs(sid, accent, secondary),
          f'<rect width="{w}" height="{h}" fill="{INK}"/>',
          f'<rect width="{w}" height="{h}" fill="url(#{sid}l)"/>',
-         f'<g transform="translate(760 20) scale(1.9)" opacity=".22">'
+         f'<g transform="translate(760 20) scale(1.9)" opacity=".15">'
          f'{_motif(seed, accent, secondary)}</g>',
-         f'<g transform="translate(90 40)" opacity=".22">'
+         f'<g transform="translate(90 40)" opacity=".15">'
          f'{_motif(_h(seed, "bg"), secondary, accent)}</g>']
     # grid
     g.append(f'<g stroke="#fff6ea" stroke-opacity=".07" stroke-width="1">')
@@ -267,7 +277,7 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
     order = sorted(range(len(entries)), key=lambda i: xs[i])
     pts = " ".join(f"{xs[i]:.1f},{base_y - 10 - (_r(_h(seed, i), 1, 0, 26)):.1f}" for i in order)
     g.append(f'<polyline points="{pts}" fill="none" stroke="{secondary}" '
-             f'stroke-opacity=".35" stroke-width="1.2"/>')
+             f'stroke-opacity=".26" stroke-width="1.2"/>')
     for i, en in enumerate(entries):
         eid = str(en.get("entry") or "")
         e = _enc().get(eid) or {}
@@ -278,15 +288,15 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
         lane = (e.get("lanes") or [""])[0]
         r = 7 if i == 0 else 5
         g.append(f'<line x1="{x:.1f}" y1="40" x2="{x:.1f}" y2="{h - 36}" '
-                 f'stroke="{acc}" stroke-opacity=".28" stroke-width="1"/>')
+                 f'stroke="{acc}" stroke-opacity=".20" stroke-width="1"/>')
         if i == 0:
             g.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 10}" fill="none" '
-                     f'stroke="{acc}" stroke-opacity=".6" stroke-width="1.2"/>')
+                     f'stroke="{acc}" stroke-opacity=".45" stroke-width="1.2"/>')
             g.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 19}" fill="none" '
-                     f'stroke="{acc}" stroke-opacity=".25" stroke-width="1"/>')
+                     f'stroke="{acc}" stroke-opacity=".13" stroke-width="1"/>')
         g.append(_shape(x, base_y, r, acc, lane))
         g.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 6}" fill="none" '
-                 f'stroke="{acc}" stroke-opacity=".22" stroke-width="1"/>')
+                 f'stroke="{acc}" stroke-opacity=".16" stroke-width="1"/>')
     g.append(f'<text x="40" y="{h - 16}" class="viz-cover-label">'
              f'{len(entries)} MOMENTS &middot; '
              f'{"LEFT TO RIGHT, IN TIME" if timed else "LEFT TO RIGHT, BY RANK"}</text>')
@@ -314,7 +324,7 @@ def day_stripe(items, day="", w=120, h=12):
     bw = (w - gap * (n - 1)) / n
     rects = "".join(
         f'<rect x="{i * (bw + gap):.1f}" y="0" width="{bw:.1f}" height="{h}" '
-        f'rx="2" fill="{col}" opacity="{0.9 - i * 0.045:.2f}"/>'
+        f'rx="2" fill="{col}" opacity="{0.72 - i * 0.035:.2f}"/>'
         for i, col in enumerate(seg))
     return (f'<svg class="viz-stripe" viewBox="0 0 {w} {h}" '
             f'preserveAspectRatio="none" aria-hidden="true" focusable="false">'
@@ -324,7 +334,7 @@ def day_stripe(items, day="", w=120, h=12):
 def way_mark(way_id, pick=None, day=""):
     """54x54 mark for one of the eight ways: way colour and a seeded motif."""
     accent = WAY.get(way_id, WARM)
-    secondary = "#e8c98a" if way_id in ("divine", "cosmology") else WARM
+    secondary = "#b8a074"
     seed = _h("waymark", way_id, (pick or {}).get("id"), day)
     sid = f"wm{seed % 10**10}"
     return (
@@ -332,10 +342,10 @@ def way_mark(way_id, pick=None, day=""):
         f'{_defs(sid, accent, secondary)}'
         f'<rect width="54" height="54" rx="10" fill="{INK}"/>'
         f'<rect width="54" height="54" rx="10" fill="url(#{sid}l)"/>'
-        f'<g transform="translate(6 6) scale(.42)" opacity=".85">'
+        f'<g transform="translate(6 6) scale(.42)" opacity=".68">'
         f'{_motif(seed, accent, secondary)}</g>'
         f'<rect width="54" height="54" rx="10" fill="none" stroke="{accent}" '
-        f'stroke-opacity=".35"/></svg>')
+        f'stroke-opacity=".25"/></svg>')
 
 
 def figure_sigil(eid, w=640, h=480):
@@ -348,9 +358,9 @@ def figure_sigil(eid, w=640, h=480):
          _defs(sid, accent, secondary),
          f'<rect width="{w}" height="{h}" fill="{INK}"/>',
          f'<rect width="{w}" height="{h}" fill="url(#{sid})"/>',
-         f'<g transform="translate({cx - 95} {cy - 95}) scale(1.9)" opacity=".55">'
+         f'<g transform="translate({cx - 95} {cy - 95}) scale(1.9)" opacity=".38">'
          f'{_motif(seed, accent, secondary)}</g>',
-         f'<g fill="none" stroke="{accent}" stroke-opacity=".34">']
+         f'<g fill="none" stroke="{accent}" stroke-opacity=".24">']
     for r in (150, 172, 194, 216):
         g.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke-width="1"/>')
     for i in range(48):
@@ -364,7 +374,7 @@ def figure_sigil(eid, w=640, h=480):
     g.append(f'<circle cx="{cx}" cy="{cy}" r="236" fill="none" stroke="{secondary}" '
              f'stroke-opacity=".18" stroke-width="1"/>')
     g.append(f'<line x1="36" y1="{cy}" x2="{w - 36}" y2="{cy}" stroke="{secondary}" '
-             f'stroke-opacity=".12" stroke-width="1"/>')
+             f'stroke-opacity=".09" stroke-width="1"/>')
     g.append('</svg>')
     return "".join(g)
 
