@@ -227,7 +227,9 @@ def main():
         t0 = time.time()
         got = None
         while time.time() - t0 < 420:
-            time.sleep(3)
+            # 0.5 s, not 3: each frame renders in 1-3 s and the old poll added
+            # up to 3 s of wall time to every image in a batch.
+            time.sleep(0.5)
             h = api(f"/history/{pid}")
             if pid in h:
                 for _, o in h[pid].get("outputs", {}).items():
