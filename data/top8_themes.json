@@ -802,6 +802,243 @@
    "retired": false,
    "domain": "Power",
    "plain": "A leader is a figure with an office and an audience, and the two are easy to confuse. These are the moments the confusion was used."
+  },
+  {
+   "id": "open-shelf",
+   "title": "Top 8: From the Open Shelf",
+   "home_title": "From the Open Shelf",
+   "home_hook": "No theme today. Eight entries the record has not shown in a while.",
+   "dek": "When no single theme has eight unseen entries left, the list stops forcing one and takes the record as it is: the eight entries longest off the daily page.",
+   "standfirst": "This is the open shelf: no subject filter, no news peg, no theme to hide behind. The eight below are chosen from the whole concrete record at the frontier of the daily rotation - anything not seen on the front page for the longest time comes first. The list is still a Top 8, and every entry still links to its sources.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [],
+   "media": [],
+   "cats": [],
+   "sections": [],
+   "tags": [],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "The Record",
+   "plain": "When no theme has eight unseen entries left, the list takes the eight concrete entries longest off the daily page, with no subject filter at all.",
+   "all": true
+  },
+  {
+   "id": "the-persona-shelf",
+   "title": "Top 8: The Face You Already Know",
+   "home_title": "The Face You Already Know",
+   "home_hook": "A public self is built to be looked at. The tie is what the looking does.",
+   "dek": "The persona shelf collects figures who address a room: idols, presenters, performers, officials, anyone whose public face is the thing the audience attaches to.",
+   "standfirst": "A persona is not a disguise and not quite a person: it is the part of somebody made to be looked at. The eight below are filed on the persona shelf, where the far end is a public face and the near end is the one doing the looking. They are ranked by how plainly the record shows the mechanism.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [
+    "persona",
+    "idol",
+    "presenter",
+    "performer",
+    "star"
+   ],
+   "media": [],
+   "cats": [
+    "persona"
+   ],
+   "sections": [],
+   "tags": [
+    "persona",
+    "fame"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Persona",
+   "plain": "Entries filed on the persona shelf: the far end is a public face made to be looked at, and the tie is what the looking does."
+  },
+  {
+   "id": "the-character-shelf",
+   "title": "Top 8: The Person Made of Ink",
+   "home_title": "The Person Made of Ink",
+   "home_hook": "A character can be answered by anybody and still never answer back.",
+   "dek": "The character shelf is for figures written, drawn or performed into existence: the ones whose whole body is a text, a frame or a puppet.",
+   "standfirst": "Every character on this shelf can be known by millions at once and meet none of them. The eight below are filed on the character shelf, where the far end is a made figure rather than a public person. They are ranked by how clearly the entry shows what a made figure can and cannot return.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [
+    "character",
+    "fictional",
+    "puppet",
+    "cartoon",
+    "mask"
+   ],
+   "media": [],
+   "cats": [
+    "character"
+   ],
+   "sections": [],
+   "tags": [
+    "character",
+    "fiction"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Character",
+   "plain": "Entries filed on the character shelf: a figure written or drawn into existence, available to anybody and unable to answer."
+  },
+  {
+   "id": "the-companion-shelf",
+   "title": "Top 8: The One Kept Beside You",
+   "home_title": "The One Kept Beside You",
+   "home_hook": "Some ties are kept in the room, not on a stage.",
+   "dek": "The companion shelf collects the figures and things kept close: imaginary friends, devices, assistants and small voices that share the everyday.",
+   "standfirst": "A companion does not need a crowd. The eight below are filed on the companion shelf, where the far end is something kept near - a drawn friend, a talking object, a character who lives in the same hours you do. They are ranked by how sharply the entry shows what the nearness is made of.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [
+    "companion",
+    "friend",
+    "device",
+    "toy"
+   ],
+   "media": [],
+   "cats": [
+    "companion"
+   ],
+   "sections": [],
+   "tags": [
+    "companion",
+    "intimacy"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Companion",
+   "plain": "Entries filed on the companion shelf: the far end is something kept close, in the room rather than on a stage."
+  },
+  {
+   "id": "the-institution-shelf",
+   "title": "Top 8: The Building Knows Your Name",
+   "home_title": "The Building Knows Your Name",
+   "home_hook": "An institution can feel like a person when it has learned the right tone.",
+   "dek": "The institution shelf is for ties to companies, schools, clubs, churches, fandom organisations and formats that speak with one voice.",
+   "standfirst": "An institution is made of people, but it can address you as one thing. The eight below are filed on the institution shelf: the far end is an organisation or a collective that keeps a voice and a welcome ready. They are ranked by how clearly the entry shows who is doing the speaking.",
+   "kicker": "Daily edition",
+   "law": 3,
+   "keywords": [
+    "institution",
+    "company",
+    "club",
+    "church",
+    "format"
+   ],
+   "media": [],
+   "cats": [
+    "institution"
+   ],
+   "sections": [],
+   "tags": [
+    "institution",
+    "power"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Institution",
+   "plain": "Entries filed on the institution shelf: an organisation or collective that addresses a reader as one voice."
+  },
+  {
+   "id": "the-cosmology-shelf",
+   "title": "Top 8: The World That Explains You",
+   "home_title": "The World That Explains You",
+   "home_hook": "A story of everything is also a story of who you are meant to be.",
+   "dek": "The cosmology shelf collects systems, worlds and stories that offer a whole shape for a life: where the reader belongs and what the far end wants.",
+   "standfirst": "A cosmology does not need a person at the other end; it offers a place in a pattern. The eight below are filed on the cosmology shelf, where the tie is to a total story or a world with rules. They are ranked by how clearly the entry shows what the world asks of the people who live in it.",
+   "kicker": "Daily edition",
+   "law": 3,
+   "keywords": [
+    "world",
+    "story",
+    "myth",
+    "pattern",
+    "cosmology"
+   ],
+   "media": [],
+   "cats": [
+    "cosmology"
+   ],
+   "sections": [],
+   "tags": [
+    "cosmology",
+    "story"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Cosmology",
+   "plain": "Entries filed on the cosmology shelf: the far end is a total story or world that offers the reader a place in a pattern."
+  },
+  {
+   "id": "the-officer-shelf",
+   "title": "Top 8: The Voice That Holds the Room",
+   "home_title": "The Voice That Holds the Room",
+   "home_hook": "An office gives one voice the right to be heard first.",
+   "dek": "The officer shelf collects teachers, clinicians, officials, clergy, coaches and others whose role gives their voice an authority a stranger did not earn.",
+   "standfirst": "An officer does not have to be liked to be attended to. The eight below are filed on the officer shelf, where the far end speaks from a role with duties attached. They are ranked by how clearly the entry shows what the office gives and what it cannot replace.",
+   "kicker": "Daily edition",
+   "law": 7,
+   "keywords": [
+    "officer",
+    "teacher",
+    "coach",
+    "clergy",
+    "official"
+   ],
+   "media": [],
+   "cats": [
+    "officer"
+   ],
+   "sections": [],
+   "tags": [
+    "officer",
+    "authority"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Officer",
+   "plain": "Entries filed on the officer shelf: the far end speaks from a role or office that carries authority and duties."
+  },
+  {
+   "id": "the-predator-shelf",
+   "title": "Top 8: The Eye That Learns You",
+   "home_title": "The Eye That Learns You",
+   "home_hook": "Some attention is an appetite wearing a friendly voice.",
+   "dek": "The predator shelf is for ties that turn toward harm: stalking, swatting, doxxing, harassment and the industries that organise them.",
+   "standfirst": "Not every one-sided tie is harmless and not every danger arrives announced. The eight below are filed on the predator shelf, where the far end uses the tie as a route to power over the near side. They are ranked by how clearly the entry shows the mechanism without turning the people harmed into spectacles.",
+   "kicker": "Daily edition",
+   "law": 7,
+   "keywords": [
+    "stalker",
+    "harassment",
+    "doxxing",
+    "swatting",
+    "predator"
+   ],
+   "media": [],
+   "cats": [
+    "predator"
+   ],
+   "sections": [],
+   "tags": [
+    "predator",
+    "harm"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Predator",
+   "plain": "Entries filed on the predator shelf: a one-sided tie used as a route to harass, expose or control the near side."
   }
  ]
 }

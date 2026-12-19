@@ -1,0 +1,9 @@
+{
+ "_note": "STATEFUL. One record per UTC day: the encyclopedia entry shown as Today's file. An entry is not shown again until the whole encyclopedia has cycled; written by tools/editor.py. Do not regenerate or delete - the sequence is the record.",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "entry": "rin-tin-tin"
+  }
+ ]
+}

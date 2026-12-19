@@ -1,0 +1,58 @@
+{
+ "_note": "STATEFUL. One record per UTC day: the fresh wire headlines shown on /today/ and the front brief. URLs and titles are never repeated on a later day; written by tools/editor.py. Do not regenerate or delete - the sequence is the record.",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "title": "Rob Lowe’s Son Johnny Slams Viral Post About Late Cousin’s Death: ‘Read a Room’",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLTlERXZVclFtZjVIVzdCZnZWckllaEhSNVdwM0Zic19KYnZPN0JDdWg5cHFiUTFldVhZSHd2T2lqSUxPWVBNQi12RVVjclJnVWFMdVdxb3NvaTM0dzJRQkhiX0dzV1NneTFoWHpmYk1iYTk4OV9yYWJXVEVTNnVzSzBqRWMzVkkxOWVEWTlXUHJHTHpxZjY3YkdrRlBlUHBhcTJ0dXRnNGg?oc=5",
+     "publisher": "Parade Magazine",
+     "at": "2026-12-19T18:01:46+00:00",
+     "query": "celebrity death",
+     "group": "Mourning & memory"
+    },
+    {
+     "title": "Strictly fans hail \"incredible\" Ellie Taylor as she marks final episode of It Takes Two",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1hOYXdzVUJJMjAxbVFwQUxTVEF1ejJJQldHaG1KcFNqZGFvbmtQTi03QmVMNEZhUmFjTk5TMnhvVmNsVGZ3TGxBZEtLcG96N3JEX3JHNXRsTEcxQmdTWTlxVERLalJkUUgtOHRKaXEwYXZ6NDdua2YzR3VvcDF6bTZjeFdUVUJHSmFkaGtmYWRtSHZxOUh1SHdhMjU?oc=5",
+     "publisher": "Digital Spy",
+     "at": "2026-12-19T16:16:06+00:00",
+     "query": "reality TV fandom",
+     "group": "Reality & TV"
+    },
+    {
+     "title": "- May Jeong Reveals Harassment After Taylor Swift Profile",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kUGJ6ZzFKZHp5cE5EUXZBcGltc3FIV25QREQ0ZHFhY1BMVTQ4cHRxY0FpRTBVR0h0aTFBX3R3VER3dmI1NWdrS0s0cmFyU1k3ZE9YbDl3bDlEbWpPWlVadHI4bjRUZnBNSHJfenZIa2Y?oc=5",
+     "publisher": "HOLR Magazine",
+     "at": "2026-12-19T14:38:04+00:00",
+     "query": "celebrity fandom",
+     "group": "Fans & fandom"
+    },
+    {
+     "title": "Bigg Boss 20: Cricketer Sandeep Sharma backs Gullu ahead of Grand Finale, Urges fans to vote",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYnpwNVZiQUF2TUphdDlqajAwRjdTLVNNdVhFd2pxS21MNC1JVklWaVpYRUhONENSc2dfNXpZZl9FcG44OFpjQ2hFaEpNTFFkTkFEcXVUSFFZUDE4enJ5MXVsTm85T05sRnZNS1JxTXBCVktKSFVjTGdMX0JRSG85bkRpOFgyc2ZFb3M2eTVRWWFYcXNqekVNWC1WNkxKeWFBbGFhQ0VVYWV1UnJiR3hQRmRwbUR5bDk1T245LU96cDZxRGFDdzB2ckl0R3NaeXNQNXFXUHBCUFRUZGl3LTFiZUttd1hBeFdq?oc=5",
+     "publisher": "Business Upturn",
+     "at": "2026-12-19T12:31:31+00:00",
+     "query": "celebrity fandom",
+     "group": "Fans & fandom"
+    },
+    {
+     "title": "What counts as an AI Reel? Instagram AI label rules for Indian creators",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYkF4T3pHRGVuTlFUWDBnS29vbGFMWGtNQnVBcDJEN1BzQXIzZnFKUkEzRlFNYjh2Y01QLTBlMnNKNzVENWNJeUJxcUJfcHpsOFk3WmF6VFoxSTVHVVpnS0V5ZDYtOXVfVG85dDBRYTgycmwxNUVPODNpVFJvTmd2Z3I3cnlmT3BYOEUxLWhIWWxYdmY3M1HSAZYBQVVfeXFMTmJBeE96R0Rlbk5RVFgwZ0tvb2xhTFhrTUJ1QXAyRDdQc0FyM2ZxSlJBM0ZRTWI4dmNNUC0wZTJzSjc1RDVjSXlCcXFCX3B6bDhZN1phelRaMUk1R1VaZ0tFeWQ2LTl1X1RvOXQwUWE4MnJsMTVFTzgzaVRSb05ndmdyN3J5Zk9wWDhFMS1oSFlsWHZmNzNR?oc=5",
+     "publisher": "Buzzincontent",
+     "at": "2026-12-19T12:28:00+00:00",
+     "query": "virtual influencer",
+     "group": "Virtual figures"
+    },
+    {
+     "title": "3 Essential Add-Ons Every Sports Fan Needs",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWk9ualRnQ2ZJMi1QSTREbXRmX2xhTDVtdW91TW9wVE1nVUFsTDJ3TmRTY1ZtNDU5cVdIX1pMZTh1ZGNLOVl0dVpiTlN5eFB6eEl2Y09KT2Vyc2tJYVEwU0lTRl9LSE1MbWRneHNNZTJUaEQyTHkybmNxMy1yR252a3VDUUZtZw?oc=5",
+     "publisher": "Stadium Talk",
+     "at": "2026-12-19T12:16:09+00:00",
+     "query": "sports fans",
+     "group": "Sport & crowds"
+    }
+   ]
+  }
+ ]
+}

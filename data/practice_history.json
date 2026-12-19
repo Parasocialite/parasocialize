@@ -1,0 +1,9 @@
+{
+ "_note": "STATEFUL. One record per UTC day: the practice shown in the daily know-how. A practice is not shown again until the whole bank has cycled; written by tools/editor.py. Do not regenerate or delete - the sequence is the record.",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "practice": "write-the-other-side-first"
+  }
+ ]
+}

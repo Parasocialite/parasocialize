@@ -1,0 +1,285 @@
+{
+ "_note": "The daily know-how bank. Each practice is original editorial guidance from this site, not a factual claim about the world; `entry` links to an encyclopedia entry where the idea is documented. The editor picks one unused practice per UTC day (least recently used once the bank has cycled) and records it in data/practice_history.json, so the same practice does not repeat until every other one has been used. Write practices in plain, safe, non-clinical language; never promise a diagnosis or a cure.",
+ "practices": [
+  {
+   "id": "name-the-shelf",
+   "title": "Name the shelf before you judge the tie",
+   "body": "Before calling a one-sided attachment good, bad, sad or fake, name what is on the other end: a persona, a character, a companion, a world, an institution, an officer, a predator or a cosmology. Then name what is happening: a bond, a contest, an archive, a harm.",
+   "try": "Write one sentence: 'The far end is a ___, and what I do is ___.' Keep it somewhere you can read it again.",
+   "entry": "parasocial-interaction"
+  },
+  {
+   "id": "ask-who-answers",
+   "title": "Ask who actually answers",
+   "body": "A reply is not proof of a person. Ask who composed it: the performer, a team, a template, a secretary, or a character licensing its name. The answer can still be meaningful without being the whole person.",
+   "try": "Next time a reply lands, label the source: person, team, character or machine.",
+   "entry": "the-shadow"
+  },
+  {
+   "id": "let-a-character-be-a-character",
+   "title": "Let a character be a character",
+   "body": "When a character turns toward the camera, notice that the turn is a scripted gift. You can love the gesture without treating it as recognition.",
+   "try": "Say what the gesture does for the story, then say what it did for you.",
+   "entry": "the-fourth-wall"
+  },
+  {
+   "id": "two-questions-before-sharing",
+   "title": "Two questions before sharing a detail",
+   "body": "Before posting a detail about a real person, ask: Is this already published? Does it concern their work or their private life? A one-sided tie never needs a private address to stay real.",
+   "try": "If the answer to the second question is 'private life', leave it out.",
+   "entry": "doxxing"
+  },
+  {
+   "id": "check-the-profit-line",
+   "title": "Trace who is paid when you answer",
+   "body": "When a brand speaks in the first person, follow the tone back to the business. A warm voice is a decision before it is a friend.",
+   "try": "Ask: who gets paid if I reply, subscribe, or stay on this page one more minute?",
+   "entry": "the-brand-as-character"
+  },
+  {
+   "id": "name-the-feeling-being-sold",
+   "title": "Name the feeling being sold",
+   "body": "Paid intimacy is not fake by default. The useful question is whether the payment buys a performance or a claim on your actual time, money and attention.",
+   "try": "List what you receive and what it costs per month. Decide with both numbers in view.",
+   "entry": "paid-intimacy"
+  },
+  {
+   "id": "grief-has-an-owner",
+   "title": "Grief has an owner",
+   "body": "When a death becomes content, ask who is speaking and who is being spoken about. You can keep your own grief without buying the official version.",
+   "try": "Find one piece of your own memory of the person that no outlet has touched. That one is yours.",
+   "entry": "grief-extraction"
+  },
+  {
+   "id": "leave-a-reply-alone",
+   "title": "Leave an unanswered gesture alone",
+   "body": "If a creator has not asked for contact, do not supply it. Watching is not an invitation to arrive.",
+   "try": "When you feel the urge to reach out uninvited, write the message in a private note instead and wait a day.",
+   "entry": "stalker-law"
+  },
+  {
+   "id": "the-reciprocity-test",
+   "title": "Use the reciprocity test without turning it into a verdict",
+   "body": "A tie is reciprocated when the far end would notice and act on its own if it stopped. A one-sided tie is not lesser for failing that test; it is a different shape.",
+   "try": "For one tie you care about, answer: would the far side be missed if it stopped, and could it answer at all?",
+   "entry": "the-dog"
+  },
+  {
+   "id": "list-what-it-cannot-give",
+   "title": "List what a one-sided tie cannot give",
+   "body": "Name the things a one-sided tie does not give: a reply from the person, a claim on their time, a right to be remembered. Then check whether you are still glad to keep it.",
+   "try": "Write two columns: what it gives me / what it cannot. Read both before deciding what to do.",
+   "entry": "parasocial-consent"
+  },
+  {
+   "id": "check-the-recording",
+   "title": "A recording is not a conversation",
+   "body": "Notice when a voice you love is a preserved object. A recording can be kept and cherished without being asked to answer.",
+   "try": "When you play an old recording, say to yourself what it is: a tape, a take, a time that has passed.",
+   "entry": "krapp-last-tape"
+  },
+  {
+   "id": "read-the-frame-note",
+   "title": "Read what the picture is a picture of",
+   "body": "When a story shows you an image, ask who made it and what it actually shows. A caption that describes the frame is doing its job; a caption that describes the story is selling you something.",
+   "try": "Cover the headline and describe the image in one sentence. Then look at the headline again.",
+   "entry": "the-mourning-merch"
+  },
+  {
+   "id": "make-your-own-archive",
+   "title": "Keep a piece of the tie where a platform cannot reach it",
+   "body": "A private archive is harder to sell back to you. Keep the things a tie gave you in a place you control.",
+   "try": "Save one page, note or image to a folder on your own device, with the date you first cared about it.",
+   "entry": "the-archivist"
+  },
+  {
+   "id": "notice-the-pause",
+   "title": "Notice the pause before you fill it",
+   "body": "A show that pauses for you is teaching you to answer. Notice the pause before you fill it; you do not owe a reply to a script.",
+   "try": "The next time a programme asks 'will you help?', wait until it answers for you and see how that feels.",
+   "entry": "blues-clues"
+  },
+  {
+   "id": "decide-what-it-is-worth",
+   "title": "Decide in advance what a tie is worth a month",
+   "body": "A subscription is a budget line, not a confession. Decide what the tie is worth before the next tier offer arrives.",
+   "try": "Set a monthly number in advance and check every recurring payment against it.",
+   "entry": "twitch-subs"
+  },
+  {
+   "id": "keep-the-work-refuse-the-person",
+   "title": "You can keep the work and refuse the person",
+   "body": "A record that names both the work and the person lets you tell them apart. Liking a made thing does not require defending everything its maker does.",
+   "try": "Write the work on one line and the person on another. Decide separately what each one gets from you.",
+   "entry": "the-fanfic-writer"
+  },
+  {
+   "id": "write-the-other-side-first",
+   "title": "Write the other side's point first",
+   "body": "When a fandom argument starts, write the other person's point in one sentence. If you cannot, you are not arguing with them yet.",
+   "try": "Before posting, sum up the other view so fairly that its holder would nod.",
+   "entry": "fandom-wars"
+  },
+  {
+   "id": "leave-the-room",
+   "title": "A pile-on is a crowd with a target",
+   "body": "When a thread turns into a hunt, closing the tab is a complete response. You do not have to be the last reasonable voice in a room built to escalate.",
+   "try": "Mute the thread and do one thing that does not involve the screen.",
+   "entry": "fandom-doxxing"
+  },
+  {
+   "id": "read-what-the-trial-renews",
+   "title": "Read what the free trial renews into",
+   "body": "If a service opens by promising closeness, read the renewal line before you say yes. Attention has a price even when the first month is free.",
+   "try": "Find the renewal price and the cancellation step before you enter payment details.",
+   "entry": "free-trial-bait"
+  },
+  {
+   "id": "visibility-is-not-access",
+   "title": "Visibility is not access",
+   "body": "Seeing everything a person posts is not knowing them. Visibility is a surface; a person is not the surface.",
+   "try": "When you feel close to someone online, ask what you know that they chose to publish.",
+   "entry": "parasocial-problem"
+  },
+  {
+   "id": "make-the-tie-safe",
+   "title": "A safe tie leaves the far side freer",
+   "body": "A safe one-sided tie leaves the other person freer, not smaller. If keeping it requires controlling someone, it is not a safe tie.",
+   "try": "Ask: does keeping this tie make anyone's life more closed? If yes, change what you are doing.",
+   "entry": "parasocial-consent"
+  },
+  {
+   "id": "notice-the-office-speaking",
+   "title": "Notice when an office is speaking",
+   "body": "When a leader speaks as if they know you, ask which office is speaking and who is left outside the room.",
+   "try": "Name the institution behind the voice before you decide how close it feels.",
+   "entry": "the-politician"
+  },
+  {
+   "id": "let-a-copy-be-a-copy",
+   "title": "Let a copy be a copy",
+   "body": "A synthetic voice can hold a memory, but it cannot consent to what you ask of it. Say that it is a copy, then decide what you want from the copy.",
+   "try": "Label the synthetic thing out loud: 'This is a model of the voice, not the person.'",
+   "entry": "deepfake-grief"
+  },
+  {
+   "id": "give-it-a-job",
+   "title": "Let a one-sided tie be a window, not a door",
+   "body": "One-sided ties are good at showing you something: a place, a craft, a way of seeing. Let them inspire the work without replacing the people around you.",
+   "try": "Make or do one small thing the tie moved you toward, then show it to one real person.",
+   "entry": "the-amateur-hour"
+  },
+  {
+   "id": "check-the-fangs",
+   "title": "Check when it stops feeling like yours",
+   "body": "When an attachment starts to feel like surveillance, look for the moment it stopped being yours. Safety includes your own boundaries and the boundaries of others.",
+   "try": "List one line you will not cross for the tie, and one person you will tell if it gets close.",
+   "entry": "the-ultra"
+  },
+  {
+   "id": "ask-what-was-guessed",
+   "title": "Ask what was recorded and what was guessed",
+   "body": "A device that answers in a voice is still a device. Notice which parts of the answer were gathered from you and which parts were invented for the room.",
+   "try": "Before trusting an assistant's 'memory' of you, check whether you actually told it that thing.",
+   "entry": "the-phone"
+  },
+  {
+   "id": "use-the-name-as-a-tool",
+   "title": "Use a fictional name as a tool, not a verdict",
+   "body": "Calling a real thing by a fictional name can help you see its shape. But let the name stay a tool; a label is not a diagnosis of the person who keeps the tie.",
+   "try": "Compare what the fictional name reveals with what it hides, and write one line of each.",
+   "entry": "don-quixote"
+  },
+  {
+   "id": "the-letter-you-cannot-send",
+   "title": "Write the letter you cannot send",
+   "body": "A letter to a listener who cannot answer is a real conversation with yourself. Keep it, and do not confuse it for a reply.",
+   "try": "Write five lines to someone who cannot answer. Keep the page; do not send it anywhere.",
+   "entry": "dear-kitty"
+  },
+  {
+   "id": "keep-people-who-can-disagree",
+   "title": "Keep close the people who can disagree with you",
+   "body": "A figure who cannot refuse is not a friend. Notice who around you can disagree with you, and keep those people close.",
+   "try": "Ask one friend for an honest opinion on something this week, and thank them for the part you did not want to hear.",
+   "entry": "the-imaginary-friend"
+  },
+  {
+   "id": "who-is-the-audience",
+   "title": "Notice when you have become the audience",
+   "body": "If you feel watched, check whether you are the audience or the person being sold something. The room can be aimed at you without being on your side.",
+   "try": "Name what the format wants from you: attention, money, agreement, or your silence.",
+   "entry": "the-audience"
+  },
+  {
+   "id": "let-old-work-be-old",
+   "title": "Let an old thing belong to its decade",
+   "body": "A thing made in another decade belongs to its decade. You can love it and still let it be old, with the limits that came with it.",
+   "try": "Name one thing the work could not have known and one thing it saw clearly.",
+   "entry": "the-fan-magazine"
+  },
+  {
+   "id": "count-the-clues",
+   "title": "Notice what a puzzle asks you to believe",
+   "body": "A club, a code or a badge can make a story feel addressed to you alone. Notice the work you had to do to make it fit; the effort was part of the design.",
+   "try": "Next time a puzzle asks you to do some decoding, write down what you supplied yourself.",
+   "entry": "superman-comic"
+  },
+  {
+   "id": "keep-a-second-shelf",
+   "title": "Keep a second shelf",
+   "body": "Put one piece of the record where a platform cannot reach it. A saved page or a printed copy is a small kind of freedom.",
+   "try": "Download or print one entry or page you would miss if it vanished, and keep it locally.",
+   "entry": "the-icon"
+  },
+  {
+   "id": "define-the-word",
+   "title": "Use the word precisely",
+   "body": "Use 'parasocial' for a tie that runs one way. It is not a synonym for fake, sad or stupid, and it is not an insult to the person who feels it.",
+   "try": "Replace 'parasocial' in one sentence with a plain description of who cannot answer, and see if the sentence still holds.",
+   "entry": "parasocial-interaction"
+  },
+  {
+   "id": "read-the-standard-first",
+   "title": "Read the standard before asking what you are owed",
+   "body": "The clerk keeps the record; the record is not owed to you personally. Ask what the standard is before asking what a page should do for you.",
+   "try": "Start at a page's sources and see what it promises before you decide whether you like it.",
+   "entry": "the-clerk"
+  },
+  {
+   "id": "take-the-true-part",
+   "title": "Take the true part and leave the rest",
+   "body": "A one-sided tie can give you something true even when it was made to sell something. Take the true part and leave the rest.",
+   "try": "Name one true thing the tie gave you and one thing it was trying to sell you.",
+   "entry": "the-answered-machine"
+  },
+  {
+   "id": "notice-the-machining",
+   "title": "Notice what was machined and what was attended to",
+   "body": "A response delivered at scale has to be cheap to produce. Ask what was actually attended to in a reply and what was a template wearing a first-person voice.",
+   "try": "Compare a reply you received with the same line said by a different account; if both fit, notice that.",
+   "entry": "the-reply-heres-watching"
+  },
+  {
+   "id": "close-the-loop-with-a-person",
+   "title": "Close the loop with one real person",
+   "body": "Tell one actual person what a fictional one helped you understand. A one-sided tie is a bridge, not a destination.",
+   "try": "Send one message today that begins: 'I read something that made me think of you.'",
+   "entry": "the-neighbour"
+  },
+  {
+   "id": "the-pause-is-data",
+   "title": "Notice who is allowed to correct you",
+   "body": "In a classroom, a clinic or a chat, notice whether the other side can correct you, and whether you can correct it. A one-sided channel is a poor place to test what is true.",
+   "try": "Before relying on a one-sided source for a fact, find one two-way source that can answer a question.",
+   "entry": "the-teacher"
+  },
+  {
+   "id": "write-tomorrows-question",
+   "title": "Write tomorrow's question tonight",
+   "body": "The best use of a daily record is to give you better questions. End the day by writing one question the record left open, then look for one entry that speaks to it.",
+   "try": "Write one open question in a note and open exactly one encyclopedia page about it.",
+   "entry": "live-commentary"
+  }
+ ]
+}

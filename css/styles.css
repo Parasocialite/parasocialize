@@ -2863,3 +2863,111 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
   .t8card-art{height:74px;min-height:0;align-self:start}
   .t8card-art img{height:100%;min-height:0}
 }
+
+/* ---------- daily brief (front) and /today/ ---------- */
+.daily-brief{padding-top:36px}
+.daily-brief-head{display:flex;flex-wrap:wrap;justify-content:space-between;
+  align-items:flex-end;gap:12px 24px;border-top:1px solid var(--line);
+  padding-top:24px;margin-bottom:18px}
+.daily-brief-head h2{font-family:var(--serif);font-weight:900;
+  font-size:clamp(1.5rem,2.8vw,2.05rem);letter-spacing:-.025em;line-height:1.08;
+  margin:4px 0 0}
+.daily-brief-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr) minmax(0,.9fr);
+  gap:16px;align-items:start}
+.daily-brief-col{padding:16px 18px;border:1px solid var(--line);
+  border-radius:12px;background:var(--bg2);min-width:0}
+.daily-brief-k{font-family:var(--label);font-size:.5rem;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--hot);margin:0 0 12px}
+.daily-wire{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.daily-wire .today-wire-item + .today-wire-item{padding-top:10px;
+  border-top:1px solid var(--line)}
+.today-wire-item{display:grid;gap:3px;min-width:0}
+.today-wire-group{font-family:var(--label);font-size:.46rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--dimmer)}
+.today-wire-item a{font-family:var(--serif);font-size:.92rem;line-height:1.32;
+  color:var(--paper);text-decoration:none}
+.today-wire-item a:hover{color:var(--hot)}
+.today-wire-meta{font-family:var(--label);font-size:.48rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--dimmer)}
+.daily-file{display:flex;gap:12px;align-items:flex-start}
+.daily-file-art{flex:none;width:84px;height:84px;border-radius:8px;
+  overflow:hidden;border:1px solid var(--line);background:var(--bg)}
+.daily-file-art img{display:block;width:100%;height:100%;object-fit:cover}
+.daily-file-title{font-family:var(--serif);font-weight:700;font-size:1.04rem;
+  line-height:1.2;color:var(--paper);text-decoration:none}
+.daily-file-title:hover{color:var(--hot)}
+.daily-file-what{font-size:.84rem;line-height:1.45;color:var(--dim);
+  margin:5px 0 0}
+.daily-brief-prac h3{font-family:var(--serif);font-weight:700;font-size:1.04rem;
+  line-height:1.25;margin:0 0 6px}
+.daily-brief-prac h3 a{color:var(--paper);text-decoration:none}
+.daily-brief-prac h3 a:hover{color:var(--hot)}
+.daily-brief-prac p{font-size:.84rem;line-height:1.5;color:var(--dim);
+  margin:0 0 8px}
+.today-link a{font-family:var(--label);font-size:.52rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--hot);text-decoration:none;
+  border-bottom:1px solid var(--line);padding-bottom:2px}
+.today-link a:hover{border-color:var(--hot)}
+.today-hero{padding-bottom:20px}
+.today-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);
+  gap:18px;align-items:start}
+.today-card{border:1px solid var(--line);border-radius:14px;background:var(--bg2);
+  padding:22px 24px;min-width:0}
+.today-card h2{font-family:var(--serif);font-weight:800;
+  font-size:clamp(1.3rem,2.1vw,1.65rem);line-height:1.12;letter-spacing:-.02em;
+  margin:4px 0 10px}
+.today-card h2 a{color:var(--paper);text-decoration:none}
+.today-card h2 a:hover{color:var(--hot)}
+.today-card p{font-size:.92rem;line-height:1.55;color:var(--dim);
+  margin:0 0 10px}
+.today-note{font-size:.8rem !important;color:var(--dimmer) !important}
+.today-wire-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:0}
+.today-wire-list .today-wire-item{padding:12px 0;border-top:1px solid var(--line)}
+.today-wire-list .today-wire-item:first-child{border-top:0;padding-top:0}
+.today-wire-list .today-wire-item a{font-size:1.04rem}
+.today-try{padding:10px 12px;border-left:2px solid var(--hot);
+  background:rgba(0,0,0,.12);border-radius:4px;margin-top:12px !important;
+  color:var(--paper) !important}
+.today-try b{font-family:var(--label);font-size:.48rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--hot);margin-right:6px}
+.today-know-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);
+  gap:18px;align-items:start}
+.today-side{display:grid;gap:18px}
+.today-file-art{margin:0 0 16px;border:1px solid var(--line);border-radius:10px;
+  overflow:hidden;background:var(--bg)}
+.today-file-art img{display:block;width:100%;max-height:360px;object-fit:cover}
+.today-fig-art{margin:0 0 14px;width:130px;border:1px solid var(--line);
+  border-radius:10px;overflow:hidden;background:var(--bg)}
+.today-fig-art img{display:block;width:100%;height:96px;object-fit:cover}
+.today-show{font-family:var(--label);font-size:.52rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--dimmer);margin-top:-4px !important}
+.today-detail b{font-family:var(--label);font-size:.5rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--hot);margin-right:4px}
+.today-t8-list{margin:8px 0 12px;padding-left:20px;display:grid;gap:5px}
+.today-t8-list a{font-size:.88rem;line-height:1.4;color:var(--paper);
+  text-decoration:none;border-bottom:1px solid transparent}
+.today-t8-list a:hover{color:var(--hot);border-color:var(--hot)}
+.today-ways-sec{padding-top:32px}
+.today-ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.today-way{display:flex;flex-direction:column;gap:5px;padding:14px;
+  border:1px solid var(--line);border-radius:12px;background:var(--bg2);
+  text-decoration:none;min-width:0;transition:border-color .18s}
+.today-way:hover{border-color:var(--hot)}
+.today-way-sign{font-family:var(--label);font-size:.48rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--hot)}
+.today-way b{font-family:var(--serif);font-size:.9rem;line-height:1.3;
+  color:var(--paper);font-weight:700}
+.today-way-meta{font-family:var(--label);font-size:.46rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--dimmer)}
+.today-way-go{font-family:var(--label);font-size:.48rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--hot);margin-top:auto;padding-top:4px}
+.today-commons{margin:22px 0 0}
+@media (max-width:980px){
+  .daily-brief-grid,.today-grid,.today-know-grid{grid-template-columns:1fr}
+  .today-ways{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .daily-file{flex-direction:column}
+  .daily-file-art{width:100%;height:150px}
+  .today-card{padding:18px 16px}
+}

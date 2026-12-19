@@ -69,6 +69,10 @@ THEMES = DATA / "top8_themes.json"
 FEATURES = DATA / "features.json"
 TOP8_HISTORY = DATA / "top8_history.json"
 PSOTD_HISTORY = DATA / "parasocialite_history.json"
+PRACTICES = DATA / "practices.json"
+KNOWLEDGE_HISTORY = DATA / "knowledge_history.json"
+PRACTICE_HISTORY = DATA / "practice_history.json"
+WIRE_HISTORY = DATA / "wire_history.json"
 
 UA = "Mozilla/5.0 (compatible; ParasocializeEditor/1.0)"
 QUERIES = (
@@ -82,7 +86,62 @@ QUERIES = (
     ("fan mail", "when:14d"),
     ("sports fans", "when:3d"),
     ("theatre fandom", "when:14d"),
+    ("parasocial relationships", "when:7d"),
+    ("chatbot companion", "when:7d"),
 )
+# The daily wire groups. Every fresh headline carries the query that found it
+# and a plain group label, so a reader sees why it is on a parasocial site.
+# `cap` is the most items one group may take in a day; six items total.
+WIRE_GROUPS = {
+    "parasocial": ("The tie itself", 2),
+    "parasocial relationships": ("The tie itself", 2),
+    "celebrity fandom": ("Fans & fandom", 2),
+    "K-pop fandom": ("Fans & fandom", 1),
+    "AI companion": ("AI & companions", 2),
+    "chatbot companion": ("AI & companions", 2),
+    "virtual influencer": ("Virtual figures", 1),
+    "fan mail": ("Letters & replies", 1),
+    "reality TV fandom": ("Reality & TV", 1),
+    "theatre fandom": ("Stage & screen", 1),
+    "sports fans": ("Sport & crowds", 1),
+    "celebrity death": ("Mourning & memory", 1),
+}
+WIRE_DEFAULT_GROUP = ("The wire", 1)
+WIRE_LIMIT = 6
+# Each group only takes a headline whose own title supports the label: an RSS
+# query for "fan mail" also returns a story about a football fan, and a wire
+# called "Letters & replies" cannot carry that. Empty tuple means any title.
+WIRE_GROUP_TERMS = {
+    "The tie itself": ("parasocial",),
+    "Fans & fandom": ("fan", "fans", "fandom", "stan", "stans", "k-pop",
+                      "idol", "idols", "army", "swiftie", "celebrity",
+                      "stalker", "sasaeng", "superfan", "harassment"),
+    "AI & companions": ("chatbot", "chatbots", "companion", "companions",
+                        "ai", "artificial", "virtual", "robot", "replika",
+                        "girlfriend", "boyfriend"),
+    "Virtual figures": ("influencer", "influencers", "virtual", "avatar",
+                        "vtuber", "ai", "digital"),
+    "Letters & replies": ("letter", "letters", "fan mail", "mail",
+                          "autograph", "autographs", "wrote", "writing",
+                          "reply", "replies"),
+    "Reality & TV": ("reality", "tv", "television", "strictly", "bachelor",
+                     "survivor", "housewives", "contestant", "contestants",
+                     "finale", "season", "episode"),
+    "Stage & screen": ("theatre", "theater", "stage", "musical", "broadway",
+                       "west end", "actor", "actress", "play", "fan", "fans"),
+    "Sport & crowds": ("fan", "fans", "crowd", "crowds", "supporters",
+                       "supporter", "stadium", "stands", "ultras"),
+    "Mourning & memory": ("death", "died", "dies", "funeral", "memorial",
+                          "mourning", "grief", "obituary", "buried"),
+}
+WIRE_BAD = ("top 10", "top ten", "most-searched", "most searched",
+            "horoscope", "quiz", "crossword", "odds", "best bets",
+            "how to watch", "where to watch", "photos", "in pictures",
+            "live updates", "recap", "predictions", "what time",
+            "tv schedule", "streaming guide")
+# Words that are real theme keywords but too ambiguous for matching against a
+# general news headline ("assistant referee" is not an AI assistant).
+NEWS_AMBIGUOUS = {"assistant"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN",
           "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 
@@ -251,10 +310,11 @@ def queue_news() -> list[dict]:
 def gather_news() -> tuple[list[dict], str]:
     live = fetch_google_news()
     if len(live) >= 8:
-        # Keep the freshest 40; the edition only cites a handful.
-        return live[:40], "google-news-rss"
+        # Keep the freshest 80 so the wire can pick fresh items from every
+        # topic group; the edition itself only cites a handful.
+        return live[:80], "google-news-rss"
     fallback = queue_news()
-    return (live + fallback)[:40], ("google-news-rss+queue" if live
+    return (live + fallback)[:80], ("google-news-rss+queue" if live
                                     else "queue-fallback")
 
 
@@ -311,7 +371,18 @@ def last_used_theme(days) -> dict:
     return last
 
 
+def kw_hit(term, text) -> bool:
+    """Word-boundary keyword hit. `ai` must not match `said` or `daily`."""
+    t = str(term or "").strip().lower()
+    if not t:
+        return False
+    return bool(re.search(r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])",
+                          str(text or "").lower()))
+
+
 def theme_match(theme, e, placement) -> tuple[bool, float, int]:
+    if theme.get("all"):
+        return True, 0.0, 0
     text = " ".join(str(e.get(k) or "") for k in
                     ("title", "summary", "significance", "era")).lower()
     media = e.get("medium") or []
@@ -321,7 +392,7 @@ def theme_match(theme, e, placement) -> tuple[bool, float, int]:
     if isinstance(sections, str):
         sections = [sections]
     kw = [k.lower() for k in theme.get("keywords") or []]
-    hits = sum(1 for k in kw if k in text)
+    hits = sum(1 for k in kw if kw_hit(k, text))
     med = 1 if any(m in media for m in (theme.get("media") or [])) else 0
     cat = 1 if placement and placement.get("cat") in (theme.get("cats") or []) else 0
     sec = 1 if any(s in sections for s in (theme.get("sections") or [])) else 0
@@ -349,27 +420,73 @@ def theme_match(theme, e, placement) -> tuple[bool, float, int]:
     return matched, score, hits
 
 
-def choose_theme(themes, news, days, today):
+def theme_supply(theme, entries, placements, used, n=8):
+    """Unseen concrete entries a theme can still draw from."""
+    if theme.get("all"):
+        # The open shelf takes the whole concrete record, unseen first.
+        return sum(1 for e in entries
+                   if concrete(e) and e["id"] not in used)
+    count = 0
+    for e in entries:
+        if not concrete(e) or e["id"] in used:
+            continue
+        ok, _score, _hits = theme_match(theme, e, placements.get(e["id"]))
+        if ok:
+            count += 1
+            if count >= n:
+                break
+    return count
+
+
+def choose_theme(themes, news, days, today, entries=None, placements=None):
     active = [t for t in themes if not t.get("retired")]
-    last = last_used_theme(days)
+    if entries is None:
+        entries = (load(DATA / "encyclopedia.json", {"entries": []})
+                   .get("entries") or [])
+    if placements is None:
+        placements = (load(DATA / "taxonomy_placements.json",
+                           {"assignments": {}}).get("assignments") or {})
+    past = [d for d in days
+            if str(d.get("date"))[:10] != today.isoformat()]
+    last = last_used_theme(past)
+    all_ids = {t["id"] for t in active if t.get("all")}
     recent = {t for t, d in last.items()
-              if d and d != today.isoformat()
+              if t not in all_ids and d
               and (today - datetime.date.fromisoformat(d[:10])).days < 21}
-    pool = [t for t in active if t["id"] not in recent] or active
+    # A theme is eligible when it was not used in the last 21 days AND still
+    # has eight concrete entries that were not shown in the last 21 days.
+    # `used` is the 21-day window, not all history: once every entry has been
+    # used, a theme can return as long as its own shelf has older rows. That
+    # keeps the headline changing daily without repeating an entry inside 21
+    # days (the open shelf is the pressure valve when no specific shelf is
+    # deep enough).
+    used = used_entries(past, 21, today)
+    pool = [t for t in active if t["id"] not in recent]
+    eligible = [t for t in pool
+                if theme_supply(t, entries, placements, used) >= 8]
+    if not eligible:
+        # Should not happen while 207 concrete entries outnumber 21*8, but if
+        # a custom run is short, relax theme recency before theme supply.
+        eligible = ([t for t in active
+                     if theme_supply(t, entries, placements, used) >= 8]
+                    or [t for t in active if t.get("all")] or (pool or active))
     scored = []
-    for t in pool:
+    for t in eligible or (pool or active):
         s = 0.0
         words = [str(k).lower() for k in
-                 (t.get("keywords") or []) + (t.get("tags") or [])]
+                 (t.get("keywords") or []) + (t.get("tags") or [])
+                 if str(k).lower() not in NEWS_AMBIGUOUS]
         for n in news:
             text = (n["title"] + " " + n.get("publisher", "")).lower()
-            if any(w and w in text for w in words):
+            if any(w and kw_hit(w, text) for w in words):
                 s += recency_weight(n)
-        # A theme never used is preferred at equal score; the hash breaks ties
-        # so two quiet days do not pick the same theme.
-        used = last.get(t["id"], "")
-        scored.append((s, used == "", used, stable(today, t["id"]), t))
-    scored.sort(key=lambda x: (-x[0], not x[1], x[2], x[3]))
+        # Prefer a specific theme over the open shelf at equal news score,
+        # then a theme never used, then the least recently used, then hash.
+        used_on = last.get(t["id"], "")
+        scored.append((s, bool(t.get("all")), used_on,
+                       stable(today, t["id"]), t))
+    scored.sort(key=lambda x: (-x[0], x[1], 0 if x[2] == "" else 1,
+                               x[2], x[3]))
     best = scored[0][4]
     matched = scored[0][0] > 0
     return best, matched
@@ -438,7 +555,8 @@ def choose_figure(figures, news, theme, days, today):
                "stars", "social", "media", "show", "shows", "online",
                "internet", "viral", "news", "people", "world", "new", "today",
                "year", "years", "life", "love", "death", "culture", "public",
-               "digital", "content", "creator", "creators", "audience"}
+               "digital", "content", "creator", "creators", "audience",
+               "assistant"}
 
     fig = dict(m)
     if direct and source:
@@ -479,50 +597,166 @@ def choose_figure(figures, news, theme, days, today):
 
 
 def choose_entries(entries, theme, placements, days, today, n=8):
-    used = used_entries(days, 14, today)
-    candidates, used_candidates, all_entries = [], [], []
-    for e in entries:
-        if not concrete(e):
-            continue
-        p = placements.get(e["id"])
-        ok, score, hits = theme_match(theme, e, p)
-        if not ok:
-            continue
-        rank = score + stable(today, e["id"]) * 0.05
-        row = (rank, e)
-        all_entries.append(row)
-        if e["id"] in used:
-            used_candidates.append(row)
-        else:
-            candidates.append(row)
-    candidates.sort(key=lambda x: -x[0])
-    used_candidates.sort(key=lambda x: -x[0])
-    all_entries.sort(key=lambda x: -x[0])
+    """Eight entries, unseen first; repeats only after the whole pool has run.
 
-    # One entry per display name. Two records can share a title - the corpus
-    # holds two Replika entries, one for the launch and one for the users who
-    # lost them - and a front page carrying the same card title twice reads as
-    # a duplication bug even when both are correct. It also used to collide in
-    # `t8_anchor`, which derives the fragment from the name and refused the
-    # build. Distinct names is the rule; the second record is still reachable
-    # from the first entry's own page.
-    def _add(rows, picked, names):
-        for _, e in rows:
+    Every day before `today` counts: a concrete entry that has already appeared
+    in the daily record is not shown again while any concrete entry is still
+    unseen. When all 207 have been used, the least recently used rows go first,
+    which spaces a return by roughly the size of the pool (about 26 days),
+    never by a seven- or fourteen-day window.
+
+    The theme is only a ranking inside the unseen pool. `choose_theme` refuses
+    a theme with fewer than eight unseen matches, so a normal run fills all
+    eight from its own shelf; if a caller hands in a thinner theme, remaining
+    slots still come from unseen entries rather than a recent repeat.
+    """
+    last = {}
+    for d in days:
+        date = str(d.get("date"))[:10]
+        if date >= today.isoformat():
+            continue
+        for item in d.get("items") or []:
+            eid = str(item)
+            if date > last.get(eid, ""):
+                last[eid] = date
+
+    def _row(e):
+        used_at = last.get(e["id"])
+        p = placements.get(e["id"])
+        ok, score, _hits = theme_match(theme, e, p)
+        rank = (score + stable(today, e["id"]) * 0.05) if ok else -1e9
+        # Unseen first, then the longest-unused; theme score only breaks a tie
+        # between two entries with the same last-used date.
+        return (0 if used_at is None else 1, used_at or "", -rank,
+                e["id"], e, ok)
+
+    rows = [_row(e) for e in entries if concrete(e)]
+    theme_rows = sorted((r for r in rows if r[5]), key=lambda r: r[:4])
+    other_rows = sorted((r for r in rows if not r[5]), key=lambda r: r[:4])
+
+    picked, names = [], set()
+
+    def _add(seq):
+        for r in seq:
             if len(picked) >= n:
                 return
+            e = r[4]
             key = str(e.get("title") or e["id"]).strip().lower()
             if key in names or e in picked:
                 continue
             picked.append(e)
             names.add(key)
 
-    picked, names = [], set()
-    _add(candidates, picked, names)
-    _add(used_candidates, picked, names)
-    _add(all_entries, picked, names)
-    if len(picked) < n:
-        _add([(0.0, e) for e in entries if concrete(e)], picked, names)
-    return picked[:n], bool(candidates)
+    _add(theme_rows)
+    _add(other_rows)
+    return picked[:n], bool(theme_rows)
+
+
+def _norm_title(s) -> str:
+    return re.sub(r"\W+", "", str(s or "").lower())[:80]
+
+
+def choose_knowledge_entry(entries, days, today, exclude_ids=None, n=1):
+    """The daily file: an entry never shown here before, least recent after."""
+    exclude = set(exclude_ids or ())
+    last = {}
+    for d in days:
+        date = str(d.get("date"))[:10]
+        eid = d.get("entry")
+        if not eid or date >= today.isoformat():
+            continue
+        if date > last.get(eid, ""):
+            last[eid] = date
+    pretty = set()
+    try:
+        for it in load(DATA / "images.json", {"items": []}).get("items") or []:
+            gen = it.get("generation") or {}
+            if (it.get("for") == "encyclopedia" and it.get("local")
+                    and (not gen or gen.get("source") ==
+                         "data/simulacrum_prompts.json")):
+                pretty.add(it.get("slug"))
+    except (AttributeError, TypeError):
+        pretty = set()
+    pool = [e for e in entries if e["id"] not in exclude] or list(entries)
+    unused = [e for e in pool if e["id"] not in last]
+    if unused:
+        # A daily file reads better with a real or current-generation image;
+        # use those first while they are still unseen, then any unseen entry.
+        rich = [e for e in unused if e["id"] in pretty]
+        ranked = sorted(rich or unused, key=lambda e: (
+            -stable(today, "file", e["id"]), e["id"]))
+        return ranked[0]
+    ranked = sorted(pool, key=lambda e: (
+        last.get(e["id"], ""), -stable(today, "file", e["id"]), e["id"]))
+    return ranked[0]
+
+
+def choose_practice(practices, days, today):
+    """Today's know-how: unseen until the bank has cycled, then least recent."""
+    last = {}
+    for d in days:
+        date = str(d.get("date"))[:10]
+        pid = d.get("practice")
+        if not pid or date >= today.isoformat():
+            continue
+        if date > last.get(pid, ""):
+            last[pid] = date
+    unused = [p for p in practices if p["id"] not in last]
+    if unused:
+        ranked = sorted(unused, key=lambda p: (
+            -stable(today, "practice", p["id"]), p["id"]))
+        return ranked[0]
+    ranked = sorted(practices, key=lambda p: (
+        last.get(p["id"], ""), -stable(today, "practice", p["id"]), p["id"]))
+    return ranked[0]
+
+
+def choose_wire(news, wire_days, feature_lists, today, limit=WIRE_LIMIT):
+    """Today's fresh wire: unseen URLs/titles, one group cap each, newest first."""
+    seen_urls, seen_titles = set(), set()
+    for d in wire_days:
+        for it in d.get("items") or []:
+            if it.get("url"):
+                seen_urls.add(str(it["url"]))
+            if it.get("title"):
+                seen_titles.add(_norm_title(it["title"]))
+    for L in feature_lists or []:
+        for it in L.get("news") or []:
+            if it.get("url"):
+                seen_urls.add(str(it["url"]))
+            if it.get("title"):
+                seen_titles.add(_norm_title(it["title"]))
+    counts, out = {}, []
+    for n in news:
+        url = str(n.get("url") or "")
+        title = str(n.get("title") or "").strip()
+        if not url.startswith("http") or not title:
+            continue
+        if url in seen_urls or _norm_title(title) in seen_titles:
+            continue
+        group, cap = WIRE_GROUPS.get(str(n.get("query") or ""),
+                                     WIRE_DEFAULT_GROUP)
+        low = title.lower()
+        if any(b in low for b in WIRE_BAD):
+            continue
+        terms = WIRE_GROUP_TERMS.get(group, ())
+        if terms and not any(kw_hit(term, low) for term in terms):
+            continue
+        if counts.get(group, 0) >= cap:
+            continue
+        out.append({
+            "title": title, "url": url,
+            "publisher": str(n.get("publisher") or ""),
+            "at": str(n.get("at") or ""),
+            "query": str(n.get("query") or ""),
+            "group": group,
+        })
+        counts[group] = counts.get(group, 0) + 1
+        seen_urls.add(url)
+        seen_titles.add(_norm_title(title))
+        if len(out) >= limit:
+            break
+    return out
 
 
 def entry_item(e, theme, i):
@@ -614,17 +848,17 @@ def choose_ways(tax, entries, cards, placements, story_places, news, theme,
                 days, today, figure=None, top8_ids=None, image_slugs=None):
     byid = {e["id"]: e for e in entries}
     byslug = {c["slug"]: c for c in cards}
-    used = set()
+    last_used = {}
     for d in days:
-        try:
-            if (today - datetime.date.fromisoformat(str(d.get("date"))[:10])).days > 7:
-                continue
-        except ValueError:
+        date = str(d.get("date"))[:10]
+        if date >= today.isoformat():
             continue
         for p in (d.get("picks") or {}).values():
-            used.add(str(p.get("id")))
-    news_by_cat = {}
+            rid = str(p.get("id"))
+            if date > last_used.get(rid, ""):
+                last_used[rid] = date
     picks = {}
+    chosen = set()
     for cat in tax.get("attachment") or []:
         cid = cat["id"]
         rows = []
@@ -655,8 +889,6 @@ def choose_ways(tax, entries, cards, placements, story_places, news, theme,
             if eid == "crossover" or "definition of the" in why.lower() or \
                     "category-defining" in why.lower():
                 s -= 10
-            if eid in used:
-                s -= 3
             s += stable(today, "way", eid) * 0.02
             rows.append((s, "entry", eid, e))
         for slug, p in story_places.items():
@@ -672,9 +904,8 @@ def choose_ways(tax, entries, cards, placements, story_places, news, theme,
                     set(re.findall(r"[a-z]{4,}", text))) * 0.5
             if image_slugs and slug in image_slugs:
                 # A real photograph is what makes a daily case look like a
-                # front page rather than a bibliography entry. The editorial
-                # reason still decides between photographed stories, but a
-                # photographed story outranks an imageless one at equal prose.
+                # front page rather than a bibliography entry. It is only a
+                # score bonus; the never-repeated rule below still decides.
                 s += 4
             ttl = news_words(c.get("headline"))
             tw = ttl | news_words(text)
@@ -683,58 +914,66 @@ def choose_ways(tax, entries, cards, placements, story_places, news, theme,
                 if len(ttl & nw) >= 1 and len(tw & nw) >= 2:
                     s += recency_weight(n) * 2
                     break
-            if slug in used:
-                s -= 3
             s += stable(today, "way", slug) * 0.02
             rows.append((s, "story", slug, c))
         if not rows:
             continue
-        rows.sort(key=lambda x: -x[0])
-        for s, kind, rid, obj in rows:
-            if rid in used:
+        rows = [r for r in rows if r[2] not in chosen]
+        fresh = [r for r in rows if r[2] not in last_used]
+        if fresh:
+            # Never used before, best score first.
+            fresh.sort(key=lambda x: (-x[0], x[2]))
+            s, kind, rid, obj = fresh[0]
+        else:
+            # Every candidate has been used: the longest-unused goes first,
+            # with the day's score only breaking ties. That replaces the old
+            # seven-day window, which let a pick return after eight days.
+            old = sorted(rows, key=lambda x: (last_used.get(x[2], ""),
+                                              -x[0], x[2]))
+            if not old:
                 continue
-            if kind == "entry":
-                p = placements.get(rid) or {}
-                picks[cid] = {
-                    "kind": "entry", "id": rid,
-                    "title": plain(obj.get("title")),
-                    "why": clean_why(p.get("why")),
-                    "href": f"encyclopedia/{rid}.html",
-                    "meta": entry_show(obj),
-                }
-            else:
-                p = story_places.get(rid) or {}
-                picks[cid] = {
-                    "kind": "story", "id": rid,
-                    "title": plain(obj.get("headline")),
-                    "why": clean_why(p.get("why") or obj.get("one_line")),
-                    "href": f"radar/{rid}.html",
-                    "meta": f"Story · {obj.get('section') or ''}".strip(" ·"),
-                }
-            text = " ".join(str(obj.get(k) or "") for k in
-                            ("title", "summary", "significance", "headline",
-                             "one_line", "take")).lower()
-            wires = wire_matches(picks[cid]["title"], text, news)
-            story_n = sum(1 for q in story_places.values()
-                          if q.get("cat") == cid)
-            entry_n = sum(1 for q in placements.values()
-                          if q.get("cat") == cid)
-            days_n = 1 + sum(1 for d in days
-                             if cid in (d.get("picks") or {}))
-            picks[cid].update({
-                "story_count": story_n,
-                "entry_count": entry_n,
-                "days_recorded": days_n,
-                "wire_count": len(wires),
-                "wires": [{"title": w["title"], "url": w["url"],
-                           "publisher": w.get("publisher", "")}
-                          for w in wires],
-                "track": (f"{story_n} stories · {entry_n} entries · "
-                          f"{days_n} daily case"
-                          + ("s" if days_n != 1 else "")),
-            })
-            used.add(rid)
-            break
+            s, kind, rid, obj = old[0]
+        if kind == "entry":
+            p = placements.get(rid) or {}
+            picks[cid] = {
+                "kind": "entry", "id": rid,
+                "title": plain(obj.get("title")),
+                "why": clean_why(p.get("why")),
+                "href": f"encyclopedia/{rid}.html",
+                "meta": entry_show(obj),
+            }
+        else:
+            p = story_places.get(rid) or {}
+            picks[cid] = {
+                "kind": "story", "id": rid,
+                "title": plain(obj.get("headline")),
+                "why": clean_why(p.get("why") or obj.get("one_line")),
+                "href": f"radar/{rid}.html",
+                "meta": f"Story · {obj.get('section') or ''}".strip(" ·"),
+            }
+        text = " ".join(str(obj.get(k) or "") for k in
+                        ("title", "summary", "significance", "headline",
+                         "one_line", "take")).lower()
+        wires = wire_matches(picks[cid]["title"], text, news)
+        story_n = sum(1 for q in story_places.values()
+                      if q.get("cat") == cid)
+        entry_n = sum(1 for q in placements.values()
+                      if q.get("cat") == cid)
+        days_n = 1 + sum(1 for d in days
+                         if cid in (d.get("picks") or {}))
+        picks[cid].update({
+            "story_count": story_n,
+            "entry_count": entry_n,
+            "days_recorded": days_n,
+            "wire_count": len(wires),
+            "wires": [{"title": w["title"], "url": w["url"],
+                       "publisher": w.get("publisher", "")}
+                      for w in wires],
+            "track": (f"{story_n} stories · {entry_n} entries · "
+                      f"{days_n} daily case"
+                      + ("s" if days_n != 1 else "")),
+        })
+        chosen.add(rid)
     return picks
 
 
@@ -767,6 +1006,31 @@ def upsert_ways_day(hist, day):
         days.append(day)
 
 
+def upsert_history(path, note, day):
+    """Stateful one-record-per-UTC-day file: replace today, keep date order."""
+    hist = load(path, {"_note": note, "days": []})
+    days = [d for d in (hist.get("days") or [])
+            if str(d.get("date"))[:10] != day["date"]]
+    days.append(day)
+    days.sort(key=lambda d: str(d.get("date")))
+    save(path, {"_note": note, "days": days})
+    return days
+
+
+WIRE_NOTE = ("STATEFUL. One record per UTC day: the fresh wire headlines shown "
+             "on /today/ and the front brief. URLs and titles are never repeated "
+             "on a later day; written by tools/editor.py. Do not regenerate or "
+             "delete - the sequence is the record.")
+FILE_NOTE = ("STATEFUL. One record per UTC day: the encyclopedia entry shown as "
+             "Today's file. An entry is not shown again until the whole "
+             "encyclopedia has cycled; written by tools/editor.py. Do not "
+             "regenerate or delete - the sequence is the record.")
+PRACTICE_NOTE = ("STATEFUL. One record per UTC day: the practice shown in the "
+                 "daily know-how. A practice is not shown again until the whole "
+                 "bank has cycled; written by tools/editor.py. Do not "
+                 "regenerate or delete - the sequence is the record.")
+
+
 def build(today, refresh=False, dry=False):
     figures = load(FIGURES, {"members": []}).get("members") or []
     themes = load(THEMES, {"themes": []}).get("themes") or []
@@ -778,26 +1042,35 @@ def build(today, refresh=False, dry=False):
     stories = load(DATA / "story_placements.json",
                    {"placements": {}})["placements"]
     shop = load(DATA / "shop.json", {"cards": []})
+    thoughts = load(PRACTICES, {"practices": []}).get("practices") or []
     image_slugs = {i["slug"] for i in
                    (load(DATA / "images.json", {"items": []}).get("items") or [])
                    if i.get("local")}
     days = history_days(TOP8_HISTORY)
     pdays = history_days(PSOTD_HISTORY)
     wdays = history_days(WAYS_HISTORY)
+    kdays = history_days(KNOWLEDGE_HISTORY)
+    prdays = history_days(PRACTICE_HISTORY)
+    wiredays = history_days(WIRE_HISTORY)
 
     existing = load(EDITORIAL, {})
     if not refresh and str(existing.get("date")) == today.isoformat():
         print(f"editor: {today} already has an edition; use --refresh to "
               f"rebuild it")
         return 0
+    if not thoughts:
+        raise SystemExit("editor: data/practices.json has no practices")
 
     news, source = gather_news()
     # A refresh of today's edition must be stable: the day being replaced is
     # not "the past" and must not push the chooser away from the selection it
     # made earlier today. Previous days still count.
     before_today = lambda rows: [d for d in rows
-                                 if str(d.get("date")) != today.isoformat()]
-    theme, theme_from_news = choose_theme(themes, news, before_today(days), today)
+                                 if str(d.get("date"))[:10] != today.isoformat()]
+    wire = choose_wire(news, before_today(wiredays), feat.get("lists") or [],
+                       today)
+    theme, theme_from_news = choose_theme(themes, news, before_today(days),
+                                          today, enc["entries"], placements)
     figure = choose_figure(figures, news, theme, before_today(pdays), today)
     byid = {e["id"]: e for e in enc["entries"]}
     fe = byid.get(figure.get("entry") or "")
@@ -811,9 +1084,10 @@ def build(today, refresh=False, dry=False):
     items = [entry_item(e, theme, i) for i, e in enumerate(entries)]
     slug = f"top8-{today.isoformat()}-{theme['id']}"
     matched_news = [n for n in news
-                    if any(k.lower() in n["title"].lower()
+                    if any(kw_hit(k, n["title"])
                            for k in (theme.get("keywords") or []) +
-                           (theme.get("tags") or []))][:3]
+                           (theme.get("tags") or [])
+                           if str(k).lower() not in NEWS_AMBIGUOUS)][:3]
     new_list = {
         "slug": slug,
         "title": theme["title"],
@@ -853,18 +1127,50 @@ def build(today, refresh=False, dry=False):
         raise SystemExit(f"editor: ways produced {len(ways)} of "
                          f"{len(tax.get('attachment') or [])} categories")
 
+    exclude = {e["id"] for e in entries}
+    if figure.get("entry"):
+        exclude.add(figure["entry"])
+    k_entry = choose_knowledge_entry(enc["entries"], before_today(kdays),
+                                     today, exclude)
+    practice = choose_practice(thoughts, before_today(prdays), today)
+    k_what = (clip_sentences(k_entry.get("summary"), 240)
+              or plain(k_entry.get("title")))
+    k_detail = (best_detail(k_entry.get("significance"), 240)
+                or clip_sentences(k_entry.get("significance"), 240)
+                or k_what)
+    pe = byid.get(practice.get("entry")) or {}
+    entry_of_day = {
+        "id": k_entry["id"],
+        "name": plain(k_entry.get("title")),
+        "show": entry_show(k_entry),
+        "what": k_what,
+        "detail": k_detail,
+    }
+    practice_out = {
+        "id": practice["id"],
+        "title": practice["title"],
+        "body": practice["body"],
+        "try": practice.get("try", ""),
+        "entry": practice["entry"],
+        "entry_title": plain(pe.get("title") or practice["entry"]),
+    }
+
     edition = {
-        "_note": ("GENERATED by tools/editor.py. Today's figure, top 8 and "
-                  "eight way picks. The figure is a real person or a fictional "
+        "_note": ("GENERATED by tools/editor.py. Today's wire, figure, top 8, "
+                  "today's file (entry of the day), the eight way picks and "
+                  "today's practice. The wire items are fresh links from real "
+                  "publishers; the figure is a real person or a fictional "
                   "character; the top 8 is eight existing encyclopedia entries "
-                  "under a hand-written theme; every way pick is an existing "
-                  "entry or story. Rebuilt only when the date changes or "
-                  "--refresh is passed, so a day has one edition."),
+                  "under a hand-written theme; the file and the practice come "
+                  "from banks that do not repeat until they have cycled. "
+                  "Rebuilt only when the date changes or --refresh is passed, "
+                  "so a day has one edition."),
         "date": today.isoformat(),
         "news_source": source,
         "news": [{"title": n["title"], "url": n["url"],
                   "publisher": n.get("publisher", ""),
                   "at": n.get("at", "")} for n in news[:12]],
+        "wire": wire,
         "theme": {"id": theme["id"], "title": theme["title"],
                   "home_title": theme["home_title"],
                   "domain": theme.get("domain", ""),
@@ -872,6 +1178,8 @@ def build(today, refresh=False, dry=False):
         "figure": figure,
         "top8": {"slug": slug, "title": theme["title"],
                  "entries": [e["id"] for e in entries]},
+        "entry_of_day": entry_of_day,
+        "practice": practice_out,
         "ways": ways,
     }
     way_day = {"date": today.isoformat(), "picks": ways}
@@ -879,11 +1187,17 @@ def build(today, refresh=False, dry=False):
     print(f"editor: {today} · theme {theme['id']} "
           f"({'news' if theme_from_news else 'rotation'}) · "
           f"figure {figure['name']} ({figure['kind']}) · "
-          f"{len(ways)} ways · news {source} ({len(news)})")
+          f"{len(ways)} ways · wire {len(wire)} fresh · file {k_entry['id']} · "
+          f"practice {practice['id']} · news {source} ({len(news)})")
     if dry:
         for i, it in enumerate(items, 1):
             print(f"  {i}. {it['name']} — {it['show']}")
         print(f"  why today: {figure.get('why_today')}")
+        print("  wire:")
+        for w in wire:
+            print(f"    [{w['group']}] {w['title'][:90]} ({w['publisher']})")
+        print(f"  file: {k_entry['id']} — {entry_of_day['name']}")
+        print(f"  practice: {practice['id']} — {practice['title']}")
         return 0
 
     upsert_feature_list(feat, new_list, today.isoformat())
@@ -902,12 +1216,19 @@ def build(today, refresh=False, dry=False):
                    "tools/editor.py; do not regenerate or delete - the "
                    "sequence is the record.",
           "days": hist["days"]})
+    upsert_history(WIRE_HISTORY, WIRE_NOTE,
+                   {"date": today.isoformat(), "items": wire})
+    upsert_history(KNOWLEDGE_HISTORY, FILE_NOTE,
+                   {"date": today.isoformat(), "entry": k_entry["id"]})
+    upsert_history(PRACTICE_HISTORY, PRACTICE_NOTE,
+                   {"date": today.isoformat(), "practice": practice["id"]})
     print(f"editor: wrote {EDITORIAL.relative_to(ROOT).as_posix()}, "
-          f"{new_list['slug']} and {WAYS_HISTORY.relative_to(ROOT).as_posix()}")
+          f"{new_list['slug']}, {WAYS_HISTORY.relative_to(ROOT).as_posix()}, "
+          f"{WIRE_HISTORY.name}, {KNOWLEDGE_HISTORY.name}, "
+          f"{PRACTICE_HISTORY.name}")
     return 0
 
 
-# --------------------------------------------------------------------- check
 def check(today) -> int:
     ed = load(EDITORIAL, {})
     feat = load(FEATURES, {"lists": []})
@@ -999,6 +1320,105 @@ def check(today) -> int:
                 bad.append(f"ways_history disagrees with editorial_today for "
                            f"{cid}")
 
+    # ---- the daily wire ---------------------------------------------------
+    wire = ed.get("wire")
+    if not isinstance(wire, list):
+        bad.append("editorial_today.json has no `wire` list")
+        wire = []
+    seen_urls, seen_titles = set(), set()
+    for w in wire:
+        url = str(w.get("url") or "")
+        title = str(w.get("title") or "").strip()
+        if not url.startswith("http"):
+            bad.append(f"wire item {title!r} has no live URL")
+        if not title:
+            bad.append("wire item has no title")
+        if not str(w.get("group") or "").strip():
+            bad.append(f"wire item {title!r} has no group label")
+        if url in seen_urls or _norm_title(title) in seen_titles:
+            bad.append(f"wire repeats within today: {title!r}")
+        seen_urls.add(url)
+        seen_titles.add(_norm_title(title))
+    wire_hist = load(WIRE_HISTORY, {"days": []}).get("days") or []
+    tw = [d for d in wire_hist if str(d.get("date"))[:10] == today.isoformat()]
+    if len(tw) != 1:
+        bad.append(f"wire_history.json holds {len(tw)} records for today, expected 1")
+    else:
+        hist_urls = [str(x.get("url")) for x in tw[0].get("items") or []]
+        if hist_urls != [str(x.get("url")) for x in wire]:
+            bad.append("wire_history today disagrees with editorial_today wire")
+    used_urls, used_titles = set(), set()
+    for d in wire_hist:
+        for it in d.get("items") or []:
+            u, t = str(it.get("url")), _norm_title(it.get("title"))
+            if u in used_urls or (t and t in used_titles):
+                bad.append(f"wire_history repeats a wire item on {d.get('date')}: "
+                           f"{str(it.get('title'))[:70]!r}")
+            used_urls.add(u)
+            used_titles.add(t)
+
+    # ---- today's file (entry of the day) ----------------------------------
+    eod = ed.get("entry_of_day") or {}
+    if eod.get("id") not in enc:
+        bad.append(f"today's file {eod.get('id')!r} is not an encyclopedia entry")
+    if not eod.get("what") or not eod.get("detail"):
+        bad.append("today's file has no what/detail")
+    if pushed and eod.get("id") in {e.get("entry") for e in pushed[0].get("entries") or []}:
+        bad.append("today's file repeats an entry from today's top 8")
+    k_hist = load(KNOWLEDGE_HISTORY, {"days": []}).get("days") or []
+    tk = [d for d in k_hist if str(d.get("date"))[:10] == today.isoformat()]
+    if len(tk) != 1:
+        bad.append(f"knowledge_history.json holds {len(tk)} records for today, "
+                   f"expected 1")
+    elif tk[0].get("entry") != eod.get("id"):
+        bad.append("knowledge_history today disagrees with editorial_today file")
+    k_seen = set()
+    for d in k_hist:
+        eid = d.get("entry")
+        if eid in k_seen and len(k_hist) <= len(enc):
+            bad.append(f"knowledge_history repeats entry {eid!r} before the "
+                       f"encyclopedia has cycled ({len(k_hist)} days of {len(enc)} entries)")
+        k_seen.add(eid)
+
+    # ---- today's practice (know-how) --------------------------------------
+    prac = ed.get("practice") or {}
+    pbank = {p["id"]: p for p in
+             (load(PRACTICES, {"practices": []}).get("practices") or [])}
+    bp = pbank.get(prac.get("id"))
+    if not bp:
+        bad.append(f"today's practice {prac.get('id')!r} is not in the practices bank")
+    else:
+        for k in ("title", "body", "try", "entry"):
+            if str(prac.get(k) or "") != str(bp.get(k) or ""):
+                bad.append(f"today's practice {k} disagrees with the bank")
+        if bp.get("entry") not in enc:
+            bad.append(f"today's practice links to unknown entry {bp.get('entry')!r}")
+    p_hist = load(PRACTICE_HISTORY, {"days": []}).get("days") or []
+    tp = [d for d in p_hist if str(d.get("date"))[:10] == today.isoformat()]
+    if len(tp) != 1:
+        bad.append(f"practice_history.json holds {len(tp)} records for today, "
+                   f"expected 1")
+    elif tp[0].get("practice") != prac.get("id"):
+        bad.append("practice_history today disagrees with editorial_today practice")
+    p_seen = set()
+    for d in p_hist:
+        pid = d.get("practice")
+        if pid in p_seen and len(p_hist) <= len(pbank):
+            bad.append(f"practice_history repeats practice {pid!r} before the "
+                       f"bank has cycled ({len(p_hist)} days of {len(pbank)})")
+        p_seen.add(pid)
+
+    # ---- no recent repetition of the top 8 ---------------------------------
+    if pushed:
+        past_days = [d for d in history_days(TOP8_HISTORY)
+                     if str(d.get("date"))[:10] != today.isoformat()]
+        recent = used_entries(past_days, 21, today)
+        today_ids = [e.get("entry") for e in pushed[0].get("entries") or []]
+        overlap = [x for x in today_ids if x in recent]
+        if overlap:
+            bad.append(f"today's top 8 repeats {len(overlap)} read recently "
+                       f"(within 21 days): {overlap}")
+
     # The page's own selector must name this list. This is the one check that
     # connects the generated data to what a reader will actually see.
     try:
@@ -1018,7 +1438,8 @@ def check(today) -> int:
     print(f"editor: green · {today} · figure {fig.get('name')} "
           f"({bank.get('kind') if bank else '?'}) · "
           f"{len(pushed[0].get('entries') or [])} ranked entries · "
-          f"{len(ways)} ways")
+          f"{len(ways)} ways · wire {len(wire)} fresh · "
+          f"file {eod.get('id')} · practice {prac.get('id')}")
     return 0
 
 

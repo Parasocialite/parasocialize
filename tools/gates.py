@@ -63,6 +63,7 @@ SOURCE = [
     ("literature --data", ["check_literature.py", "--data"]),
     ("test_front_copy", ["test_front_copy.py"]),
     ("test_editor_rotation", ["test_editor_rotation.py"]),
+    ("test_novelty", ["test_novelty.py"]),
     ("test_register_rotation", ["test_register_rotation.py"]),
     ("test_parasocialite_rotation", ["test_parasocialite_rotation.py"]),
     # A front-page video slot promises that a clip has been chosen and that
@@ -123,6 +124,9 @@ POST_CHECK = [
     # The Commons: the Discussions snapshot rendered on /commons/, the front
     # band, hero and footer doors, the entry-page link, and the workflow fetch.
     ("verify_commons", ["verify_commons.py"]),
+    # The daily brief: /today/, the front band, today's wire/file/practice,
+    # and the non-repetition histories.
+    ("verify_daily", ["verify_daily.py"]),
     ("md_leak", ["md_leak.py"]),
     # Internal vocabulary in reader-visible prose. Added after /ledger/ shipped
     # reading "...and AGENTS is explicit that this is not a gap" - AGENTS.md is

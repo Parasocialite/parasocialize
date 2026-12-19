@@ -125,6 +125,7 @@ FOOT = """<footer class="footer"><div class="foot-grid">
     <div class="foot-col">
       <p class="foot-head">Read</p>
       <a href="{root}index.html">Latest</a>
+      <a href="{root}today/index.html">Today</a>
       <a href="{root}sections/index.html">Stories</a>
       <a href="{root}top8/index.html">Top 8</a>
       <a href="{root}history/index.html">History</a>
@@ -2550,6 +2551,294 @@ def commons_band():
 </section>"""
 
 
+def _today_doc():
+    """Today's editorial edition, or {} once the UTC date has moved on."""
+    try:
+        ed = json.loads((ROOT / "data" / "editorial_today.json")
+                        .read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    today_iso = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    return ed if str(ed.get("date"))[:10] == today_iso else {}
+
+
+def _today_label(iso):
+    try:
+        return _commons_when(str(iso)[:10] + "T00:00:00", with_time=False)
+    except Exception:
+        return str(iso or "")[:10]
+
+
+def _today_wire_items(wire, limit=None):
+    out = []
+    rows = (wire or [])[:limit] if limit else (wire or [])
+    for w in rows:
+        title = str(w.get("title") or "").strip()
+        url = str(w.get("url") or "").strip()
+        if not title or not url.startswith("http"):
+            continue
+        group = str(w.get("group") or "The wire")
+        pub = str(w.get("publisher") or "").strip()
+        at = str(w.get("at") or "")
+        when = ""
+        if len(at) >= 10:
+            try:
+                d = datetime.date.fromisoformat(at[:10])
+                when = f"{d.day} {d.strftime('%B %Y')}"
+            except ValueError:
+                when = at[:10]
+        meta = " &middot; ".join(x for x in (esc(pub), esc(when)) if x)
+        out.append(
+            f'<li class="today-wire-item">'
+            f'<span class="today-wire-group">{esc(group)}</span>'
+            f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(title)} '
+            f'<span aria-hidden="true">&#8599;</span></a>'
+            f'<span class="today-wire-meta">{meta}</span></li>')
+    return "".join(out)
+
+
+def daily_brief(manifest=None):
+    """The front-page daily brief: wire, today's file, today's practice."""
+    ed = _today_doc()
+    if not ed:
+        return ""
+    label = _today_label(ed.get("date"))
+    wire_li = _today_wire_items(ed.get("wire") or [], limit=3)
+    wire_html = (f'<ol class="daily-wire">{wire_li}</ol>' if wire_li
+                 else '<p class="commons-empty">No fresh wire item today.</p>')
+    eod = ed.get("entry_of_day") or {}
+    prac = ed.get("practice") or {}
+    eod_img = (img_for(manifest or {"items": []}, eod.get("id"), 0)
+               if eod.get("id") else None)
+    eod_art = (f'<span class="daily-file-art"><img src="{esc(eod_img["path"])}" '
+               f'alt="" loading="lazy"></span>' if eod_img else "")
+    eod_html = ""
+    if eod.get("id"):
+        eod_html = (
+            f'<div class="daily-file">{eod_art}<div>'
+            f'<a class="daily-file-title" href="encyclopedia/{esc(eod["id"])}.html">'
+            f'{esc(eod.get("name", ""))}</a>'
+            f'<p class="daily-file-what">{esc(deck(eod.get("what", ""), 26))}</p>'
+            f'</div></div>')
+    prac_html = ""
+    if prac.get("id"):
+        prac_html = (
+            f'<h3><a href="today/index.html#practice">{esc(prac.get("title", ""))}</a></h3>'
+            f'<p>{esc(deck(prac.get("body", ""), 30))}</p>'
+            f'<p class="today-link"><a href="today/index.html#practice">How to use it &rarr;</a></p>')
+    return f"""<section class="section daily-brief" id="daily" aria-labelledby="daily-h">
+  <div class="daily-brief-head">
+    <div>
+      <p class="kicker">The daily &middot; {esc(label)} &middot; News, knowledge, know-how</p>
+      <h2 id="daily-h">Today in the parasocial.</h2>
+    </div>
+    <a class="band-link" href="today/index.html">The full daily &rarr;</a>
+  </div>
+  <div class="daily-brief-grid">
+    <div class="daily-brief-col daily-brief-wire">
+      <p class="daily-brief-k">News &middot; the wire</p>
+      {wire_html}
+    </div>
+    <div class="daily-brief-col daily-brief-know">
+      <p class="daily-brief-k">Knowledge &middot; today's file</p>
+      {eod_html or '<p class="commons-empty">No file today.</p>'}
+    </div>
+    <div class="daily-brief-col daily-brief-prac">
+      <p class="daily-brief-k">Know-how &middot; the practice</p>
+      {prac_html or '<p class="commons-empty">No practice today.</p>'}
+    </div>
+  </div>
+</section>"""
+
+
+def build_today(data, manifest):
+    """The daily brief as a page: wire, file, practice, figure, top 8, ways."""
+    r = root(1)
+    ed = _today_doc()
+    tax = json.loads((ROOT / "data" / "taxonomy.json")
+                     .read_text(encoding="utf-8"))
+    signs = {str(a.get("id")): str(a.get("sign") or a.get("id")).title()
+             for a in tax.get("attachment") or []}
+    enc = {e["id"]: e for e in json.loads(
+        (ROOT / "data" / "encyclopedia.json").read_text(encoding="utf-8")
+    ).get("entries") or []}
+    desc = ("Today on Parasocialize: fresh parasocial wire links, one entry "
+            "from the record, one practice for reading a one-sided tie, the "
+            "day's figure, Top 8 and eight way picks. No daily repeats.")
+
+    if not ed:
+        main_html = """<section class="section today-hero">
+  <p class="kicker">The daily &middot; Parasocialize</p>
+  <h1 class="h-title">Today.</h1>
+  <p class="sec-lede" style="max-width:66ch">Today's edition has not been built yet. The record, the Top 8 and the Commons are open below.</p>
+  <div class="commons-join">
+    <a class="btn btn-solid" href="../top8/index.html">Today's Top 8 &rarr;</a>
+    <a class="commons-start" href="../encyclopedia/index.html">The encyclopedia</a>
+    <a class="commons-start" href="../commons/index.html">The Commons</a>
+  </div>
+</section>"""
+    else:
+        label = _today_label(ed.get("date"))
+        wire_li = _today_wire_items(ed.get("wire") or [])
+        wire_block = (f'<ol class="today-wire-list">{wire_li}</ol>' if wire_li
+                      else '<p class="commons-empty">No fresh wire item came '
+                           'through today. The record below still stands.</p>')
+        eod = ed.get("entry_of_day") or {}
+        prac = ed.get("practice") or {}
+        # The recorded figure, not the editor's pre-guard pick: a same-day
+        # no-repeat reassignment must show here exactly as on the front page.
+        fig = parasocialite_of_day() or {}
+        top8 = ed.get("top8") or {}
+        ways = ed.get("ways") or {}
+
+        eod_img = img_for(manifest, eod.get("id"), 1) if eod.get("id") else None
+        eod_art = (f'<figure class="today-file-art"><img src="{esc(eod_img["path"])}" '
+                   f'alt="" loading="lazy"></figure>' if eod_img else "")
+        file_block = ""
+        if eod.get("id"):
+            file_block = f"""{eod_art}
+      <h2><a href="../encyclopedia/{esc(eod['id'])}.html">{esc(eod.get('name', ''))}</a></h2>
+      <p class="today-show">{esc(eod.get('show', ''))}</p>
+      <p>{esc(eod.get('what', ''))}</p>
+      <p class="today-detail"><b>The detail.</b> {esc(eod.get('detail', ''))}</p>
+      <p class="today-link"><a href="../encyclopedia/{esc(eod['id'])}.html">The whole entry &rarr;</a></p>"""
+        else:
+            file_block = '<p class="commons-empty">No file selected today.</p>'
+
+        prac_block = ""
+        if prac.get("id"):
+            prac_try = (f'<p class="today-try"><b>Try this.</b> {esc(prac.get("try", ""))}</p>'
+                        if prac.get("try") else "")
+            prac_link = (f'<p class="today-link"><a href="../encyclopedia/'
+                         f'{esc(prac.get("entry", ""))}.html">The idea in the record: '
+                         f'{esc(prac.get("entry_title", ""))} &rarr;</a></p>'
+                         if prac.get("entry") else "")
+            prac_block = (f'<h2 id="today-practice-h">{esc(prac.get("title", ""))}</h2>'
+                          f'<p>{esc(prac.get("body", ""))}</p>{prac_try}{prac_link}')
+        else:
+            prac_block = '<p class="commons-empty">No practice selected today.</p>'
+
+        fig_img = (img_for(manifest, fig.get("entry") or fig.get("id"), 1)
+                   if (fig.get("entry") or fig.get("id")) else None)
+        fig_art = (f'<figure class="today-fig-art"><img src="{esc(fig_img["path"])}" '
+                   f'alt="" loading="lazy"></figure>' if fig_img else "")
+        fig_block = ""
+        if fig.get("name"):
+            fig_kind = str(fig.get("kind") or "figure").title()
+            fig_val = str(fig.get("valence") or "")
+            fig_href = (f'../encyclopedia/{esc(fig["entry"])}.html'
+                        if fig.get("entry") in enc else "../encyclopedia/index.html")
+            fig_why = f'<p>{esc(fig.get("why_today", ""))}</p>' if fig.get("why_today") else ""
+            fig_tell = (f'<p class="today-detail"><b>The detail.</b> {esc(fig.get("tell", ""))}</p>'
+                        if fig.get("tell") else "")
+            fig_block = f"""{fig_art}
+      <h2><a href="{fig_href}">{esc(fig.get('name', ''))}</a></h2>
+      <p class="today-show">{esc(fig_kind)} figure{' &middot; ' + esc(fig_val) if fig_val else ''}</p>
+      {fig_why}{fig_tell}
+      <p class="today-link"><a href="{fig_href}">The whole entry &rarr;</a></p>"""
+        else:
+            fig_block = '<p class="commons-empty">No figure selected today.</p>'
+
+        t8_rows = "".join(
+            f'<li><a href="../encyclopedia/{esc(eid)}.html">'
+            f'{esc(str((enc.get(eid) or {}).get("title") or eid))}</a></li>'
+            for eid in (top8.get("entries") or []))
+        t8_block = ""
+        if top8.get("title"):
+            t8_block = f"""<h2><a href="../top8/index.html">{esc(top8.get('title', ''))}</a></h2>
+      <ol class="today-t8-list">{t8_rows}</ol>
+      <p class="today-link"><a href="../top8/index.html">Read the list &rarr;</a></p>"""
+        else:
+            t8_block = '<p class="commons-empty">No Top 8 today.</p>'
+
+        way_cards = []
+        for a in tax.get("attachment") or []:
+            cid = str(a.get("id"))
+            pick = ways.get(cid) or {}
+            if not pick.get("title"):
+                continue
+            way_cards.append(
+                f'<a class="today-way" href="../ways/{esc(cid)}/index.html">'
+                f'<span class="today-way-sign">{esc(signs.get(cid, cid))}</span>'
+                f'<b>{esc(pick.get("title", ""))}</b>'
+                f'<span class="today-way-meta">{esc(pick.get("meta", ""))}</span>'
+                f'<span class="today-way-go">Today on this way &rarr;</span></a>')
+        ways_block = (f'<div class="today-ways">{"".join(way_cards)}</div>'
+                      if way_cards else '<p class="commons-empty">No way picks today.</p>')
+
+        main_html = f"""<section class="section today-hero">
+  <p class="kicker">The daily &middot; {esc(label)} &middot; News, knowledge, know-how</p>
+  <h1 class="h-title">Today.</h1>
+  <p class="sec-lede" style="max-width:66ch">Every UTC day the record gets a fresh edition: wire links that were not shown before, one entry from the encyclopedia, one practice for reading a one-sided tie, a new figure and a new Top 8. Nothing on this page is repeated from yesterday.</p>
+</section>
+
+<section class="section today-news" style="padding-top:6px">
+  <div class="today-grid">
+    <article class="today-card today-wire" aria-labelledby="today-wire-h">
+      <p class="kicker">News &middot; The wire</p>
+      <h2 id="today-wire-h">Fresh from the wires.</h2>
+      <p class="today-note">Headlines from Google News RSS, never repeated from an earlier daily. Each opens the publisher; this site adds no claim to a headline.</p>
+      {wire_block}
+    </article>
+    <article class="today-card today-practice" id="practice" aria-labelledby="today-practice-h">
+      <p class="kicker">Know-how &middot; The practice</p>
+      {prac_block}
+    </article>
+  </div>
+</section>
+
+<section class="section today-know" aria-labelledby="today-know-h">
+  <p class="kicker" id="today-know-h">Knowledge &middot; From the record</p>
+  <div class="today-know-grid">
+    <article class="today-card today-file">
+      <p class="kicker">Today's file &middot; Entry of the day</p>
+      {file_block}
+    </article>
+    <div class="today-side">
+      <article class="today-card today-figure">
+        <p class="kicker">Parasocialite of the day</p>
+        {fig_block}
+      </article>
+      <article class="today-card today-top8">
+        <p class="kicker">The Top 8 &middot; Today's list</p>
+        {t8_block}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section today-ways-sec" aria-labelledby="today-ways-h">
+  <div class="band-head">
+    <div>
+      <p class="kicker">Eight ways it shows up &middot; Today's picks</p>
+      <h2 id="today-ways-h">One tie on each shelf.</h2>
+    </div>
+    <a class="band-link" href="../taxonomy/index.html">All eight, defined &rarr;</a>
+  </div>
+  {ways_block}
+  <p class="today-commons"><a class="btn btn-solid" href="../commons/index.html">Bring your own tie to the Commons <span aria-hidden="true">&rarr;</span></a></p>
+</section>"""
+
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Today - Parasocialize</title>
+<meta name="description" content="{esc(desc)}">
+{HEAD.format(site=SITE, path="/today/", otype="website",
+             title="Today - Parasocialize",
+             desc="Today's parasocial wire, file, practice, figure, Top 8 and eight ways.", root=r)}
+</head>
+<body>
+<a class="skip" href="#daily">Skip to the daily</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main>
+{main_html}
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='ONE-WAY CONNECTED.<br>BE KIND. REWIND.')}
+</body></html>"""
+
+
 def build_front(data, feat=None, manifest=None, hist=None):
     sections, laws, shelf, cards = data["sections"], data["laws"], data["shelf"], data["cards"]
     feat = feat or {"lists": [], "moments": [], "figures": []}
@@ -2946,6 +3235,8 @@ def build_front(data, feat=None, manifest=None, hist=None):
           <span aria-hidden="true">&rarr;</span></a>
       </div>
       <p class="hero-doors">
+        <a href="today/index.html">Today</a>
+        <span aria-hidden="true">&middot;</span>
         <a href="encyclopedia/index.html">The encyclopedia</a>
         <span aria-hidden="true">&middot;</span>
         <a href="timeline/index.html">The timeline</a>
@@ -2978,6 +3269,8 @@ def build_front(data, feat=None, manifest=None, hist=None):
 {psotd_block}
 
 {t8_block}
+
+{daily_brief(manifest)}
 
 <section class="section hub-band" id="hub">
   <div class="band-head">
@@ -5035,6 +5328,28 @@ def parasocialite_of_day(roster=None, today=None):
     bank = (roster or parasocialite_roster()).get("members") or []
     iso = str(today or
               datetime.datetime.now(datetime.timezone.utc).date().isoformat())[:10]
+    # A same-day editorial refresh may put forward a selectable figure that
+    # has never been used on an earlier day; that supersedes an earlier
+    # record for today. A figure already used earlier still falls through, so
+    # the day's no-repeat guard decides the substitution.
+    ed0 = _editorial_today()
+    fig0 = ed0.get("figure") if str(ed0.get("date"))[:10] == iso else None
+    if isinstance(fig0, dict) and fig0.get("id"):
+        cand = next((m for m in bank
+                     if m.get("id") == fig0.get("id")
+                     and m.get("selectable", True)), None)
+        prior_used = set()
+        try:
+            for d in json.loads(PARASOCIALITE_HISTORY.read_text(
+                    encoding="utf-8")).get("days", []):
+                if str(d.get("date"))[:10] < iso:
+                    prior_used.add(str(d.get("member")))
+        except (OSError, ValueError):
+            pass
+        if cand and cand.get("id") not in prior_used:
+            out = dict(cand)
+            out.update({k: v for k, v in fig0.items() if v})
+            return out
     # A day already in the record names its figure. A rebuild must no-op, not
     # rotate away from the day the page actually showed.
     try:
@@ -7528,6 +7843,7 @@ def build_sitemap(data):
     urls.append((f"{SITE}/series/", "0.5", "monthly"))
     urls.append((f"{SITE}/literature/", "0.5", "monthly"))
     urls.append((f"{SITE}/commons/", "0.7", "daily"))
+    urls.append((f"{SITE}/today/", "0.9", "daily"))
     try:
         _lit = json.loads((ROOT / "data" / "literature.json")
                           .read_text(encoding="utf-8"))
@@ -8242,6 +8558,10 @@ def main():
     # day and the register are recorded before their pages - so the record
     # under the block and the block itself cannot describe different figures.
     record_parasocialite_day()
+    # /today/ - the daily brief: wire, file, practice, figure, top 8 and ways.
+    (ROOT / "today").mkdir(exist_ok=True)
+    (ROOT / "today" / "index.html").write_text(
+        build_today(data, manifest), encoding="utf-8")
     # rebuild the front page with the features in
     (ROOT / "index.html").write_text(build_front(data, feat, manifest, hist), encoding="utf-8")
     # the section index gets the moments + top8 teasers too

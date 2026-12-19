@@ -180,6 +180,13 @@ CONDITIONAL = {
     ".clip-play svg": "rendered only when a clip resolves and has an embed",
     ".nom-preview iframe": "appended by the nomination form once a URL parses",
     ".commons-reply a": "rendered only when the Commons snapshot carries comments",
+    ".daily-file-art": "rendered only when today's file has a local image",
+    ".daily-file-art img": "the image inside that daily-file thumbnail",
+    ".today-file-art": "rendered only when today's file has a local image",
+    ".today-file-art img": "the image inside today's file card",
+    ".today-fig-art": "rendered only when today's figure has a local image",
+    ".today-fig-art img": "the image inside today's figure card",
+    ".today-wire-item": "rendered only when the daily wire has fresh items",
 }
 
 
