@@ -15,7 +15,8 @@ import json, html, datetime, pathlib, re, urllib.parse, hashlib
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-from visuals import moment_mark, edition_cover, figure_sigil, way_field
+from visuals import (moment_mark, edition_cover, figure_sigil, way_field,
+                     day_stripe, way_mark)
 ENC_BY_ID = {}
 SHOP = ROOT / "data" / "shop.json"
 SITE = "https://www.parasocialize.com"
@@ -1600,6 +1601,38 @@ WAY_MOOD = {
 }
 
 
+def way_ribbon(tax, ed, today_iso, current_id):
+    """All eight ways today, one cell each, the current way marked.
+
+    This is the daily cross-section every way page carries: eight marks in
+    their way colours, today's pick named under each, and the page you are on
+    outlined. It changes when the editor's edition changes, and gives each way
+    page a shared visual register instead of eight unrelated banners.
+    """
+    ways = (ed or {}).get("ways") or {}
+    cells = []
+    for cat in tax.get("attachment") or []:
+        cid = cat.get("id")
+        if not cid:
+            continue
+        p = ways.get(cid) or {}
+        mark = way_mark(cid, p, today_iso)
+        title = str(p.get("title") or "").strip()
+        cls = " is-current" if cid == current_id else ""
+        cells.append(
+            f'<a class="way-ribbon-cell{cls}" href="../{esc(cid)}/index.html" '
+            f'style="--c:{esc(cat.get("colour") or "#ff5a1f")}">'
+            f'<span class="way-ribbon-mark">{mark}</span>'
+            f'<span class="way-ribbon-name">{esc(cat.get("sign") or cid)}</span>'
+            + (f'<span class="way-ribbon-pick">{esc(title)}</span>' if title else "")
+            + '</a>')
+    if not cells:
+        return ""
+    return (f'<nav class="way-ribbon" aria-label="Today on all eight ways">'
+            f'<p class="way-ribbon-cap">All eight ways &middot; {fmt_date(today_iso)}</p>'
+            f'<div class="way-ribbon-grid">{"".join(cells)}</div></nav>')
+
+
 def build_way(a, tax, enc, data, manifest=None):
     """One of the eight ways it shows up, as a page.
 
@@ -1634,6 +1667,7 @@ def build_way(a, tax, enc, data, manifest=None):
     if str(ed.get("date")) != today_iso:
         ed = {}
     pick = (ed.get("ways") or {}).get(a["id"]) if ed else None
+    ribbon = way_ribbon(tax, ed, today_iso, a["id"])
     if pick and lead and pick.get("kind") == "story" and \
             pick.get("id") == lead.get("slug"):
         lead = None
@@ -1865,6 +1899,7 @@ def build_way(a, tax, enc, data, manifest=None):
 
   <p class="countline"><a href="{r}taxonomy/index.html#tx-{esc(a['id'])}">The definition, the test and the boundary →</a></p>
 
+  {ribbon}
   {today_html}
   {recent_html}
 
@@ -3131,7 +3166,9 @@ def t8_record(feat, today=None):
         else:
             title = ('<span class="t8rec-list">A list that is no longer in '
                      'the file</span>')
-        head = [f'<span class="t8rec-date">{span}</span>', title]
+        head = [f'<span class="t8rec-date">{span}</span>',
+                f'<span class="t8rec-stripe">{day_stripe(items, run["lo"])}</span>',
+                title]
         if L and L.get("kicker"):
             head.append(f'<span class="t8rec-cat">{esc(L["kicker"])}</span>')
         if run.get("recon"):
@@ -3421,6 +3458,7 @@ def build_top8_archive(data, feat, manifest):
   <p class="kicker">{esc(L['kicker'])}</p>
   <h2>{esc(L['title'])}</h2>
   <p>{esc(L['dek'])}</p>
+  <span class="t8menu-stripe">{day_stripe(entries, str(L.get('slug') or ''))}</span>
   <span>{len(entries)} moments &middot; released {esc(str(L.get('released') or ''))}</span>
 </a>""")
 
@@ -3445,6 +3483,7 @@ def build_top8_archive(data, feat, manifest):
             f'<span class="t8cal-d">{_dt.day:02d}</span>'
             f'<span class="t8cal-m">{_dt.strftime("%b")} {_dt.year}</span>'
             f'<span class="t8cal-t">{esc(str(_d.get("theme") or "").replace("-", " "))}</span>'
+            f'<span class="t8cal-stripe">{day_stripe(_d.get("items") or [], _iso)}</span>'
             f'</a>')
     cal = (f'<section class="section t8cal" id="by-date">'
            f'<div class="band-head"><div><p class="kicker">By date</p>'
@@ -4092,7 +4131,9 @@ def build_top8_record(data, feat, manifest):
         else:
             title = ('<span class="t8rec-list">A list that is no longer in '
                      'the file</span>')
-        head = [f'<span class="t8rec-date">{fmt_date(date)}</span>', title]
+        head = [f'<span class="t8rec-date">{fmt_date(date)}</span>',
+                f'<span class="t8rec-stripe">{day_stripe(d.get("items") or [], date)}</span>',
+                title]
         if L and L.get("kicker"):
             head.append(f'<span class="t8rec-cat">{esc(L["kicker"])}</span>')
         if slug and slug == show and date == today:

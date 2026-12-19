@@ -294,6 +294,50 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
     return "".join(g)
 
 
+def day_stripe(items, day="", w=120, h=12):
+    """A thin eight-segment tape: one bar per moment, coloured by its lane.
+
+    `items` may be entry ids or list-entry dicts. Used on the archive index
+    and the day record, where a full cover per row would be too heavy.
+    """
+    seg = []
+    for it in items or []:
+        eid = it.get("entry") if isinstance(it, dict) else it
+        e = _enc().get(str(eid or "")) or {}
+        lane = (e.get("lanes") or [""])[0]
+        col = LANE.get(lane) or MEDIUM.get((e.get("medium") or [None])[0], WARM)
+        seg.append(col)
+    if not seg:
+        return ""
+    n = len(seg)
+    gap = 1.5
+    bw = (w - gap * (n - 1)) / n
+    rects = "".join(
+        f'<rect x="{i * (bw + gap):.1f}" y="0" width="{bw:.1f}" height="{h}" '
+        f'rx="2" fill="{col}" opacity="{0.9 - i * 0.045:.2f}"/>'
+        for i, col in enumerate(seg))
+    return (f'<svg class="viz-stripe" viewBox="0 0 {w} {h}" '
+            f'preserveAspectRatio="none" aria-hidden="true" focusable="false">'
+            f'{rects}</svg>')
+
+
+def way_mark(way_id, pick=None, day=""):
+    """54x54 mark for one of the eight ways: way colour and a seeded motif."""
+    accent = WAY.get(way_id, WARM)
+    secondary = "#e8c98a" if way_id in ("divine", "cosmology") else WARM
+    seed = _h("waymark", way_id, (pick or {}).get("id"), day)
+    sid = f"wm{seed % 10**10}"
+    return (
+        f'<svg class="viz-waymark" viewBox="0 0 54 54" aria-hidden="true" focusable="false">'
+        f'{_defs(sid, accent, secondary)}'
+        f'<rect width="54" height="54" rx="10" fill="{INK}"/>'
+        f'<rect width="54" height="54" rx="10" fill="url(#{sid}l)"/>'
+        f'<g transform="translate(6 6) scale(.42)" opacity=".85">'
+        f'{_motif(seed, accent, secondary)}</g>'
+        f'<rect width="54" height="54" rx="10" fill="none" stroke="{accent}" '
+        f'stroke-opacity=".35"/></svg>')
+
+
 def figure_sigil(eid, w=640, h=480):
     """640x480 field behind a figure's affiliation mark."""
     accent, secondary, e = _palette(eid)

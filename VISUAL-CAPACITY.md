@@ -246,3 +246,10 @@ The answers to 1–4 change the architecture. 5–8 change the cadence.
 - **Generated:** 64 FLUX frames attempted for 64 entries; 34 kept, reviewed and promoted to `illustrative`; 30 withheld (people, clocks, birds, dogs, detailed rooms, marks). Encyclopedia coverage is 47 of 255 entries with a real image; 40 generated WebP files are deployed.
 - **Deploy:** 918 files, 26.3 MB, 449 pages, 82 files under the 1,000 cap.
 - **Not done:** the raster OG cover, the timeline era bands, the literature grid and motion loops from the plan above.
+
+## 11. Status, 19 December 2026 (second pass)
+
+- Archive index tiles and by-list cards carry the lane stripe; `/top8/record/` and `/top8/` record rows carry it too.
+- All eight way pages carry the daily eight-ways ribbon (`way_mark`, current outlined).
+- `tools/verify_visuals.py` in the post tier asserts covers, 8 marks per list, 39 archive/record stripes, 8 ribbons, and the determinism/variation of the functions.
+- Still open: raster OG covers, timeline era bands, literature grid, motion loops.

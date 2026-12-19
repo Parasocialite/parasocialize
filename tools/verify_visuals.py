@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""verify_visuals.py - are the generated visuals still on the pages they belong to?
+
+The daily surfaces carry two layers of generated art that are not files:
+  - inline SVG marks, covers, sigils and ribbons from tools/visuals.py;
+  - eight-segment lane stripes on the archive index and the day record.
+
+Nothing in the old gates could see them. A refactor that dropped the cover,
+emptied a ribbon or let a mark disappear would leave every page valid, every
+link resolving and every count unchanged. This gate reads the deployed tree
+and asserts each surface is still illustrated and still agrees with the data,
+then exercises the visual functions themselves for determinism and variation.
+
+It is in the post tier because it reads dist/, after the build that emits it.
+"""
+from __future__ import annotations
+
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist"
+sys.path.insert(0, str(ROOT / "tools"))
+import visuals  # noqa: E402
+
+CLASS = re.compile(r'class="([^"]*)"')
+
+
+def count_class(html: str, cls: str) -> int:
+    n = 0
+    for m in CLASS.finditer(html):
+        if cls in m.group(1).split():
+            n += 1
+    return n
+
+
+def read(path: pathlib.Path) -> str:
+    return path.read_text(encoding="utf-8", errors="replace")
+
+
+def main() -> int:
+    bad = []
+    if not DIST.is_dir():
+        print("FAIL: dist/ is missing - build the deploy tree first")
+        return 1
+    hist = json.loads((ROOT / "data" / "top8_history.json")
+                      .read_text(encoding="utf-8"))
+    days = [d for d in hist.get("days") or [] if d.get("items")]
+    day_count = len(days)
+
+    # --- front page ------------------------------------------------------
+    front = DIST / "index.html"
+    if not front.is_file():
+        bad.append("dist/index.html missing")
+    else:
+        t = read(front)
+        if count_class(t, "viz-cover") < 1:
+            bad.append("front page has no edition cover")
+        if count_class(t, "viz-mark") != 8:
+            bad.append(f"front page has {count_class(t, 'viz-mark')} moment marks, expected 8")
+        if count_class(t, "t8-cover") < 1:
+            bad.append("front page has no cover container")
+        if not (count_class(t, "psotd-sigil") or count_class(t, "psotd-artimg")):
+            bad.append("front page figure has neither a sigil field nor an image")
+
+    # --- /top8/ ----------------------------------------------------------
+    top = DIST / "top8" / "index.html"
+    if not top.is_file():
+        bad.append("dist/top8/index.html missing")
+    else:
+        t = read(top)
+        if count_class(t, "viz-cover") < 1:
+            bad.append("/top8/ has no edition cover")
+        if count_class(t, "viz-mark") != 8:
+            bad.append(f"/top8/ has {count_class(t, 'viz-mark')} moment marks, expected 8")
+        if count_class(t, "t8-rank") != 8:
+            bad.append(f"/top8/ has {count_class(t, 't8-rank')} rank tiles, expected 8")
+
+    # --- archive index ---------------------------------------------------
+    ai = DIST / "top8" / "archive" / "index.html"
+    if not ai.is_file():
+        bad.append("dist/top8/archive/index.html missing")
+    else:
+        t = read(ai)
+        got = count_class(t, "t8cal-stripe")
+        if got != day_count:
+            bad.append(f"archive index has {got} day stripes, history has {day_count} days")
+        if count_class(t, "t8menu-stripe") < 1:
+            bad.append("archive index list cards have no stripes")
+
+    # --- record ----------------------------------------------------------
+    rp = DIST / "top8" / "record" / "index.html"
+    if rp.is_file():
+        got = count_class(read(rp), "t8rec-stripe")
+        if got != day_count:
+            bad.append(f"day record has {got} stripes, history has {day_count} days")
+    else:
+        bad.append("dist/top8/record/index.html missing")
+
+    # --- every dated archive page ---------------------------------------
+    dated = sorted(p for p in (DIST / "top8" / "archive").iterdir()
+                   if p.is_dir() and re.match(r"^\d{4}-\d{2}-\d{2}$", p.name))
+    if len(dated) != day_count:
+        bad.append(f"archive has {len(dated)} dated pages, history has {day_count} days")
+    for p in dated:
+        page = p / "index.html"
+        if not page.is_file():
+            bad.append(f"{p.name}: missing index.html")
+            continue
+        if count_class(read(page), "viz-cover") < 1:
+            bad.append(f"{p.name}: archive day page has no cover")
+
+    # --- ways ribbon -----------------------------------------------------
+    tax = json.loads((ROOT / "data" / "taxonomy.json").read_text(encoding="utf-8"))
+    for cat in tax.get("attachment") or []:
+        cid = cat.get("id")
+        page = DIST / "ways" / cid / "index.html"
+        if not page.is_file():
+            bad.append(f"ways/{cid}: page missing")
+            continue
+        t = read(page)
+        if count_class(t, "way-ribbon") != 1:
+            bad.append(f"ways/{cid}: missing the eight-ways ribbon")
+        if count_class(t, "way-ribbon-cell") != 8:
+            bad.append(f"ways/{cid}: ribbon has {count_class(t, 'way-ribbon-cell')} cells, expected 8")
+        if count_class(t, "viz-waymark") != 8:
+            bad.append(f"ways/{cid}: ribbon has {count_class(t, 'viz-waymark')} marks, expected 8")
+
+    # --- the functions themselves ---------------------------------------
+    e = [{"entry": "replika"}, {"entry": "tay"}]
+    c1 = visuals.edition_cover(e, "probe", "2026-12-19")
+    c2 = visuals.edition_cover(e, "probe", "2026-12-19")
+    c3 = visuals.edition_cover(e, "probe", "2026-12-20")
+    if not c1 or c1 != c2:
+        bad.append("edition_cover is not deterministic for the same date")
+    if c1 == c3:
+        bad.append("edition_cover does not change with the date")
+    m1 = visuals.moment_mark({"entry": "replika", "name": "Replika"}, 1)
+    m2 = visuals.moment_mark({"entry": "tay", "name": "Tay"}, 1)
+    if not m1 or m1 == m2:
+        bad.append("moment_mark is identical across different entries")
+    s1 = visuals.day_stripe(["replika", "tay"])
+    if not s1 or s1 == visuals.day_stripe(["replika"]):
+        bad.append("day_stripe does not vary with the items")
+    if not visuals.way_mark("divine", {"id": "margery-kempe"}, "2026-12-19"):
+        bad.append("way_mark returned empty")
+
+    if bad:
+        print("verify_visuals: RED")
+        for b in bad:
+            print(f"  FAIL {b}")
+        return 1
+    print(f"verify_visuals: green - cover, 8 marks per list, {day_count} day stripes, "
+          f"{day_count} archive covers, 8 way ribbons; functions deterministic and variable")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

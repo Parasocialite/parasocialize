@@ -107,6 +107,9 @@ POST_CHECK = [
     # sitemap URL must exist. Two reader pages were missing and nothing noticed,
     # because the sitemap is built from a hand-written list of remembered URLs.
     ("check_sitemap", ["check_sitemap.py"]),
+    # Every generated daily visual: covers, marks, stripes, ribbons, and the
+    # functions' determinism/variation. Nothing else reads inline SVG.
+    ("verify_visuals", ["verify_visuals.py"]),
     # Every part of the supplied document: a page, the data's blocks, the
     # anchors, the pager, the download, and the sitemap entry.
     ("literature --pages", ["check_literature.py", "--pages"]),
