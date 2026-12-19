@@ -2702,3 +2702,27 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:1000px){.way-ribbon-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:560px){.way-ribbon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- vitality: the generated layer moves, slowly ---------- */
+@keyframes vz-pulse{0%,100%{opacity:.72}50%{opacity:1}}
+@keyframes vz-flow{to{stroke-dashoffset:-280}}
+@keyframes vz-breathe{0%,100%{opacity:.62}50%{opacity:.9}}
+@keyframes vz-spin{to{transform:rotate(360deg)}}
+.viz-cover .viz-node{animation:vz-pulse 5.5s ease-in-out infinite;
+  animation-delay:var(--d,0s)}
+.viz-cover .viz-link{stroke-dasharray:2 10;stroke-linecap:round;
+  animation:vz-flow 16s linear infinite}
+.viz-mark .viz-motif,.viz-waymark .viz-motif{animation:vz-breathe 6.5s ease-in-out infinite;
+  animation-delay:var(--d,0s)}
+.viz-sigil .viz-orbit{animation:vz-spin 90s linear infinite;
+  transform-origin:320px 240px;transform-box:view-box}
+@media (prefers-reduced-motion:reduce){
+  .viz-cover .viz-node,.viz-cover .viz-link,.viz-mark .viz-motif,
+  .viz-waymark .viz-motif,.viz-sigil .viz-orbit{animation:none}
+}
+.hub-today{position:relative;z-index:2;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden;font-size:.76rem;line-height:1.4;
+  color:var(--dim);margin:6px 0 0;padding-left:9px;
+  border-left:2px solid color-mix(in srgb,var(--c) 70%,transparent)}
+.hub-today b{font-family:var(--label);font-size:.48rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--paper);margin-right:6px;font-weight:400}

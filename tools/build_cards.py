@@ -2307,7 +2307,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
             _anchor = t8_anchor(L, en)
             _hook = t8_hook(en)
             rows.append(
-                f'<a class="t8card" href="top8/index.html#{_anchor}">'
+                f'<a class="t8card" href="top8/index.html#{_anchor}" data-rank="{_i}">'
                 f'<span class="t8card-rank">{moment_mark(en, _i)}<b>{_i:02d}</b></span>'
                 f'<span class="t8card-body">'
                 f'<span class="t8card-tag">{esc(en.get("show", ""))}</span>'
@@ -2456,9 +2456,17 @@ def build_front(data, feat=None, manifest=None, hist=None):
     # definition and its entry count instead of borrowing a story from
     # somewhere else - the gap is true, and a tile that pretended otherwise
     # would be the one thing this page cannot do.
+    _edition = _editorial_today()
+    _today_iso = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    if str(_edition.get("date")) != _today_iso:
+        _edition = {}
+    _picks = _edition.get("ways") or {}
     tiles = []
     for a in tax["attachment"]:
         col = a.get("colour", "#ff5a1f")
+        _pk_title = str((_picks.get(a["id"]) or {}).get("title") or "").strip()
+        _today_line = (f'<span class="hub-today"><b>Today</b> {esc(_pk_title)}</span>'
+                       if _pk_title else "")
         mine = cards_on_way(cards, a["id"], spl)
         top = pick_from_pool(ranked_pool(mine))
         if top:
@@ -2487,6 +2495,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
   <span class="hub-art">{img}</span>
   <b class="hub-name">{esc(a['sign'])}</b>
   {body}
+  {_today_line}
   <span class="hub-go">{go}</span>
 </a>""")
 
@@ -2696,6 +2705,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
 </main>
 {FOOT.format(root="", sweep=MESSY, motto='BE KIND. REWIND.<br>THERE IS NO RETURN PATH HERE.')}
 <script>{CLIP_JS}</script>
+<script src="js/vitality.js" defer></script>
 </body></html>"""
 
 
@@ -3385,6 +3395,7 @@ def build_top8(data, feat, manifest):
 </section>
 {record_html}
 </main>
+<script src="../js/vitality.js" defer></script>
     {FOOT.format(root=root(1), sweep=MESSY, motto='TEN TO CALL IT A LIST.<br>ONE TO MAKE THE CASE.')}
 </body></html>"""
 
@@ -4076,6 +4087,7 @@ def build_top8_day_pages(data, manifest):
   }});
 }})();
 </script>
+<script src="../../../js/vitality.js" defer></script>
 </body></html>"""
 
         out = ROOT / "top8" / "archive" / iso

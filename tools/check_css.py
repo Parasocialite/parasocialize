@@ -174,6 +174,7 @@ CONDITIONAL = {
     ".psotd-art figcaption": "emitted only when the figure has a real photograph",
     ".psotd-art figcaption a": "the credit link inside that photograph caption",
     ".psotd-sigil .viz-sigil": "rendered only when the figure has no photograph and uses its affiliation field",
+    ".viz-sigil .viz-orbit": "rendered only when the day's figure uses the affiliation sigil",
     ".way-field svg": "rendered only when a way pick has no photograph and uses its affiliation field",
     ".clip-frame iframe": "appended by the inline script when play is pressed",
     ".clip-play svg": "rendered only when a clip resolves and has an embed",

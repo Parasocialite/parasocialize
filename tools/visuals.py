@@ -204,7 +204,8 @@ def moment_mark(en, rank):
         f'{_defs(sid, accent, secondary)}'
         f'<rect width="54" height="54" rx="10" fill="{INK}"/>'
         f'<rect width="54" height="54" rx="10" fill="url(#{sid}l)"/>'
-        f'<g transform="translate(5 5) scale(.46)" opacity=".68">'
+        f'<g class="viz-motif" style="--d:{seed % 9 * 0.6:.1f}s" '
+        f'transform="translate(5 5) scale(.46)" opacity=".68">'
         f'{_motif(seed, accent, secondary)}</g>'
         f'<circle cx="27" cy="27" r="24.5" fill="none" stroke="{accent}" '
         f'stroke-opacity=".20" stroke-width="1"/>'
@@ -276,8 +277,8 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
     # connecting path through the nodes, by x order
     order = sorted(range(len(entries)), key=lambda i: xs[i])
     pts = " ".join(f"{xs[i]:.1f},{base_y - 10 - (_r(_h(seed, i), 1, 0, 26)):.1f}" for i in order)
-    g.append(f'<polyline points="{pts}" fill="none" stroke="{secondary}" '
-             f'stroke-opacity=".26" stroke-width="1.2"/>')
+    g.append(f'<polyline class="viz-link" points="{pts}" fill="none" '
+             f'stroke="{secondary}" stroke-opacity=".26" stroke-width="1.2"/>')
     for i, en in enumerate(entries):
         eid = str(en.get("entry") or "")
         e = _enc().get(eid) or {}
@@ -287,16 +288,20 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
         x = xs[i]
         lane = (e.get("lanes") or [""])[0]
         r = 7 if i == 0 else 5
-        g.append(f'<line x1="{x:.1f}" y1="40" x2="{x:.1f}" y2="{h - 36}" '
-                 f'stroke="{acc}" stroke-opacity=".20" stroke-width="1"/>')
+        nd = [f'<g class="viz-node" data-node="{i + 1}" '
+              f'style="--d:{i * 0.45:.2f}s">']
+        nd.append(f'<line x1="{x:.1f}" y1="40" x2="{x:.1f}" y2="{h - 36}" '
+                  f'stroke="{acc}" stroke-opacity=".20" stroke-width="1"/>')
         if i == 0:
-            g.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 10}" fill="none" '
-                     f'stroke="{acc}" stroke-opacity=".45" stroke-width="1.2"/>')
-            g.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 19}" fill="none" '
-                     f'stroke="{acc}" stroke-opacity=".13" stroke-width="1"/>')
-        g.append(_shape(x, base_y, r, acc, lane))
-        g.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 6}" fill="none" '
-                 f'stroke="{acc}" stroke-opacity=".16" stroke-width="1"/>')
+            nd.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 10}" fill="none" '
+                      f'stroke="{acc}" stroke-opacity=".45" stroke-width="1.2"/>')
+            nd.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 19}" fill="none" '
+                      f'stroke="{acc}" stroke-opacity=".13" stroke-width="1"/>')
+        nd.append(_shape(x, base_y, r, acc, lane))
+        nd.append(f'<circle cx="{x:.1f}" cy="{base_y}" r="{r + 6}" fill="none" '
+                  f'stroke="{acc}" stroke-opacity=".16" stroke-width="1"/>')
+        nd.append('</g>')
+        g.append("".join(nd))
     g.append(f'<text x="40" y="{h - 16}" class="viz-cover-label">'
              f'{len(entries)} MOMENTS &middot; '
              f'{"LEFT TO RIGHT, IN TIME" if timed else "LEFT TO RIGHT, BY RANK"}</text>')
@@ -342,7 +347,8 @@ def way_mark(way_id, pick=None, day=""):
         f'{_defs(sid, accent, secondary)}'
         f'<rect width="54" height="54" rx="10" fill="{INK}"/>'
         f'<rect width="54" height="54" rx="10" fill="url(#{sid}l)"/>'
-        f'<g transform="translate(6 6) scale(.42)" opacity=".68">'
+        f'<g class="viz-motif" style="--d:{seed % 9 * 0.6:.1f}s" '
+        f'transform="translate(6 6) scale(.42)" opacity=".68">'
         f'{_motif(seed, accent, secondary)}</g>'
         f'<rect width="54" height="54" rx="10" fill="none" stroke="{accent}" '
         f'stroke-opacity=".25"/></svg>')
@@ -360,7 +366,7 @@ def figure_sigil(eid, w=640, h=480):
          f'<rect width="{w}" height="{h}" fill="url(#{sid})"/>',
          f'<g transform="translate({cx - 95} {cy - 95}) scale(1.9)" opacity=".38">'
          f'{_motif(seed, accent, secondary)}</g>',
-         f'<g fill="none" stroke="{accent}" stroke-opacity=".24">']
+         f'<g class="viz-orbit" fill="none" stroke="{accent}" stroke-opacity=".24">']
     for r in (150, 172, 194, 216):
         g.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke-width="1"/>')
     for i in range(48):
