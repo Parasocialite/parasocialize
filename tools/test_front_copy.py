@@ -153,7 +153,8 @@ if [a for a, _ in cards] != want_anchors:
 for i, (anchor, body) in enumerate(cards, 1):
     en = shown["entries"][i - 1]
     for needle, label in (
-        (f'<span class="t8card-rank">{i:02d}</span>', "rank"),
+        (f'<span class="t8card-rank"><svg class="viz-mark"', "rank mark"),
+        (f'<b>{i:02d}</b>', "rank numeral"),
         (f'<span class="t8card-tag">{bc.esc(en.get("show", ""))}</span>', "show"),
         (f'<b>{bc.esc(en["name"])}</b>', "name"),
         (f'<span class="t8card-hook">{bc.esc(bc.t8_hook(en))}</span>', "hook"),

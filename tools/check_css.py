@@ -173,6 +173,8 @@ JS_BUILT = {
 CONDITIONAL = {
     ".psotd-art figcaption": "emitted only when the figure has a real photograph",
     ".psotd-art figcaption a": "the credit link inside that photograph caption",
+    ".psotd-sigil .viz-sigil": "rendered only when the figure has no photograph and uses its affiliation field",
+    ".way-field svg": "rendered only when a way pick has no photograph and uses its affiliation field",
     ".clip-frame iframe": "appended by the inline script when play is pressed",
     ".clip-play svg": "rendered only when a clip resolves and has an embed",
     ".nom-preview iframe": "appended by the nomination form once a URL parses",

@@ -1431,8 +1431,8 @@
    "local": "img/generated/the-dog-22f947a11e03.png",
    "src": {
     "title": "Generated locally: FLUX.1-schnell, two distant silhouettes",
-    "author": "Parasocialize (generated on the site owner's own machine)",
-    "licence": "Author-owned. Generated, not a third-party work; no attribution obligation arises and none is claimed.",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
     "page": "https://www.parasocialize.com/encyclopedia/the-dog.html",
     "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned; no third-party work is reproduced.",
     "page_note": "No third-party source page exists for a generated image. This points at the page it illustrates, which records the model, seed and prompt. Inventing a scheme here is what link_audit exists to catch."
@@ -1490,7 +1490,7 @@
   {
    "slug": "sunghir",
    "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light. Nothing in it can be dated or identified.",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
    "q": "empty landscape atmosphere",
    "must": [],
    "kind": "illustrative",
@@ -1500,8 +1500,8 @@
    "local": "img/generated/sunghir-140aaf3bbe8e.png",
    "src": {
     "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Parasocialize (generated on the site owner's own machine)",
-    "licence": "Author-owned. Generated, not a third-party work.",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
     "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
     "page": "https://www.parasocialize.com/encyclopedia/sunghir.html"
    },
@@ -1519,7 +1519,7 @@
   {
    "slug": "gobekli-tepe",
    "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light. Nothing in it can be dated or identified.",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
    "q": "empty landscape atmosphere",
    "must": [],
    "kind": "illustrative",
@@ -1529,8 +1529,8 @@
    "local": "img/generated/gobekli-tepe-ee4e7192273c.png",
    "src": {
     "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Parasocialize (generated on the site owner's own machine)",
-    "licence": "Author-owned. Generated, not a third-party work.",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
     "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
     "page": "https://www.parasocialize.com/encyclopedia/gobekli-tepe.html"
    },
@@ -1548,7 +1548,7 @@
   {
    "slug": "myth-and-ritual",
    "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light. Nothing in it can be dated or identified.",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
    "q": "empty landscape atmosphere",
    "must": [],
    "kind": "illustrative",
@@ -1556,8 +1556,8 @@
    "local": "img/generated/myth-and-ritual-e25ced35d9f0.png",
    "src": {
     "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Parasocialize (generated on the site owner's own machine)",
-    "licence": "Author-owned. Generated, not a third-party work.",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
     "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
     "page": "https://www.parasocialize.com/encyclopedia/myth-and-ritual.html"
    },
@@ -1577,7 +1577,7 @@
   {
    "slug": "the-absent-sage",
    "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light. Nothing in it can be dated or identified.",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
    "q": "empty landscape atmosphere",
    "must": [],
    "kind": "illustrative",
@@ -1585,8 +1585,8 @@
    "local": "img/generated/the-absent-sage-9b777dd5e0cf.png",
    "src": {
     "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Parasocialize (generated on the site owner's own machine)",
-    "licence": "Author-owned. Generated, not a third-party work.",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
     "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
     "page": "https://www.parasocialize.com/encyclopedia/the-absent-sage.html"
    },
@@ -1671,7 +1671,7 @@
   {
    "slug": "roman-imagines",
    "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light. Nothing in it can be dated or identified.",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
    "q": "empty landscape atmosphere",
    "must": [],
    "kind": "illustrative",
@@ -1681,8 +1681,8 @@
    "local": "img/generated/roman-imagines-e0bd0d739884.png",
    "src": {
     "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Parasocialize (generated on the site owner's own machine)",
-    "licence": "Author-owned. Generated, not a third-party work.",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
     "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
     "page": "https://www.parasocialize.com/encyclopedia/roman-imagines.html"
    },
@@ -2107,6 +2107,1952 @@
    "cached": "2026-10-21",
    "looked": "2026-10-21",
    "look_reason": "Looked at the generated 1600x900 file: 'THE HIDDEN STAIRCASE' is legible across the top, with the two figures and the stair shape below; the top of the title sits close to the crop. The 1930 cover identification comes from the Commons record."
+  },
+  {
+   "slug": "ai-acts",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/ai-acts-2a157d51aa30.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/ai-acts.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261011,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a shape where a definition would go. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A blue-grey gradient field with a thin pale horizon line and one tiny dark speck left of centre. No faces, animals, objects, architecture or legible lettering; a faint mark at the lower right is not readable as text. Generated atmosphere, not a depiction."
+  },
+  {
+   "slug": "the-shadow",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/the-shadow.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261011,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame shows a wall clock with Roman numerals: countable and identifiable, outside the atmosphere policy for generated art. Withheld, not published.",
+   "look_reason": "Generated frame shows a wall clock with Roman numerals: countable and identifiable, outside the atmosphere policy for generated art. Withheld, not published."
+  },
+  {
+   "slug": "aimee-semple-mcpherson",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/aimee-semple-mcpherson-fa11bbc311fa.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/aimee-semple-mcpherson.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261018,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A wall sconce with a warm bulb and dark fitting against a teal wall. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "babe-ruth",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: floodlit open air, empty ground, long shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/babe-ruth.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261025,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: floodlit open air, empty ground, long shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a standing human silhouette. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a standing human silhouette. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "charlie-chaplin",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/charlie-chaplin.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261032,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "mary-pickford",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/mary-pickford.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261039,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette in a light shaft. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette in a light shaft. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "rudolph-valentino",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/rudolph-valentino.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261046,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette against a wall. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette against a wall. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "betty-crocker",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/betty-crocker.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261053,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "rin-tin-tin",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/rin-tin-tin.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261060,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette and a copyright-like mark at the lower right; both outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame renders a human silhouette and a copyright-like mark at the lower right; both outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "prince",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/prince.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261067,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. cool electric light, glass and plastic, faint screen glow. a space recently emptied. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette on the stage. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette on the stage. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "michael-jackson",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/michael-jackson-edacdff23f15.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/michael-jackson.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261074,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. cool electric light, glass and plastic, faint screen glow. a space recently emptied. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty stage under orange and white spotlights with two teal panels and rows of dark seats. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "cobain",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/cobain-2b468185afc7.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/cobain.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261081,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. cool electric light, glass and plastic, faint screen glow. a space recently emptied. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty dark stage with red and blue spotlights and a few lit doorways. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "lugosi-burial",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/lugosi-burial-ad5737c8f7a8.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/lugosi-burial.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261088,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. a space recently emptied. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A dark blue empty room with an old CRT television glowing on the right wall. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "harvey",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/harvey-7c7d9d56866e.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/harvey.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261095,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A teal field with three broad light beams falling to a lit floor. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "casper",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: flat ink, bold outlines, halftone dots.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/casper.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261102,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: flat ink, bold outlines, halftone dots. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders two recognisable bird silhouettes; generated art here is atmosphere, not animals. Withheld.",
+   "look_reason": "Generated frame renders two recognisable bird silhouettes; generated art here is atmosphere, not animals. Withheld."
+  },
+  {
+   "slug": "alf",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: flat cool studio light, glossy screen reflection, set walls.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/alf-cdce7adabd37.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/alf.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261109,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: flat cool studio light, glossy screen reflection, set walls. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty pale-blue room with a bright wall of light and a reflective floor. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "dorian-gray",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/dorian-gray-d91652bc72ba.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/dorian-gray.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261116,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A black line-drawn lamp post and a thin cable on a cream ground. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "deadpool",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/deadpool-f83cea44f5d6.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/deadpool.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261123,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A pale teal gradient with a bright horizontal slit low in the frame. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "superman-comic",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/superman-comic.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261130,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders two dogs and a building with a barrel; animals and named objects are outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame renders two dogs and a building with a barrel; animals and named objects are outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "king-kong",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/king-kong-fcf11d16b46f.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/king-kong.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261137,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A dark corridor opening onto a bright pale field and distant hills. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "fight-club",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/fight-club-48c55c292923.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/fight-club.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261144,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A teal room with a glowing screen on a stand and a bright curved wall; two tiny dark specks on the floor are not identifiable as people or animals. No lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "don-quixote",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/don-quixote.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261151,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. warm low sun, dust and stone, printed-paper texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette among stones. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette among stones. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "werther",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/werther.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261158,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. warm low sun, dust and stone, printed-paper texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette and animal silhouettes. People and animals are outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame renders a human silhouette and animal silhouettes. People and animals are outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "edwin-drood",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: soft even light, unremarkable surfaces.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/edwin-drood-b60fa65b4912.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/edwin-drood.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261165,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: soft even light, unremarkable surfaces. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A pale blue field framed by two tall blue-grey verticals. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "gigi",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/gigi-59e5b8bd9f2f.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/gigi.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261172,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty olive room with sunlight through a window casting a rectangular patch on the wall. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "dionne-warwick",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/dionne-warwick-9c53c7a1205e.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/dionne-warwick.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261011,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. cool electric light, glass and plastic, faint screen glow. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A pale platform under a blue beam of light against a deep blue field. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "howdy-doody",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: available flat light, cluttered rooms, handheld framing.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/howdy-doody.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261018,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: available flat light, cluttered rooms, handheld framing. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame is a fully furnished room with desk, shelves, window, basket and framed picture: a detailed interior, not atmosphere, and outside the no-architecture rule. Withheld.",
+   "look_reason": "Generated frame is a fully furnished room with desk, shelves, window, basket and framed picture: a detailed interior, not atmosphere, and outside the no-architecture rule. Withheld."
+  },
+  {
+   "slug": "the-beaver",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/the-beaver-f15256149a69.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/the-beaver.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261025,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. an object made by hand, repeated many times, identical. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A warm yellow light beam across a yellow floor and wall. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "nathan-fielder",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: flat cool studio light, glossy screen reflection, set walls.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/nathan-fielder.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261032,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: flat cool studio light, glossy screen reflection, set walls. cool electric light, glass and plastic, faint screen glow. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette in a blue room. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette in a blue room. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "nick-drake",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/nick-drake-630601d56c4d.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/nick-drake.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261039,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty dark hall with a single orange spotlight and a lit floor. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "hitchcock",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/hitchcock.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261046,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette in a yellow room. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette in a yellow room. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "dickens-miss-havisham",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/dickens-miss-havisham.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261053,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "pamela",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/pamela-89646e85ce80.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/pamela.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261060,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. warm low sun, dust and stone, printed-paper texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A pale field with a few small dark stones or specks and a faint horizon. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "peter-pan",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: soft even light, unremarkable surfaces.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/peter-pan.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261067,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: soft even light, unremarkable surfaces. flat overcast light, plaster and metal, halftone print texture. an object made by hand, repeated many times, identical. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a distinct capsule-shaped object and a small signature-like mark at the lower right. Objects and marks are outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame renders a distinct capsule-shaped object and a small signature-like mark at the lower right. Objects and marks are outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "elvis",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/elvis.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261074,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette in a desert and a signature-like mark at the lower right. People and marks are outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame renders a human silhouette in a desert and a signature-like mark at the lower right. People and marks are outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "greta-garbo",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/greta-garbo.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261081,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette in a light beam. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "glenn-miller",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/glenn-miller.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261088,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette on a stage. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette on a stage. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "cervantes",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/cervantes.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20278108,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. warm low sun, dust and stone, printed-paper texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette and a small object on a plain. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette and a small object on a plain. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "dickens",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/dickens.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20344559,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "will-rogers",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/will-rogers.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20354629,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a wall clock with numerals, an oil derrick and a human silhouette. People and countable objects are outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame renders a wall clock with numerals, an oil derrick and a human silhouette. People and countable objects are outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "theda-bara",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/theda-bara.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20342967,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "vera-lynn",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark hall, warm stage light, haze in the air.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/vera-lynn-640bc0fa20e7.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/vera-lynn.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20294522,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark hall, warm stage light, haze in the air. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty hall with three warm spotlights and rows of dark doors. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "florence-lawrence",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/florence-lawrence.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20281841,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "murrow",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a dark room, a dial glowing, warm lamp light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/murrow.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20281670,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a dark room, a dial glowing, warm lamp light. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame shows a wall clock with numerals. Countable and datable objects are outside the atmosphere policy. Withheld.",
+   "look_reason": "Generated frame shows a wall clock with numerals. Countable and datable objects are outside the atmosphere policy. Withheld."
+  },
+  {
+   "slug": "margery-kempe",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: candlelight, worn stone, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/margery-kempe-b3f04606d118.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/margery-kempe.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20316548,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: candlelight, worn stone, deep shadow. warm low sun, dust and stone, printed-paper texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A lit candle on stone steps beside rocks under an orange light shaft. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "replika",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/replika-8af35284723b.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/replika.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20271712,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A glowing pale rectangle on a blue wall above a lit blue floor. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "tay",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/tay-18e1cffe0dcb.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/tay.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20338209,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a space recently emptied. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "An empty blue room with a soft rectangular wall and three ceiling lights. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "eliza",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/eliza-0a5f8bc261ca.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned",
+    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/eliza.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20266834,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A blue gradient field with a bright horizontal band low in the frame. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "ai-companion",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/ai-companion-6c8f5a24b57f.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/ai-companion.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20283657,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A soft blue gradient field with a faint horizon band and no objects. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "attention-economy",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/attention-economy.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20266400,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a shape where a definition would go. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders a human silhouette on a plain. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders a human silhouette on a plain. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "comfort-watch",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/comfort-watch-6b55b226a4c7.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/comfort-watch.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20266051,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A dark room with a single pale yellow light beam falling onto a floor. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "deepfake-grief",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/deepfake-grief-53ab7068e83e.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/deepfake-grief.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20289158,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A cyan gradient field with a few tiny specks. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "continuity",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: a pixel grid, emissive colour, hard synthetic light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/continuity-f4796bab60d1.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/continuity.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20263452,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: a pixel grid, emissive colour, hard synthetic light. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A lavender-to-blue gradient field with a single small pink point. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "binding-is-public",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: candlelight, worn stone, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/binding-is-public-d7e94805ee1f.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/binding-is-public.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20359700,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: candlelight, worn stone, deep shadow. warm low sun, dust and stone, printed-paper texture. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A candle on a stone slab beside a stone wall, lit from the right. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "characters-move-in",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/characters-move-in-837b8a525cbe.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/characters-move-in.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20327492,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: projected light through dust, heavy film grain, deep shadow. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A warm yellow-white light gradient across a plain field. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "chatterbots",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/chatterbots-5ad427e58862.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/chatterbots.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20344880,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A mottled blue field with soft bands and no distinct objects. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "cliffhanger",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: flat cool studio light, glossy screen reflection, set walls.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/cliffhanger-feecae42f50c.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/cliffhanger.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20353799,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: flat cool studio light, glossy screen reflection, set walls. flat overcast light, plaster and metal, halftone print texture. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A pale blue-white empty corridor with a bright wall and floor. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "club-card",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/club-card-9d6ca1cb5b8f.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/club-card.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20328581,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A blank cream-yellow gradient field. No people, animals, objects, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "coffee-card",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/coffee-card.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20281143,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders two small bird silhouettes against an orange field. Animals are outside the atmosphere policy; withheld.",
+   "look_reason": "Generated frame renders two small bird silhouettes against an orange field. Animals are outside the atmosphere policy; withheld."
+  },
+  {
+   "slug": "congregation",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: candlelight, worn stone, deep shadow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/congregation-0dfceaa2b2fe.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/congregation.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20264968,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: candlelight, worn stone, deep shadow. cold clear dawn light, bare ground and long shadow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A candle on a stone ledge beside an open doorway looking onto a distant spire. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "contest",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold electric light, glass and metal, faint standby glow.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/contest-fce34388d853.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/contest.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20298520,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold electric light, glass and metal, faint standby glow. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A blue corridor with a row of lockers and a cyan light line. No people, animals, lettering or numerals. Atmosphere only."
+  },
+  {
+   "slug": "crossover",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/crossover.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20293151,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a shape where a definition would go. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame renders tiny figure-like shapes on the horizon. People are never generated on this site; withheld.",
+   "look_reason": "Generated frame renders tiny figure-like shapes on the horizon. People are never generated on this site; withheld."
+  },
+  {
+   "slug": "edgic",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: available flat light, cluttered rooms, handheld framing.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "withheld",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": null,
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/edgic.html",
+    "usable_as_image": false,
+    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20322704,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: available flat light, cluttered rooms, handheld framing. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
+   },
+   "withdrawn": true,
+   "looked": "2026-10-05",
+   "withdrawn_reason": "Generated frame is a fully furnished room with monitors, chair, framed pictures and window: a detailed interior, not atmosphere, and outside the no-architecture rule. Withheld.",
+   "look_reason": "Generated frame is a fully furnished room with monitors, chair, framed pictures and window: a detailed interior, not atmosphere, and outside the no-architecture rule. Withheld."
+  },
+  {
+   "slug": "digital-bereavement",
+   "for": "encyclopedia",
+   "caption": "Atmosphere for this entry: cold diffuse light, glass, a screen glow with nothing behind it.",
+   "q": "empty landscape atmosphere",
+   "must": [],
+   "kind": "illustrative",
+   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
+   "local": "img/generated/digital-bereavement-dc9cde791e7d.png",
+   "src": {
+    "title": "Generated locally: FLUX.1-schnell atmosphere",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
+    "page": "https://www.parasocialize.com/encyclopedia/digital-bereavement.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20348506,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "prompt": "Minimal painterly illustration: cold diffuse light, glass, a screen glow with nothing behind it. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted.",
+    "final": "1152x560"
+   },
+   "looked": "2026-12-19",
+   "look_reason": "A deep blue gradient field. No people, animals, objects, lettering or numerals. Atmosphere only."
   }
  ]
 }

@@ -15,6 +15,7 @@ import json, html, datetime, pathlib, re, urllib.parse, hashlib
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+from visuals import moment_mark, edition_cover, figure_sigil, way_field
 ENC_BY_ID = {}
 SHOP = ROOT / "data" / "shop.json"
 SITE = "https://www.parasocialize.com"
@@ -1677,8 +1678,11 @@ def build_way(a, tax, enc, data, manifest=None):
     if pick:
         art, _, art_kind = pick_art(pick)
         art_cls = " is-affil" if art_kind == "affil" else ""
+        _field = (f'<span class="way-field">'
+                  f'{way_field(a["id"], pick, today_iso)}</span>'
+                  if art_kind == "affil" else "")
         art_html = (f'<a class="way-today-art{art_cls}" href="{pick_href(pick)}" '
-                    f'tabindex="-1" aria-hidden="true"><img src="{esc(art)}" '
+                    f'tabindex="-1" aria-hidden="true">{_field}<img src="{esc(art)}" '
                     f'alt="" loading="lazy"></a>' if art else
                     f'<a class="way-today-art" style="display:flex;align-items:center;'
                     f'justify-content:center;background:linear-gradient(150deg,#2a1a10,'
@@ -2257,6 +2261,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
         _span = t8_year_span(_raw)
         _home_title = L.get("home_title") or L.get("title") or "The Top 8"
         _home_hook = (L.get("home_hook") or deck(L.get("dek"), 30)).strip()
+        _cover = edition_cover(L["entries"], L.get("slug"), L.get("released") or "")
         rows = []
         # In the order the rotation window handed over, which is pool order.
         # This used to re-sort by the stored `rank`, which had two costs: a
@@ -2268,7 +2273,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
             _hook = t8_hook(en)
             rows.append(
                 f'<a class="t8card" href="top8/index.html#{_anchor}">'
-                f'<span class="t8card-rank">{_i:02d}</span>'
+                f'<span class="t8card-rank">{moment_mark(en, _i)}<b>{_i:02d}</b></span>'
                 f'<span class="t8card-body">'
                 f'<span class="t8card-tag">{esc(en.get("show", ""))}</span>'
                 f'<b>{esc(en["name"])}</b>'
@@ -2370,6 +2375,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
     <h2 id="t8front-title">{esc(_home_title)}</h2>
     <p class="t8front-hook">{esc(_home_hook)}</p>
   </div>
+  <div class="t8-cover">{_cover}</div>
   <div class="t8cards">{''.join(rows)}</div>
   <div class="t8front-foot">
     <a class="btn btn-solid t8front-cta" href="top8/index.html">View Full Top 8 Analysis &amp; Archive History &rarr;</a>
@@ -2539,9 +2545,10 @@ def build_front(data, feat=None, manifest=None, hist=None):
                               f'<figcaption>{_pcap}</figcaption></figure>')
             else:
                 _akey = affil_key(_pse, _psotd)
-                _part = (f'<img class="psotd-artimg" src="{affil_path(_akey)}" '
-                         f'alt="" loading="lazy">')
-                _part_html = f'<figure class="psotd-art">{_part}</figure>'
+                _part = (f'<img class="psotd-artimg psotd-sigil-img" '
+                         f'src="{affil_path(_akey)}" alt="" loading="lazy">')
+                _part_html = (f'<figure class="psotd-art psotd-sigil">'
+                              f'{figure_sigil(_pse["id"])}{_part}</figure>')
             _plock = "psotd-lockup"
         _ptell = _psotd.get("tell") or _figure_detail(_pse)
         _ptell_html = (f'<p class="psotd-tell"><b>The detail.</b> '
@@ -3192,7 +3199,7 @@ def t8_entry(en, i, laws, manifest, depth, one_law, anchor=""):
               f'{esc(en["entry"])}.html">Read the entry &rarr;</a>'
               if en.get("entry") else "")
     return f"""<li class="t8-item"{_id} data-rank="{i}">
-  <span class="t8-rank">{i}</span>
+  <span class="t8-rank">{moment_mark(en, i)}<b>{i}</b></span>
   {im}
   <div class="t8-body">
     <h3>{esc(en['name'])}</h3>
@@ -3274,6 +3281,7 @@ def build_top8(data, feat, manifest):
     items = "".join(t8_entry(en, i, laws, manifest, 1, one_law,
                              anchor=t8_anchor(L, en))
                     for i, en in enumerate(L["entries"], 1))
+    cover = edition_cover(L["entries"], L.get("slug"), L.get("released") or "")
 
     shared_law = t8_shared_law(one_law, laws)
     frame_note = t8_frame_note(L, L["entries"], manifest)
@@ -3326,6 +3334,7 @@ def build_top8(data, feat, manifest):
   one list a day. The number is today's rank, not a score, and every title
   links to the entry it came from.</p>
   <div class="note" style="margin-top:26px"><p>{esc(L['standfirst'])}</p></div>
+  <div class="t8-cover t8-cover-page">{cover}</div>
   {news_html}
   <p style="margin-top:30px;max-width:62ch"><a class="btn btn-solid" href="../quiz/index.html">Which of these are you?</a>
   <span style="font-size:.92rem;color:var(--dim)">&nbsp;Eight questions, and the answers are people in the
@@ -3949,6 +3958,8 @@ def build_top8_day_pages(data, manifest):
 </li>""")
 
         cite_text = (f"{title}. Parasocialize, {pretty}. {canon}")
+        cover = edition_cover([{"entry": x} for x in rec["items"]],
+                              rec.get("list") or "", iso)
         nav = []
         if prev_day:
             nav.append(f'<a class="t8d-nav" href="../{prev_day}/index.html">&larr; '
@@ -3983,6 +3994,7 @@ def build_top8_day_pages(data, manifest):
   <h1 class="t8d-h1">{esc(title)}</h1>
   <p class="t8d-lede">The eight that ran that day, frozen as published. Later
   builds do not revise a day.</p>
+  <div class="t8-cover t8-cover-page">{cover}</div>
   <div class="t8d-navrow">{''.join(nav)}
     <a class="t8d-nav" href="../../index.html">Every day &rarr;</a></div>
 </section>

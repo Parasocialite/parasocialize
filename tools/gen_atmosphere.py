@@ -185,11 +185,19 @@ def main():
         if a == "--limit":
             limit = int(sys.argv[i + 1])
     apply = "--apply" in sys.argv
+    ids = None
+    for i, a in enumerate(sys.argv):
+        if a == "--ids" and i + 1 < len(sys.argv):
+            ids = [x.strip() for x in sys.argv[i + 1].split(",") if x.strip()]
 
     enc = json.loads(ENC.read_text(encoding="utf-8"))
     man = json.loads(MAN.read_text(encoding="utf-8"))
     have = {i["slug"] for i in man["items"] if i["for"] == "encyclopedia"}
-    todo = [e for e in enc["entries"] if e["id"] not in have]
+    if ids:
+        by_id = {e["id"]: e for e in enc["entries"]}
+        todo = [by_id[i] for i in ids if i in by_id and i not in have]
+    else:
+        todo = [e for e in enc["entries"] if e["id"] not in have]
     print(f"{len(enc['entries'])} entries, {len(have)} illustrated, {len(todo)} to go\n")
 
     targets = todo[:limit]
@@ -206,7 +214,8 @@ def main():
     GEN.mkdir(parents=True, exist_ok=True)
     made = []
     for n, e in enumerate(targets, 1):
-        seed = 20261004 + n * 7
+        seed = (20261004 + n * 7
+                + int(hashlib.sha1(e["id"].encode()).hexdigest()[:6], 16) % 100000)
         prompt = build_prompt(e)
         try:
             r = api("/prompt", {"prompt": graph_for(prompt, seed),
@@ -250,7 +259,7 @@ def main():
             "for": "encyclopedia",
             "caption": ("Atmosphere for this entry: "
                         + build_prompt(e).split(":")[1].split(".")[0].strip().lower()
-                        + ". Nothing in it can be dated or identified."),
+                        + "."),
             "q": "empty landscape atmosphere",
             "must": [],
             # kind starts UNCHECKED and stays that way until somebody opens the file.
@@ -265,9 +274,9 @@ def main():
             "local": f"img/generated/{name}",
             "src": {
                 "title": "Generated locally: FLUX.1-schnell atmosphere",
-                "author": "Parasocialize (generated on the site owner's own machine)",
+                "author": "Generated on this site",
                 "licence": "Author-owned. Generated, not a third-party work.",
-                "credit": "Generated on this site machine with FLUX.1-schnell. "
+                "credit": "Generated on this site with FLUX.1-schnell. "
                           "Author-owned.",
                 "page": "https://www.parasocialize.com/encyclopedia/"
                         + e["id"] + ".html",
