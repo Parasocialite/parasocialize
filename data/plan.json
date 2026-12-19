@@ -319,8 +319,8 @@
    "windows": 1
   },
   {
-   "slug": "top8-2026-12-19-ai-companions",
-   "title": "Top 8: The Machine That Says It Misses You",
+   "slug": "top8-2026-12-19-the-companion-shelf",
+   "title": "Top 8: The One Kept Beside You",
    "pool": 8,
    "windows": 1
   }
@@ -580,7 +580,7 @@
    "rank": 32,
    "score": 84,
    "kind": "top8",
-   "target": "top8-2026-12-19-ai-companions",
+   "target": "top8-2026-12-19-the-companion-shelf",
    "why": "8 moments produce only 1 distinct window(s) at a stride of 8; the page will repeat sooner than readers expect.",
    "command": "grow the pool with tools/t8_grow.py, checking the show string as well as the eid"
   },
