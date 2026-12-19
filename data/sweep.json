@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-19T00:18:11.988221+00:00",
+  "last_run": "2026-12-19T06:03:50.136240+00:00",
   "duration_s": 6.1,
   "feeds_total": 15,
   "feeds_ok": 15,
-  "candidates": 85,
-  "fresh": 8,
+  "candidates": 87,
+  "fresh": 1,
   "drafted": 0,
-  "filed_raw": 8,
+  "filed_raw": 1,
   "rejected": 0,
   "awaiting_signoff": 60,
   "model": "none (raw filing only)",
@@ -14,103 +14,103 @@
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 10,
-      "ms": 315,
+      "items": 11,
+      "ms": 213,
       "query": "parasocial relationships"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 1,
-      "ms": 415,
+      "items": 2,
+      "ms": 239,
       "query": "celebrity fans parasocial relationship attachment"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 0,
-      "ms": 196,
+      "ms": 258,
       "query": "streamer creator fans emotional attachment"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 0,
-      "ms": 167,
+      "ms": 245,
       "query": "TV series finale fans grief character fandom"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 3,
-      "ms": 260,
+      "ms": 235,
       "query": "AI companion app Replika Character.AI users attachment"
     },
     {
       "feed": "bing:world",
       "ok": true,
       "items": 1,
-      "ms": 175,
+      "ms": 184,
       "query": "sports team fans emotional attachment community"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 4,
-      "ms": 191,
+      "ms": 188,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 0,
-      "ms": 152,
+      "ms": 198,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 134,
+      "ms": 157,
       "query": "fandom backlash pile on creator online"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 0,
-      "ms": 288,
+      "ms": 184,
       "query": "celebrity death fans grief mourning public"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 0,
-      "ms": 131,
+      "ms": 157,
       "query": "sasaeng stalking idol fan arrested doxxing"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 179
+      "ms": 124
     },
     {
       "feed": "vitaminek",
       "ok": true,
       "items": 19,
-      "ms": 94
+      "ms": 194
     },
     {
       "feed": "360i",
       "ok": true,
       "items": 20,
-      "ms": 39
+      "ms": 171
     },
     {
       "feed": "centennial",
       "ok": true,
       "items": 20,
-      "ms": 31
+      "ms": 51
     }
   ],
   "rejected_sample": []
