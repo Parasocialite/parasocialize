@@ -332,7 +332,7 @@
   }
  ],
  "sweep_age_days": 0,
- "queue_awaiting": 1,
+ "queue_awaiting": 3,
  "newest_story": "2026-10-06",
  "newest_story_age_days": 75,
  "actions": [
@@ -431,6 +431,14 @@
    "target": "1540s",
    "why": "1540s holds 1 entries.",
    "command": "source one dated entry for this decade, or record it as a gap"
+  },
+  {
+   "rank": 13,
+   "score": 50,
+   "kind": "queue",
+   "target": "3 drafts awaiting signoff",
+   "why": "Nothing reaches the shelf without a person signing it.",
+   "command": "python tools/sign_draft.py <id> ... --apply  # then build_cards.py"
   }
  ]
 }
