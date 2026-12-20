@@ -180,14 +180,20 @@ def call_model(system: str, user: str, max_tokens: int = 1400):
                 not c["base"] or "anthropic.com" in c["base"]):
             text = "".join(b.get("text", "") for b in data.get("content", [])
                            if b.get("type") == "text")
+            finish, reasoning = data.get("stop_reason"), ""
         else:
-            text = (data.get("choices") or [{}])[0].get("message", {}).get(
-                "content") or ""
-        text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip(),
+            choice = (data.get("choices") or [{}])[0]
+            msg = choice.get("message") or {}
+            text = msg.get("content") or ""
+            reasoning = msg.get("reasoning_content") or ""
+            finish = choice.get("finish_reason")
+        text = re.sub(r"^```(?:json)?\s*|\s*```$", "", str(text).strip(),
                       flags=re.I | re.S)
         m = re.search(r"\{.*\}", text, re.S)
         if not m:
-            return None, "model returned no JSON object"
+            return None, (f"model returned no JSON object "
+                          f"(finish={finish}, content_chars={len(str(text))}, "
+                          f"reasoning_chars={len(str(reasoning))})")
         return json.loads(m.group(0)), ""
     except urllib.error.HTTPError as ex:
         try:
@@ -513,22 +519,29 @@ def build_document(day, ed, entries, limit=4):
     entries_by_id = {e["id"]: e for e in entries}
     system, user = build_prompt(sources, candidates)
     errors = []
-    last_err = ""
+    base_tokens = 4500
+    try:
+        base_tokens = int(os.environ.get("PARASOCIALIZE_BRIEF_MAX_TOKENS", "4500"))
+    except ValueError:
+        base_tokens = 4500
     for attempt in range(2):
         prompt = user
         if errors:
             prompt += ("\n\nYour previous answer failed these checks:\n- "
                        + "\n- ".join(errors[:8])
                        + "\nRewrite the JSON and satisfy every rule.")
-        out, err = call_model(system, prompt, max_tokens=1400)
+        out, err = call_model(system, prompt,
+                              max_tokens=base_tokens * (attempt + 1))
         last_err = err or ""
         if out is None:
-            status = "skipped" if "no model key" in err else "failed"
-            return {
-                "date": day, "status": status,
-                "reason": err or "model returned nothing",
-                "sources": sources, "generated_at": now().isoformat(),
-            }
+            if "no model key" in err:
+                return {
+                    "date": day, "status": "skipped",
+                    "reason": err or "no model key configured",
+                    "sources": sources, "generated_at": now().isoformat(),
+                }
+            errors = [err or "model returned nothing"]
+            continue
         errors = validate_brief(out, sources, candidate_ids, entries_by_id)
         if not errors:
             c = model_config()
