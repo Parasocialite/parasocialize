@@ -11,8 +11,10 @@ build_cards.py - redraws the whole video store from data/shop.json.
 
 Run:  python tools/build_cards.py
 """
-import json, html, datetime, pathlib, re, urllib.parse, hashlib
+import json, html, datetime, pathlib, re, urllib.parse, hashlib, os
 from collections import Counter
+
+import discovery as disc
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 from visuals import (moment_mark, edition_cover, figure_sigil, way_field,
@@ -23,16 +25,23 @@ SITE = "https://www.parasocialize.com"
 
 HEAD = """<link rel="canonical" href="{site}{path}">
 <meta property="og:type" content="{otype}">
+<meta property="og:site_name" content="Parasocialize">
+<meta property="og:url" content="{site}{path}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{site}/img/podcasts/parasocialize.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{site}/img/podcasts/parasocialize.jpg">
 <link rel="alternate" type="application/rss+xml" title="Parasocialize" href="{site}/radar.xml">
+<link rel="alternate" type="application/rss+xml" title="Parasocialize - daily briefs" href="{site}/brief/feed.xml">
 <!-- Two feeds, deliberately. radar.xml is content; ledger/feed.xml is the
      archive's own figures changing. They serve different subscribers and a
      reader who wants both should be offered both rather than made to pick in a
      feed reader's settings. Titles differ so the two are distinguishable in a
      subscription list, which is the only place anybody will see them. -->
-<link rel="alternate" type="application/rss+xml" title="Parasocialize — the open ledger" href="{site}/ledger/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Parasocialize - the open ledger" href="{site}/ledger/feed.xml">
 <link rel="icon" type="image/svg+xml" href="{site}/favicon.svg">
 <link rel="icon" type="image/x-icon" sizes="48x48" href="{site}/favicon.ico">
 <link rel="icon" type="image/png" sizes="192x192" href="{site}/icon-192.png">
@@ -126,6 +135,7 @@ FOOT = """<footer class="footer"><div class="foot-grid">
       <p class="foot-head">Read</p>
       <a href="{root}index.html">Latest</a>
       <a href="{root}today/index.html">Today</a>
+      <a href="{root}brief/index.html">Briefs</a>
       <a href="{root}sections/index.html">Stories</a>
       <a href="{root}top8/index.html">Top 8</a>
       <a href="{root}history/index.html">History</a>
@@ -135,6 +145,7 @@ FOOT = """<footer class="footer"><div class="foot-grid">
     <div class="foot-col">
       <p class="foot-head">Look up</p>
       <a href="{root}encyclopedia/index.html">Encyclopedia</a>
+      <a href="{root}topics/index.html">Topics</a>
       <a href="{root}atlas/index.html">Atlas</a>
       <a href="{root}timeline/index.html">Timeline</a>
       <a href="{root}taxonomy/index.html">Taxonomy</a>
@@ -2649,13 +2660,17 @@ def daily_brief(manifest=None):
         _b = br["brief"]
         _paras = _b.get("paragraphs") or []
         _first = esc(deck(_paras[0].get("text", ""), 42)) if _paras else ""
+        _bdate = str(br.get("date") or "")[:10]
         read_html = (
             f'<div class="daily-brief-read">'
             f'<p class="daily-brief-k">Today\'s brief &middot; the wire and the record</p>'
             f'<h3>{esc(_b.get("title", ""))}</h3>'
             f'<p>{_first}</p>'
             f'<p class="today-link"><a href="today/index.html#today-brief-h">'
-            f'Read the source-checked brief &rarr;</a></p></div>')
+            f'Read the source-checked brief &rarr;</a>'
+            + (f' &middot; <a href="brief/{esc(_bdate)}/index.html" data-measure="brief-permalink">Permanent link</a>'
+               if _bdate else "")
+            + '</p></div>')
     return f"""<section class="section daily-brief" id="daily" aria-labelledby="daily-h">
   <div class="daily-brief-head">
     <div>
@@ -2813,13 +2828,13 @@ def build_today(data, manifest):
                 quote = str(p.get("quote") or "")
                 surl = str(src.get("url") or "")
                 spub = str(src.get("publisher") or src.get("title") or "source")
-                qlink = (f'<a href="{esc(surl)}" target="_blank" rel="noopener nofollow">{esc(spub)}</a>'
+                qlink = (f'<a href="{esc(surl)}" target="_blank" rel="noopener nofollow" data-measure="brief-source">{esc(spub)}</a>'
                          if surl.startswith("http") else esc(spub))
                 elinks = []
                 for eid in p.get("entries") or []:
                     if eid in enc:
                         elinks.append(
-                            f'<a href="../encyclopedia/{esc(eid)}.html">'
+                            f'<a href="../encyclopedia/{esc(eid)}.html" data-measure="brief-entry">'
                             f'{esc(enc[eid].get("title") or eid)}</a>')
                 bparas.append(
                     f'<div class="today-brief-para"><p>{esc(p.get("text"))}</p>'
@@ -2829,7 +2844,7 @@ def build_today(data, manifest):
                        f'{" &middot; ".join(elinks)}</p>' if elinks else "")
                     + '</div>')
             srcs_html = " &middot; ".join(
-                f'<a href="{esc(s.get("url"))}" target="_blank" rel="noopener nofollow">'
+                f'<a href="{esc(s.get("url"))}" target="_blank" rel="noopener nofollow" data-measure="brief-source">'
                 f'{esc(s.get("publisher") or s.get("title") or "source")}</a>'
                 for s in (br.get("sources") or []) if str(s.get("url") or "").startswith("http"))
             brief_html = (
@@ -2837,7 +2852,8 @@ def build_today(data, manifest):
                 f'<p class="today-note">Automated wire desk: drafted from the fetched articles below; '
                 f'every quotation is checked against its cited excerpt and every entry link is from the record.</p>'
                 f'{"".join(bparas)}'
-                + (f'<p class="today-brief-sources"><b>Sources read:</b> {srcs_html}</p>' if srcs_html else ""))
+                + (f'<p class="today-brief-sources"><b>Sources read:</b> {srcs_html}</p>' if srcs_html else "")
+                + f'<p class="today-link"><a href="../brief/{esc(str(br.get("date") or "")[:10])}/index.html" data-measure="brief-permalink">Permanent link to this brief</a> &middot; <a href="../brief/index.html">All daily briefs &rarr;</a></p>')
         else:
             brief_html = ('<h2 id="today-brief-h">No grounded brief today.</h2>'
                           '<p class="today-note">The automated wire desk could not complete a '
@@ -6962,7 +6978,7 @@ def _runtime_words(secs):
             f"About {m} minutes, vertical.")
 
 
-def build_entry(ent, enc, data, manifest=None):
+def build_entry(ent, enc, data, manifest=None, coverage=None):
     # NB: the module-level escape helper is also called esc(). Do not shadow it.
     # depth 1, not 2. Entries are written as encyclopedia/<id>.html, so the root
     # is one level up. root(2) put 27-28 over-deep links on all 177 pages; a
@@ -7133,12 +7149,15 @@ def build_entry(ent, enc, data, manifest=None):
     # and the story retired. If this entry's own prose was corrected while a
     # story still points here, the reader gets the corrected version, and the
     # gap between the two is visible on the entry itself rather than hidden.
+    cov = (coverage or {}).get(ent["id"]) or {}
     story_back = ""
-    sids = (enc.get("stories") or {}).get(ent["id"]) or []
+    sids = [s.get("slug") for s in (cov.get("stories") or []) if s.get("slug")]
+    if not sids:
+        sids = (enc.get("stories") or {}).get(ent["id"]) or []
     if sids:
         by = {c["slug"]: c for c in (data.get("cards") or [])}
         rows_s = []
-        for slug in sids[:6]:
+        for slug in sids[:8]:
             c = by.get(slug)
             if not c:
                 continue
@@ -7147,13 +7166,48 @@ def build_entry(ent, enc, data, manifest=None):
                 note = ('<span class="xl-corrected">this story has been '
                         'corrected since</span>')
             rows_s.append(
-                f'<a class="xl" href="{r}radar/{esc(slug)}.html">'
+                f'<a class="xl" href="{r}radar/{esc(slug)}.html" data-measure="entry-story">'
                 f'<b>{esc(c.get("headline", slug))}</b>'
                 f'<span>{esc(str(c.get("one_line") or ""))[:150]}{note}</span></a>')
         if rows_s:
             story_back = (f'<p class="kicker" style="margin-top:40px">'
                           f'Reported as a story</p>'
                           f'<div class="xlinks">{"".join(rows_s)}</div>')
+
+    # Recent coverage from the source-checked daily briefs and topic hubs.
+    brief_back = ""
+    b_rows = []
+    for b in (cov.get("briefs") or [])[:8]:
+        dt = str(b.get("date") or "")[:10]
+        if not dt:
+            continue
+        anchor = str(b.get("anchor") or "")
+        b_rows.append(
+            f'<a class="xl" href="{r}brief/{esc(dt)}/index.html'
+            + (f'#{esc(anchor)}' if anchor else "")
+            + f'" data-measure="entry-brief"><b>{esc(b.get("title") or "Daily brief")}'
+            f' &middot; {esc(fmt_date(dt))}</b>'
+            f'<span>{esc(clip(b.get("paragraph") or "", 170))}</span></a>')
+    if b_rows:
+        brief_back = (f'<p class="kicker" style="margin-top:40px">'
+                      f'In the daily brief</p>'
+                      f'<div class="xlinks">{"".join(b_rows)}</div>')
+    hub_back = ""
+    hubs_for = cov.get("hubs") or []
+    if hubs_for:
+        chips = []
+        seen_hub = set()
+        for h in hubs_for:
+            hs = str(h.get("slug") or "")
+            if not hs or hs in seen_hub:
+                continue
+            seen_hub.add(hs)
+            chips.append(
+                f'<a class="chip" href="{r}topics/{esc(hs)}/index.html" '
+                f'data-measure="entry-topic">{esc(h.get("title") or hs)}</a>')
+        if chips:
+            hub_back = (f'<p class="kicker" style="margin-top:40px">'
+                        f'Topic hubs</p><div class="chips">{"".join(chips)}</div>')
 
     # ---- where this sits in the taxonomy -------------------------------------
     # One line, linking to the sub-category, so the classification is reachable
@@ -7409,6 +7463,8 @@ def build_entry(ent, enc, data, manifest=None):
   {f'<p class="kicker" style="margin-top:40px">Connected · {len(out_edges)} out, {len(incoming)} in</p><div class="xrefs">{xref_html}</div>' if xref_html else ''}
 
   {story_back}
+  {brief_back}
+  {hub_back}
 
   <p class="kicker" style="margin-top:40px">It sits in</p>
   <div class="chips">{sec_html}{other_secs}</div>
@@ -7850,47 +7906,403 @@ def doors_for(sh):
 
 
 # ------------------------------------------------------------------ rss
-def build_rss(data):
+def _brief_src_map(day):
+    return {int(s["id"]): s for s in (day.get("sources") or [])
+            if isinstance(s, dict) and s.get("id") is not None}
+
+
+def _entry_title_map():
+    try:
+        e = json.loads((ROOT / "data" / "encyclopedia.json")
+                       .read_text(encoding="utf-8"))
+        return {x["id"]: x.get("title", x["id"]) for x in e.get("entries") or []}
+    except (OSError, ValueError):
+        return {}
+
+
+def brief_paras_html(day, r, *, anchor_prefix="brief-p", measure=True):
+    """Paragraphs + verified quotes + record links for one archived brief."""
+    srcs = _brief_src_map(day)
+    titles = _entry_title_map()
+    out = []
+    for i, p in enumerate(day.get("paragraphs") or [], 1):
+        if not isinstance(p, dict):
+            continue
+        sid = p.get("source")
+        try:
+            sid = int(sid)
+        except (TypeError, ValueError):
+            sid = -1
+        src = srcs.get(sid) or {}
+        quote = str(p.get("quote") or "")
+        surl = str(src.get("url") or "")
+        spub = str(src.get("publisher") or src.get("title") or "source")
+        ml = ' data-measure="brief-source"' if measure else ""
+        qlink = (f'<a href="{esc(surl)}" target="_blank" rel="noopener nofollow"{ml}>'
+                 f'{esc(spub)}</a>' if surl.startswith("http") else esc(spub))
+        elinks = []
+        for eid in p.get("entries") or []:
+            if eid in titles:
+                em = ' data-measure="brief-entry"' if measure else ""
+                elinks.append(
+                    f'<a href="{r}encyclopedia/{esc(eid)}.html"{em}>'
+                    f'{esc(titles[eid])}</a>')
+        out.append(
+            f'<div class="today-brief-para" id="{esc(anchor_prefix)}{i}">'
+            f'<p>{esc(p.get("text"))}</p>'
+            + (f'<blockquote class="today-brief-quote">&ldquo;{esc(quote)}&rdquo; '
+               f'&mdash; {qlink}</blockquote>' if quote else "")
+            + (f'<p class="today-brief-entries">In the record: '
+               f'{" &middot; ".join(elinks)}</p>' if elinks else "")
+            + '</div>')
+    return "".join(out)
+
+
+def brief_sources_html(day, measure=True):
+    rows = []
+    for s in day.get("sources") or []:
+        u = str((s or {}).get("url") or "")
+        if not u.startswith("http"):
+            continue
+        ml = ' data-measure="brief-source"' if measure else ""
+        rows.append(
+            f'<a href="{esc(u)}" target="_blank" rel="noopener nofollow"{ml}>'
+            f'{esc(s.get("publisher") or s.get("title") or "source")}</a>')
+    return " &middot; ".join(rows)
+
+
+def build_brief_index(data, days):
+    r = root(1)
+    ok_days = disc.ok_brief_days(days)
+    bad = [d for d in (days or []) if d.get("status") != "ok"]
+    cards = []
+    for d in ok_days:
+        paras = d.get("paragraphs") or []
+        first = disc.plain((paras[0] or {}).get("text") if paras else "")[:240]
+        date = str(d.get("date") or "")
+        cards.append(
+            f'<article class="today-card">'
+            f'<p class="kicker">{esc(_today_label(date))}</p>'
+            f'<h2><a href="{esc(date)}/index.html" data-measure="brief-index">'
+            f'{esc(d.get("title") or "Daily brief")}</a></h2>'
+            f'<p>{esc(first)}</p>'
+            f'<p class="today-link"><a href="{esc(date)}/index.html">'
+            f'Read the {esc(date)} brief &rarr;</a></p></article>')
+    if cards:
+        listing = f'<div class="today-grid">{"".join(cards)}</div>'
+    else:
+        listing = ('<p class="commons-empty">No grounded brief has been '
+                   'recorded yet. The first source-checked brief will be kept '
+                   'here when the daily wire produces one.</p>')
+    note = ""
+    if bad:
+        note = (f'<p class="today-note">{len(bad)} recorded day(s) did not yield '
+                f'a grounded brief and are not listed. The daily edition for '
+                f'those days remains in the archive.</p>')
+    desc = ("Every source-checked daily brief, kept at its own permanent link: "
+            "the wire, the record entries and the verified quotations.")
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily briefs - Parasocialize</title>
+<meta name="description" content="{esc(desc)}">
+{HEAD.format(site=SITE, path="/brief/", otype="website",
+             title="Daily briefs - Parasocialize", desc=esc(desc), root=r)}
+</head>
+<body>
+<a class="skip" href="#briefs">Skip to briefs</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main id="briefs">
+<section class="section today-hero">
+  <p class="kicker">The daily brief &middot; Kept, not replaced</p>
+  <h1 class="h-title">Daily briefs.</h1>
+  <p class="sec-lede" style="max-width:66ch">Each day the wire desk reads the fetched articles and writes a short brief tied to the record. Every quotation is checked against the cited excerpt; every entry link goes to its page. Each day keeps its own permanent link here.</p>
+  <p class="today-link"><a href="../brief/feed.xml">RSS feed for daily briefs</a> &middot; <a href="../today/index.html">Today's edition &rarr;</a></p>
+</section>
+<section class="section" aria-labelledby="briefs-h">
+  <h2 id="briefs-h" class="kicker">All recorded briefs</h2>
+  {listing}
+  {note}
+</section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='THE WIRE, CHECKED.<br>THE RECORD, LINKED.')}
+</body></html>"""
+
+
+def build_brief_day(day, data):
+    r = root(2)
+    rec = day
+    date = str(rec.get("date") or "")
+    title = rec.get("title") or "Daily brief"
+    paras = rec.get("paragraphs") or []
+    first = disc.plain((paras[0] or {}).get("text") if paras else "")[:220]
+    desc = first or ("A source-checked daily brief from the wire and the record "
+                     "on " + date + ".")
+    label = _today_label(date)
+    body = brief_paras_html(rec, r)
+    srcs = brief_sources_html(rec)
+    src_line = (f'<p class="today-brief-sources"><b>Sources read:</b> {srcs}</p>'
+                if srcs else "")
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)} - Daily brief {esc(date)} - Parasocialize</title>
+<meta name="description" content="{esc(desc)}">
+{HEAD.format(site=SITE, path=f"/brief/{date}/", otype="article",
+             title=esc(title), desc=esc(desc), root=r)}
+</head>
+<body>
+<a class="skip" href="#brief">Skip to brief</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main id="brief">
+<section class="section today-brief-sec" aria-labelledby="today-brief-h">
+  <p class="kicker">The daily brief &middot; {esc(label)} &middot; The wire and the record</p>
+  <h1 class="h-title" id="today-brief-h">{esc(title)}</h1>
+  <p class="today-note">Automated wire desk: drafted from the fetched articles below; every quotation is checked against its cited excerpt and every entry link goes to the record.</p>
+  <article class="today-card today-brief-card">
+    {body}
+    {src_line}
+  </article>
+  <p class="today-link"><a href="{r}encyclopedia/index.html">Look up an entry &rarr;</a> &middot; <a href="{r}brief/index.html">All daily briefs &rarr;</a> &middot; <a href="{r}today/index.html">Today's edition &rarr;</a></p>
+</section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='A QUOTE IS CHECKED.<br>A LINK IS KEPT.')}
+</body></html>"""
+
+
+def build_brief_feed(days):
+    ok_days = disc.ok_brief_days(days)
     items = []
-    for c in sorted(data["cards"], key=lambda c: str(c.get("filed", "")), reverse=True):
+    for d in ok_days:
+        date = str(d.get("date") or "")
+        paras = d.get("paragraphs") or []
+        body = brief_paras_html(d, SITE + "/brief/" + date + "/", measure=False)
+        body = body.replace("]]>", "]]&gt;")
+        srcs = brief_sources_html(d, measure=False)
+        desc_html = ('<p><strong>' + esc(d.get("title") or "") + '</strong></p>'
+                     + body + (f'<p class="today-brief-sources"><b>Sources read:</b> {srcs}</p>'
+                               if srcs else ""))
+        items.append(
+            f'<item><title>{esc(d.get("title") or "Daily brief")}</title>'
+            f'<link>{SITE}/brief/{esc(date)}/</link>'
+            f'<guid isPermaLink="true">{SITE}/brief/{esc(date)}/</guid>'
+            f'<pubDate>{rfc822(date)}</pubDate><category>daily-brief</category>'
+            f'<description><![CDATA[{desc_html}]]></description></item>')
+    latest = (str((ok_days[0] or {}).get("date") or "") if ok_days
+              else datetime.datetime.now(datetime.timezone.utc).date().isoformat())
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
+            '<title>Parasocialize - daily briefs</title>\n'
+            f'<link>{SITE}/brief/</link>\n'
+            f'<atom:link href="{SITE}/brief/feed.xml" rel="self" '
+            'type="application/rss+xml"/>\n'
+            '<description>Source-checked daily briefs from the wire and the '
+            'record. Every quotation is checked against its cited fetched source.'
+            '</description>\n<language>en</language>\n'
+            f'<lastBuildDate>{rfc822(latest)}</lastBuildDate>\n'
+            + "\n".join(items) + "\n</channel>\n</rss>\n")
+
+
+def build_topic_index(data, hubs_members):
+    r = root(1)
+    cards = []
+    for slug, mem in (hubs_members or {}).items():
+        hub = mem.get("hub") or {}
+        cards.append(
+            f'<article class="today-card">'
+            f'<p class="kicker">{len(mem.get("entries") or [])} entries &middot; '
+            f'{len(mem.get("cards") or [])} stories &middot; '
+            f'{len(mem.get("briefs") or [])} briefs</p>'
+            f'<h2><a href="{esc(slug)}/index.html" data-measure="topic-index">'
+            f'{esc(hub.get("title") or slug)}</a></h2>'
+            f'<p>{esc(hub.get("blurb") or "")}</p>'
+            f'<p class="today-link"><a href="{esc(slug)}/index.html">'
+            f'Follow this subject &rarr;</a></p></article>')
+    listing = (f'<div class="today-grid">{"".join(cards)}</div>' if cards
+               else '<p class="commons-empty">No topic hubs are published yet.</p>')
+    desc = ("Topic hubs joining the encyclopedia, signed reporting and "
+            "source-checked daily briefs on the recurring subjects of "
+            "one-sided attachment.")
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topics - Parasocialize</title>
+<meta name="description" content="{esc(desc)}">
+{HEAD.format(site=SITE, path="/topics/", otype="website",
+             title="Topics - Parasocialize", desc=esc(desc), root=r)}
+</head>
+<body>
+<a class="skip" href="#topics">Skip to topics</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main id="topics">
+<section class="section today-hero">
+  <p class="kicker">Topics &middot; The record in one place</p>
+  <h1 class="h-title">Follow a subject.</h1>
+  <p class="sec-lede" style="max-width:66ch">Each topic gathers the encyclopedia entries, signed reporting and source-checked briefs that belong together. Nothing here is a new claim: it is the record, joined up.</p>
+</section>
+<section class="section">
+  {listing}
+</section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='A SUBJECT HAS A HISTORY.<br>FOLLOW IT.')}
+</body></html>"""
+
+
+def build_topic_page(hub, mem, data):
+    r = root(2)
+    slug = hub.get("slug") or ""
+    title = hub.get("title") or slug
+    entries = mem.get("entries") or []
+    cards = mem.get("cards") or []
+    briefs = mem.get("briefs") or []
+    desc = hub.get("blurb") or ("The record, reporting and briefs on " + title)
+    e_rows = []
+    for e in entries[:60]:
+        yr = (f"{e.get('year')} &middot; " if e.get("year") not in (None, "") else "")
+        e_rows.append(
+            f'<a class="xl" href="{r}encyclopedia/{esc(e.get("id"))}.html" '
+            f'data-measure="topic-entry"><b>{esc(e.get("title") or e.get("id"))}</b>'
+            f'<span>{yr}{esc(clip(e.get("summary") or "", 150))}</span></a>')
+    c_rows = []
+    for c in cards[:40]:
+        c_rows.append(
+            f'<a class="xl" href="{r}radar/{esc(c.get("slug"))}.html" '
+            f'data-measure="topic-story"><b>{esc(c.get("headline") or c.get("slug"))}</b>'
+            f'<span>{esc(fmt_date(c.get("filed")))} &middot; '
+            f'{esc(clip(c.get("one_line") or "", 150))}</span></a>')
+    b_rows = []
+    for d in briefs[:40]:
+        dt = str(d.get("date") or "")
+        first = disc.plain(d.get("paragraphs", [{}])[0].get("text")
+                           if (d.get("paragraphs") or []) else "")[:160]
+        b_rows.append(
+            f'<a class="xl" href="{r}brief/{esc(dt)}/index.html" '
+            f'data-measure="topic-brief"><b>{esc(d.get("title") or "Daily brief")}'
+            f' &middot; {esc(fmt_date(dt))}</b><span>{esc(first)}</span></a>')
+    seen_urls, sources = set(), []
+    for e in entries:
+        for s in e.get("sources") or []:
+            u = str((s or {}).get("url") or "").strip()
+            if u.startswith("http") and u not in seen_urls:
+                seen_urls.add(u)
+                sources.append((u, s.get("citation") or u))
+    for c in cards:
+        for s in c.get("sources") or []:
+            u = str((s or {}).get("url") or "").strip()
+            if u.startswith("http") and u not in seen_urls:
+                seen_urls.add(u)
+                sources.append((u, f'{s.get("publisher", "Source")}: '
+                                   f'{s.get("title", "report")}'))
+    src_html = ""
+    if sources:
+        links = " &middot; ".join(
+            f'<a href="{esc(u)}" target="_blank" rel="noopener nofollow">'
+            f'{esc(clip(t, 90))}</a>' for u, t in sources[:60])
+        more = (f' <span class="today-note">({len(sources) - 60} more in the '
+                f'entry citations above.)</span>' if len(sources) > 60 else "")
+        src_html = (f'<p class="today-brief-sources"><b>Sources in this topic:'
+                    f'</b> {links}{more}</p>')
+    counts = (f'{len(entries)} entries &middot; {len(cards)} stories &middot; '
+              f'{len(briefs)} brief(s)')
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)} - Topics - Parasocialize</title>
+<meta name="description" content="{esc(desc)}">
+{HEAD.format(site=SITE, path=f"/topics/{slug}/", otype="website",
+             title=esc(title), desc=esc(desc), root=r)}
+</head>
+<body>
+<a class="skip" href="#topic">Skip to topic</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main id="topic">
+<section class="section today-hero">
+  <p class="kicker">Topic hub &middot; {counts}</p>
+  <h1 class="h-title">{esc(title)}</h1>
+  <p class="sec-lede" style="max-width:66ch">{esc(desc)}</p>
+  <p class="today-link"><a href="{r}topics/index.html">All topics &rarr;</a> &middot; <a href="{r}today/index.html">Today's edition &rarr;</a></p>
+</section>
+<section class="section" aria-labelledby="topic-record-h">
+  <h2 id="topic-record-h" class="kicker">The record &middot; {len(entries)} entries</h2>
+  {('<div class="xlinks">' + ''.join(e_rows) + '</div>') if e_rows else '<p class="commons-empty">No recorded entry in this topic yet.</p>'}
+</section>
+<section class="section" aria-labelledby="topic-report-h">
+  <h2 id="topic-report-h" class="kicker">Reporting &middot; {len(cards)} stories</h2>
+  {('<div class="xlinks">' + ''.join(c_rows) + '</div>') if c_rows else '<p class="commons-empty">No signed story in this topic yet.</p>'}
+</section>
+<section class="section" aria-labelledby="topic-brief-h">
+  <h2 id="topic-brief-h" class="kicker">In the daily brief &middot; {len(briefs)} brief(s)</h2>
+  {('<div class="xlinks">' + ''.join(b_rows) + '</div>') if b_rows else '<p class="commons-empty">No grounded brief has cited this topic yet.</p>'}
+</section>
+<section class="section">
+  {src_html}
+</section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='THE RECORD, JOINED UP.<br>NO NEW CLAIMS.')}
+</body></html>"""
+
+
+# ------------------------------------------------------------------ rss
+def build_rss(data, brief_days=None):
+    rows = []
+    for c in data["cards"]:
         a = next((x for x in data["sections"] if x["id"] == c["section"]), {})
         body = (f'<p><strong>{esc(c["headline"])}</strong></p><p>{esc(c["one_line"])}</p>'
                 f'<p><em>{esc(c["take"])}</em></p>'
                 f'<p>Section {esc(a.get("sign",""))}, law {c["law"]}. '
                 f'<a href="{SITE}/radar/{esc(c["slug"])}.html">Read the card</a>.</p>')
-        items.append(
-            f'<item><title>{esc(c["headline"])}</title>'
-            f'<link>{SITE}/radar/{esc(c["slug"])}.html</link>'
-            f'<guid isPermaLink="true">{SITE}/radar/{esc(c["slug"])}.html</guid>'
-            f'<pubDate>{rfc822(c.get("filed"))}</pubDate>'
-            f'<category>{esc(c["section"])}</category>'
-            f'<description><![CDATA[{body}]]></description></item>')
+        date = str(c.get("filed") or "")[:10] or "2026-09-28"
+        rows.append((date, 1, c["slug"],
+                     f'<item><title>{esc(c["headline"])}</title>'
+                     f'<link>{SITE}/radar/{esc(c["slug"])}.html</link>'
+                     f'<guid isPermaLink="true">{SITE}/radar/{esc(c["slug"])}.html</guid>'
+                     f'<pubDate>{rfc822(date)}</pubDate>'
+                     f'<category>{esc(c["section"])}</category>'
+                     f'<description><![CDATA[{body}]]></description></item>'))
+    for d in disc.ok_brief_days(brief_days):
+        date = str(d.get("date") or "")[:10]
+        body = brief_paras_html(d, SITE + "/brief/" + date + "/", measure=False)
+        body = body.replace("]]>", "]]&gt;")
+        srcs = brief_sources_html(d, measure=False)
+        desc_html = ('<p><strong>' + esc(d.get("title") or "Daily brief") +
+                     '</strong></p>' + body +
+                     (f'<p class="today-brief-sources"><b>Sources read:</b> '
+                      f'{srcs}</p>' if srcs else ""))
+        rows.append((date, 0, "brief-" + date,
+                     f'<item><title>{esc(d.get("title") or "Daily brief")}</title>'
+                     f'<link>{SITE}/brief/{esc(date)}/</link>'
+                     f'<guid isPermaLink="true">{SITE}/brief/{esc(date)}/</guid>'
+                     f'<pubDate>{rfc822(date)}</pubDate>'
+                     f'<category>daily-brief</category>'
+                     f'<description><![CDATA[{desc_html}]]></description></item>'))
+    rows.sort(key=lambda r: (r[0], -r[1], r[2]), reverse=True)
+    latest = rows[0][0] if rows else datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
             '<title>Parasocialize</title>\n'
             f'<link>{SITE}/</link>\n'
             f'<atom:link href="{SITE}/radar.xml" rel="self" type="application/rss+xml"/>\n'
             '<description>News, analysis and argument about one-sided attachment. Every item links to its own card, not the homepage.</description>\n'
-            f'<language>en</language>\n'
-            f'<lastBuildDate>{rfc822(data.get("meta",{}).get("generated","2026-09-28"))}</lastBuildDate>\n'
-            + "\n".join(items) + "\n</channel>\n</rss>\n")
+            '<language>en</language>\n'
+            f'<lastBuildDate>{rfc822(latest)}</lastBuildDate>\n'
+            + "\n".join(r[3] for r in rows) + "\n</channel>\n</rss>\n")
 
 
-def build_sitemap(data):
-    today = str(data.get("meta", {}).get("generated", ""))[:10] or "2026-09-28"
+def build_sitemap(data, lastmods=None, brief_days=None, hub_slugs=None):
+    today = str(data.get("meta", {}).get("generated", ""))[:10] or \
+        datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    lastmods = lastmods or {}
     urls = [(f"{SITE}/", "1.0", "hourly"), (f"{SITE}/sections/", "0.9", "daily"),
             (f"{SITE}/history/", "0.9", "monthly"), (f"{SITE}/top8/", "0.9", "weekly"),
             (f"{SITE}/moments/", "0.8", "monthly"), (f"{SITE}/figures/", "0.7", "monthly"),
             (f"{SITE}/shelf/", "0.8", "monthly"), (f"{SITE}/tip/", "0.4", "monthly")]
     urls.append((f"{SITE}/atlas/", "0.6", "weekly"))
     urls.append((f"{SITE}/quiz/", "0.6", "monthly"))
-    # /top8/archive/ - former lists, kept in full. A real page from the first
-    # release (it carries a placeholder until a second list is dated), and a
-    # page a reader can reach but a crawler cannot is only half published.
     urls.append((f"{SITE}/top8/archive/", "0.5", "monthly"))
-    # The two rotation records, day by day. Same argument as the archive
-    # above: a reader can reach them from their parent pages, and a curated
-    # list that leaves them out is a curated list that is wrong.
     urls.append((f"{SITE}/top8/record/", "0.5", "weekly"))
     try:
         _feat = json.loads((ROOT / "data" / "features.json")
@@ -7898,13 +8310,10 @@ def build_sitemap(data):
         _show = (show_list(_feat) or {}).get("slug")
         for _L in _feat.get("lists") or []:
             _slug = _L.get("slug")
-            # the list on show today has no archive page - it is the front door
             if _slug and _slug != _show:
                 urls.append((f"{SITE}/top8/archive/{_slug}/", "0.4", "yearly"))
     except (OSError, ValueError):
         pass
-    # One page per recorded day. A frozen snapshot is only "half published" if
-    # a crawler cannot reach it, which is this file's own rule.
     try:
         _h = json.loads((ROOT / "data" / "top8_history.json")
                         .read_text(encoding="utf-8"))
@@ -7916,11 +8325,6 @@ def build_sitemap(data):
     urls.append((f"{SITE}/taxonomy/record/", "0.5", "weekly"))
     urls.append((f"{SITE}/credits/", "0.4", "monthly"))
     urls.append((f"{SITE}/citations/", "0.5", "weekly"))
-    # /exceptions/ and /ledger/ are ordinary reader pages - one is linked from
-    # /taxonomy/, the other from the footer of every page and publishes its own
-    # feed. Neither is noindex, and both were absent from the generated list
-    # until check_sitemap.py started asking. "A page a reader can reach but a
-    # crawler cannot is only half published" is this file's own rule.
     urls.append((f"{SITE}/exceptions/", "0.5", "monthly"))
     urls.append((f"{SITE}/ledger/", "0.5", "weekly"))
     urls.append((f"{SITE}/clips/", "0.5", "weekly"))
@@ -7928,6 +8332,13 @@ def build_sitemap(data):
     urls.append((f"{SITE}/literature/", "0.5", "monthly"))
     urls.append((f"{SITE}/commons/", "0.7", "daily"))
     urls.append((f"{SITE}/today/", "0.9", "daily"))
+    urls.append((f"{SITE}/brief/", "0.8", "daily"))
+    for _d in disc.ok_brief_days(brief_days):
+        _dt = str(_d.get("date") or "")[:10]
+        urls.append((f"{SITE}/brief/{_dt}/", "0.6", "yearly"))
+    urls.append((f"{SITE}/topics/", "0.8", "weekly"))
+    for _slug in hub_slugs or []:
+        urls.append((f"{SITE}/topics/{_slug}/", "0.7", "weekly"))
     try:
         _lit = json.loads((ROOT / "data" / "literature.json")
                           .read_text(encoding="utf-8"))
@@ -7943,12 +8354,6 @@ def build_sitemap(data):
     _tax = json.loads((ROOT / "data" / "taxonomy.json").read_text(encoding="utf-8"))
     for a in _tax["attachment"]:
         urls.append((f"{SITE}/ways/{a['id']}/", "0.8", "weekly"))
-    # Only the three hubs not already listed above. /top8/, /history/,
-    # /moments/ and /figures/ were in this tuple as well as the list at the top
-    # of the function, so each was emitted twice - four duplicate <url> entries
-    # in every sitemap, with conflicting changefreq values (top 8 was weekly in
-    # one and monthly in the other). check_sitemap.py counts unique URLs, which
-    # is how it surfaced: the file had 357 <loc> lines and 353 distinct pages.
     for p in ("/timeline/", "/encyclopedia/", "/taxonomy/"):
         urls.append((f"{SITE}{p}", "0.9", "monthly"))
     enc_urls = json.loads((ROOT / "data" / "encyclopedia.json").read_text(encoding="utf-8"))
@@ -7956,8 +8361,18 @@ def build_sitemap(data):
         urls.append((f"{SITE}/encyclopedia/{ent['id']}.html", "0.6", "yearly"))
     for c in data["cards"]:
         urls.append((f"{SITE}/radar/{c['slug']}.html", "0.7", "weekly"))
-    rows = "\n".join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod>'
-                     f'<changefreq>{f}</changefreq><priority>{p}</priority></url>' for u, p, f in urls)
+    seen = set()
+    uniq = []
+    for u, p, f in urls:
+        if u in seen:
+            continue
+        seen.add(u)
+        uniq.append((u, p, f))
+    rows = "\n".join(
+        f'  <url><loc>{u}</loc><lastmod>'
+        f'{disc.sitemap_lastmod(u, lastmods, today)}</lastmod>'
+        f'<changefreq>{f}</changefreq><priority>{p}</priority></url>'
+        for u, p, f in uniq)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
 
@@ -8433,6 +8848,17 @@ def main():
     # loaded up here because the section fronts and /credits/ both need it, and
     # they are written before the encyclopedia block further down
     manifest = json.loads((ROOT / "data" / "images.json").read_text(encoding="utf-8"))
+    enc0 = json.loads((ROOT / "data" / "encyclopedia.json").read_text(encoding="utf-8"))
+    entries0 = enc0.get("entries") or []
+    # Stored editorial links unioned with the deterministic crosslink matcher,
+    # so a newly signed story reaches the record without a manual re-run.
+    data["crosslinks"] = disc.effective_crosslinks(
+        cards, entries0, data.get("crosslinks"))
+    brief_days = disc.load_brief_days()
+    topic_hubs = disc.load_topic_hubs()
+    hubs_members = disc.match_hubs(topic_hubs, entries0, cards, brief_days)
+    coverage = disc.entry_coverage(entries0, cards, brief_days,
+                                   hubs_members, data["crosslinks"])
 
     for p in ROOT.rglob("*.html"):
         pass
@@ -8612,7 +9038,7 @@ def main():
             old.unlink()
     for ent in enc["entries"]:
         (edir / f"{ent['id']}.html").write_text(
-            build_entry(ent, enc, data, manifest), encoding="utf-8")
+            build_entry(ent, enc, data, manifest, coverage), encoding="utf-8")
     (edir / "index.html").write_text(build_encyclopedia(enc, data), encoding="utf-8")
     tdir = ROOT / "timeline"
     tdir.mkdir(exist_ok=True)
@@ -8650,8 +9076,57 @@ def main():
     (ROOT / "index.html").write_text(build_front(data, feat, manifest, hist), encoding="utf-8")
     # the section index gets the moments + top8 teasers too
     (ROOT / "sections" / "index.html").write_text(build_aisle(data, feat, manifest), encoding="utf-8")
-    (ROOT / "radar.xml").write_text(build_rss(data), encoding="utf-8")
-    (ROOT / "sitemap.xml").write_text(build_sitemap(data), encoding="utf-8")
+    # ---- daily brief archive + topic hubs --------------------------------
+    bdir = ROOT / "brief"
+    bdir.mkdir(exist_ok=True)
+    ok_days = disc.ok_brief_days(brief_days)
+    (bdir / "index.html").write_text(build_brief_index(data, brief_days),
+                                     encoding="utf-8")
+    ok_dates = set()
+    for d in ok_days:
+        dt = str(d.get("date") or "")[:10]
+        if not dt:
+            continue
+        ok_dates.add(dt)
+        dd = bdir / dt
+        dd.mkdir(exist_ok=True)
+        (dd / "index.html").write_text(build_brief_day(d, data), encoding="utf-8")
+    for child in list(bdir.iterdir()):
+        if (child.is_dir() and re.match(r"^\d{4}-\d{2}-\d{2}$", child.name)
+                and child.name not in ok_dates):
+            for f in child.iterdir():
+                if f.is_file():
+                    f.unlink()
+            child.rmdir()
+    (bdir / "feed.xml").write_text(build_brief_feed(brief_days), encoding="utf-8")
+    tdir_topics = ROOT / "topics"
+    tdir_topics.mkdir(exist_ok=True)
+    (tdir_topics / "index.html").write_text(
+        build_topic_index(data, hubs_members), encoding="utf-8")
+    for slug, mem in hubs_members.items():
+        hd = tdir_topics / slug
+        hd.mkdir(exist_ok=True)
+        (hd / "index.html").write_text(
+            build_topic_page(mem.get("hub") or {}, mem, data), encoding="utf-8")
+    for child in list(tdir_topics.iterdir()):
+        if (child.is_dir() and child.name not in hubs_members):
+            for f in child.iterdir():
+                if f.is_file():
+                    f.unlink()
+            child.rmdir()
+
+    # ---- shared discovery metadata, optional analytics, real lastmods ----
+    _utc = datetime.datetime.now(datetime.timezone.utc)
+    _today = _utc.date().isoformat()
+    _analytics_tag = os.environ.get("PARASOCIALIZE_ANALYTICS_TAG", "").strip()
+    disc.enhance_site(data, enc, manifest, brief_days, hubs_members,
+                      analytics_tag=_analytics_tag, today=_today, root=ROOT)
+    _seed = disc.page_date_seed(data, enc, brief_days, hubs_members, today=_today)
+    _pages = disc.update_page_lastmod(ROOT, now=_utc, seed=_seed)
+    (ROOT / "radar.xml").write_text(build_rss(data, brief_days), encoding="utf-8")
+    (ROOT / "sitemap.xml").write_text(
+        build_sitemap(data, _pages, brief_days, list(hubs_members)),
+        encoding="utf-8")
 
     (ROOT / "data" / "index.json").write_text(json.dumps({
         "meta": data.get("meta", {}), "sections": sections, "laws": laws,

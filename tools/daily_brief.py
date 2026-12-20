@@ -53,6 +53,7 @@ TOOLS = ROOT / "tools"
 sys.path.insert(0, str(TOOLS))
 import counter as ctr  # noqa: E402  (fetch_article, UA)
 import newswire  # noqa: E402  (shared news candidate store)
+import discovery  # noqa: E402  (durable brief history)
 
 DATA = ROOT / "data"
 EDITORIAL = DATA / "editorial_today.json"
@@ -644,6 +645,7 @@ def main(argv=None) -> int:
     existing = load(BRIEF, {})
     if (not a.refresh and str(existing.get("date")) == day
             and existing.get("status") == "ok"):
+        discovery.add_brief_history(existing)
         print("daily brief: today already has an ok brief; keeping it")
         return 0
     c = model_config()
@@ -658,6 +660,7 @@ def main(argv=None) -> int:
         limit = 4
     doc = build_document(day, ed, entries, limit=max(2, min(6, limit)))
     save(BRIEF, doc)
+    discovery.add_brief_history(doc)
     print(f"daily brief: {day} -> {doc.get('status')} "
           f"({len(doc.get('sources') or [])} source(s)"
           + (f", model {doc.get('model')}" if doc.get("model") else "")

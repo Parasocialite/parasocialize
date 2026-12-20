@@ -59,6 +59,7 @@ LINK = re.compile(r"<link[^>]+href=\"([^\"]*)\"", re.I)
 
 NEEDLES = {
     "radar.xml": "radar.xml",
+    "brief/feed.xml": "brief/feed.xml",
     "ledger/feed.xml": "ledger/feed.xml",
     "favicon.svg": "favicon.svg",
 }

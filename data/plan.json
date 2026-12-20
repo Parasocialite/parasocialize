@@ -335,6 +335,11 @@
  "queue_awaiting": 7,
  "newest_story": "2026-12-20",
  "newest_story_age_days": 0,
+ "weekly_review": {
+  "generated": "2026-12-20",
+  "analytics": "skipped",
+  "feedback_items": 3
+ },
  "actions": [
   {
    "rank": 1,
@@ -386,6 +391,22 @@
   },
   {
    "rank": 7,
+   "score": 71.0,
+   "kind": "feedback",
+   "target": "99 source records without a locator",
+   "why": "A citation without a URL cannot be opened by a reader; the locator agent only proposes matches it can verify from public metadata.",
+   "command": "python tools/locator_agent.py --limit 30"
+  },
+  {
+   "rank": 8,
+   "score": 65.0,
+   "kind": "feedback",
+   "target": "182 unverified entries",
+   "why": "84 of 266 entries are marked verified; the rest are honest gaps in the reading queue.",
+   "command": "python tools/citation_audit.py  # read a sample before marking verified"
+  },
+  {
+   "rank": 9,
    "score": 63,
    "kind": "decade",
    "target": "1150s",
@@ -393,7 +414,7 @@
    "command": "source one dated entry for this decade, or record it as a gap"
   },
   {
-   "rank": 8,
+   "rank": 10,
    "score": 63,
    "kind": "decade",
    "target": "1350s",
@@ -401,7 +422,7 @@
    "command": "source one dated entry for this decade, or record it as a gap"
   },
   {
-   "rank": 9,
+   "rank": 11,
    "score": 63,
    "kind": "decade",
    "target": "1370s",
@@ -409,7 +430,7 @@
    "command": "source one dated entry for this decade, or record it as a gap"
   },
   {
-   "rank": 10,
+   "rank": 12,
    "score": 63,
    "kind": "decade",
    "target": "1530s",
@@ -417,7 +438,7 @@
    "command": "source one dated entry for this decade, or record it as a gap"
   },
   {
-   "rank": 11,
+   "rank": 13,
    "score": 63,
    "kind": "decade",
    "target": "1540s",
@@ -425,7 +446,15 @@
    "command": "source one dated entry for this decade, or record it as a gap"
   },
   {
-   "rank": 12,
+   "rank": 14,
+   "score": 58.0,
+   "kind": "feedback",
+   "target": "7 queued draft(s) awaiting sign-off",
+   "why": "Nothing reaches the story shelf without a person signing it; the live queue holds undecided drafts.",
+   "command": "python tools/sign_draft.py <id> --section ... --apply"
+  },
+  {
+   "rank": 15,
    "score": 50,
    "kind": "queue",
    "target": "7 drafts awaiting signoff",

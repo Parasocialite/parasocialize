@@ -75,6 +75,8 @@ SOURCE = [
     ("test_locator_agent", ["test_locator_agent.py"]),
     ("test_newswire", ["test_newswire.py"]),
     ("test_git_sync", ["test_git_sync.py"]),
+    ("test_discovery", ["test_discovery.py"]),
+    ("test_weekly_review", ["test_weekly_review.py"]),
     # A front-page video slot promises that a clip has been chosen and that
     # its timestamp is the moment. `watched` is what makes that true, and
     # this fails on a clip that asserts a timestamp nobody has checked.
@@ -136,6 +138,7 @@ POST_CHECK = [
     # The daily brief: /today/, the front band, today's wire/file/practice,
     # and the non-repetition histories.
     ("verify_daily", ["verify_daily.py"]),
+    ("verify_discovery", ["verify_discovery.py"]),
     ("md_leak", ["md_leak.py"]),
     # Internal vocabulary in reader-visible prose. Added after /ledger/ shipped
     # reading "...and AGENTS is explicit that this is not a gap" - AGENTS.md is

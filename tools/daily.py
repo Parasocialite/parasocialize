@@ -255,6 +255,9 @@ def main() -> int:
     after = sum(len(history_days(p)) for p in HISTORIES.values())
     closed = after - before
 
+    # Weekly measurement + planner feedback runs before the plan so measured
+    # recommendations enter the same ranked work order.
+    run("weekly review", ["weekly_review.py"])
     run("plan", ["plan_next.py"])
     # The edition must exist before build_cards: show_list refuses a day with
     # no list dated today. The editor is idempotent for a date, so the noon run

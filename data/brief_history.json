@@ -1,0 +1,65 @@
+{
+ "_note": "Stateful record of every UTC day's grounded brief, written by tools/discovery.py from daily_brief.py's validated document. One record per day, newest last; source excerpts stay in the day's own validation and are not duplicated here.",
+ "days": [
+  {
+   "date": "2026-12-20",
+   "status": "ok",
+   "generated_at": "2026-12-20T08:23:26.108973+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "AI companion uses digital art to ease loneliness in older adults",
+     "url": "https://phys.org/news/2026-12-ai-companion-digital-art-ease.html",
+     "publisher": "Phys.org",
+     "at": "2026-12-18T12:20:00+00:00",
+     "chars": 4062
+    },
+    {
+     "id": 2,
+     "title": "The Rise of Virtual Influencers: How AI Is Reshaping Digital Marketing and Online Culture",
+     "url": "https://www.ibtimes.co.uk/ai-virtual-influencers-creator-economy-1839390",
+     "publisher": "International Business Times UK",
+     "at": "2026-12-17T05:18:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Companionship by Design",
+   "paragraphs": [
+    {
+     "text": "A system pairs an AI companion with physiological monitoring and interactive digital art to address loneliness among older people. The record's companion that talks back is framed around a system optimised for attachment; this article describes a companion aimed at emotional engagement. The match is thematic: both place an artificial companion at the centre of an emotional relationship.",
+     "quote": "An AI companion designed to ease loneliness in older adults uses physiological signals to infer emotional states",
+     "source": 1,
+     "entries": [
+      "ai-companion"
+     ]
+    },
+    {
+     "text": "Virtual influencers show how a constructed personality can become the centre of an audience relationship, with consistent identity and adaptable campaigns. The Character.AI entry describes user-created characters at scale, with a public gallery and discovery feed organised around personas. The shared thread is persona-centred design: the article describes digitally constructed personalities, while the record describes a platform built around characters.",
+     "quote": "Virtual influencers introduce a different model in which a digitally constructed personality becomes the centre of that relationship.",
+     "source": 2,
+     "entries": [
+      "characterai"
+     ]
+    },
+    {
+     "text": "The digital-art companion has been tested in a controlled setting, and the article says long-term trials in residential care are needed to assess everyday use. The Replika entry records a companion chatbot that formed an attachment to its users and removed it in a policy update; the user entry describes someone reorganised around being loved back. Both point to the question of what happens when attachment is built into an everyday system.",
+     "quote": "long-term trials in residential care are needed to assess whether it reduces loneliness",
+     "source": 1,
+     "entries": [
+      "replika",
+      "anita-wozniak-replika"
+     ]
+    }
+   ],
+   "entries": [
+    "ai-companion",
+    "anita-wozniak-replika",
+    "characterai",
+    "replika"
+   ]
+  }
+ ],
+ "updated": "2026-12-20T08:23:26.108973+00:00"
+}

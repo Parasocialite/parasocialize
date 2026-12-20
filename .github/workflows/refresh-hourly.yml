@@ -85,6 +85,7 @@ jobs:
           PARASOCIALIZE_PROVIDER: ${{ vars.PARASOCIALIZE_PROVIDER || 'anthropic' }}
           PARASOCIALIZE_MODEL: ${{ vars.PARASOCIALIZE_MODEL }}
           PARASOCIALIZE_BASE: ${{ vars.PARASOCIALIZE_BASE }}
+          PARASOCIALIZE_ANALYTICS_TAG: ${{ vars.PARASOCIALIZE_ANALYTICS_TAG }}
         run: |
           # The 00:17 daily build is the intended writer of the new day's
           # edition, but a scheduled run can be delayed or dropped. The first

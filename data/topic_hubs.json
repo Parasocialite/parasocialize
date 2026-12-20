@@ -1,0 +1,66 @@
+{
+ "_note": "Curated topic hubs for /topics/. A hub names its subject, seed entry ids and matching rules; membership in entries, signed stories and briefs is computed at build time from the record and is never written back here.",
+ "hubs": [
+  {
+   "slug": "ai-companions",
+   "title": "Companions that answer back",
+   "blurb": "AI companions, chatbots and earlier talking machines in the record: how a system built to answer becomes the thing a person keeps talking to.",
+   "entry_ids": ["ai-acts", "ai-companion", "anita-wozniak-replika", "characterai", "characterai-lawsuits", "chatterbots", "digital-bereavement", "digital-orphans", "eliza", "eliza-trio", "replika", "replika-launch", "replika-update", "the-phone"],
+   "entry_keywords": ["ai companion", "companion app", "companion chatbot", "character.ai", "characterai", "replika", "elliq"],
+   "story_sections": ["companion"],
+   "story_keywords": ["ai companion", "chatbot", "character.ai", "replika", "companion app", "elliq"],
+   "brief_keywords": ["ai companion", "chatbot", "replika", "character.ai"]
+  },
+  {
+   "slug": "character-ai",
+   "title": "Character.AI",
+   "blurb": "The companion platform's lawsuits, settlement and bankruptcy sale, and the conditions attached to the conversations people left on it.",
+   "entry_ids": ["characterai", "characterai-lawsuits"],
+   "entry_keywords": ["character.ai", "characterai"],
+   "story_slugs": ["character-ai-settlement", "character-ai-bankruptcy-chat-protections", "eu-kids-act-companion-chatbots", "neuro-sama-tops-twitch"],
+   "story_keywords": ["character.ai", "characterai"],
+   "brief_keywords": ["character.ai", "characterai"]
+  },
+  {
+   "slug": "parasocial-grief",
+   "title": "Parasocial grief",
+   "blurb": "Mourning someone you never met, from public vigils and scheduled deaths to the updates that change a companion overnight.",
+   "entry_sections": ["grief"],
+   "entry_keywords": ["grief", "mourning", "bereavement"],
+   "story_sections": ["grief"],
+   "story_keywords": ["grief", "mourning", "funeral", "celebrity death"],
+   "brief_keywords": ["grief", "mourning", "bereavement", "funeral"]
+  },
+  {
+   "slug": "k-pop-and-idols",
+   "title": "K-pop, idols and fandom",
+   "blurb": "Idol economies, fan clubs, sasaeng behaviour and the public rituals that turn a performer into a durable attachment.",
+   "entry_ids": ["boybands", "fan-club", "first-fans", "kpop-parasocial-industry", "sasaeng", "sasaeng-culture", "eminem-stan", "idol-economy-four-dollars", "marvel-letters-page", "marvel-club"],
+   "entry_keywords": ["k-pop", "kpop", "sasaeng", "boy band", "stan culture"],
+   "story_slugs": ["kpop-uae-grief", "idol-economy-four-dollars", "sasaeng-jungkook-conviction", "oshi-katsu-half-century", "swifties-power-record-sales", "worship-in-sports-politics-business"],
+   "story_keywords": ["k-pop", "kpop", "sasaeng", "idol economy", "stan culture"],
+   "brief_keywords": ["k-pop", "kpop", "sasaeng", "idol fans"]
+  },
+  {
+   "slug": "creator-economy",
+   "title": "Creators, streamers and platforms",
+   "blurb": "The one-sided tie inside the creator economy: parasocial audiences, subscriptions, platform rules and the people who perform for a room they cannot see.",
+   "entry_ids": ["attention-economy", "bieber-effect", "creator-on-tv", "live-commentary", "podcast-intimacy", "psr-research-begins", "swatting", "the-phone", "transparasocial", "twitch-500m", "twitch-launch", "twitch-subs", "vshojo", "vtuber", "webcasting", "youtube-launch", "hatsune-miku", "archive-of-our-own"],
+   "entry_keywords": ["twitch", "youtube", "streamer", "patreon", "vtuber", "influencer", "creator economy"],
+   "story_sections": ["creator"],
+   "story_slugs": ["madeonyoutube-spending-on-scoreboard", "youtubetv-living-room", "youtube-patreon-membership-spaces", "youtube-shorts-episodic", "fearne-cotton-free-tv", "podcast-listeners-study", "kai-cenat-returns"],
+   "story_keywords": ["youtube", "twitch", "patreon", "streamer", "creator", "influencer"],
+   "brief_keywords": ["streamer", "twitch", "youtube", "creator economy", "influencer"]
+  },
+  {
+   "slug": "soaps-and-serials",
+   "title": "Soaps, serials and long-running worlds",
+   "blurb": "Radio serials, daytime soaps and long-running dramas where a fictional place outlasts its people and an audience keeps coming back.",
+   "entry_ids": ["radio-serials", "soap-opera", "the-archers", "the-shadow", "the-amateur-hour", "vera-lynn", "soap-finale-study", "neighbours-finale", "mash-finale", "tv-cliffhanger-season", "cliffhanger", "continuity", "killing-off"],
+   "entry_keywords": ["soap opera", "radio serial", "the archers", "serial drama"],
+   "story_slugs": ["neighbours-kids-and-finale", "neighbours-grief-study", "stylist-grief-experts-permission"],
+   "story_keywords": ["soap opera", "soap fans", "radio serial", "the archers", "neighbours"],
+   "brief_keywords": ["soap opera", "radio serial", "the archers", "neighbours"]
+  }
+ ]
+}

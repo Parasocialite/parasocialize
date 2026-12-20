@@ -11,6 +11,7 @@ daily build forever.
 import datetime
 import json
 import pathlib
+import re
 import sys
 from urllib.parse import urlparse
 
@@ -225,6 +226,71 @@ def main() -> int:
                     warn.append("news_candidates.json is empty")
         except Exception as ex:
             bad.append(f"news_candidates.json could not be validated: {str(ex)[:120]}")
+
+    # Brief archive history and weekly measurement feedback: structural checks.
+    bh = load("brief_history.json", {})
+    if bh:
+        try:
+            days = bh.get("days") if isinstance(bh, dict) else None
+            if not isinstance(days, list) or not days:
+                bad.append("brief_history.json has no days list")
+            else:
+                seen_d = set()
+                for d in days:
+                    dt = str((d or {}).get("date") or "")[:10]
+                    if not re.match(r"^\d{4}-\d{2}-\d{2}$", dt):
+                        bad.append(f"brief_history invalid date {dt!r}")
+                    if dt in seen_d:
+                        bad.append(f"brief_history duplicate date {dt}")
+                    seen_d.add(dt)
+                    st = (d or {}).get("status")
+                    if st not in ("ok", "skipped", "failed"):
+                        bad.append(f"brief_history {dt} has invalid status {st!r}")
+                    if st == "ok" and not (str((d or {}).get("title") or "").strip()
+                                           and isinstance((d or {}).get("paragraphs"), list)):
+                        bad.append(f"brief_history {dt} ok record has no title/paragraphs")
+        except Exception as ex:
+            bad.append(f"brief_history.json could not be validated: {str(ex)[:120]}")
+    wr = load("weekly_review.json", {})
+    if wr:
+        try:
+            if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(wr.get("generated") or "")):
+                bad.append("weekly_review.json has no YYYY-MM-DD generated date")
+            if not isinstance(wr.get("metrics"), dict):
+                bad.append("weekly_review.json has no metrics object")
+            an = wr.get("analytics")
+            if not isinstance(an, dict) or an.get("status") not in ("ok", "skipped", "failed"):
+                bad.append("weekly_review.json analytics status invalid")
+            elif an.get("status") in ("skipped", "failed") and not an.get("reason"):
+                bad.append("weekly_review skipped/failed analytics has no reason")
+            recs = wr.get("recommendations")
+            if not isinstance(recs, list):
+                bad.append("weekly_review.json recommendations is not a list")
+            else:
+                for rec in recs:
+                    if not (isinstance(rec, dict) and rec.get("target")
+                            and rec.get("why") and rec.get("command")):
+                        bad.append("weekly_review recommendation lacks target/why/command")
+                        break
+        except Exception as ex:
+            bad.append(f"weekly_review.json could not be validated: {str(ex)[:120]}")
+    th = load("topic_hubs.json", {"hubs": []})
+    try:
+        hs = th.get("hubs") if isinstance(th, dict) else None
+        if not isinstance(hs, list) or not hs:
+            bad.append("topic_hubs.json has no hubs list")
+        else:
+            slugs = [h.get("slug") for h in hs if isinstance(h, dict)]
+            if len(slugs) != len(set(slugs)) or not all(
+                    re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", str(s or ""))
+                    for s in slugs):
+                bad.append("topic_hubs.json slugs are missing, duplicate or invalid")
+            for h in hs:
+                if not (h.get("title") and h.get("blurb")):
+                    bad.append(f"topic_hubs.json {h.get('slug')!r} lacks title/blurb")
+                    break
+    except Exception as ex:
+        bad.append(f"topic_hubs.json could not be validated: {str(ex)[:120]}")
 
     for w in warn:
         print(f"  warn {w}")

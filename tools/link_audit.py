@@ -57,8 +57,19 @@ def main():
         for c in cards:
             if f"/radar/{c['slug']}.html" not in rss:
                 p(f"card '{c['slug']}' is not in the feed")
-        if len(items) != len(cards):
-            w(f"feed has {len(items)} items, shelf has {len(cards)} cards")
+        try:
+            _bh = json.loads((ROOT / "data" / "brief_history.json")
+                             .read_text(encoding="utf-8"))
+            _ok_briefs = sum(1 for d in (_bh.get("days") or [])
+                             if d.get("status") == "ok")
+            for _d in (_bh.get("days") or []):
+                if _d.get("status") == "ok" and f"/brief/{str(_d.get('date'))[:10]}/" not in rss:
+                    p(f"brief {_d.get('date')} is not in the main feed")
+        except Exception:
+            _ok_briefs = 0
+        if len(items) != len(cards) + _ok_briefs:
+            w(f"feed has {len(items)} items, shelf has {len(cards)} cards "
+              f"+ {_ok_briefs} briefs")
 
     # 3. internal links resolve
     checked = 0

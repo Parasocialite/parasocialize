@@ -22,7 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-FEEDS = ["radar.xml", "ledger/feed.xml"]
+FEEDS = ["radar.xml", "brief/feed.xml", "ledger/feed.xml"]
 
 if not DIST.is_dir():
     print(f"REFUSING: {DIST} does not exist. Run build_deploy.py first.")
