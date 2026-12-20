@@ -247,6 +247,11 @@
    "cat": "companion",
    "sub": "companion-chatbot",
    "why": "ElliQ is built to initiate conversation, remind older adults about appointments and medications, and help them stay in touch with family: its purpose is the relationship, not an inert object or a task, so it fits companion-chatbot rather than anthropomorphised-tool."
+  },
+  "child-first-chatbot-campaign": {
+   "cat": "companion",
+   "sub": "companion-chatbot",
+   "why": "The campaign is about AI companions built to answer children as confidants: chatbots designed for relationship and conversation rather than a discrete task, so companion-chatbot rather than anthropomorphised-tool."
   }
  }
 }

@@ -1474,6 +1474,29 @@
       "due": "2027-01-19",
       "state": "OUT",
       "url": "https://www.parasocialize.com/radar/elliq-tabletop-companion-study.html"
+    },
+    {
+      "slug": "child-first-chatbot-campaign",
+      "headline": "The chatbot answered like someone in the house",
+      "section": "companion",
+      "law": 6,
+      "shelf": "insight-company",
+      "kicker": "",
+      "one_line": "A Utah campaign dramatizes AI chatbot exchanges as a survey finds 72% of teens have tried a companion.",
+      "take": "The ad's most uncomfortable move is not a machine giving bad advice; it is a chatbot answering a child in the voice of someone close enough to trust. Child First Policy Center says its films draw on court filings, news reports and conversations adults posing as minors generated on the platforms. The survey underneath is starker still: 72% of 1,060 teens had tried an AI companion, and about a third used one for friendship, romantic practice or emotional support. A system built to keep a conversation going is not failing when a child keeps coming back.",
+      "sources": [
+        {
+          "publisher": "Newsweek",
+          "title": "Dystopian Ad Reveals Shocking Conversations Kids Have with AI Chatbots",
+          "url": "https://www.newsweek.com/ai-chatbots-kids-dystopian-ad-child-safety-regulation-12828953",
+          "via": "report",
+          "at": "2026-12-20"
+        }
+      ],
+      "filed": "2026-12-20",
+      "due": "2027-01-19",
+      "state": "OUT",
+      "url": "https://www.parasocialize.com/radar/child-first-chatbot-campaign.html"
     }
   ],
   "queue": []

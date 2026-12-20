@@ -266,6 +266,9 @@ def main() -> int:
     # One researched candidate entry goes to data/research_queue.json; it
     # never enters encyclopedia.json here. Promotion is the human expand.py step.
     run("research", ["research_agent.py"])
+    # Propose locators for sources with no URL from Crossref/Open Library
+    # metadata. Writes data/locator_queue.json only; human accepts proposals.
+    run("locators", ["locator_agent.py", "--limit", "30"])
     run("build_cards", ["build_cards.py"])
     run("plate", ["plate.py"])
     run("package", ["build_deploy.py", "--no-build"])

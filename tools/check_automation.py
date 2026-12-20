@@ -153,6 +153,45 @@ def main() -> int:
         except Exception as ex:
             bad.append(f"research_queue.json could not be validated: {str(ex)[:120]}")
 
+    # Locator queue: agent proposals must point at a still-missing source record
+    # and carry a DOI/Open Library URL; pending proposals are surfaced.
+    lq = load("locator_queue.json", {})
+    if lq:
+        try:
+            props = lq.get("proposals") or []
+            acc = lq.get("accepted") or []
+            if not isinstance(props, list) or not isinstance(acc, list):
+                bad.append("locator_queue.json proposals/accepted must be lists")
+            else:
+                enc_doc = load("encyclopedia.json", {"entries": []})
+                by_e = {e.get("id"): e for e in enc_doc.get("entries") or []}
+                locator_bad = False
+                for p in props:
+                    fp = p.get("fingerprint")
+                    url = str(p.get("url") or "")
+                    eid = p.get("entry")
+                    if not fp or not eid or not p.get("citation"):
+                        bad.append(f"locator proposal malformed: {str(p)[:80]}")
+                        locator_bad = True
+                        continue
+                    if not url.startswith(("https://doi.org/", "https://openlibrary.org/")):
+                        bad.append(f"locator proposal {fp} has unexpected url {url!r}")
+                        locator_bad = True
+                    ent = by_e.get(eid) or {}
+                    still = any(
+                        (not str(r.get("url") or "").strip())
+                        and r.get("citation") == p.get("citation")
+                        and r.get("claim") == p.get("claim")
+                        for r in ent.get("sources") or [])
+                    if not still:
+                        bad.append(f"locator proposal {fp} no longer matches a missing source on {eid}")
+                        locator_bad = True
+                if props and not locator_bad:
+                    warn.append(f"locator_queue.json has {len(props)} locator "
+                                f"proposal(s) awaiting review ({len(acc)} accepted)")
+        except Exception as ex:
+            bad.append(f"locator_queue.json could not be validated: {str(ex)[:120]}")
+
     for w in warn:
         print(f"  warn {w}")
     if bad:

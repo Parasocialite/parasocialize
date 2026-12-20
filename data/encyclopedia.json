@@ -727,8 +727,10 @@
     {
      "claim": "The turn, dated by a fan to a record: Leonard places the change at Rubber Soul (December 1965), the moment 'the Beatles came to occupy a role in fans' lives and a place in their psyches that was different from any previous fan-performer relationship'",
      "citation": "Candy Leonard, Beatleness: George Beatles and the Beatles' Legacy (2014).",
-     "url": "",
-     "status": "unverified"
+     "url": "https://openlibrary.org/works/OL19984942W",
+     "status": "unverified",
+     "locator_from": "locator-agent:openlibrary",
+     "identity_verified": "Metadata identity match from openlibrary: title words 1/1 present in citation; author 'leonard' present; first_publish_year 2014 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     },
     {
      "claim": "The hostile framing, for the ledger: Paul Johnson wrote in the New Statesman in February 1964 that the mania was a modern incarnation of female hysteria and that the fans at their concerts were 'the least fortunate of their generation, the dull, the idle, the failures'. It became the most complained-about piece in that magazine's history",
@@ -739,8 +741,10 @@
     {
      "claim": "The sympathetic reading, from the period: Ehrenreich, Hess and Jacobs argued Beatlemania was the first mass outburst of the sixties to feature women, girls who would not reach full adulthood until the seventies, and therefore 'the emergence of a genuinely political movement for women's liberation'",
      "citation": "Ehrenreich, B., Hess, E., & Jacobs, G. (1986). Re-making Love: The Feminization of Sex.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://openlibrary.org/works/OL2520822W",
+     "status": "unverified",
+     "locator_from": "locator-agent:openlibrary",
+     "identity_verified": "Metadata identity match from openlibrary: title words 3/3 present in citation; author 'ehrenreich' present; first_publish_year 1986 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     },
     {
      "claim": "And the reading that got there first: a 1997 study argued Beatlemania represented proto-feminist girl power, anticipating by thirty years what the archive would show",
@@ -4332,8 +4336,10 @@
     {
      "claim": "Character death and series cancellation produce similar distress; voluntary withdrawal produces much less",
      "citation": "Cuddy, L., & Ellithorpe, M. E. (2025). 'I was Absolutely Devastated at This Death': Refining the Conceptualization and Processes of Parasocial Breakup Distress.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://doi.org/10.1080/15213269.2025.2554102",
+     "status": "unverified",
+     "locator_from": "locator-agent:crossref",
+     "identity_verified": "Metadata identity match from crossref: title words 10/10 present in citation; first author 'Cuddy' present; issued year 2025 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     },
     {
      "claim": "Mourning is conducted on Facebook RIP pages for people the mourner never met",
@@ -6166,14 +6172,18 @@
     {
      "claim": "The deep structure this site keeps rediscovering, from a source far older than fandom: Victor Turner's account of ritual and communitas, in which people temporarily become equal in a shared symbolic space and the intensity of that experience is the point",
      "citation": "Turner, V. W. (1969). The Ritual Process: Structure and Meaning.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://openlibrary.org/works/OL1387332W",
+     "status": "unverified",
+     "locator_from": "locator-agent:openlibrary",
+     "identity_verified": "Metadata identity match from openlibrary: title words 2/2 present in citation; author 'turner' present; first_publish_year 1969 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     },
     {
      "claim": "Campbell's monomyth is the version everyone cites and it is the least reliable part of the package - worth saying so, since the site should not smuggle a contested framework in as settled",
      "citation": "Campbell, J. (1949). The Hero with a Thousand Faces.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://openlibrary.org/works/OL2497175W",
+     "status": "unverified",
+     "locator_from": "locator-agent:openlibrary",
+     "identity_verified": "Metadata identity match from openlibrary: title words 3/3 present in citation; author 'campbell' present; first_publish_year 1949 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     }
    ],
    "media_inferred": true,
@@ -7355,8 +7365,10 @@
     {
      "claim": "Fan mail as perceived interactivity in the 1920s-30s: listeners experienced two-way communication through letters even though radio had no interactive technology. The conclusion - that interactivity may depend on media content rather than media technology - is this site's thesis, in 2009",
      "citation": "Simmons, C. (2009). Dear Radio Broadcaster: Fan Mail as a Form of Perceived Interactivity.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://doi.org/10.1080/08838150903102626",
+     "status": "unverified",
+     "locator_from": "locator-agent:crossref",
+     "identity_verified": "Metadata identity match from crossref: title words 8/8 present in citation; first author 'Simmons' present; issued year 2009 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     },
     {
      "claim": "The finding that fans negotiated and policed their own codes of behaviour in fan magazines - a community regulating itself without a platform",
@@ -10424,8 +10436,10 @@
     {
      "claim": "The mechanism: people are reluctant to be the FIRST to sanction anyone, but pile on once others have acted. Three experiments.",
      "citation": "Ahn, C., Lelkes, Y., & Levendusky, M. S. (2024). Sanctioning political speech on social media is driven by partisan norms and identity signaling.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://doi.org/10.1093/pnasnexus/pgae534",
+     "status": "unverified",
+     "locator_from": "locator-agent:crossref",
+     "identity_verified": "Metadata identity match from crossref: title words 10/10 present in citation; first author 'Ahn' present; issued year 2024 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     },
     {
      "claim": "Pile-ons are learned, not spontaneous: positive social feedback for outrage raises future outrage, and users conform to their network's expressive norm",
@@ -11071,8 +11085,10 @@
     {
      "claim": "The canonical account of fandom as crossing borders and refusing to stay in its box: Jenkins, *Convergence Culture* (2006), and the scholarship that followed on K-pop, anime and football travelling further than the industry intended",
      "citation": "Jenkins, H. (2006). Convergence Culture: Where Old and New Media Collide.",
-     "url": "",
-     "status": "unverified"
+     "url": "https://openlibrary.org/works/OL4292067W",
+     "status": "unverified",
+     "locator_from": "locator-agent:openlibrary",
+     "identity_verified": "Metadata identity match from openlibrary: title words 2/2 present in citation; author 'jenkins' present; first_publish_year 2006 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     }
    ],
    "media_inferred": true,
@@ -11980,7 +11996,10 @@
     {
      "citation": "Lorenz, K. (1935). Der Kumpan in der Umwelt des Vogels. Journal für Ornithologie, 83, 137-215, 289-413.",
      "claim": "Imprinting in jackdaws and its loss when the imprinting figure is removed.",
-     "status": "needs-source"
+     "status": "needs-source",
+     "url": "https://doi.org/10.1007/bf01905572",
+     "locator_from": "locator-agent:crossref",
+     "identity_verified": "Metadata identity match from crossref: title words 5/5 present in citation; first author 'Lorenz' present; issued year 1935 present in citation. Attached after proposal review; the work text was not read and status was not changed."
     }
    ],
    "relations": [

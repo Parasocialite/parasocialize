@@ -72,6 +72,7 @@ SOURCE = [
     ("test_automation", ["test_automation.py"]),
     ("test_daily_brief", ["test_daily_brief.py"]),
     ("test_research_agent", ["test_research_agent.py"]),
+    ("test_locator_agent", ["test_locator_agent.py"]),
     # A front-page video slot promises that a clip has been chosen and that
     # its timestamp is the moment. `watched` is what makes that true, and
     # this fails on a clip that asserts a timestamp nobody has checked.

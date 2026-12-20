@@ -33,6 +33,8 @@ SEEN = ROOT / "data" / "seen.json"
 BINNED = ROOT / "data" / "binned.json"
 
 UA = "ParasocializeCounter/2.0 (+https://www.parasocialize.com)"
+AGGREGATOR = {"news.google.com", "bing.com", "msn.com", "t.co",
+              "tinyurl.com", "l.facebook.com"}
 TIMEOUT = 15
 QUEUE_CAP = int(os.environ.get("PARASOCIALIZE_QUEUE_CAP", "60"))
 # Go requires a stable x-opencode-session header on requests and a real
@@ -241,6 +243,7 @@ def sweep_bing(cfg, budget):
             real = html_unescape(unwrap_bing(html_unescape(lk.group(1).strip())))
             if not real.startswith("http"):
                 continue
+            domain = real_domain(real, {"id": "bing"})
             it = {
                 "title": strip_tags(ti.group(1)),
                 "snippet": strip_tags(de.group(1))[:600] if de else "",
@@ -250,8 +253,9 @@ def sweep_bing(cfg, budget):
                 "feed_name": src.group(1).strip() if src else "Bing News",
                 "queried_section": section,
                 "tier": 1 if src else 2,
-                "domain": real_domain(real, {"id": "bing"}),
-                "unresolved": "bing.com" in real or not real.startswith("http"),
+                "domain": domain,
+                "unresolved": ("bing.com" in real or not real.startswith("http")
+                               or domain in AGGREGATOR),
             }
             low = (it["title"] + " " + it["snippet"]).lower()
             if any(j in low for j in cfg.get("junk", [])):
@@ -334,7 +338,7 @@ def sweeper(cfg):
             it["feed_name"] = f.get("name", fid)
             it["tier"] = f.get("tier", 3)
             it["domain"] = real_domain(it["url"], f)
-            it["unresolved"] = it["domain"] == "news.google.com"
+            it["unresolved"] = it["domain"] in AGGREGATOR
             it["id"] = hashlib.sha1(it["url"].encode()).hexdigest()[:16]
             found.append(it)
             kept += 1
@@ -486,6 +490,10 @@ def fetch_article(url, timeout=12, limit=6000):
         p = _PageText()
         p.feed(decode_bytes(raw))
         text = re.sub(r"\s+", " ", " ".join(p.out)).strip()
+        # An error page that says only "MSN" is not a fetched article. Require
+        # enough readable text that the classifier and reviewer get evidence.
+        if len(text) < 120:
+            return ""
         return text[:limit]
     except Exception as ex:
         sys.stderr.write(f"  article fetch failed: {str(ex)[:120]}\n")
@@ -731,7 +739,8 @@ def main():
             break
         if it.get("unresolved"):
             mark_seen(it, False)
-            rejected.append({"title": it["title"][:90], "why": "source domain unresolved"})
+            rejected.append({"title": it["title"][:90],
+                             "why": "aggregator or unresolved source domain"})
             continue
         if not recent(it.get("at", ""), recency_days):
             mark_seen(it, False)

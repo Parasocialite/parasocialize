@@ -1,0 +1,777 @@
+{
+ "_note": "Locator proposals from tools/locator_agent.py. A proposal is metadata evidence only, never a verified reading. Pending items are reviewed by a person; --accept attaches the URL to the matching encyclopedia record and keeps its status unchanged.",
+ "generated": "2026-12-20",
+ "updated": "2026-12-20T12:03:11.271840+00:00",
+ "missing": 108,
+ "checked": {
+  "60fee47fb2d7d8d5": {
+   "entry": "ai-companion",
+   "citation": "Tukachinsky et al. (2020).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "6a86a22b9fd1e486": {
+   "entry": "beatlesmania",
+   "citation": "Candy Leonard, Beatleness: George Beatles and the Beatles' Legacy (2014).",
+   "at": "2026-12-20T12:03:11.271734+00:00",
+   "result": "accepted",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL19984942W"
+  },
+  "a5b69e4e1d550808": {
+   "entry": "beatlesmania",
+   "citation": "Ehrenreich, B., Hess, E., & Jacobs, G. (1986). Re-making Love: The Feminization of Sex.",
+   "at": "2026-12-20T12:03:11.271755+00:00",
+   "result": "accepted",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL2520822W"
+  },
+  "64d350358c2100a4": {
+   "entry": "celebrity-endorsement-fatigue",
+   "citation": "de Vries & Gilovich, 2015",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "7ed5996d0a4d550f": {
+   "entry": "cobain",
+   "citation": "Tower Records' Chris Simmons, quoted in Billboard (2019), April 1994.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "8f5ea789dc870b19": {
+   "entry": "cobain",
+   "citation": "Borzillo, Billboard (2019); Rolling Stone (1994).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "da360a40bba99632": {
+   "entry": "creator-on-tv",
+   "citation": "Parasocial Magazine, 2026",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "942d839148fb05eb": {
+   "entry": "dionne-warwick",
+   "citation": "Warwick, D. (1994). Memories of a lifetime.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "10f94b193cdbf414": {
+   "entry": "don-quixote",
+   "citation": "Cervantes Saavedra, Miguel de, Don Quixote, 1605 and 1615.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "4bd99b9ff2d88527": {
+   "entry": "elvis-hologram",
+   "citation": "Aloha from Hawaii via Satellite, 1973",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "b57c17eb56e13bd5": {
+   "entry": "gigi",
+   "citation": "Porter, C. (1943). 'Gigi'.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "38b83ad9177275df": {
+   "entry": "grief",
+   "citation": "Cuddy, L., & Ellithorpe, M. E. (2025). 'I was Absolutely Devastated at This Death': Refining the Conceptualization and Processes of Parasocial Breakup Distress.",
+   "at": "2026-12-20T12:03:11.271766+00:00",
+   "result": "accepted",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1080/15213269.2025.2554102"
+  },
+  "0df077e0ef14cb71": {
+   "entry": "hitchcock",
+   "citation": "Hitchcock on Hitchcock, ed. François Truffaut, 1966 - the Vertigo chapter covers this directly.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "4194cefb87122ee8": {
+   "entry": "keep-it-or-lose-it",
+   "citation": "Jussila et al. (2020).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "729521d25d15127d": {
+   "entry": "live-commentary",
+   "citation": "Stever & Lawson (2013), cited in The one-and-a-half sided parasocial relationship.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "cc0af1beebd4a267": {
+   "entry": "live-commentary",
+   "citation": "Correlations between Twitch's interaction features and parasocial relationships and streamer influence (Regelbrugge, 2024).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "6264f95a2f4cbcf2": {
+   "entry": "loyalty-counter",
+   "citation": "Higgs, R., & McInstash, S. (2008). Measuring the operational efficiency of retail promotions which have a loyalty card scheme.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "302d896a0f28b9fb": {
+   "entry": "loyalty-counter",
+   "citation": "Higgs & McInstash (2008).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "8a3df0a9ecf6a53b": {
+   "entry": "myth-and-ritual",
+   "citation": "Turner, V. W. (1969). The Ritual Process: Structure and Meaning.",
+   "at": "2026-12-20T12:03:11.271776+00:00",
+   "result": "accepted",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL1387332W"
+  },
+  "522fc775324a864e": {
+   "entry": "myth-and-ritual",
+   "citation": "Campbell, J. (1949). The Hero with a Thousand Faces.",
+   "at": "2026-12-20T12:03:11.271783+00:00",
+   "result": "accepted",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL2497175W"
+  },
+  "67242fcd78b42ff7": {
+   "entry": "parasocial-persuasion",
+   "citation": "de Vries, L., & Gilovich, T. (2015). Title and venue not yet recorded.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "f977eb32fecf2e91": {
+   "entry": "parasocial-problem",
+   "citation": "360i, 'The Parasocial Problem', 2026",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "8b00ad966c2fdb04": {
+   "entry": "podcast-intimacy",
+   "citation": "Pedestrian.tv, 2026",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "b07a6f18286e4cfb": {
+   "entry": "power-rangers-handover",
+   "citation": "Mighty Morphin Power Rangers, 1993-",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "9bf3a3942156e08a": {
+   "entry": "prince",
+   "citation": "Melody Chestler, interviewed by Minnesota Public Radio, reported in NPR (2016).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "6efd7122853e7e8c": {
+   "entry": "prince",
+   "citation": "Andrea Swensson, Minnesota Public Radio, reported in NPR (2016).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "5a2240d678323126": {
+   "entry": "prince",
+   "citation": "CBS News (2016), citing The Associated Press.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "1ddf83fa89a71b62": {
+   "entry": "prince",
+   "citation": "CBS News (2016), citing contemporaneous tweets.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "642231b1aa67b34f": {
+   "entry": "psr-research-begins",
+   "citation": "Gerrath & Usrey, 2014",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "6a4c9d3510395d7a": {
+   "entry": "radio-serials",
+   "citation": "Simmons, C. (2009). Dear Radio Broadcaster: Fan Mail as a Form of Perceived Interactivity.",
+   "at": "2026-12-20T12:03:11.271792+00:00",
+   "result": "accepted",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1080/08838150903102626"
+  },
+  "52c680b206c66401": {
+   "entry": "replika-update",
+   "citation": "ABC News (Australia), 2023.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "3719ce7f3b08043a": {
+   "entry": "shipping",
+   "citation": "Hills, A. (2014). There's no place for a loli like me in the PLURD community: The liminality of fictional characters and fan identity.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "2a67452d8841d651": {
+   "entry": "siri",
+   "citation": "Sun et al. (2025), citing Fiske et al. (2006) and Collins & Miller (1994).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "df591e1dcc9c3c7e": {
+   "entry": "soap-opera",
+   "citation": "Schlesinger, P. (1932, 1933), WGN",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "c8040888fcf6a3be": {
+   "entry": "tay",
+   "citation": "Microsoft Tay, 2016",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "0a9270534cf2d0d7": {
+   "entry": "the-ai-assistant",
+   "citation": "Garcia v. Character Technologies, Inc., Order on Motions to Dismiss (M.D. Fla. 2025).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "626f9e38acb6e427": {
+   "entry": "the-local-anchor",
+   "citation": "Rubin et al., 1985",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "48443e178f5d6844": {
+   "entry": "the-mourning-merch",
+   "citation": "Borzillo, Billboard (2019).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "d8a0a53f99483a72": {
+   "entry": "the-pile-on",
+   "citation": "Ahn, C., Lelkes, Y., & Levendusky, M. S. (2024). Sanctioning political speech on social media is driven by partisan norms and identity signaling.",
+   "at": "2026-12-20T12:03:11.271802+00:00",
+   "result": "accepted",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1093/pnasnexus/pgae534"
+  },
+  "80a95048cb56c11e": {
+   "entry": "the-politician",
+   "citation": "Spectator Australia, 2026",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "d8bbdb8d071be7e7": {
+   "entry": "the-subscription-box",
+   "citation": "Berden, Thinking inside the box, citing Bayston (2016).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "691463531e8e0239": {
+   "entry": "the-subscription-box",
+   "citation": "Berden, Thinking inside the box, citing Forbes (2014) and Mashable (2012).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "e98270160243c5f7": {
+   "entry": "the-subscription-box",
+   "citation": "Bhatt (2025), citing Tao & Xu (2017).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "a4272f87c219818a": {
+   "entry": "trading-stamps",
+   "citation": "Elnahla, N., & Neilson, L. C. Getting something for nothing: the history of trading stamps in the United States of America (1891-2008).",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "b080b0872650cd85": {
+   "entry": "transnational-fandom",
+   "citation": "Jenkins, H. (2006). Convergence Culture: Where Old and New Media Collide.",
+   "at": "2026-12-20T12:03:11.271812+00:00",
+   "result": "accepted",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL4292067W"
+  },
+  "6ad8e96ec48fbac4": {
+   "entry": "tv-cliffhanger-season",
+   "citation": "Baranowski et al. 2008.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "77c8f9ad5a920b73": {
+   "entry": "werther",
+   "citation": "Goethe, J. W. von, Die Leiden des jungen Werthers, 1774; reception documented in the standard accounts of European sensibility.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "177ce371a52a0246": {
+   "entry": "the-parrot-that-repeats",
+   "citation": "Lorenz, K. (1935). Der Kumpan in der Umwelt des Vogels. Journal für Ornithologie, 83, 137-215, 289-413.",
+   "at": "2026-12-20T12:03:11.271824+00:00",
+   "result": "accepted",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1007/bf01905572"
+  },
+  "aefd92b4087b61b0": {
+   "entry": "the-device-with-a-pet",
+   "citation": "Barsh, L., et al. (2006). Tamagotchi virtual pets. CHI '06: Proceedings of the 24th Annual Conference on Human Factors in Computing Systems, 687-692.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "8e8f25ac9abcb729": {
+   "entry": "the-character-you-invented",
+   "citation": "Yee, N. (2014). The Proteus Paradox: How Online Games and Virtual Worlds Change Us and Why It Matters. Oxford University Press.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "41876ddf3569bc61": {
+   "entry": "the-generation-you-belong-to",
+   "citation": "Mann, T. (1959). The Magic Barricade. Archives of European Sociology, 4, 84-95.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "29eb8dfc6862ef3e": {
+   "entry": "the-generation-you-belong-to",
+   "citation": "Bourdieu, P. (1996). The State, the Ruling Class, and the Exclusive Schools. In J. Tanner (Ed.), The Social World of the Secondary School. Harrow Press.",
+   "at": "2026-12-20T12:00:14.286131+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "3381db3e8b524e9a": {
+   "entry": "beatlesmania",
+   "citation": "Beatlemania: A sexually defiant consumer subculture? (1997).",
+   "at": "2026-12-20T12:02:33.877474+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "a26530589a067e1b": {
+   "entry": "parasocial-diagnosis",
+   "citation": "Rubin, A. M., McVoy, S. M., & Brannan, D. (1985).",
+   "at": "2026-12-20T12:02:33.877474+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "09a7b92e7b07866f": {
+   "entry": "rubin-loneliness",
+   "citation": "Rubin, A. M., McVoy, S. M., & Brannan, D. (1985). Human Communication Research, 12(2).",
+   "at": "2026-12-20T12:02:33.877474+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "454cc98b4391bb23": {
+   "entry": "siri",
+   "citation": "Sun et al. (2025), citing Saffarizadeh et al. (2024).",
+   "at": "2026-12-20T12:02:33.877474+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "aa6b7ee3507bdaba": {
+   "entry": "the-person-you-remember",
+   "citation": "Schoen, E. G. (1995). The Reflective Self: A Cognitive Perspective. In K. J. Gergen et al. (Eds.), The Handbook of Social Psychology (2nd ed., pp. 143-180). Lawrence Erlbaum.",
+   "at": "2026-12-20T12:02:33.877474+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  },
+  "84cb6e1fcccd7d30": {
+   "entry": "the-team-built-to-answer-a-rival",
+   "citation": "Lee, S. (1974). Interview in The Man of Action",
+   "at": "2026-12-20T12:02:33.877474+00:00",
+   "result": "no_match",
+   "tried": [
+    "crossref",
+    "openlibrary"
+   ]
+  }
+ },
+ "pending_lookup": 0,
+ "proposals": [],
+ "accepted": [
+  {
+   "fingerprint": "6a86a22b9fd1e486",
+   "entry": "beatlesmania",
+   "source_index": 3,
+   "citation": "Candy Leonard, Beatleness: George Beatles and the Beatles' Legacy (2014).",
+   "claim": "The turn, dated by a fan to a record: Leonard places the change at Rubber Soul (December 1965), the moment 'the Beatles came to occupy a role in fans' lives and a place in their psyches that was different from any previous fan-performer relationship'",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL19984942W",
+   "identifier": "/works/OL19984942W",
+   "matched_title": "Beatleness",
+   "matched_authors": [
+    "Candy Leonard"
+   ],
+   "matched_year": 2014,
+   "type": "book",
+   "score": 1.0,
+   "evidence": "title words 1/1 present in citation; author 'leonard' present; first_publish_year 2014 present in citation",
+   "verification": "Metadata identity match only (openlibrary); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271734+00:00"
+  },
+  {
+   "fingerprint": "a5b69e4e1d550808",
+   "entry": "beatlesmania",
+   "source_index": 5,
+   "citation": "Ehrenreich, B., Hess, E., & Jacobs, G. (1986). Re-making Love: The Feminization of Sex.",
+   "claim": "The sympathetic reading, from the period: Ehrenreich, Hess and Jacobs argued Beatlemania was the first mass outburst of the sixties to feature women, girls who would not reach full adulthood until the seventies, and therefore 'the emergence of a genuinely political movement for women's liberation'",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL2520822W",
+   "identifier": "/works/OL2520822W",
+   "matched_title": "Re-making love",
+   "matched_authors": [
+    "Barbara Ehrenreich",
+    "Elizabeth Hess",
+    "Gloria Jacobs"
+   ],
+   "matched_year": 1986,
+   "type": "book",
+   "score": 1.0,
+   "evidence": "title words 3/3 present in citation; author 'ehrenreich' present; first_publish_year 1986 present in citation",
+   "verification": "Metadata identity match only (openlibrary); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271755+00:00"
+  },
+  {
+   "fingerprint": "38b83ad9177275df",
+   "entry": "grief",
+   "source_index": 2,
+   "citation": "Cuddy, L., & Ellithorpe, M. E. (2025). 'I was Absolutely Devastated at This Death': Refining the Conceptualization and Processes of Parasocial Breakup Distress.",
+   "claim": "Character death and series cancellation produce similar distress; voluntary withdrawal produces much less",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1080/15213269.2025.2554102",
+   "identifier": "10.1080/15213269.2025.2554102",
+   "matched_title": "“I was Absolutely Devastated at This Death”: Refining the Conceptualization and Processes of Parasocial Breakup Distress",
+   "matched_authors": [
+    "Liam Cuddy",
+    "Morgan Ellithorpe"
+   ],
+   "matched_year": 2025,
+   "type": "journal-article",
+   "score": 1.0,
+   "evidence": "title words 10/10 present in citation; first author 'Cuddy' present; issued year 2025 present in citation",
+   "verification": "Metadata identity match only (crossref); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271766+00:00"
+  },
+  {
+   "fingerprint": "8a3df0a9ecf6a53b",
+   "entry": "myth-and-ritual",
+   "source_index": 0,
+   "citation": "Turner, V. W. (1969). The Ritual Process: Structure and Meaning.",
+   "claim": "The deep structure this site keeps rediscovering, from a source far older than fandom: Victor Turner's account of ritual and communitas, in which people temporarily become equal in a shared symbolic space and the intensity of that experience is the point",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL1387332W",
+   "identifier": "/works/OL1387332W",
+   "matched_title": "The ritual process",
+   "matched_authors": [
+    "Victor Witter Turner"
+   ],
+   "matched_year": 1969,
+   "type": "book",
+   "score": 1.0,
+   "evidence": "title words 2/2 present in citation; author 'turner' present; first_publish_year 1969 present in citation",
+   "verification": "Metadata identity match only (openlibrary); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271776+00:00"
+  },
+  {
+   "fingerprint": "522fc775324a864e",
+   "entry": "myth-and-ritual",
+   "source_index": 1,
+   "citation": "Campbell, J. (1949). The Hero with a Thousand Faces.",
+   "claim": "Campbell's monomyth is the version everyone cites and it is the least reliable part of the package - worth saying so, since the site should not smuggle a contested framework in as settled",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL2497175W",
+   "identifier": "/works/OL2497175W",
+   "matched_title": "The hero with a thousand faces",
+   "matched_authors": [
+    "Joseph Campbell"
+   ],
+   "matched_year": 1949,
+   "type": "book",
+   "score": 1.0,
+   "evidence": "title words 3/3 present in citation; author 'campbell' present; first_publish_year 1949 present in citation",
+   "verification": "Metadata identity match only (openlibrary); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271783+00:00"
+  },
+  {
+   "fingerprint": "6a4c9d3510395d7a",
+   "entry": "radio-serials",
+   "source_index": 0,
+   "citation": "Simmons, C. (2009). Dear Radio Broadcaster: Fan Mail as a Form of Perceived Interactivity.",
+   "claim": "Fan mail as perceived interactivity in the 1920s-30s: listeners experienced two-way communication through letters even though radio had no interactive technology. The conclusion - that interactivity may depend on media content rather than media technology - is this site's thesis, in 2009",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1080/08838150903102626",
+   "identifier": "10.1080/08838150903102626",
+   "matched_title": "Dear Radio Broadcaster: Fan Mail as a Form of Perceived Interactivity",
+   "matched_authors": [
+    "Charlene Simmons"
+   ],
+   "matched_year": 2009,
+   "type": "journal-article",
+   "score": 1.0,
+   "evidence": "title words 8/8 present in citation; first author 'Simmons' present; issued year 2009 present in citation",
+   "verification": "Metadata identity match only (crossref); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271792+00:00"
+  },
+  {
+   "fingerprint": "d8a0a53f99483a72",
+   "entry": "the-pile-on",
+   "source_index": 0,
+   "citation": "Ahn, C., Lelkes, Y., & Levendusky, M. S. (2024). Sanctioning political speech on social media is driven by partisan norms and identity signaling.",
+   "claim": "The mechanism: people are reluctant to be the FIRST to sanction anyone, but pile on once others have acted. Three experiments.",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1093/pnasnexus/pgae534",
+   "identifier": "10.1093/pnasnexus/pgae534",
+   "matched_title": "Sanctioning political speech on social media is driven by partisan norms and identity signaling",
+   "matched_authors": [
+    "Chloe Ahn",
+    "Yphtach Lelkes",
+    "Matthew Levendusky"
+   ],
+   "matched_year": 2024,
+   "type": "journal-article",
+   "score": 1.0,
+   "evidence": "title words 10/10 present in citation; first author 'Ahn' present; issued year 2024 present in citation",
+   "verification": "Metadata identity match only (crossref); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271802+00:00"
+  },
+  {
+   "fingerprint": "b080b0872650cd85",
+   "entry": "transnational-fandom",
+   "source_index": 0,
+   "citation": "Jenkins, H. (2006). Convergence Culture: Where Old and New Media Collide.",
+   "claim": "The canonical account of fandom as crossing borders and refusing to stay in its box: Jenkins, *Convergence Culture* (2006), and the scholarship that followed on K-pop, anime and football travelling further than the industry intended",
+   "status": "unverified",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "openlibrary",
+   "url": "https://openlibrary.org/works/OL4292067W",
+   "identifier": "/works/OL4292067W",
+   "matched_title": "Convergence Culture",
+   "matched_authors": [
+    "Henry Jenkins"
+   ],
+   "matched_year": 2006,
+   "type": "book",
+   "score": 1.0,
+   "evidence": "title words 2/2 present in citation; author 'jenkins' present; first_publish_year 2006 present in citation",
+   "verification": "Metadata identity match only (openlibrary); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271812+00:00"
+  },
+  {
+   "fingerprint": "177ce371a52a0246",
+   "entry": "the-parrot-that-repeats",
+   "source_index": 0,
+   "citation": "Lorenz, K. (1935). Der Kumpan in der Umwelt des Vogels. Journal für Ornithologie, 83, 137-215, 289-413.",
+   "claim": "Imprinting in jackdaws and its loss when the imprinting figure is removed.",
+   "status": "needs-source",
+   "proposed_at": "2026-12-20T12:00:14.286131+00:00",
+   "provider": "crossref",
+   "url": "https://doi.org/10.1007/bf01905572",
+   "identifier": "10.1007/bf01905572",
+   "matched_title": "Der Kumpan in der Umwelt des Vogels",
+   "matched_authors": [
+    "Konrad Lorenz"
+   ],
+   "matched_year": 1935,
+   "type": "journal-article",
+   "score": 1.0,
+   "evidence": "title words 5/5 present in citation; first author 'Lorenz' present; issued year 1935 present in citation",
+   "verification": "Metadata identity match only (crossref); the work's text was not read and the record's status was not changed. Review before --accept.",
+   "accepted_at": "2026-12-20T12:03:11.271824+00:00"
+  }
+ ]
+}
