@@ -137,7 +137,8 @@ def model_config():
     }
 
 
-def call_model(system: str, user: str, max_tokens: int = 1400):
+def call_model(system: str, user: str, max_tokens: int = 1400,
+               reasoning_effort: str = ""):
     """Return (dict_or_None, error_text). OpenAI-compatible or Anthropic."""
     c = model_config()
     if c["dry"] or not c["key"] or c["provider"] in ("none", ""):
@@ -167,15 +168,33 @@ def call_model(system: str, user: str, max_tokens: int = 1400):
                     "response_format": {"type": "json_object"},
                     "messages": [{"role": "system", "content": system},
                                  {"role": "user", "content": user}]}
+            if reasoning_effort:
+                body["reasoning_effort"] = reasoning_effort
             headers = {"Authorization": f"Bearer {c['key']}",
                        "content-type": "application/json", "User-Agent": UA}
             if "opencode.ai" in url.lower():
                 headers["x-opencode-session"] = c["session"]
             req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                          headers=headers)
-        with urllib.request.urlopen(req, timeout=110,
-                                    context=socket_ctx()) as r:
-            data = json.loads(r.read())
+        try:
+            with urllib.request.urlopen(req, timeout=110,
+                                        context=socket_ctx()) as r:
+                data = json.loads(r.read())
+        except urllib.error.HTTPError as ex:
+            if not reasoning_effort or ex.code not in (400, 422):
+                raise
+            try:
+                detail = ex.read().decode("utf-8", "replace")
+            except Exception:
+                detail = ""
+            if "reasoning" not in detail.lower():
+                raise
+            body.pop("reasoning_effort", None)
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers=headers)
+            with urllib.request.urlopen(req, timeout=110,
+                                        context=socket_ctx()) as r:
+                data = json.loads(r.read())
         if c["provider"] == "anthropic" and (
                 not c["base"] or "anthropic.com" in c["base"]):
             text = "".join(b.get("text", "") for b in data.get("content", [])

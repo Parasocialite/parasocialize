@@ -57,6 +57,8 @@ WIKI_UA = ("ParasocializeResearch/1.0 "
 ALLOWED_REL_TYPES = {"depicts", "related", "instance_of", "preceded", "succeeded"}
 TOPIC_TOKENS = 4500
 DRAFT_TOKENS = 9000
+RESEARCH_EFFORT = (os.environ.get("PARASOCIALIZE_RESEARCH_EFFORT", "low")
+                   .strip().lower() or "low")
 STOP_W = db.STOP
 
 
@@ -190,7 +192,8 @@ def propose_topics(entries, plan) -> tuple[list[dict], str]:
             f"Storyless categories: {storyless}\n\n"
             f"EXISTING ENTRY TITLES:\n{existing}\n\n"
             "Suggest 3 candidates, most useful first.")
-    out, err = db.call_model(system, user, max_tokens=TOPIC_TOKENS)
+    out, err = db.call_model(system, user, max_tokens=TOPIC_TOKENS,
+                             reasoning_effort=RESEARCH_EFFORT)
     if not out:
         return [], err
     cands = out.get("candidates")
@@ -542,7 +545,8 @@ def main(argv=None) -> int:
         if errors:
             prompt += ("\n\nYour previous answer failed these checks:\n- "
                        + "\n- ".join(errors[:8]) + "\nRewrite the JSON strictly.")
-        out, merr = db.call_model(system, prompt, max_tokens=DRAFT_TOKENS)
+        out, merr = db.call_model(system, prompt, max_tokens=DRAFT_TOKENS,
+                                  reasoning_effort=RESEARCH_EFFORT)
         if out is None:
             if "no model key" in merr:
                 save(QUEUE, {"_note": "AGENT-DRAFTED research queue. ...",
