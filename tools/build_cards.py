@@ -401,7 +401,8 @@ def rel_days(iso):
     if not iso:
         return ""
     try:
-        n = (datetime.date.today() - datetime.date.fromisoformat(str(iso)[:10])).days
+        today = datetime.datetime.now(datetime.timezone.utc).date()
+        n = (today - datetime.date.fromisoformat(str(iso)[:10])).days
         return "today" if n <= 0 else f"{n}d ago"
     except Exception:
         return ""
