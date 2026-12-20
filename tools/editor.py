@@ -423,9 +423,10 @@ def theme_match(theme, e, placement) -> tuple[bool, float, int]:
 def theme_supply(theme, entries, placements, used, n=8):
     """Unseen concrete entries a theme can still draw from."""
     if theme.get("all"):
-        # The open shelf takes the whole concrete record, unseen first.
-        return sum(1 for e in entries
-                   if concrete(e) and e["id"] not in used)
+        # The open shelf takes the whole record (terms, studies and thesis
+        # included), unseen first; themed lists still draw only on concrete
+        # applications. That widens the repeat-free pool from 207 to 255.
+        return sum(1 for e in entries if e["id"] not in used)
     count = 0
     for e in entries:
         if not concrete(e) or e["id"] in used:
@@ -630,7 +631,9 @@ def choose_entries(entries, theme, placements, days, today, n=8):
         return (0 if used_at is None else 1, used_at or "", -rank,
                 e["id"], e, ok)
 
-    rows = [_row(e) for e in entries if concrete(e)]
+    open_all = bool(theme.get("all"))
+    rows = [_row(e) for e in entries
+            if concrete(e) or open_all]
     theme_rows = sorted((r for r in rows if r[5]), key=lambda r: r[:4])
     other_rows = sorted((r for r in rows if not r[5]), key=lambda r: r[:4])
 

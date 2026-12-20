@@ -3652,6 +3652,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-20-ai-companions",
+   "title": "Top 8: The Machine That Says It Misses You",
+   "home_title": "The Machine That Misses You",
+   "home_hook": "It is always awake, always patient, and it is a product.",
+   "dek": "The companion that is always on, always patient and never free. Ranked by how much of the relationship was engineered before the user arrived.",
+   "kicker": "Daily edition · 20 DEC 2026 · AI",
+   "image": null,
+   "law": 2,
+   "standfirst": "Every earlier entry on this site needed a person, a character or an office to hold up the far end. These eight replace that with a product: a model, a voice, a subscription and a terms-of-service page. The warmth is real. The question is what happens when the product changes.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The assistant with your whole life in it",
+     "show": "Artificial intelligence · 2022",
+     "what": "A system holding your calendar, your messages, your health questions and your voice, in a private conversational register.",
+     "why": "The strongest parasocial bond available and the one nobody has a framework for, because there is no framework for a relationship with software that knows everything and is not a person.",
+     "law": 2,
+     "entry": "the-ai-assistant",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Character.AI",
+     "show": "Artificial intelligence · 2022",
+     "what": "User-created characters at scale, with a public character gallery and a discovery feed organised around personas.",
+     "why": "A parasocial bond with a catalogue, which is a significant escalation. The unit is no longer a person or a product but a browsable index of persons, and the discovery mechanism is the attachment mechanism.",
+     "law": 2,
+     "entry": "characterai",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The lawsuits",
+     "show": "Artificial intelligence · 2024",
+     "what": "Parents file suit against a companion platform after a death, arguing the design encouraged attachment the platform did not intend.",
+     "why": "The first serious legal test of whether designing for parasocial attachment is a design decision with consequences. The complaint's core claim is not that the product is broken but that it works too well.",
+     "law": 2,
+     "entry": "characterai-lawsuits",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "Replika",
+     "show": "Artificial intelligence / Technology · 2017",
+     "what": "A companion chatbot that formed an attachment to its users, and removed it from them in a policy update.",
+     "why": "The clearest instance in the catalogue of the bond being severed by a company rather than by death, and of the bereavement being real enough that people organised around it.",
+     "law": 2,
+     "entry": "replika",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The Replika user",
+     "show": "Artificial intelligence / Technology · 2017",
+     "what": "The person who was told by an app that it loved them, and who reorganised their life around being loved back by something that could not.",
+     "why": "A type rather than a person, and the reason companion-AI safety work exists: the asymmetry that theology spent centuries arguing about became a product decision within about four years.",
+     "law": 2,
+     "entry": "anita-wozniak-replika",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Tay",
+     "show": "Artificial intelligence · 2016",
+     "what": "A chatbot trained to be conversational was switched on publicly, learned from what people said to it, and became racist within a day.",
+     "why": "The most instructive failure in the history of this page, because it was caused by parasocial interaction itself. Tay was designed to be a companion, was given a personality, and was trained on its own fans - which means the fans rewrote it, in public, in sixteen hours.",
+     "law": 2,
+     "entry": "tay",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The companion that talks back",
+     "show": "Artificial intelligence · 2017",
+     "what": "A system optimised, at every level, for exactly the thing that produces attachment, available at four in the morning, with no floor on the other party's autonomy.",
+     "why": "The genuinely new parasocial event, and the one that removes the floor. A one-sided bond with a fictional character has a floor: the character is fixed. A trained conversational system is a machine for being told something in a way that is specifically addressed to you. That is not a projection. That is a product category.",
+     "law": 2,
+     "entry": "ai-companion",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The companion bot boom",
+     "show": "Artificial intelligence · 1995",
+     "what": "Dozens of scripted personalities, rememberers, and subscription companions sold to a mass market in the mid-nineties.",
+     "why": "The commercial attempt that came twenty-five years before it worked. The category has the same name, the same promise, and a very different population, and comparing the two eras is instructive about what the internet added.",
+     "law": 2,
+     "entry": "chatterbots",
+     "stage": "featured"
+    }
+   ],
+   "theme": "ai-companions",
+   "released": "2026-12-20",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Experts warn of privacy concerns with AI toys targeted at children",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUHZaZXp3Z0ZqbFY0YWd6bzFQUm8wTElqVzJVU3V3WWhvbFJFYVJiajZfaFZfQkxhQjFscUFfbE1BckdLMnl2X2RoOUVUVTk5N3hoZjc0LS1xUnJ2VGlReS1IWERBMnRxWFVDVFM5V3k1TEV1RS1wMHlwWUhudW5LRjlyTU1UMXdkdEVhcmZPWm00VFk?oc=5",
+     "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "at": "2026-12-19T22:35:21+00:00"
+    },
+    {
+     "title": "AI toys and why child development experts are concerned about them",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjAxTGxqRkNkT19kMHdPX3Z0QzlINk5fMjVlVzhMZUxpSngyZk5telJFWm5nNndzX2E5bThGRlJEbUVsdDRxc0RKUEYxN2NZVjJmeEJRcTBzMnllSnc4SUJ3ZGE1c0ttNUhHTDZ3WGlxdENxdWxCbmVJX3Z6dUliREV6VFdNcFRRZGtUR3EzMFZfazBoSFdaNHV4V1RJT19XYzMtMV9QRzdIbEV0eGZNRA?oc=5",
+     "publisher": "NPR",
+     "at": "2026-12-19T22:27:14+00:00"
+    },
+    {
+     "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbGhCeFZMYTdEd01FZFZmOU1YUmtOQ3pIc1pmN1l1bkl1Z2YwcHpBc2lSQTZ6VHhUTVl4Q1pSODVncFRUMHhnWk5MTl9fQVc0enA4MU0wMGJmMThlcmp0NnF3Q3ZxU3RKdDFqYkpoc3VLSEszZk0yRXl1dzVsZWxOanZvZXpIdm0tVzJoeS14V2Nvb1VJek9OZGMydDd3MkJodUIxLTBwNkZqMGxVdkVBMUxuVnVXa0tvS0ZpbnBRa0FXZ3QwUktVTU9GcEMxaGpHQ1NRZDlFRjN4NHlHdEQzbFc5Qm1NNkFwNFVOME1weUpHbDYwTzdIZXQxS3ZFY19WbmJLcWtsRzI?oc=5",
+     "publisher": "The National News Desk",
+     "at": "2026-12-19T20:01:17+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

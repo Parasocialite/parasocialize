@@ -1161,6 +1161,169 @@
     "character"
    ],
    "breakdown": "By 1917 nine out of ten men at a costume ball came as him, a hold-up man in Cincinnati borrowed his costume as a disguise, and in 1916 somebody was paging him in more than eight hundred hotels at the same moment. Later, fans sent letters with a doodle of his face where the address should have been."
+  },
+  {
+   "id": "fred-rogers",
+   "name": "Fred Rogers",
+   "kind": "real",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "mister-rogers",
+   "aliases": [
+    "fred rogers",
+    "mister rogers",
+    "mr rogers"
+   ],
+   "context": [
+    "television",
+    "neighborhood"
+   ],
+   "tags": [
+    "television",
+    "children",
+    "kindness"
+   ],
+   "breakdown": "Fred Rogers went national on public television on 19 February 1968 and spent thirty-three years talking, slowly, into the camera at children aged two to five. The show's offer is mutual in its own words - \"Won't you be my neighbor?\" - and its host insisted he was not acting a character, only sharing his real self."
+  },
+  {
+   "id": "orson-welles",
+   "name": "Orson Welles",
+   "kind": "real",
+   "selectable": true,
+   "valence": "manipulative",
+   "entry": "war-of-the-worlds",
+   "aliases": [
+    "orson welles",
+    "welles"
+   ],
+   "context": [
+    "radio",
+    "war of the worlds",
+    "citizen kane"
+   ],
+   "tags": [
+    "radio",
+    "film",
+    "theatre",
+    "genius"
+   ],
+   "breakdown": "Orson Welles presented a novel as a news bulletin on 30 October 1938, and CBS identified it as a dramatic performance four times during the hour. An estimated nine to twelve million Americans heard it, and at least a million of them were scared into some sort of action."
+  },
+  {
+   "id": "frank-n-furter",
+   "name": "Dr. Frank-N-Furter",
+   "kind": "fictional",
+   "selectable": true,
+   "valence": "manipulative",
+   "entry": "rocky-horror",
+   "aliases": [
+    "frank-n-furter",
+    "frank n furter",
+    "dr frank-n-furter"
+   ],
+   "context": [
+    "rocky horror",
+    "musical",
+    "film"
+   ],
+   "tags": [
+    "film",
+    "stage",
+    "cult",
+    "performance"
+   ],
+   "breakdown": "Launched as a small London stage musical in 1973, filmed in 1975, and from 1976 screened at midnight before a room that shouted back: The Rocky Horror Picture Show ran while its audience performed it, wearing the costumes, speaking the lines, improvising replies. The screen never answered a single shout."
+  },
+  {
+   "id": "tim-curry",
+   "name": "Tim Curry",
+   "kind": "real",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "rocky-horror",
+   "aliases": [
+    "tim curry"
+   ],
+   "context": [
+    "rocky horror",
+    "actor"
+   ],
+   "tags": [
+    "film",
+    "stage",
+    "actor",
+    "cult"
+   ],
+   "breakdown": "Launched as a small London stage musical in 1973, filmed in 1975, and from 1976 screened at midnight before a room that shouted back: The Rocky Horror Picture Show ran while its audience performed it, wearing the costumes, speaking the lines, improvising replies. The screen never answered a single shout."
+  },
+  {
+   "id": "ashurbanipal",
+   "name": "Ashurbanipal",
+   "kind": "real",
+   "selectable": true,
+   "valence": "manipulative",
+   "entry": "the-absent-sage",
+   "aliases": [
+    "ashurbanipal",
+    "assurbanipal"
+   ],
+   "context": [
+    "assyria",
+    "king",
+    "tablet"
+   ],
+   "tags": [
+    "history",
+    "writing",
+    "power",
+    "ancient"
+   ],
+   "breakdown": "A tablet from Nineveh written in the voice of Ashurbanipal, listing what he had been taught and by whom - a named sage he never met - and then what he did with it, which was to put the tablets in his palace for the instruction of his subjects."
+  },
+  {
+   "id": "major-bowes",
+   "name": "Major Bowes",
+   "kind": "real",
+   "selectable": true,
+   "valence": "manipulative",
+   "entry": "the-amateur-hour",
+   "aliases": [
+    "major bowes",
+    "edward bowes"
+   ],
+   "context": [
+    "radio",
+    "amateur hour"
+   ],
+   "tags": [
+    "radio",
+    "host",
+    "audience"
+   ],
+   "breakdown": "A gong, a wheel and a mailbag turned amateur acts into a national radio ritual - while telling everyone listening at home that they were part of the show and could vote its acts out."
+  },
+  {
+   "id": "juan-diego",
+   "name": "Juan Diego",
+   "kind": "real",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "our-lady-of-guadalupe",
+   "aliases": [
+    "juan diego",
+    "cuauhtlatoatzin"
+   ],
+   "context": [
+    "guadalupe",
+    "vision",
+    "mexico"
+   ],
+   "tags": [
+    "religion",
+    "vision",
+    "history"
+   ],
+   "breakdown": "Four apparitions to a Chichimec farmer and one to his uncle, a single Nahuatl sentence that gave the devotion its title, and a cloth image the Catholic world has organised itself around ever since."
   }
  ]
 }

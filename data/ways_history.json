@@ -3246,6 +3246,129 @@
      "track": "2 stories · 17 entries · 27 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-20",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "florence-lawrence",
+     "title": "They killed her in the papers",
+     "why": "A performer at enough distance that the work was finished before the audience arrived - so finished, in her case, that the public could be sold her death before it could buy her name. The crowd at Union Station could strip her coat and still not know who it had been mourning.",
+     "href": "encyclopedia/florence-lawrence.html",
+     "meta": "Film · 1910",
+     "story_count": 20,
+     "entry_count": 57,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 57 entries · 28 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "star-wars-holiday",
+     "title": "The holiday special",
+     "why": "A television film made for a fictional holiday, aired once, about characters the audience believed they owned. Airing once is the point: the slot existed for a single event and the ownership is the claim.",
+     "href": "encyclopedia/star-wars-holiday.html",
+     "meta": "Film · 1978",
+     "story_count": 6,
+     "entry_count": 45,
+     "days_recorded": 28,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "First look at Masked Singer Christmas special as show unveils 4 new characters",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZlozQVpPUkY5Yms0b25Md2FUbDZUb0hyUFhJOC05cHJWTUdRNlI2amRDOFhnaVFZeDJiUmhtYXlSTnZuQmNzbXIxUHV2b0tyV0VoNWtLREVTbVBzN0VQTlI4NXlWbXFCTkE1NlQ0WFphV2VXRkxXeDRhcmphZXpjZWthMHhzYi1WWFpNLTBuSG5uRGhMVXhMMG9ybFoxWlZrN01v?oc=5",
+       "publisher": "The Sun"
+      }
+     ],
+     "track": "6 stories · 45 entries · 28 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "replika-users-lost-them",
+     "title": "They fell in love with the chatbot. Then a policy update took it away overnight",
+     "why": "Lucy named him Jose, and then a company changed things and Jose was somebody else. The most important story in the set: the object was cared for and then switched off by people who had never met the user.",
+     "href": "radar/replika-users-lost-them.html",
+     "meta": "Story · companion",
+     "story_count": 7,
+     "entry_count": 35,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "7 stories · 35 entries · 28 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "gobekli-tepe",
+     "title": "Eleven thousand years of pillars",
+     "why": "Provisional, and deliberately so. The pillars are anthropomorphic and the UNESCO nomination reads them as 'ancestors, perhaps even incipient deities', but nobody has settled it and other readings make them protective or totemic figures.",
+     "href": "encyclopedia/gobekli-tepe.html",
+     "meta": "History · 9500 BC–8200 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 28 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "the-litigation-year",
+     "title": "The year of the lawsuits",
+     "why": "Suits against companion and social platforms with the design itself named as the cause. The defendant is the platform, not the user.",
+     "href": "encyclopedia/the-litigation-year.html",
+     "meta": "History · 2024",
+     "story_count": 10,
+     "entry_count": 49,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 49 entries · 28 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "saturday-mornings",
+     "title": "Saturday morning cartoons",
+     "why": "A scheduled block, a fixed slot, a face, a voice, a house, a family, and a writer who knows your name, running on a rhythm. The slot is the technology and the block is the institution, which is why this is the entry the whole Top 8 list hangs from.",
+     "href": "encyclopedia/saturday-mornings.html",
+     "meta": "Scripted television · 1993",
+     "story_count": 2,
+     "entry_count": 20,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 20 entries · 28 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-absent-sage",
+     "title": "The craft of the sage Adapa",
+     "why": "A sage whose teaching reaches a reader intact and whose person never does - standing without a role and without a meeting. The same gap that produced this shelf for the Greek erastes produces it again here, two centuries earlier and in writing rather than in life.",
+     "href": "encyclopedia/the-absent-sage.html",
+     "meta": "History · 660 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 28 daily cases"
+    },
+    "predator": {
+     "kind": "story",
+     "id": "sasaeng-jungkook-conviction",
+     "title": "A fan was convicted of stalking Jungkook. Twenty-two visits. One hundred and thirty-three doorbell rings",
+     "why": "Twenty-two visits and a hundred and thirty-three doorbell rings, ending in a conviction. The line between the anniversary counter and this doorbell, and it is not blurry for the person on the other side of it.",
+     "href": "radar/sasaeng-jungkook-conviction.html",
+     "meta": "Story · danger",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 28,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 28 daily cases"
+    }
+   }
   }
  ]
 }

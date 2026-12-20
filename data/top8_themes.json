@@ -807,9 +807,9 @@
    "id": "open-shelf",
    "title": "Top 8: From the Open Shelf",
    "home_title": "From the Open Shelf",
-   "home_hook": "No theme today. Eight entries the record has not shown in a while.",
-   "dek": "When no single theme has eight unseen entries left, the list stops forcing one and takes the record as it is: the eight entries longest off the daily page.",
-   "standfirst": "This is the open shelf: no subject filter, no news peg, no theme to hide behind. The eight below are chosen from the whole concrete record at the frontier of the daily rotation - anything not seen on the front page for the longest time comes first. The list is still a Top 8, and every entry still links to its sources.",
+   "home_hook": "No theme today. Eight entries from the whole record, longest off the page.",
+   "dek": "When no single theme has eight unseen entries left, the list stops forcing one and takes the whole record as it is: the eight entries longest off the daily page.",
+   "standfirst": "This is the open shelf: no subject filter, no news peg, no theme to hide behind. The eight below come from the whole record - applications, terms, studies and the site's own arguments alike - taken from whatever has been off the daily page the longest. The list is still a Top 8, and every entry still links to its own page and sources.",
    "kicker": "Daily edition",
    "law": 6,
    "keywords": [],
@@ -821,7 +821,7 @@
    "year_max": null,
    "retired": false,
    "domain": "The Record",
-   "plain": "When no theme has eight unseen entries left, the list takes the eight concrete entries longest off the daily page, with no subject filter at all.",
+   "plain": "When no themed shelf has eight entries unseen in the last 21 days, the list takes the eight entries longest off the daily page from the whole record, with no subject filter at all.",
    "all": true
   },
   {
@@ -1039,6 +1039,271 @@
    "retired": false,
    "domain": "Predator",
    "plain": "Entries filed on the predator shelf: a one-sided tie used as a route to harass, expose or control the near side."
+  },
+  {
+   "id": "before-the-broadcast",
+   "title": "Top 8: Before the Broadcast",
+   "home_title": "Before the Broadcast",
+   "home_hook": "Every one-sided tie is older than the screen.",
+   "dek": "The record before 1900: carved figures, letters, portraits and oracles. The medium changes; the one-way address does not.",
+   "standfirst": "Before radio there were letters, masks, painted faces and gods. The eight below are dated before 1900 and filed in the record as concrete ties - a far end that could be seen, read or addressed and could not answer in return. They are ranked by how clearly the entry shows the mechanism.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [
+    "ancient",
+    "letter",
+    "print",
+    "manuscript",
+    "myth",
+    "oracle",
+    "portrait",
+    "figure"
+   ],
+   "media": [],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "history",
+    "print"
+   ],
+   "year_min": null,
+   "year_max": 1899,
+   "retired": false,
+   "domain": "History",
+   "plain": "Eight concrete entries dated before 1900: the far end is addressed, carved, written to or prayed to, and cannot answer back."
+  },
+  {
+   "id": "the-twentieth-century-fan",
+   "title": "Top 8: The Twentieth-Century Fan",
+   "home_title": "The Twentieth-Century Fan",
+   "home_hook": "The last century built the star, the fan and the queue between them.",
+   "dek": "The record from 1900 to 1999: cinema, radio, fan mail, idols and the industries that learned to aim a face at a crowd.",
+   "standfirst": "The twentieth century did not invent one-sided attachment, but it learned to manufacture it at scale. The eight below are concrete entries dated 1900-1999, where a face, a voice or a fandom met a mass audience and returned as something you could buy or mourn. They are ranked by how plainly the mechanism shows.",
+   "kicker": "Daily edition",
+   "law": 2,
+   "keywords": [
+    "fan",
+    "audience",
+    "radio",
+    "film",
+    "fan mail",
+    "star",
+    "idol"
+   ],
+   "media": [],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "twentieth",
+    "stardom"
+   ],
+   "year_min": 1900,
+   "year_max": 1999,
+   "retired": false,
+   "domain": "The Century",
+   "plain": "Eight concrete entries dated 1900-1999: mass cinema, radio, fan mail and fandom, where the one-sided tie was built at scale."
+  },
+  {
+   "id": "the-platform-years",
+   "title": "Top 8: The Platform Years",
+   "home_title": "The Platform Years",
+   "home_hook": "The feed made every tie countable and every count a reason to return.",
+   "dek": "The record since 2010: feeds, accounts, followers and recommendation systems. The far end is a product that notices you.",
+   "standfirst": "Since 2010 the one-sided tie has mostly run through a platform: an account, a feed, an algorithm and a counter. The eight below are concrete entries dated 2010 or later, where the system between reader and figure is as visible as the figure. They are ranked by how clearly the entry shows the arrangement.",
+   "kicker": "Daily edition",
+   "law": 5,
+   "keywords": [
+    "platform",
+    "app",
+    "algorithm",
+    "stream",
+    "creator",
+    "account",
+    "follower"
+   ],
+   "media": [],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "platform",
+    "internet"
+   ],
+   "year_min": 2010,
+   "year_max": null,
+   "retired": false,
+   "domain": "The Platform",
+   "plain": "Eight concrete entries dated 2010 or later: feeds, accounts, creators and algorithms stand between the near side and the far."
+  },
+  {
+   "id": "the-print-room",
+   "title": "Top 8: Ink, Paper and the People Who Wait in Them",
+   "home_title": "Ink, Paper and the People Who Wait in Them",
+   "home_hook": "A book can be answered by anyone and still never write back.",
+   "dek": "Print culture on the shelf: novels, comics, strips and the readers who keep them. The far end is a made thing that lasts.",
+   "standfirst": "Print is the oldest mass medium here and still the one that survives being closed. The eight below are concrete entries from literature, comics or print culture, where a reader meets a figure fixed in ink and can return to the same page forever. They are ranked by how clearly the entry shows what the page does and cannot do.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [
+    "book",
+    "novel",
+    "comic",
+    "strip",
+    "print",
+    "reader"
+   ],
+   "media": [
+    "literature",
+    "comics"
+   ],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "print",
+    "reading"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Print",
+   "plain": "Eight concrete entries from literature or comics: a reader returns to a figure fixed in print, which never returns the visit."
+  },
+  {
+   "id": "the-answering-machines",
+   "title": "Top 8: The Machines That Answer",
+   "home_title": "The Machines That Answer",
+   "home_hook": "A voice that answers is not yet a person who can refuse.",
+   "dek": "AI, technology and devices: the systems given a voice, a face or a memory and asked to stand in for somebody.",
+   "standfirst": "A machine that answers changes the shape of the tie: the far end is built, operated and kept running. The eight below are concrete entries from the artificial-intelligence and technology shelves, where a device, program or assistant is given the part of a person. They are ranked by how clearly the entry shows what the machine supplies and what it cannot.",
+   "kicker": "Daily edition",
+   "law": 5,
+   "keywords": [
+    "machine",
+    "program",
+    "assistant",
+    "chatbot",
+    "device",
+    "recording"
+   ],
+   "media": [
+    "ai",
+    "technology"
+   ],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "machine",
+    "technology"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Machines",
+   "plain": "Eight concrete entries from AI or technology: a built system is given a voice, face or memory and asked to answer."
+  },
+  {
+   "id": "the-keepers-of-the-record",
+   "title": "Top 8: The Ones Who Keep the Record",
+   "home_title": "The Ones Who Keep the Record",
+   "home_hook": "Somebody has to decide what is kept, and the keeping becomes a tie.",
+   "dek": "Archives, transcripts, collections and the people who maintain them. The far end may be gone; the care continues.",
+   "standfirst": "Every other entry ends at the tie. The eight below are concrete entries about keeping it: archives, records, collecting, remembering and the labour that holds a figure still after the moment has passed. They are ranked by how clearly the entry shows what is preserved and who is doing the preserving.",
+   "kicker": "Daily edition",
+   "law": 7,
+   "keywords": [
+    "archive",
+    "archives",
+    "record",
+    "records",
+    "transcript",
+    "transcripts",
+    "memory",
+    "memorial",
+    "catalogue",
+    "catalog",
+    "kept",
+    "keep",
+    "keeping",
+    "diary"
+   ],
+   "media": [],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "archive",
+    "memory"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Archive",
+   "plain": "Eight concrete entries about archives, records and keeping: the care that holds a figure after the moment has passed."
+  },
+  {
+   "id": "the-stage-and-screen",
+   "title": "Top 8: The Stage, the Screen and the Fourth Wall",
+   "home_title": "The Stage, the Screen and the Fourth Wall",
+   "home_hook": "The wall is there to be leaned on.",
+   "dek": "Performance on stage and film: curtains, prosceniums and the actor who can turn toward the audience without seeing it.",
+   "standfirst": "Theatre and film are the two places a made figure can face a room directly. The eight below are concrete entries from stage and film, where a performance is aimed at a crowd, preserved on a screen or both at once. They are ranked by how clearly the entry shows what the fourth wall is doing.",
+   "kicker": "Daily edition",
+   "law": 6,
+   "keywords": [
+    "stage",
+    "film",
+    "theatre",
+    "actor",
+    "actress",
+    "scene",
+    "camera"
+   ],
+   "media": [
+    "stage",
+    "film"
+   ],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "performance",
+    "film"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Performance",
+   "plain": "Eight concrete entries from stage or film: a performance faces a room, and the fourth wall decides what can cross."
+  },
+  {
+   "id": "the-believers",
+   "title": "Top 8: The Ones Who Keep Faith",
+   "home_title": "The Ones Who Keep Faith",
+   "home_hook": "To address what cannot answer is still a relationship.",
+   "dek": "Theology and devotion: prayer, saints, icons and the practices built around a far end that is addressed rather than met.",
+   "standfirst": "The eight below are concrete entries from theology and devotion, where a person speaks to a figure that does not appear in the room and the speaking is organised into a practice. They are ranked by how plainly the entry shows what faith does with the absence of an answer.",
+   "kicker": "Daily edition",
+   "law": 4,
+   "keywords": [
+    "faith",
+    "prayer",
+    "belief",
+    "devotion",
+    "saint",
+    "religion",
+    "divine",
+    "god",
+    "worship"
+   ],
+   "media": [],
+   "cats": [],
+   "sections": [],
+   "tags": [
+    "religion",
+    "faith"
+   ],
+   "year_min": null,
+   "year_max": null,
+   "retired": false,
+   "domain": "Belief",
+   "plain": "Eight concrete entries from theology: a figure is addressed rather than met, and the address is organised into a practice."
   }
  ]
 }
