@@ -231,6 +231,94 @@ def fetch_article(url, timeout=12, limit=6000):
     return newswire.fetch_article(url, timeout=timeout, limit=limit)
 
 
+def call_model(prompt, want_json=True):
+    if DRYRUN or not KEY or PROVIDER in ("none", ""):
+        return None
+    try:
+        if PROVIDER == "anthropic":
+            body = {
+                "model": MODEL, "max_tokens": CLASSIFY_TOKENS,
+                "system": [{"type": "text", "text": VOICE, "cache_control": {"type": "ephemeral"}}],
+                "messages": [{"role": "user", "content": prompt}],
+            }
+            if want_json:
+                body["tools"] = [{
+                    "name": "file", "description": "File this story, or refuse it.",
+                    "input_schema": {
+                        "type": "object",
+                        "properties": {
+                            "is_one_sided": {"type": "boolean"},
+                            "why_not": {"type": "string"},
+                            "section": {"type": "string", "enum": SECTIONS},
+                            "law": {"type": "integer", "enum": [1, 2, 3, 4, 5, 6, 7]},
+                            "shelf": {"type": "string"},
+                            "confidence": {"type": "number"},
+                            "headline": {"type": "string"},
+                            "one_line": {"type": "string"},
+                            "take": {"type": "string"},
+                        },
+                        "required": ["is_one_sided", "confidence", "headline"],
+                    }}]
+                body["tool_choice"] = {"type": "tool", "name": "file"}
+            url = BASE or "https://api.anthropic.com/v1/messages"
+            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
+                "x-api-key": KEY, "anthropic-version": "2023-06-01",
+                "content-type": "application/json"})
+        else:
+            url = BASE or ("https://api.openai.com/v1/chat/completions"
+                           if PROVIDER == "openai" else BASE)
+            if not url:
+                return None
+            body = {
+                "model": MODEL, "max_tokens": CLASSIFY_TOKENS,
+                "response_format": {"type": "json_object"},
+                "messages": [
+                    {"role": "system", "content": VOICE +
+                     "\n\nReply with JSON only, keys: is_one_sided, why_not, section, law, "
+                     "shelf, confidence, headline, one_line, take."},
+                    {"role": "user", "content": prompt}],
+            }
+            if EFFORT and PROVIDER == "compatible":
+                body["reasoning_effort"] = EFFORT
+            headers = {
+                "Authorization": f"Bearer {KEY}",
+                "content-type": "application/json",
+                "User-Agent": UA,
+            }
+            if "opencode.ai" in url.lower():
+                headers["x-opencode-session"] = SESSION_ID
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers=headers)
+        with urllib.request.urlopen(req, timeout=60, context=ssl.create_default_context()) as r:
+            data = json.loads(r.read())
+        if PROVIDER == "anthropic":
+            for blk in data.get("content", []):
+                if blk.get("type") == "tool_use":
+                    return blk.get("input")
+            return None
+        choice = (data.get("choices") or [{}])[0]
+        msg = choice.get("message") or {}
+        txt = msg.get("content") or ""
+        finish = choice.get("finish_reason")
+        reasoning = msg.get("reasoning_content") or ""
+        m = re.search(r"\{.*\}", txt, re.S)
+        if not m:
+            sys.stderr.write(
+                f"  model returned no JSON (finish={finish}, "
+                f"content_chars={len(txt)}, reasoning_chars={len(reasoning)})\n")
+            return None
+        return json.loads(m.group(0))
+    except urllib.error.HTTPError as ex:
+        try:
+            detail = ex.read().decode("utf-8", "replace")[:400]
+        except Exception:
+            detail = ""
+        sys.stderr.write(f"  model error: HTTP {ex.code}: {detail}\n")
+        return None
+    except Exception as ex:
+        sys.stderr.write(f"  model error: {str(ex)[:200]}\n")
+        return None
+
 def classify(it, shelf_ids, article=""):
     # the per-section Bing query already told us where it thinks this belongs.
     # handing that to the model as a hint turns a guess into a check.

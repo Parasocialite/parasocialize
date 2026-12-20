@@ -116,6 +116,11 @@ def test_queue():
             fail("queued fresh candidates not recorded as seen")
         if out["sweep.json"].get("queued") != 3:
             fail(f"sweep.queued expected 3, got {out['sweep.json'].get('queued')}")
+        st = (out.get("news_candidates.json") or {}).get("items") or {}
+        if len(st) != 3:
+            fail(f"shared news store expected 3 queued rows, got {len(st)}")
+        if not all(it.get("desk_state") == "queued" for it in st.values()):
+            fail("queued candidates not marked queued in shared news store")
 
     with tempfile.TemporaryDirectory() as tmp:
         # Cap: 4 old live + 3 fresh with cap=4 -> preserve the 3 fresh, evict
@@ -233,6 +238,8 @@ def test_dates():
 
 
 def main():
+    if not callable(getattr(counter, "call_model", None)):
+        fail("counter.call_model missing (classifier cannot call the model)")
     test_queue()
     test_sign()
     test_dates()
