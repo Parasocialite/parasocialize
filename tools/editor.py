@@ -404,6 +404,12 @@ def theme_match(theme, e, placement) -> tuple[bool, float, int]:
         in_years = in_years and yr is not None and int(yr) <= theme["year_max"]
     year_filter = (theme.get("year_min") is not None or
                    theme.get("year_max") is not None)
+    # A dated theme is a claim about when. Two keyword hits must not pull a
+    # 2024 entry into a list whose standfirst says "dated 2000 to 2009" (or a
+    # pre-2010 entry into "since 2010"): the year filter is the spine, not a
+    # bonus point. This was open before the 2000s theme was added.
+    if year_filter and not in_years:
+        return False, 0.0, hits
     structural = any(theme.get(k) for k in ("media", "cats", "sections")) or year_filter
     if structural:
         # A medium, category, section or year is the theme's spine. One

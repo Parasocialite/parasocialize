@@ -12997,6 +12997,596 @@
     }
    ],
    "verified": false
+  },
+  {
+   "id": "lisztomania",
+   "title": "A glass or a handkerchief he had used",
+   "year": 1844,
+   "era": "Victorian",
+   "lanes": [
+    "application",
+    "manipulation"
+   ],
+   "sections": [
+    "idol"
+   ],
+   "kind": "event",
+   "medium": [
+    "music",
+    "history"
+   ],
+   "provenance": "sourced",
+   "shelf": "idol",
+   "summary": "Before Beatlemania there was Lisztomania: Franz Liszt toured Europe for eight years and crowds fought over his gloves, handkerchiefs and cigar ends. The poet Heinrich Heine gave the frenzy its name in 1844.",
+   "significance": "**The name arrived after the frenzy, which is how most manias are named.** Franz Liszt began his long European tour in 1839 and kept it up for eight years, giving, by his biographer Oliver Hilmes's count, around a thousand recitals. The scenes that became Lisztomania were first reported in Berlin, where he arrived around Christmas 1841 and played his first recital at the Sing-Akademie on 27 December; the response spread across Europe after 1842. The word was coined by Heinrich Heine in a feuilleton written in Paris on 25 April 1844, looking back at the season. Heine had heard of the \"fainting spells which broke out in Germany and specially in Berlin\" and first took them for a local oddity; then he saw Liszt play in Paris and wrote that the audience's response was a \"veritable insanity, one unheard of in the annals of furore\". He also offered the explanation that matters to this record: \"no one on earth knows so well how to organize his successes, or rather their mise en scene, as our Franz Liszt.\"\n\n**What the crowd wanted was not a reply but a piece of the body that made the sound.** Admirers swarmed Liszt, fought over his handkerchiefs and gloves, wore his portrait on brooches and cameos, tried to get locks of his hair, and kept the broken strings from his piano to have made into bracelets. Some carried glass phials into which they poured his coffee dregs. One report has a woman picking a discarded cigar stump out of the street and having it encased in a locket ringed with the monogram \"F.L.\" in diamonds. The BBC's account, drawing on Hilmes, has an eyewitness recalling a woman who snatched up a half-smoked cigar Liszt had cast aside and, \"in spite of repeatedly retching\", went on smoking it \"with feigned delight\", and baronesses and countesses who \"tore at each other's hair in trying to lay hands on a glass or handkerchief that Liszt had used.\" The object is what the audience can keep. A glove or a string is not the person; it is the nearest physical trace of the body at a distance, and it stands in for the answer the performer cannot give.\n\n**The nineteenth century treated the mania as a diagnosis, not just a fashion.** The musicologist Dana Gooley notes that \"mania\" carried more medical weight in the 1840s than it does now: some observers took Lisztomania for a contagious condition and critics recommended measures to immunise the public against it. Gooley also records the political reading of the Berlin audiences, for whom the enthusiasm was either a \"compensatory, an illusory substitute\" for the lack of public participation under a censorious state, or a response to Liszt's own charity and open manner. In both readings the man on stage is doing some of the organising. As the BBC puts it, Liszt was \"no slouch when it came to self-publicity\" even without a modern publicity industry behind him.\n\n**The relic is the mechanism, and it predates the microphone.** The crowd around Liszt's carriage and the woman with the cigar are doing what audiences would later do with a lock of a singer's hair or a scrap of a stage towel: making a one-sided tie material by taking away something that has been near the other end. Liszt's recitals gave them a body to see and a sound to hear; the ticket could not give them a conversation. So they kept the glass, the glove, the string and the cigar end, and the press printed the list. **A one-sided relationship is not less real for being one-sided; it is only less able to be answered.**",
+   "relations": [
+    {
+     "type": "preceded",
+     "to": "the-fan-magazine"
+    },
+    {
+     "type": "preceded",
+     "to": "sinatra-bobby-soxers"
+    },
+    {
+     "type": "preceded",
+     "to": "beatlesmania"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Lisztomania.'",
+     "claim": "The dating and the term: frenzied reception in Berlin in 1841; first recital at the Sing-Akademie on 27 December 1841; the 1839-1847 European tour; Heine's feuilleton of 25 April 1844 coining 'Lisztomania', with the quotations on fainting spells, 'a veritable insanity' and Liszt's 'mise en scene'; the handkerchiefs, gloves, brooches, cameos, locks of hair, piano strings and coffee phials; the cigar-stump locket with the 'F.L.' monogram; and Dana Gooley's account of the medical and political readings of the mania.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Lisztomania"
+    },
+    {
+     "citation": "Burton-Hill, Clemency. 'Forget the Beatles - Liszt was music's first superstar.' BBC Culture, 17 August 2016.",
+     "claim": "Hilmes's estimate of around a thousand recitals in eight years; the eyewitness account of the woman smoking Liszt's discarded cigar despite retching; the line about baronesses and countesses tearing at each other's hair for a glass or handkerchief he had used; Hilmes on the delirium and projected fantasies of the audiences; and the BBC's contrast with the modern publicity machine, Liszt being 'no slouch when it came to self-publicity'.",
+     "status": "retrievable",
+     "url": "https://www.bbc.com/culture/article/20160817-franz-liszt-the-worlds-first-musical-superstar"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "lindomania",
+   "title": "The Swedish Nightingale and the $225 ticket",
+   "year": 1850,
+   "era": "Victorian",
+   "lanes": [
+    "application",
+    "manipulation"
+   ],
+   "sections": [
+    "idol"
+   ],
+   "kind": "event",
+   "medium": [
+    "music",
+    "history"
+   ],
+   "provenance": "sourced",
+   "shelf": "idol",
+   "summary": "P. T. Barnum brought the Swedish soprano Jenny Lind to America in 1850 with a publicity campaign that made her famous before she sang a note. The tour produced Lindomania, a $225 auction ticket and thousands of people at the dock.",
+   "significance": "**Barnum sold the nightingale before America had heard her.** By 1850 Jenny Lind was probably the most famous singer in Europe. London had gone \"mad\" over the \"Swedish nightingale\" in 1847; her admirers elsewhere had unhitched her carriage and pulled it themselves. P. T. Barnum, who had never seen or heard her sing, decided to bring her to the United States after reading about her triumphs while touring with General Tom Thumb. The contract was for 150 concerts in eighteen months. Lind, who wanted the money for charity, demanded a fixed fee of $1,000 a concert; the total for Lind, the conductor Julius Benedict and the baritone Giovanni Belletti came to $187,500, and it had to be deposited with Baring Brothers in London before she would sail. Barnum mortgaged his property to raise it.\n\n**The advance campaign was built out of print.** Barnum issued an authorised biography and photograph that stressed Lind's piety, modesty and philanthropy rather than her range. He planted a letter under Benedict's name in the New York Daily Tribune, held a public contest for a \"national song\" that Lind would sing on arrival, and received 753 entries; Bayard Taylor won the $200 prize, and Lind was talked into singing the result. He had a critic rush a review of her Liverpool farewell into the New York papers before the ship docked. When the SS Atlantic arrived on Sunday 1 September 1850, a reporter from the Tribune was aboard the quarantine boat with Barnum and his bouquet; one account puts the crowd on the dock at perhaps forty thousand people.\n\n**Then he held an auction.** With the first concert five days away, Barnum staged a sale of tickets at Castle Garden. The first ticket went to the Broadway hatter John N. Genin for $225, with several bids run up on purpose to make a story; Genin's shop became a New York attraction and the auction was repeated in other cities. Lind opened at Castle Garden on 11 September 1850. New York merchants rushed to put her name on cigars, sewing stands, gloves, scarves, riding hats and perfume, and the American press coined the word \"Lind mania\". The singer had sung in America exactly once, and the merchandise was already on the counter.\n\n**She gave more than ninety concerts under Barnum, then took the business back.** By early 1851 Lind had tired of his relentless marketing and invoked a contractual release; they parted amicably. She continued the tour under her own management until May 1852, and married her accompanist Otto Goldschmidt in Boston on 5 February 1852. She earned more than $350,000 from the concerts and gave much of it to charities, especially free schools in Sweden; Barnum netted at least $500,000. **The mania was for a voice that could be heard but not known, and the auction was the exact conversion of that distance into a price.** Lindomania is the point at which the machinery of modern celebrity becomes visible: the biography before the music, the queue at the dock, the object with her name on it, and the ticket that proves you were in the room.",
+   "relations": [
+    {
+     "type": "succeeded",
+     "to": "lisztomania"
+    },
+    {
+     "type": "preceded",
+     "to": "sinatra-bobby-soxers"
+    },
+    {
+     "type": "preceded",
+     "to": "beatlesmania"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Jenny Lind.'",
+     "claim": "Lind's dates and title 'Swedish Nightingale'; Barnum's 150-concert, eighteen-month proposal; her $1,000-a-concert fee; the sailing in September 1850 and wild reception in New York; the ticket auction and the press coining 'Lind mania'; the 93 concerts under Barnum and the $350,000 she gave to charity, against Barnum's net of at least $500,000; the 1851 severance and her own management until May 1852; and her marriage to Otto Goldschmidt in Boston on 5 February 1852.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Jenny_Lind"
+    },
+    {
+     "citation": "Encyclopaedia Britannica. 'Jenny Lind.'",
+     "claim": "London going 'mad' over the Swedish Nightingale in 1847; Barnum, who had never seen Lind, bringing her to the United States in 1850 where she was almost unknown; and the massive publicity campaign behind the nine-month tour.",
+     "status": "retrievable",
+     "url": "https://www.britannica.com/biography/Jenny-Lind"
+    },
+    {
+     "citation": "Hume, Ruth. 'Selling the Swedish Nightingale.' American Heritage, October 1977, volume 28, issue 6.",
+     "claim": "Barnum's publicity: the authorised pamphlet and photograph; the planted 'Benedict' letter in the New York Daily Tribune; the national-song contest with 753 entries won by Bayard Taylor for $200; the Liverpool farewell review rushed to America; a dock crowd of 'perhaps forty thousand' on 1 September 1850; the $187,500 deposit with Baring Brothers; the ticket auction and John N. Genin's $225 bid; the opening concert at Castle Garden on 11 September 1850; the Jenny Lind cigars, sewing stands, gloves, scarves, riding hats and perfume; and the 1851 separation. Where Hume's count of Lind's concerts under Barnum (ninety-five) differs from Wikipedia's ninety-three, the entry says 'more than ninety'.",
+     "status": "retrievable",
+     "url": "https://www.americanheritage.com/selling-swedish-nightingale"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "sherlock-final-problem",
+   "title": "The readers who cancelled The Strand",
+   "year": 1893,
+   "era": "Victorian",
+   "lanes": [
+    "application"
+   ],
+   "sections": [
+    "character",
+    "contest"
+   ],
+   "kind": "event",
+   "medium": [
+    "literature"
+   ],
+   "provenance": "sourced",
+   "shelf": "fictional-protagonist",
+   "summary": "Arthur Conan Doyle killed Sherlock Holmes at the Reichenbach Falls in December 1893, intending to be done with him. More than twenty thousand Strand readers cancelled their subscriptions, and eight years later Doyle brought the detective back.",
+   "significance": "**The death was an author's decision, and the readers treated it as a breach.** \"The Final Problem\" appeared in The Strand Magazine in December 1893, and in McClure's in the United States the same month; the story opens with Watson taking up his pen to record \"the last words\" about his friend. Conan Doyle had wanted to stop writing about Holmes, who overshadowed the historical novels he considered his serious work. He wrote to his mother that he must save his mind for better things \"even if it means I must bury my pocketbook with him\". He sent Holmes and Professor Moriarty over the Reichenbach Falls; Watson finds two sets of footprints ending at the edge. It was meant to be the end, and in the author's copybook it was.\n\n**The public reaction was unlike anything previously seen for fictional events.** More than twenty thousand readers cancelled their subscriptions to The Strand; the magazine \"barely survived\", and its staff called Holmes's death \"the dreadful event\". Readers wrote in protest; one letter to Conan Doyle began \"You brute!\". Americans formed \"Let's Keep Holmes Alive\" clubs. Legend has it that young men in London wore black mourning crêpes on their hats or around their arms for the month of Holmes's death, though the BBC notes that this story has been questioned and may have been exaggerated by Conan Doyle's son in interviews. Conan Doyle defended himself by calling the killing \"justifiable homicide\". The detail that survives every caveat is the cancellations: a subscription was the reader's own money, and they took it back.\n\n**Eight years later the audience got its resurrection.** Pressure kept up, and in 1901 Conan Doyle wrote The Hound of the Baskervilles, set before the fall. In 1903, in \"The Adventure of the Empty House\", he went further and revived Holmes outright: only Moriarty fell, and Holmes had faked his death. The gap in the record gives the logic of the tie. Holmes had first appeared in 1887, and readers lined up at newsstands whenever a new story ran. The author owned the text and could kill the character; he could not cancel the habit of reading about him. **The readers had been answering a figure who could not answer back for six years, and when the figure was taken away they answered the author instead.**\n\n**The mourning was for a character made of installments.** A one-sided bond with a fictional character runs on recurrence: the same name, the same Watson, the same waiting for the next number. Killing Holmes broke the schedule, not a life. Readers could not bring a case in any court, so they cancelled their subscriptions, wrote letters and, in the stories that were told afterwards, put on mourning for a man who had never existed. The return in 1903 was not a reversal of that bond; it was the proof that the audience had been holding part of the character all along. **An author can end a story; an audience can refuse to agree that the story ended.**",
+   "relations": [
+    {
+     "type": "preceded",
+     "to": "the-fan-magazine"
+    },
+    {
+     "type": "preceded",
+     "to": "death-in-family"
+    },
+    {
+     "type": "preceded",
+     "to": "killing-off"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'The Final Problem.'",
+     "claim": "UK and US publication in December 1893 (The Strand and McClure's); the Reichenbach Falls plot and the last-words opening; Doyle's wish to stop writing Holmes and the letter to his mother ('I must save my mind for better things...'); the public reaction, subscription cancellations and reports of black mourning crêpes (noted there as possibly exaggerated by Doyle's son); the revival in The Hound of the Baskervilles (1901) and 'The Adventure of the Empty House' (1903).",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/The_Final_Problem"
+    },
+    {
+     "citation": "Armstrong, Jennifer Keishin. 'How Sherlock Holmes changed the world.' BBC Culture, 6 January 2016.",
+     "claim": "The claim that more than 20,000 Strand readers cancelled their subscriptions and the magazine barely survived; the 'dreadful event' name used by staff; the 'You brute!' letter; American 'Let's Keep Holmes Alive' clubs; the black mourning crêpes as a questioned legend; Doyle calling the killing 'justifiable homicide'; Holmes's first appearance in 1887 in A Study in Scarlet; readers lining up at newsstands; and the 1901 and 1903 revival.",
+     "status": "retrievable",
+     "url": "https://www.bbc.com/culture/story/20160106-how-sherlock-holmes-changed-the-world"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "diana-funeral",
+   "title": "The flowers were five feet deep",
+   "year": 1997,
+   "era": "Grief",
+   "lanes": [
+    "application",
+    "consideration"
+   ],
+   "sections": [
+    "grief",
+    "idol"
+   ],
+   "kind": "event",
+   "medium": [
+    "history",
+    "television_unscripted"
+   ],
+   "provenance": "sourced",
+   "shelf": "idol",
+   "summary": "Diana, Princess of Wales, died in a car crash in Paris on 31 August 1997. More than a million bouquets were left at Kensington Palace, over a million people lined the funeral route, and an estimated 2.5 billion watched the funeral of a woman most of them had never met.",
+   "significance": "**The death arrived as a personal loss to people who had only seen her.** In the early hours of 31 August 1997 Diana, Princess of Wales, died from injuries sustained in a car crash in the Pont de l'Alma tunnel in Paris. She was 36. Her partner Dodi Fayed and the driver Henri Paul were found dead in the car; her bodyguard Trevor Rees-Jones survived with serious injuries. Diana's public life had been conducted through images - the wedding, the hospital visits, the interview, the charities, the tabloid pursuit - and people who had followed those images for sixteen years had a relationship with the version of her the images carried. When that version stopped, the grief was real even though the person was not known.\n\n**The ritual was enormous and small at once.** People began bringing flowers to Kensington Palace within an hour of the news. More than a million bouquets were left at her London residence; by 10 September the pile outside Kensington Gardens was five feet deep in places and the bottom layer had begun to compost. People queued quietly to sign books of condolence at St James's Palace; cards, personal messages and poems were collected and given to Diana's family. The Queen was criticised for staying at Balmoral and for protocol that kept the royal standard from flying at half-mast; she returned to London, agreed to a broadcast, and the Union Flag flew at half-mast over Buckingham Palace for the first time as she left for the funeral. In San Francisco about 14,000 people marched; in Los Angeles more than 2,500 turned a baseball field into a candlelit altar; in Paris thousands left flowers and messages at the crash site and the hospital.\n\n**On 6 September the funeral made the mourning a shared broadcast.** A four-mile procession carried her coffin from Kensington Palace to Westminster Abbey, with over a million people lining the route according to the BBC. Her brother, Earl Spencer, delivered an oration that was greeted with spontaneous applause. Elton John performed a rewritten \"Candle in the Wind\" as a farewell; the single sold more than 33 million copies. After the service the coffin went to Althorp, where the crowd threw flowers at the hearse and Diana was buried privately on an island in the family estate. The BBC estimated that 2.5 billion people watched the day on television.\n\n**The grief was measurable, contested, and not hers to correct.** One study reported that half of Britons and 27 per cent of Americans said they had been deeply affected by her death as if someone they knew had died. Critics called the outpouring mass hysteria and bogus sentimentality, and said it would vanish as quickly as it had come. It did not quite vanish; it became permanent monuments, a memorial fountain in Hyde Park and a statue in Kensington Palace's Sunken Garden. In 2021 her son Prince Harry, speaking about the funeral, said: \"I'm just walking along and doing what was expected of me, showing the one-tenth of the emotion that everybody else was showing. This was my mum, you never even met her.\" **The tie was one-sided and its effects were not imaginary; the crowd had lost somebody it knew, and the family had lost somebody it had to share.**",
+   "relations": [
+    {
+     "type": "succeeded",
+     "to": "rudolph-valentino"
+    },
+    {
+     "type": "succeeded",
+     "to": "grief"
+    },
+    {
+     "type": "succeeded",
+     "to": "mourn-a-person-you-met"
+    },
+    {
+     "type": "preceded",
+     "to": "the-mourning-merch"
+    },
+    {
+     "type": "preceded",
+     "to": "prince"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Death of Diana, Princess of Wales.'",
+     "claim": "The death on 31 August 1997 in the Pont de l'Alma tunnel at age 36; the flowers at Kensington Palace (more than a million bouquets, five feet deep outside Kensington Gardens by 10 September); books of condolence at St James's Palace; the protests in San Francisco, Los Angeles and Paris; the protocol dispute and the Union Flag at half-mast; the 6 September funeral at Westminster Abbey, Earl Spencer's oration, the rewritten 'Candle in the Wind' and its 33 million sales; burial on the island at Althorp; 2.5 billion viewers; the study reporting 50% of Britons and 27% of Americans deeply affected; the critics' 'mass hysteria' and 'bogus sentimentality' language; and Prince Harry's 2021 remark, 'This was my mum, you never even met her.'",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Death_of_Diana,_Princess_of_Wales"
+    },
+    {
+     "citation": "BBC On This Day. '1997: Diana's funeral watched by millions.' 6 September 1997.",
+     "claim": "The four-mile procession to Westminster Abbey; over a million people lining the route; the card to 'Mummy' on the coffin; the spontaneous applause for Earl Spencer's oration; the private burial at Althorp; and the estimate that 2.5 billion people watched the funeral.",
+     "status": "retrievable",
+     "url": "https://news.bbc.co.uk/onthisday/hi/dates/stories/september/6/newsid_2502000/2502307.stm"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "the-truman-show",
+   "title": "The audience is the last wall",
+   "year": 1998,
+   "era": "Reality television",
+   "lanes": [
+    "consideration"
+   ],
+   "sections": [
+    "character",
+    "world"
+   ],
+   "kind": "work",
+   "medium": [
+    "film"
+   ],
+   "provenance": "sourced",
+   "shelf": "fictional-protagonist",
+   "summary": "Peter Weir's 1998 film imagines a man whose entire life has been broadcast as a television show without his knowledge, and an audience that has watched him grow up. When he finally walks out through the wall, the audience changes the channel.",
+   "significance": "**The premise makes the whole world the second party.** Truman Burbank, played by Jim Carrey, is the unsuspecting star of The Truman Show, a reality programme broadcast worldwide twenty-four hours a day from a colossal soundstage. Seahaven Island, his hometown, is a set inside a dome; everyone around him is an actor or crew member; his \"father\" was written out in a boating accident to give him a fear of water. Christof, the creator and executive producer played by Ed Harris, controls nearly everything and discusses his programming on talk shows. Peter Weir directed, Andrew Niccol wrote and co-produced; the film was released in North America on 5 June 1998 and grossed $264 million worldwide.\n\n**The audience is inside the machine from the first scene.** Roger Ebert wrote that the whole world watches Truman's every move and that \"some viewers even leave the TV on all night, as he sleeps\". The film is a satire about \"a world in which modern communications make celebrity possible, and inhuman\", and Ebert pointed out the obvious comparison: Princess Diana had lived under similar conditions since her engagement. The audience's affection for Truman is entirely compatible with the arrangement that keeps him captive. They know him as a character and have watched him since birth; his ignorance is what makes the intimacy uncomplicated. He cannot disappoint them because he does not know they are there.\n\n**The exit is a door in a wall and a bow to the room.** Truman conquers his fear of the water and sails to the edge of the set, where his boat strikes the wall of the soundstage. He finds a staircase and a door. Christof speaks to him from the sky and tells him there is no more truth in the real world than in the artificial one. Truman says his catchphrase - \"In case I don't see ya, good afternoon, good evening, and good night\" - bows to the audience, and walks out. The film ends with viewers around the world celebrating his escape and then switching channels. The bond that had held the audience was never with the man who left; it was with the version of him the show had been giving them. **The moment he became a person who could answer back, the show had to end.**\n\n**The film entered the clinic and the archive.** In 2008 the psychiatrist Joel Gold described patients who believed their lives were reality television programmes, and named the 'Truman Show delusion'; a 2023 ACMI retrospective noted that the film had foretold the rise of reality television, mass surveillance, social media and parasocial relationships. In 2025 the Library of Congress added it to the National Film Registry. The audience of the real film sits where the fictional audience sat: watching a person who does not know he is watched, feeling that they know him. The wall is not only the painted edge of Seahaven; it is the screen.",
+   "relations": [
+    {
+     "type": "preceded",
+     "to": "reality-celebrity"
+    },
+    {
+     "type": "preceded",
+     "to": "edgic"
+    },
+    {
+     "type": "succeeded",
+     "to": "the-fourth-wall"
+    },
+    {
+     "type": "preceded",
+     "to": "the-reply-heres-watching"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'The Truman Show.'",
+     "claim": "1998 film directed by Peter Weir, written and co-produced by Andrew Niccol, starring Jim Carrey as Truman Burbank and Ed Harris as Christof; release on 5 June 1998 and $264 million worldwide; Seahaven inside a soundstage; the staged death of Truman's father; the wall, the exit door and the final bow; the 2008 'Truman Show delusion' reported by Joel Gold; the 2023 ACMI account of what the film foretold, including parasocial relationships; and the 2025 National Film Registry selection.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/The_Truman_Show"
+    },
+    {
+     "citation": "Ebert, Roger. 'The Truman Show.' Chicago Sun-Times, 5 June 1998.",
+     "claim": "Ebert's four-star review: the whole world watching Truman, some viewers leaving the television on all night as he sleeps; the film's world in which 'modern communications make celebrity possible, and inhuman'; the comparison to Princess Diana living under similar conditions; and Christof's control room and talk-show appearances.",
+     "status": "retrievable",
+     "url": "https://www.rogerebert.com/reviews/the-truman-show-1998"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "eminem-stan",
+   "title": "The reply arrived after the bridge",
+   "year": 2000,
+   "era": "Music",
+   "lanes": [
+    "consideration"
+   ],
+   "sections": [
+    "idol",
+    "danger"
+   ],
+   "kind": "work",
+   "medium": [
+    "music"
+   ],
+   "provenance": "sourced",
+   "shelf": "fictional-protagonist",
+   "summary": "Eminem's 2000 song \"Stan\" is built as a fan's unanswered letters and the artist's reply, which arrives after the fan has driven off a bridge. The song gave English a new word for an obsessive admirer.",
+   "significance": "**The song is a correspondence in which only one letter was ever going to arrive in time.** \"Stan\" was released on 20 November 2000 as the third single from Eminem's album The Marshall Mathers LP. Produced by Eminem and The 45 King, it samples the opening of Dido's \"Thank You\", with Dido singing the chorus. Over the first verses Stanley \"Stan\" Mitchell writes to Eminem as his \"biggest fan\", at first admiring, then indignant at six months of silence; the last verse is a recording he makes while driving drunk with his pregnant girlfriend bound in the trunk, heading for a bridge. The fourth verse is Eminem writing back, finally, and realising halfway through his reply that the man he has just seen on the news was Stan.\n\n**The song came out of the mail.** Eminem had been receiving disturbing letters from fans since The Slim Shady LP in 1999; when he heard Dido's line \"But your picture on my wall\", he thought it suited a song about an obsessed fan. The structure is the argument: Stan reads songs as personal messages, believes the artist owes him a reply, and the reply when it comes is addressed to a dead man. \"Stan\" is usually called one of the most moving songs ever written about star worship; its accuracy is in the misreading. The artist's voice had been the evidence of the relationship, and the evidence was one-way.\n\n**The name became a common noun, and the meaning softened.** The song gave the culture a word for an obsessive fan; Nas called Jay-Z a \"stan\" in \"Ether\" in 2001. The Oxford English Dictionary added it in 2017 and Merriam-Webster in April 2019, as both noun and verb: \"an extremely or excessively enthusiastic and devoted fan\" and \"to exhibit fandom to an extreme or excessive degree\". The name has been read as a portmanteau of stalker and fan; Merriam-Webster says that overlap is \"not a coincidence\", while Eminem's manager Paul Rosenberg told The Independent in 2025 that it was a \"happy coincidence\" and that Eminem chose Stan because it rhymed with \"fan\". The video, directed by Dr. Dre and Philip Atwell, starred Devon Sawa as Stan and Dido as his girlfriend, and added the ghost at the window and the younger brother who dyes his hair like Stan's.\n\n**A badge of honour was made from a horror story.** By the 2010s \"stan\" was used by fans about themselves, with the devotion and not the wreckage: to stan a singer or a brand was to declare loyalty, and the dictionary marked the word as often disparaging without stopping anyone using it proudly. That split is the entry's real subject. The song shows the one-sided bond demanding a reply it was never owed; the slang keeps the intensity and forgets the letters, the trunk and the bridge. **The word survived because it named the devotion accurately; it is used because most people who use it are making sure the story stops before the third verse.**",
+   "relations": [
+    {
+     "type": "succeeded",
+     "to": "the-fan-magazine"
+    },
+    {
+     "type": "succeeded",
+     "to": "fan-mail"
+    },
+    {
+     "type": "contemporary",
+     "to": "sasaeng"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Stan (song).'",
+     "claim": "Release on 20 November 2000 as the third single from The Marshall Mathers LP; production by Eminem and The 45 King and the sample of Dido's 'Thank You'; the narrative of Stan's letters, the recording in the car with his pregnant girlfriend in the trunk, and Eminem's reply in the fourth verse; Eminem's having received disturbing fan letters since The Slim Shady LP; the music video directed by Dr. Dre and Philip Atwell with Devon Sawa and Dido; the word's move into the OED (2017) and Merriam-Webster (2019); and Paul Rosenberg's 2025 remark that the stalker/fan overlap was a 'happy coincidence'.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Stan_(song)"
+    },
+    {
+     "citation": "Merriam-Webster. 'Words We're Watching: Stan' (word added April 2019).",
+     "claim": "The dictionary definitions of stan as noun ('an extremely or excessively enthusiastic and devoted fan') and verb; the word history from the character in the 2000 song; the discussion of the stalker-plus-fan reading as 'not a coincidence'; and the note that the label is often worn as a badge of honour.",
+     "status": "retrievable",
+     "url": "https://www.merriam-webster.com/wordplay/stan-obsessed-fan-origin-meaning"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "myspace-top-8",
+   "title": "Eight slots on the front of the page",
+   "year": 2003,
+   "era": "Platforms",
+   "lanes": [
+    "manipulation"
+   ],
+   "sections": [
+    "contest"
+   ],
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "provenance": "sourced",
+   "shelf": "platform",
+   "summary": "MySpace launched in 2003 with a profile feature that let users display eight chosen friends, in order, on their front page. The Top 8 turned a private friendship hierarchy into a public ranking and became one of the first social-media features widely remembered for causing anxiety.",
+   "significance": "**The feature was a list of eight names with a fixed order.** MySpace launched on 1 August 2003 and from 2005 to 2009 was the largest social networking site in the world; News Corporation bought it in July 2005 for $580 million. On a profile, the owner's \"Top 8\" friends appeared on the front page, while everyone else appeared on a separate page. The eight were chosen and arranged by the user, and every visitor could see who was in, who was out and where each person stood. A new account began with one friend already in place: co-founder Tom Anderson, known as Tom. The first friendship on MySpace was the platform's own, and every ranking after that was a public statement.\n\n**The list was an act, not a record.** danah boyd, who studied teenagers on MySpace in the mid-2000s, described the profile as a \"digital body\": a public display of identity through which people explored impression management. On social network sites, she wrote, a \"Friend\" is a choice the participant makes and displays; the choice is public and becomes the backbone of participation. Her 2006 First Monday paper, \"Friends, Friendsters, and Top 8\", argues that Friendship helps people \"write community into being\": users express who they are and locate themselves culturally through the lists they make. The Top 8 was that argument in its sharpest form. It did not merely list contacts; it ordered them, and the order was the message.\n\n**The anxiety was the feature working as designed.** Nielsen Norman Group later called the Top 8 \"one memorable example\" of how social media became \"a means of expressing an evaluation of relationships, and of quantifying them\". Teens could manually choose their eight closest friends and display them on the page, and for many young Millennials, the account says, \"that was an anxiety-inducing decision\". The symmetry is the mechanism: if you can rank your friends, your friends can rank you, and everyone can compare the two lists. Being placed low or left out was not a private hurt; it was a public fact on a page anyone could open. MySpace has since removed the feature, but the form it introduced - the ranked, displayed, countable relationship - became the grammar of the next generation of platforms.\n\n**The platform held the pen.** A MySpace profile was assembled inside a system that also supplied the friends' list, the comments, the music and the design. The Top 8 sat on the front page like a badge, and the platform set the number of slots. Scarcity did the rest: with only eight places, every inclusion implied an exclusion. The Top 8 is the record's clearest case of a platform not merely hosting a tie but formatting it, and the memory that outlasted MySpace is not a song or a post but the anxiety of choosing. **The eight names were a ranking of other people, and the price was the certainty that someone was ranking you.**",
+   "relations": [
+    {
+     "type": "succeeded",
+     "to": "forum-culture"
+    },
+    {
+     "type": "preceded",
+     "to": "the-reply-heres-watching"
+    },
+    {
+     "type": "preceded",
+     "to": "the-algorithm-decides"
+    },
+    {
+     "type": "preceded",
+     "to": "siri"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Myspace.'",
+     "claim": "Launch on 1 August 2003; the largest social networking site in the world from 2005 to 2009; News Corporation's July 2005 acquisition for $580 million; and the later sale in 2011.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Myspace"
+    },
+    {
+     "citation": "boyd, danah. 'Identity Production in a Networked Culture: Why Youth Heart MySpace.' Paper presented at the American Association for the Advancement of Science, St. Louis, February 2006.",
+     "claim": "The 'Top 8' friends displayed on the front page of a profile and the rest on a separate page; the initial friend Tom Anderson given to every new account; profiles as 'digital bodies' and public displays of identity; and the claim that the friend network is a list of choices displayed publicly. The same page states that the talk was developed into the MIT Press chapter 'Why Youth (Heart) Social Network Sites'.",
+     "status": "retrievable",
+     "url": "https://www.danah.org/papers/AAAS2006.html"
+    },
+    {
+     "citation": "boyd, danah. 'Friends, Friendsters, and Top 8: Writing community into being on social network sites.' First Monday 11(12), December 2006.",
+     "claim": "The paper's argument as stated in its abstract: participants choose which people on the system to mark as 'Friends'; the choice is publicly displayed and becomes the backbone of networked participation; and Friendship helps people 'write community into being' and locate themselves culturally (abstract read; the full paper was not opened).",
+     "status": "retrievable",
+     "url": "https://firstmonday.org/ojs/index.php/fm/article/view/1418"
+    },
+    {
+     "citation": "Nielsen Norman Group. 'Social Media Natives: Growing Up with Social Networking.'",
+     "claim": "The Top 8 as 'one memorable example' of how social media became 'a means of expressing an evaluation of relationships, and of quantifying them'; teens manually choosing their top eight closest friends and displaying them on their profile; 'for many young Millennials, that was an anxiety-inducing decision'; and the note that MySpace has since removed the feature.",
+     "status": "retrievable",
+     "url": "https://www.nngroup.com/articles/social-media-natives"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "akb48-handshake",
+   "title": "Ten seconds and a handshake, with a CD",
+   "year": 2005,
+   "era": "Idol economy",
+   "lanes": [
+    "manipulation",
+    "application"
+   ],
+   "sections": [
+    "idol",
+    "brand"
+   ],
+   "kind": "mechanism",
+   "medium": [
+    "music"
+   ],
+   "provenance": "sourced",
+   "shelf": "brand",
+   "summary": "AKB48 was founded in 2005 on the idea of \"idols you can meet\": a theatre in Akihabara where the group performed almost daily. Its handshake events, ticketed through CD purchases, turned a few seconds of contact into a sales engine and a model copied across Asia.",
+   "significance": "**The group was built around a room you could enter.** AKB48 is named after Akihabara, the Tokyo district where its theatre sits. The producer and lyricist Yasushi Akimoto held an audition in July 2005; 7,924 people applied and 24 were chosen. On 8 December 2005 twenty of them debuted as Team A at the AKB48 Theater in the Don Quijote store, performing to an audience of seven. The concept was \"idols you can meet\": unlike idols who appeared mainly on television and at occasional concerts, the group performed almost daily in its own theatre, with rotating teams, so that fans could see them live. Attendance grew quickly, and the small room became the base of a franchise.\n\n**The handshake event sold the contact by the ticket.** Fans who buy the limited or theatre edition of a CD receive a ticket that admits them to a handshake event with a member of their choice. Nippon.com describes the standard exchange as around ten seconds; PRI's report from the Asian franchise groups puts it at three to eight seconds. A fan who wants more buys more CDs and stacks more tickets. PRI quotes a fan saying some buy twenty CDs to get twenty tickets and throw the CDs away, so that they can have a whole minute with their idol. The same singles carried ballots for the group's annual general election, which decided who would appear on the next single; there was no one-person, one-vote limit, so a devoted fan could buy a hundred copies and cast a hundred votes.\n\n**The model worked because the tie was to a real person in a real room.** This is not a chatbot or a projection: the member stands behind a table and takes the fan's hand. That is why the meeting works and why it is fragile. The contact is genuine and metered; the member cannot choose which of the thousands of ticket-holders she meets; the fan's money buys proximity, not relationship. The record shows the reward: for five years every AKB48 single sold more than a million copies within a week, and by late 2015 cumulative sales had exceeded 36 million CDs, surpassing the previous record holders, the rock band B'z; Wikipedia notes the group has sold more records than any other female musical act in Japanese history. PRI called it \"pioneering new ways to monetize obsession, namely by charging fans for face time - and even physical contact\". The contracts also banned dating, which PRI says can shatter the fantasies of hardcore fans: the availability sold at the event extends into the member's private life.\n\n**The limits showed where the body was.** On 25 May 2014, at a handshake event in Takizawa, Iwate, a 24-year-old man attacked members Rina Kawaei and Anna Iriyama and a staff member with a handsaw. All three were treated in hospital for fractures and cuts; AKB48 cancelled theatre performances and postponed handshake and photo-shoot events, and security checks were introduced. When the product is access to a person, the event is where the person can be reached. **The handshake is the record's clearest case of a one-sided bond with a visible, living other end: she is there, she takes your hand, and the encounter is designed so that neither of you can mistake it for a friendship.**",
+   "relations": [
+    {
+     "type": "succeeded",
+     "to": "boybands"
+    },
+    {
+     "type": "preceded",
+     "to": "paid-intimacy"
+    },
+    {
+     "type": "preceded",
+     "to": "kpop-parasocial-industry"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'AKB48.'",
+     "claim": "Founding and naming after Akihabara; Yasushi Akimoto's July 2005 audition (7,924 applicants, 24 chosen); the 8 December 2005 Team A debut in the AKB48 Theater to an audience of seven; the 'idols you can meet' concept and near-daily theatre performances; the CD-bundled handshake and election tickets and the multi-copy buying they encourage; and the 25 May 2014 attack at a handshake event in Takizawa, Iwate, the injuries to Rina Kawaei, Anna Iriyama and a staff member, and the security response.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/AKB48"
+    },
+    {
+     "citation": "Nippon.com. 'AKB48 at its Tenth Anniversary Faces New Challenges.'",
+     "claim": "The handshake event as a major factor behind CD sales; each ticket providing around ten seconds of interaction with a member; fans buying dozens of singles to extend the time; the 'pay-to-greet' comparison to kyabakura bars; every CD single in the previous five years selling over a million copies within a week; cumulative sales exceeding 36 million CDs; and the group's ban on dating.",
+     "status": "retrievable",
+     "url": "https://www.nippon.com/en/currents/d00211"
+    },
+    {
+     "citation": "Perry, Jacob. 'How a Japanese girl-group empire is conquering Asian pop.' PRI's The World, 4 April 2019.",
+     "claim": "Handshake tickets acquired by buying CDs; fans waiting in line for a three-to-eight-second handshake; the fan who said some buy twenty CDs, throw the CDs away and keep the twenty tickets for a minute with their idol; the general-election ballots also acquired through CD purchases; the dating prohibition; and the description of the model as charging fans for face time and physical contact.",
+     "status": "retrievable",
+     "url": "https://www.pri.org/stories/2019-04-04/how-japanese-girl-group-empire-conquering-asian-pop"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "hatsune-miku",
+   "title": "A voice released with no songs of its own",
+   "year": 2007,
+   "era": "Virtual worlds",
+   "lanes": [
+    "application"
+   ],
+   "sections": [
+    "character",
+    "creator"
+   ],
+   "kind": "work",
+   "medium": [
+    "music",
+    "technology"
+   ],
+   "provenance": "sourced",
+   "shelf": "fictional-protagonist",
+   "summary": "Hatsune Miku is a Vocaloid voicebank released by Crypton Future Media in 2007 with a turquoise-haired avatar and almost no personality. Fans wrote her songs, drew her, animated her and put her on stage as a projected performer; the deliberately unfinished character became one of the most productive musical figures in the world.",
+   "significance": "**She was sold as a voice and a drawing, with the character left blank on purpose.** Crypton Future Media, based in Sapporo, released Hatsune Miku on 31 August 2007 as the third commercially sold Vocaloid library and the second built on Yamaha's Vocaloid 2 engine. Her voice was synthesised from samples recorded by the voice actress Saki Fujita. Her name joins hatsu (first), ne (sound) and miku (future), \"the first sound of the future\"; the design is a sixteen-year-old girl with turquoise twintails and the number 01 on her shoulder. Crypton deliberately published few canonical personality traits, so that users would supply the personality, and released her design for fan use under the Piapro Character License. Around 40,000 copies sold in the first year.\n\n**Everything she sings, a fan wrote.** Soon after her release, users on the Japanese video site Nico Nico Douga and on YouTube began posting songs made with the software. A popular song would be followed by fan illustrations, dances and remixes; the free animation program MikuMikuDance, released in 2008, let fans make their own videos. Engadget, reporting in 2016, counted more than 100,000 songs created with Miku and close to two million search results on YouTube. \"All of Hatsune Miku's music is written by fans,\" the illustrator Amy Fineshriber told Engadget. \"A lot of pop stars have teams that write their music, control their look and plan concerts... Miku is created by the fans. While her songs aren't her own, they don't belong to the company either.\" The producer unit Supercell began with Miku songs and signed to Sony Music Entertainment Japan in 2009. The leek she swings in one early viral video became a fan shorthand.\n\n**The body came later, and it was a projection.** Live Miku concerts put a 3D projected figure on stage in front of a live band, whose members follow her cues as they would a human singer's. Crypton chooses the setlists from the fan songs that are popular, and the choreography is motion-captured from dances fans already know from videos. In 2014 Miku opened for Lady Gaga at Madison Square Garden and appeared on David Letterman's Late Show; audiences were hearing modulations of Saki Fujita's voice, not a person in the room. The figure has no body and no continuous performer, and the concert still works as a concert.\n\n**Some fans took the relationship literally, and the company did not pretend otherwise.** In November 2018 the school administrator Akihiko Kondo held a formal wedding ceremony with the character (Wikipedia describes the marriage as unofficial); media attention followed, and Crypton Future Media told Fox News it was not involved, adding: \"We see this as one individual's way of expressing his appreciation for Hatsune Miku, and we respect that.\" The official position matches the design. Miku is not a false person claiming to answer; she is an explicitly open one, returned to the fans as whatever they put into her. Her lack of a fixed interior is not a defect to be exposed. **It is the socket the songs plug into, and the attachment is to the figure the audience collectively wrote.**",
+   "relations": [
+    {
+     "type": "preceded",
+     "to": "siri"
+    },
+    {
+     "type": "preceded",
+     "to": "ai-companion"
+    },
+    {
+     "type": "preceded",
+     "to": "vtuber"
+    },
+    {
+     "type": "preceded",
+     "to": "vshojo"
+    },
+    {
+     "type": "depicts",
+     "to": "parasocial-interaction"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Hatsune Miku.'",
+     "claim": "Release on 31 August 2007 as a Vocaloid 2 voicebank from Crypton Future Media; the voice sampled from Saki Fujita; the name's meaning, 'the first sound of the future'; the avatar's design and the number 01; the deliberate shortage of canonical personality traits so users would determine her personality; the Piapro licence; Nico Nico Douga and fan-made songs and animations; the 'MikuMikuDance' boom in fan animation; concerts as a 3D projection; and the November 2018 wedding with Akihiko Kondo and Crypton's statement that it was not involved and respected his expression.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Hatsune_Miku"
+    },
+    {
+     "citation": "Engadget. 'It takes a village: The rise of virtual pop star Hatsune Miku.' 2 February 2016.",
+     "claim": "Miku's voice as modulations of Saki Fujita's samples; the open, fan-driven production model and Amy Fineshriber's 'All of Hatsune Miku's music is written by fans'; more than 100,000 songs created; Supercell's signing to Sony in 2009; around 40,000 copies sold in the first year; concerts with a live band following a 3D projection; the 2014 opening for Lady Gaga at Madison Square Garden and the Letterman appearance; and Crypton's Piapro licence.",
+     "status": "retrievable",
+     "url": "https://www.engadget.com/2016-02-02-hatsune-miku.html"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "id": "archive-of-our-own",
+   "title": "A place of their own for the stories",
+   "year": 2008,
+   "era": "Fandom",
+   "lanes": [
+    "application"
+   ],
+   "sections": [
+    "creator",
+    "character"
+   ],
+   "kind": "institution",
+   "medium": [
+    "literature",
+    "technology"
+   ],
+   "provenance": "sourced",
+   "shelf": "fandom-body",
+   "summary": "Archive of Our Own (AO3) is a non-profit, non-commercial fanwork archive created by the Organization for Transformative Works in 2008 and built by volunteers. It gave fan fiction a permanent home with its own rules, a tagging system and, in 2019, a Hugo Award.",
+   "significance": "**It was built after platforms showed fans what a landlord could do.** In 2007 a site called FanLib launched to monetise fan fiction; it was run entirely by men, while most fan fiction was written by women, and it drew criticism. At the same time LiveJournal was making policy and design changes that its fanfiction-oriented user base disliked. The Organization for Transformative Works (OTW), a non-profit run by and for fans, was formed to preserve and protect transformative fanworks; it created the Archive of Our Own in 2008. AO3 entered open beta on 14 November 2009 and remained in beta until April 2026. Its own description is plain: \"a non-profit, non-commercial fanwork archive for transformative fanworks; created by and for fans\".\n\n**The rules are the point.** AO3 is founded on \"maximum inclusiveness of fanwork content\": works that do not violate its Content Policy or Terms of Service are not removed even if somebody finds them offensive. It bans commercial activity and social-media posts and is run on open-source software by volunteers serving on committees for Policy and Abuse, Support, Tag Wrangling, Open Doors, Systems and Translation. Its legal team argues that fan fiction is transformative and therefore fair use. In 2012 Open Doors began importing older and defunct fan archives; the site passed one million works in February 2014 and had five million works and two million registered users by July 2019. By 16 December 2026 it hosted more than 19.1 million works across more than 83,380 fandoms.\n\n**A taxonomy made by the people who use it.** Every work is labelled through tags: ratings, archive warnings, the fandom, and additional tags describing characters, pairings, settings and content. Volunteer tag wranglers link synonyms so that searching one tag finds the others. At first the system had almost no limits; after a single work was posted with too many tags, the site capped the number at 75 in September 2021. The site also allows pseudonyms, includes kudos and bookmarks as reader responses, and, since 2012, lets an author opt out of showing kudos on a work. This is not a catalogue imposed from outside by librarians; it is a living classification kept by the same people who write and read in it.\n\n**The Hugo was for the house, not the furniture.** On 18 August 2019, at the 77th World Science Fiction Convention in Dublin, AO3 won the Hugo Award for Best Related Work - the first OTW project to win or even be a finalist. Co-founder Naomi Novik accepted: \"All fanwork, from fanfic to vids to fanart to podfic, centers the idea that art happens not in isolation but in community.\" The Hugo administrators later clarified that the award recognised AO3 \"as a project and a platform\", not the fiction hosted on it or its authors. The distinction honoured both sides: the archive is an institution of the fandom, with rules of its own and the power to act on members and non-members alike, built to hold the one-sided attachments to characters that the original texts cannot answer. **When the book will not write back, the readers build an archive for the letters they write each other.**",
+   "relations": [
+    {
+     "type": "succeeded",
+     "to": "the-fan-magazine"
+    },
+    {
+     "type": "preceded",
+     "to": "the-reply-heres-watching"
+    },
+    {
+     "type": "preceded",
+     "to": "characterai"
+    }
+   ],
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Archive of Our Own.'",
+     "claim": "Creation in 2008 by the Organization for Transformative Works; the 2007 FanLib controversy and LiveJournal policy changes that prompted the OTW; open beta on 14 November 2009; more than 19.1 million works in more than 83,380 fandoms as of 16 December 2026; the tag system and volunteer tag wranglers; Policy and Abuse and Open Doors (launched 2012); the 75-tag cap in September 2021; the 2014 one-million-work and 2019 five-million-work milestones; the 2019 Hugo Award for Best Related Work; and the 2013 Time listing.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Archive_of_Our_Own"
+    },
+    {
+     "citation": "Archive of Our Own. 'About AO3 and the OTW.'",
+     "claim": "AO3's own description as 'a non-profit, non-commercial fanwork archive for transformative fanworks; created by and for fans'; 'maximum inclusiveness of fanwork content'; the committee structure of volunteers (Policy & Abuse, Tag Wrangling, Open Doors, Systems, Support, Translation and others); the open-source software; and the dates of the open beta (November 2009 to April 2026).",
+     "status": "retrievable",
+     "url": "https://archiveofourown.org/about"
+    },
+    {
+     "citation": "Archive of Our Own. 'AO3 Wins 2019 Hugo Award for Best Related Work.' 18 August 2019.",
+     "claim": "The award at Dublin 2019, the 77th World Science Fiction Convention; that it was the first OTW project to win or be a finalist for a Hugo; and Naomi Novik's acceptance speech: 'All fanwork, from fanfic to vids to fanart to podfic, centers the idea that art happens not in isolation but in community.'",
+     "status": "retrievable",
+     "url": "https://archiveofourown.org/admin_posts/13528"
+    },
+    {
+     "citation": "The Hugo Awards. '2019 Hugo Awards Clarification.' 18 December 2019.",
+     "claim": "The official clarification that the 2019 Hugo Award for Best Related Work was given to Archive of Our Own as 'a project and a platform', not to the fiction hosted on it or its authors, and that the award recognised AO3 as the project of the Organization for Transformative Works.",
+     "status": "retrievable",
+     "url": "https://www.thehugoawards.org/2019/12/2019-hugo-awards-clarification"
+    }
+   ],
+   "verified": true
   }
  ],
  "stories": {

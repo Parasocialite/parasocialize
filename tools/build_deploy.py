@@ -428,6 +428,44 @@ def rewrite_photos(mapping):
     return n
 
 
+def prune_unused_images():
+    """Drop files under dist/img/ that no page or stylesheet actually asks for.
+
+    The site's img/ directory is also an archive and a cache: plate.py writes a
+    plate for every encyclopedia entry whether or not the entry uses it (99 of
+    255 were unreferenced on 2026-12-20), and img/editorial, img/mascot,
+    img/affil and img/covers keep older assets that no current page names. Every
+    one of them was still copied into dist/ and counted against the 1,000-file
+    direct-upload budget. This reads every text file in dist/ (HTML, CSS, JS,
+    SVG, XML, txt) and removes only files whose path appears nowhere in that
+    text. The source files stay where they are: if a later build starts using
+    one, it is copied and kept again; if a photograph is withdrawn, plate.py's
+    plate is already in img/plate/ ready to take its place. Only dist/ is
+    touched, after build_cards has written the pages that hold the references.
+
+    Returns the number of files removed.
+    """
+    idir = DIST / "img"
+    if not idir.is_dir():
+        return 0
+    suffix = {".html", ".css", ".js", ".svg", ".xml", ".txt"}
+    text = "\n".join(
+        p.read_text(encoding="utf-8", errors="replace")
+        for p in DIST.rglob("*")
+        if p.is_file() and p.suffix.lower() in suffix)
+    if not text:
+        return 0
+    removed = 0
+    for p in list(idir.rglob("*")):
+        if p.is_file():
+            rel = p.relative_to(DIST).as_posix()
+            if rel not in text:
+                p.unlink()
+                removed += 1
+    print(f"  img/: {removed} unreferenced file(s) removed from dist")
+    return removed
+
+
 def assemble(do_optimise=True):
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -460,6 +498,7 @@ def assemble(do_optimise=True):
     rewrite_photos(mapping)
     rewrite_illustrations(ill_map)
     fingerprint_assets()
+    prune_unused_images()
     (DIST / "_headers").write_text(HEADERS, encoding="utf-8")
     n += 1
     # /e/<id> - a short path to an encyclopedia entry, for video end cards.

@@ -1324,6 +1324,215 @@
     "history"
    ],
    "breakdown": "Four apparitions to a Chichimec farmer and one to his uncle, a single Nahuatl sentence that gave the devotion its title, and a cloth image the Catholic world has organised itself around ever since."
+  },
+  {
+   "id": "franz-liszt",
+   "name": "Franz Liszt",
+   "kind": "real",
+   "selectable": true,
+   "valence": "obsessive",
+   "entry": "lisztomania",
+   "aliases": [
+    "franz liszt",
+    "liszt"
+   ],
+   "context": [
+    "music",
+    "piano",
+    "composer",
+    "concert"
+   ],
+   "tags": [
+    "music",
+    "stardom",
+    "victorian",
+    "piano",
+    "fandom"
+   ],
+   "breakdown": "Before Beatlemania there was Lisztomania: Franz Liszt toured Europe for eight years and crowds fought over his gloves, handkerchiefs and cigar ends. The poet Heinrich Heine gave the frenzy its name in 1844."
+  },
+  {
+   "id": "jenny-lind",
+   "name": "Jenny Lind",
+   "kind": "real",
+   "selectable": true,
+   "valence": "obsessive",
+   "entry": "lindomania",
+   "aliases": [
+    "jenny lind",
+    "swedish nightingale"
+   ],
+   "context": [
+    "music",
+    "opera",
+    "soprano",
+    "concert"
+   ],
+   "tags": [
+    "music",
+    "stardom",
+    "victorian",
+    "fandom",
+    "ticket"
+   ],
+   "breakdown": "P. T. Barnum brought the Swedish soprano Jenny Lind to America in 1850 with a publicity campaign that made her famous before she sang a note. The tour produced Lindomania, a $225 auction ticket and thousands of people at the dock."
+  },
+  {
+   "id": "sherlock-holmes",
+   "name": "Sherlock Holmes",
+   "kind": "fictional",
+   "selectable": true,
+   "valence": "obsessive",
+   "entry": "sherlock-final-problem",
+   "aliases": [
+    "sherlock holmes",
+    "sherlock"
+   ],
+   "context": [
+    "detective",
+    "doyle",
+    "holmes",
+    "mystery"
+   ],
+   "tags": [
+    "literature",
+    "fandom",
+    "victorian",
+    "character",
+    "detective"
+   ],
+   "breakdown": "Arthur Conan Doyle killed Sherlock Holmes at the Reichenbach Falls in December 1893, intending to be done with him. More than twenty thousand Strand readers cancelled their subscriptions, and eight years later Doyle brought the detective back."
+  },
+  {
+   "id": "diana-princess-of-wales",
+   "name": "Diana, Princess of Wales",
+   "kind": "real",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "diana-funeral",
+   "aliases": [
+    "princess diana",
+    "diana, princess of wales",
+    "princess of wales"
+   ],
+   "context": [
+    "royal",
+    "princess",
+    "funeral",
+    "wales",
+    "monarchy"
+   ],
+   "tags": [
+    "royalty",
+    "grief",
+    "television",
+    "tabloid",
+    "public-mourning"
+   ],
+   "breakdown": "Diana, Princess of Wales, died in a car crash in Paris on 31 August 1997. More than a million bouquets were left at Kensington Palace, over a million people lined the funeral route, and an estimated 2.5 billion watched the funeral of a woman most of them had never met."
+  },
+  {
+   "id": "truman-burbank",
+   "name": "Truman Burbank",
+   "kind": "fictional",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "the-truman-show",
+   "aliases": [
+    "truman burbank",
+    "truman"
+   ],
+   "context": [
+    "truman show",
+    "seahaven",
+    "film",
+    "peter weir"
+   ],
+   "tags": [
+    "film",
+    "television",
+    "audience",
+    "character",
+    "reality-television"
+   ],
+   "breakdown": "Peter Weir's 1998 film imagines a man whose entire life has been broadcast as a television show without his knowledge, and an audience that has watched him grow up. When he finally walks out through the wall, the audience changes the channel."
+  },
+  {
+   "id": "eminem",
+   "name": "Eminem",
+   "kind": "real",
+   "selectable": true,
+   "valence": "obsessive",
+   "entry": "eminem-stan",
+   "aliases": [
+    "eminem",
+    "slim shady",
+    "marshall mathers"
+   ],
+   "context": [
+    "rap",
+    "hip-hop",
+    "album",
+    "song",
+    "detroit"
+   ],
+   "tags": [
+    "music",
+    "fandom",
+    "hip-hop",
+    "obsession"
+   ],
+   "breakdown": "Eminem's 2000 song \"Stan\" is built as a fan's unanswered letters and the artist's reply, which arrives after the fan has driven off a bridge. The song gave English a new word for an obsessive admirer."
+  },
+  {
+   "id": "tom-anderson",
+   "name": "Tom Anderson",
+   "kind": "real",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "myspace-top-8",
+   "aliases": [
+    "tom anderson",
+    "myspace tom"
+   ],
+   "context": [
+    "myspace",
+    "social network",
+    "social media"
+   ],
+   "tags": [
+    "platform",
+    "internet",
+    "social-media",
+    "2000s"
+   ],
+   "breakdown": "MySpace launched in 2003 with a profile feature that let users display eight chosen friends, in order, on their front page. The Top 8 turned a private friendship hierarchy into a public ranking and became one of the first social-media features widely remembered for causing anxiety."
+  },
+  {
+   "id": "hatsune-miku",
+   "name": "Hatsune Miku",
+   "kind": "fictional",
+   "selectable": true,
+   "valence": "harmonious",
+   "entry": "hatsune-miku",
+   "aliases": [
+    "hatsune miku",
+    "miku"
+   ],
+   "context": [
+    "vocaloid",
+    "crypton",
+    "vocal synth",
+    "hologram"
+   ],
+   "tags": [
+    "music",
+    "virtual",
+    "internet",
+    "character",
+    "vocaloid"
+   ],
+   "breakdown": "Hatsune Miku is a Vocaloid voicebank released by Crypton Future Media in 2007 with a turquoise-haired avatar and almost no personality."
   }
  ]
 }
