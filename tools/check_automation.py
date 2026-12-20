@@ -99,7 +99,7 @@ def main() -> int:
         if age > 14:
             warn.append(f"newest story card was filed {latest.isoformat()} ({age} days ago); sign a new draft or run a sweep")
     if any(d.get("state") == "awaiting_lens" for d in queue):
-        warn.append(f"{sum(1 for d in queue if d.get('state') == 'awaiting_lens')} raw draft(s) wait on a lens (set PARASOCIALIZE_KEY)")
+        warn.append(f"{sum(1 for d in queue if d.get('state') == 'awaiting_lens')} raw draft(s) wait on a lens or model classification")
 
     # Today's grounded brief: every stored ok brief must pass the same
     # quote/number/entry checks the publisher enforced.

@@ -49,6 +49,11 @@ KEY = os.environ.get("PARASOCIALIZE_KEY", "").strip()
 MODEL = os.environ.get("PARASOCIALIZE_MODEL", "claude-sonnet-5" if PROVIDER == "anthropic" else "gpt-4o")
 BASE = os.environ.get("PARASOCIALIZE_BASE", "").strip()
 DRYRUN = os.environ.get("PARASOCIALIZE_DRYRUN", "") not in ("", "0", "false")
+CLASSIFY_TOKENS = int(os.environ.get("PARASOCIALIZE_CLASSIFY_TOKENS", "4000"))
+# DeepSeek V4.1 Flash reasons before answering; at 1200 tokens the reasoning
+# consumed the whole cap and returned empty content, which filed raw drafts.
+# Low effort plus a 4000-token cap keeps classification inside the output budget.
+EFFORT = os.environ.get("PARASOCIALIZE_COUNTER_EFFORT", "low").strip().lower()
 
 SECTIONS = ["idol", "creator", "character", "companion", "world", "brand", "crossover", "contest", "grief", "danger"]
 LAWS = {
@@ -345,7 +350,7 @@ def call_model(prompt, want_json=True):
     try:
         if PROVIDER == "anthropic":
             body = {
-                "model": MODEL, "max_tokens": 1200,
+                "model": MODEL, "max_tokens": CLASSIFY_TOKENS,
                 "system": [{"type": "text", "text": VOICE, "cache_control": {"type": "ephemeral"}}],
                 "messages": [{"role": "user", "content": prompt}],
             }
@@ -378,7 +383,7 @@ def call_model(prompt, want_json=True):
             if not url:
                 return None
             body = {
-                "model": MODEL, "max_tokens": 1200,
+                "model": MODEL, "max_tokens": CLASSIFY_TOKENS,
                 "response_format": {"type": "json_object"},
                 "messages": [
                     {"role": "system", "content": VOICE +
@@ -386,6 +391,8 @@ def call_model(prompt, want_json=True):
                      "shelf, confidence, headline, one_line, take."},
                     {"role": "user", "content": prompt}],
             }
+            if EFFORT and PROVIDER == "compatible":
+                body["reasoning_effort"] = EFFORT
             headers = {
                 "Authorization": f"Bearer {KEY}",
                 "content-type": "application/json",
@@ -402,9 +409,18 @@ def call_model(prompt, want_json=True):
                 if blk.get("type") == "tool_use":
                     return blk.get("input")
             return None
-        txt = data["choices"][0]["message"].get("content") or "{}"
+        choice = (data.get("choices") or [{}])[0]
+        msg = choice.get("message") or {}
+        txt = msg.get("content") or ""
+        finish = choice.get("finish_reason")
+        reasoning = msg.get("reasoning_content") or ""
         m = re.search(r"\{.*\}", txt, re.S)
-        return json.loads(m.group(0)) if m else None
+        if not m:
+            sys.stderr.write(
+                f"  model returned no JSON (finish={finish}, "
+                f"content_chars={len(txt)}, reasoning_chars={len(reasoning)})\n")
+            return None
+        return json.loads(m.group(0))
     except urllib.error.HTTPError as ex:
         try:
             detail = ex.read().decode("utf-8", "replace")[:400]
@@ -754,7 +770,10 @@ def main():
                 "fetched": bool(article),
                 "source_excerpt": (article or it.get("snippet") or "")[:600],
                 "created": started.isoformat(),
-                "why": "No model key set. Filed raw. Needs a human to point it at a section.",
+                "why": ("No model key set. Filed raw. Needs a human to point it at a section."
+                        if not can_call_model else
+                        "Model classification unavailable or returned no usable result. "
+                        "Filed raw. Needs a human to point it at a section."),
             }
             drafts.append(d)
             draft_origins[d["id"]] = it
