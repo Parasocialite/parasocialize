@@ -133,12 +133,23 @@ def main() -> int:
             have = {e.get("id") for e in enc_doc.get("entries") or []}
             pending = [e for e in rent if e.get("id") not in have]
             if pending:
-                probs = expand.validate({"entries": pending}, enc_doc, tax_doc)
+                # Drafts wait unsigned (fits_verified=false) for a person to read
+                # the shelf test and not; validate structure against a signed probe.
+                probe = [dict(e, fits_verified=True) for e in pending]
+                probs = expand.validate({"entries": probe}, enc_doc, tax_doc)
                 for p in probs:
                     bad.append(f"research_queue.json: {p}")
                 if not probs:
-                    warn.append(f"research_queue.json has {len(pending)} pending "
-                                f"research draft(s): {rqdoc.get('topic', '')}")
+                    unsigned = [e.get("id") for e in pending
+                                if not e.get("fits_verified")]
+                    if unsigned:
+                        warn.append(f"research_queue.json has {len(pending)} "
+                                    f"pending draft(s) awaiting shelf sign-off: "
+                                    f"{', '.join(str(x) for x in unsigned)}")
+                    else:
+                        warn.append(f"research_queue.json has {len(pending)} "
+                                    f"pending research draft(s) ready to apply: "
+                                    f"{rqdoc.get('topic', '')}")
         except Exception as ex:
             bad.append(f"research_queue.json could not be validated: {str(ex)[:120]}")
 

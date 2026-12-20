@@ -18,6 +18,8 @@ entry in the site's schema, and validates before queueing:
         python tools/expand.py --check data/research_queue.json
         python tools/expand.py --apply data/research_queue.json
     and lands verified=false (with source records, entry-level unverified).
+    The draft lands with fits_verified=false; a person reads the shelf test/not
+    and signs that field before expand.py will accept it.
 
 If a draft is already waiting in the queue or one was attempted today, the
 agent no-ops unless --refresh. No model key writes an honest skipped record.
@@ -423,13 +425,16 @@ def check_candidate(cand, sources, enc_data, tax):
     prepared = {
         "id": cid, "title": title, "year": year,
         "kind": kind, "medium": medium, "provenance": "sourced",
-        "shelf": shelf, "fits": fits, "fits_verified": True,
+        "shelf": shelf, "fits": fits, "fits_verified": False,
         "summary": summary, "significance": sig,
         "sources": final_sources, "relations": rels,
     }
     if other:
         prepared["other"] = other
-    probs = expand.validate({"entries": [prepared]}, enc_data, tax)
+    # Structure is checked now; shelf sign-off is not ours to claim. Probe the
+    # draft as if signed so every other check runs, store it unsigned.
+    probe = dict(prepared, fits_verified=True)
+    probs = expand.validate({"entries": [probe]}, enc_data, tax)
     if probs:
         return None, probs
     return (prepared, evidence), []
@@ -584,8 +589,8 @@ def main(argv=None) -> int:
             print(f"research: drafted {prepared['id']} from "
                   f"{len(sources)} source(s), {len(prepared['significance'])} "
                   f"chars significance; queue -> data/research_queue.json")
-            print("research: review with: python tools/expand.py --check "
-                  "data/research_queue.json")
+            print("research: review the shelf test and fits, set "
+                  "fits_verified true, then run tools/expand.py --check then --apply")
             return 0
         print(f"research: attempt {attempt + 1} rejected: "
               + "; ".join(errors[:6]))

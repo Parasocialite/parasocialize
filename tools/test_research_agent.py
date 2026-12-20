@@ -72,8 +72,15 @@ def main():
     if errs:
         fail("valid synthetic candidate returned errors: " + str(errs))
     prepared, evidence = res
-    if prepared["fits_verified"] is not True or prepared["sources"][0]["status"] != "retrievable":
+    if prepared["fits_verified"] is not False or prepared["sources"][0]["status"] != "retrievable":
         fail("prepared fields wrong")
+    import expand
+    probs = expand.validate({"entries": [prepared]}, ENC, TAX)
+    if not any("fits" in p and "human" in p for p in probs):
+        fail("unsigned shelf draft should be refused by expand.validate")
+    signed = dict(prepared, fits_verified=True)
+    if expand.validate({"entries": [signed]}, ENC, TAX):
+        fail("signed draft should pass expand.validate")
 
     bad(lambda c: c["sources"][0].update(quote="This sentence is not in the fetched source."),
         "not in the fetched excerpt", "invented quote")

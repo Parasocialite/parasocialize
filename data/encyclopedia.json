@@ -13587,6 +13587,40 @@
     }
    ],
    "verified": true
+  },
+  {
+   "id": "the-archers",
+   "title": "The Village That Outlasts Its People",
+   "year": 1951,
+   "kind": "work",
+   "medium": [
+    "radio"
+   ],
+   "provenance": "sourced",
+   "shelf": "canon",
+   "fits": "The Archers satisfies the canon test because the excerpt describes a persistent fictional world—Ambridge in Borsetshire—with village institutions and a family farm passed down from Dan to Phil and then to Phil and Jill's children, rather than a single character who carries the attachment. The entry is not a fictional-protagonist case, since the stable object is the village and its generational arrangements, and it is not a played-role case, since the excerpt does not identify an actor behind a character. It also differs from a neighbour such as scheduling: the excerpt gives the long broadcast span but does not describe a recurring slot doing the work.",
+   "fits_verified": true,
+   "summary": "The Archers is a British radio soap opera broadcast on BBC Radio 4 since 1951 and set in the fictional village of Ambridge in Borsetshire. It has aired more than 20,000 episodes, is described as the world's longest-running drama, and is Radio 4's most listened-to non-news programme.",
+   "significance": "**The Archers is a long-running radio work with an institutional broadcast history.** The supplied excerpt identifies it as a British radio soap opera broadcast on BBC Radio 4, the corporation's main spoken-word station. It says the programme has been broadcast since 1951 and was billed as \"an everyday story of country folk\"; it has aired more than 20,000 episodes and is described as the world's longest-running drama by both number of episodes and duration. The first of five pilot episodes aired on Whit Monday, 29 May 1950, on the BBC Midlands Home Service, and the first national episode went out on New Year's Day 1951. These details establish a radio work with an unusually long continuous public presence, which is the medium-specific fact the entry rests on.\n\n**The fictional setting is presented as a stable world rather than a single protagonist.** The excerpt places The Archers in the fictional village of Ambridge in the fictional county of Borsetshire, between the real counties of Worcestershire and Warwickshire, south of Birmingham. It lists village institutions such as the shop and post office, The Bull pub, St Stephen's Church, and farms including Bridge Farm, Brookfield Farm, Grange Farm, Home Farm and Willow Farm. The central Archer family is described as living at Brookfield, with the farm passed down from Dan to Phil and then to Phil and Jill's four children, who co-own it. That description supports the canon shelf: the place and its arrangements persist across generations while individual characters change.\n\n**The excerpt documents a large audience but not the mechanisms of one-sided attachment.** It states that The Archers had more than five million listeners and is Radio 4's most listened-to non-news programme, and that with more than one million listeners via the internet it holds the record for BBC Radio online listening figures. It also says the programme attracted nine million listeners by 1953, after being established partly to educate farmers following World War II and becoming popular entertainment for the population at large. In February 2019, a panel of 46 broadcasting industry experts, of whom 42 had a professional connection to the BBC, listed The Archers as the second-greatest radio programme of all time. These are reception and scale facts; they show how many people encountered the programme, not how any one listener related to it.\n\n**The supplied text does not report fan mail, storyline controversies, or audience complaints.** It also does not describe listeners forming one-sided bonds with characters or with Ambridge. On the evidence given, the entry can honestly claim only that The Archers is a decades-long radio soap with a named fictional community, a multi-generational family structure, and documented audience scale. Those features make it a plausible radio case for durable attachment, but the excerpt itself supplies the conditions and the setting, not direct evidence of parasocial behaviour.\n\n**Its long-running continuity is the strongest link the excerpt offers to one-sided attachment.** The programme's fictional county, village, pub, church and farms are described as continuing features, while the Archer family is shown passing Brookfield down the generations. A listener encountering the same named place and family across more than 20,000 episodes is encountering a persistent fictional world rather than a one-off drama. The excerpt does not measure that encounter, but it gives enough to file The Archers as a canon-like radio world whose continuity, rather than any single character, is the stable object.",
+   "sources": [
+    {
+     "citation": "Wikipedia. 'The Archers'.",
+     "claim": "The Archers is a British radio soap opera broadcast on BBC Radio 4 since 1951 and billed as 'an everyday story of country folk'.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/The_Archers"
+    }
+   ],
+   "relations": [
+    {
+     "type": "related",
+     "to": "soap-opera"
+    },
+    {
+     "type": "related",
+     "to": "radio-serials"
+    }
+   ],
+   "verified": false
   }
  ],
  "stories": {

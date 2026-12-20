@@ -1374,6 +1374,11 @@
    "cat": "institution",
    "sub": "fandom-body",
    "why": "The archive has rules that are not a platform's - its own Terms of Service, Content Policy and maximum-inclusiveness principle - and it can act on members and non-members alike by hosting, removing or preserving works. It is governed by a non-profit run by fans, staffed by volunteer committees and tag wranglers, and it imports at-risk archives. Not a platform: it is not a neutral intermediary hosting somebody else's performers but a self-governing fandom institution. Not a brand: it is non-commercial and takes no advertising; the loyalty is to the institution's mission, not to a product."
+  },
+  "the-archers": {
+   "cat": "cosmology",
+   "sub": "canon",
+   "why": "The Archers satisfies the canon test because the excerpt describes a persistent fictional world—Ambridge in Borsetshire—with village institutions and a family farm passed down from Dan to Phil and then to Phil and Jill's children, rather than a single character who carries the attachment. The entry is not a fictional-protagonist case, since the stable object is the village and its generational arrangements, and it is not a played-role case, since the excerpt does not identify an actor behind a character. It also differs from a neighbour such as scheduling: the excerpt gives the long broadcast span but does not describe a recurring slot doing the work."
   }
  }
 }
