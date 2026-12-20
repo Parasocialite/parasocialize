@@ -1,166 +1,194 @@
 {
-  "last_run": "2026-12-20T10:43:12.890694+00:00",
-  "duration_s": 233.8,
-  "feeds_total": 24,
-  "feeds_ok": 21,
-  "candidates": 166,
-  "fresh": 78,
-  "drafted": 2,
+  "last_run": "2026-12-20T14:12:54.680996+00:00",
+  "duration_s": 284.6,
+  "feeds_total": 28,
+  "feeds_ok": 25,
+  "candidates": 154,
+  "fresh": 62,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 2,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 26,
-  "rejected": 76,
-  "awaiting_signoff": 11,
+  "articles_fetched": 21,
+  "rejected": 59,
+  "awaiting_signoff": 8,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 10,
-      "ms": 283,
+      "items": 8,
+      "ms": 261,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 10,
-      "ms": 321,
+      "items": 8,
+      "ms": 199,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 5,
-      "ms": 269,
+      "items": 4,
+      "ms": 154,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 4,
-      "ms": 251,
+      "items": 3,
+      "ms": 175,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 12,
-      "ms": 308,
+      "items": 6,
+      "ms": 199,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 8,
-      "ms": 276,
+      "ms": 204,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 12,
-      "ms": 315,
+      "items": 9,
+      "ms": 218,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 11,
-      "ms": 271,
+      "items": 9,
+      "ms": 262,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 11,
-      "ms": 255,
+      "items": 8,
+      "ms": 218,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 8,
-      "ms": 223,
+      "items": 7,
+      "ms": 227,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 10,
-      "ms": 214,
+      "items": 8,
+      "ms": 192,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
-      "items": 11,
-      "ms": 293,
+      "items": 4,
+      "ms": 184,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 12,
-      "ms": 230,
+      "items": 9,
+      "ms": 254,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 11,
-      "ms": 290,
+      "items": 9,
+      "ms": 208,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 12,
-      "ms": 245,
+      "items": 11,
+      "ms": 216,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 388,
+      "ms": 195,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 8,
-      "ms": 201,
+      "items": 5,
+      "ms": 159,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 214,
+      "ms": 153,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
-      "items": 1,
-      "ms": 248,
+      "items": 0,
+      "ms": 141,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 5,
-      "ms": 221,
+      "items": 4,
+      "ms": 234,
       "query": "stan culture"
+    },
+    {
+      "feed": "bing:grief",
+      "ok": true,
+      "items": 6,
+      "ms": 211,
+      "query": "grief fans"
+    },
+    {
+      "feed": "bing:grief:2",
+      "ok": true,
+      "items": 1,
+      "ms": 148,
+      "query": "celebrity death fans"
+    },
+    {
+      "feed": "bing:danger",
+      "ok": true,
+      "items": 10,
+      "ms": 194,
+      "query": "sasaeng fans"
+    },
+    {
+      "feed": "bing:danger:2",
+      "ok": true,
+      "items": 1,
+      "ms": 195,
+      "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 109
+      "ms": 102
     },
     {
       "feed": "vitaminek",
@@ -180,52 +208,53 @@
   ],
   "rejected_sample": [
     {
-      "title": "'Parasocial Relationships' With Celebrities Are Possibly Healthy, Therapists Say",
+      "title": "What Are Parasocial Relationships—And Are They Healthy?",
       "why": "older than the recency gate"
     },
     {
-      "title": "“Parasocial” Announced As Word Of The Year 2025 – Does It Describe You? And Is It Even Hea",
+      "title": "What are parasocial relationships?",
       "why": "older than the recency gate"
     },
     {
-      "title": "Swifties and AI Chatbots Inspire Cambridge Dictionary to Make ‘Parasocial’ the Word of the",
+      "title": "Celebrity Traitors fans demand answers after James Acaster reveals axed scene",
+      "why": "fan complaints about an edited-out clip: TV production news, not one-sided attachment"
+    },
+    {
+      "title": "Melissa Gorga reveals surprising A-lister who’s a fan of her famous sprinkle coffee cake",
       "why": "older than the recency gate"
     },
     {
-      "title": "Cambridge Word of The Year 2025: Know Meaning of the Word “Parasocial”",
+      "title": "Streamer Vanillamace Is ‘Romanticizing’ Everyday Life, Proving That Twitch Doesn’t Have to",
+      "why": "law out of range"
+    },
+    {
+      "title": "Polo G Leaves Fans Confused With Sad Admission About Streamer University",
       "why": "older than the recency gate"
     },
     {
-      "title": "Parasocial is Cambridge Dictionary's 2025 Word of the Year – Here's why",
+      "title": "Drake plans to give away $500K, talk with fans during livestream. Here's how to watch",
+      "why": "Event announcement; no one-sided attachment story"
+    },
+    {
+      "title": "Asmongold Returns To Streaming After Deep Cleaning His House For Girlfriend Kaise, But Fan",
+      "why": "streamer house-cleaning gossip, not a one-sided attachment story"
+    },
+    {
+      "title": "Twitch Issues Apology After Hitting Streamer With 30-Day Ban",
       "why": "older than the recency gate"
     },
     {
-      "title": "Cambridge dictionary's word of the year 2025 is 'parasocial'; Is it inspired by fans' love",
-      "why": "older than the recency gate"
+      "title": "Disney’s Hit Fantasy Adaptation Continues To Dominate Streaming Charts as Fans Await Seaso",
+      "why": "previously binned: ratings report and a BuzzFeed-style quiz tie-in, not a story about attachment"
     },
     {
-      "title": "‘Parasocial’ is Cambridge Dictionary’s Word of the Year 2025",
-      "why": "older than the recency gate"
+      "title": "Your Name Director Officially Returns After 4 Years With New 2027 Anime Movie",
+      "why": "A film announcement with fan anticipation, not a story of one-sided attachment."
     },
     {
-      "title": "Having a “waifu” or “husbando” is not just for single people, study of 1,605 anime fans su",
-      "why": "section out of range"
-    },
-    {
-      "title": "American Idol judge Luke Bryan hurls shocking jab at The Voice frenemy Blake Shelton leavi",
-      "why": "Two celebrities trading stage jabs; crowd cheers are not attachment"
-    },
-    {
-      "title": "‘American Idol’ Reveals Changes Ahead of Season 25—What to Know About Golden Tickets, Earl",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Celebrity Traitors fans demand answers after James Acaster reveals Jerry Hall story",
-      "why": "Fans complaining about an unaired TV scene, not a one-sided attachment story"
-    },
-    {
-      "title": "\"They couldn't even put a single female nominee?\": Fans divided over Streamer of the Year ",
-      "why": "older than the recency gate"
+      "title": "Jujutsu Kaisen Veteran Threatens to Stop Making Anime After AI Manga Videos",
+      "why": "industry dispute over AI-generated anime, not one-sided attachment"
     }
-  ]
+  ],
+  "news_store_items": 156
 }
