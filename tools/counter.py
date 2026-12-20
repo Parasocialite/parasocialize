@@ -34,6 +34,14 @@ BINNED = ROOT / "data" / "binned.json"
 UA = "ParasocializeCounter/2.0 (+https://www.parasocialize.com)"
 TIMEOUT = 15
 QUEUE_CAP = int(os.environ.get("PARASOCIALIZE_QUEUE_CAP", "60"))
+# Go requires a stable x-opencode-session header on requests and a real
+# client User-Agent; a bare python-urllib request is refused (403). One sweep
+# is one session, reused across its model calls for routing/cache continuity.
+SESSION_ID = (os.environ.get("PARASOCIALIZE_SESSION", "").strip()
+              or "ses_" + hashlib.sha1(
+                  ("parasocialize-sweep-"
+                   + datetime.datetime.now(datetime.timezone.utc).isoformat()
+                   ).encode()).hexdigest()[:24])
 
 PROVIDER = os.environ.get("PARASOCIALIZE_PROVIDER", "anthropic").lower()
 KEY = os.environ.get("PARASOCIALIZE_KEY", "").strip()
@@ -363,8 +371,15 @@ def call_model(prompt, want_json=True):
                      "shelf, confidence, headline, one_line, take."},
                     {"role": "user", "content": prompt}],
             }
-            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
-                "Authorization": f"Bearer {KEY}", "content-type": "application/json"})
+            headers = {
+                "Authorization": f"Bearer {KEY}",
+                "content-type": "application/json",
+                "User-Agent": UA,
+            }
+            if "opencode.ai" in url.lower():
+                headers["x-opencode-session"] = SESSION_ID
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers=headers)
         with urllib.request.urlopen(req, timeout=60, context=ssl.create_default_context()) as r:
             data = json.loads(r.read())
         if PROVIDER == "anthropic":
@@ -375,6 +390,13 @@ def call_model(prompt, want_json=True):
         txt = data["choices"][0]["message"].get("content") or "{}"
         m = re.search(r"\{.*\}", txt, re.S)
         return json.loads(m.group(0)) if m else None
+    except urllib.error.HTTPError as ex:
+        try:
+            detail = ex.read().decode("utf-8", "replace")[:400]
+        except Exception:
+            detail = ""
+        sys.stderr.write(f"  model error: HTTP {ex.code}: {detail}\n")
+        return None
     except Exception as ex:
         sys.stderr.write(f"  model error: {str(ex)[:200]}\n")
         return None
