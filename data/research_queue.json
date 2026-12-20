@@ -1,0 +1,7 @@
+{
+ "_note": "AGENT-DRAFTED research queue. ...",
+ "generated": "2026-12-20",
+ "status": "failed",
+ "reason": "topic selection: topic proposal failed: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=5464)",
+ "entries": []
+}
