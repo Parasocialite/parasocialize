@@ -1,0 +1,383 @@
+{
+ "_note": "Shared news candidate store written by tools/newswire.py; fed by editor.py, daily_brief.py and counter.py. Holds publisher URLs, dates, query/group tags, cached article excerpts and desk state/decisions. Capped by age and count.",
+ "schema": 1,
+ "updated": "2026-12-20T14:08:27.881869+00:00",
+ "items": {
+  "c9486eca038a0aaa": {
+   "id": "c9486eca038a0aaa",
+   "url": "https://southlondon.co.uk/uncategorised/parasocial-activity/",
+   "canonical_url": "https://southlondon.co.uk/uncategorised/parasocial-activity",
+   "title": "Parasocial Activity",
+   "publisher": "southlondon",
+   "at": "2026-12-17T06:09:00+00:00",
+   "domain": "southlondon.co.uk",
+   "snippet": "An all-female identifying, working-class creative team Scotland based GALLUS Productions and Silly Mission Productions are thrilled to bring their sellout 2026 Fringe First award-winning show ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "parasocial"
+   ],
+   "editor_queries": [
+    "parasocial"
+   ],
+   "editor_groups": [
+    "The tie itself"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "8f46389b2dbf6401": {
+   "id": "8f46389b2dbf6401",
+   "url": "https://www.wbap.com/2026/12/19/a-friend-for-christmas-the-promise-and-risks-of-ai-companions/",
+   "canonical_url": "https://wbap.com/2026/12/19/a-friend-for-christmas-the-promise-and-risks-of-ai-companions",
+   "title": "A Friend For Christmas? The Promise And Risks Of AI Companions",
+   "publisher": "WBAP",
+   "at": "2026-12-18T23:00:00+00:00",
+   "domain": "wbap.com",
+   "snippet": "Can AI companions ease loneliness? Texas research, family trends, and safety concerns reveal the promise and limits of the technology.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "39a924a60d99e9f5": {
+   "id": "39a924a60d99e9f5",
+   "url": "https://womensagenda.com.au/latest/eds-blog/200000-australian-children-have-used-an-ai-companion-whats-the-harm/",
+   "canonical_url": "https://womensagenda.com.au/latest/eds-blog/200000-australian-children-have-used-an-ai-companion-whats-the-harm",
+   "title": "200,000 Australian children have used an AI companion. What’s the harm?",
+   "publisher": "Women's Agenda",
+   "at": "2026-12-15T15:34:00+00:00",
+   "domain": "womensagenda.com.au",
+   "snippet": "What are AI companions doing to kids, given their entire business model is built around pleasing rather than offering what a child needs?",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion",
+    "chatbot companion"
+   ],
+   "editor_queries": [
+    "AI companion",
+    "chatbot companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "aebc2f4c2151c617": {
+   "id": "aebc2f4c2151c617",
+   "url": "https://www.rapreviews.com/2026/12/ai-voices-hip-hop-and-the-new-wave-of-virtual-companions/",
+   "canonical_url": "https://rapreviews.com/2026/12/ai-voices-hip-hop-and-the-new-wave-of-virtual-companions",
+   "title": "AI Voices, Hip-Hop and the New Wave of Virtual Companions",
+   "publisher": "RapReviews",
+   "at": "2026-12-17T16:00:00+00:00",
+   "domain": "rapreviews.com",
+   "snippet": "The voice synthesis and language models behind AI music also power AI companion apps. These apps let users chat with a virtual character, often with a customisable look, personality and voice. Text ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "f046458b2da3f65c": {
+   "id": "f046458b2da3f65c",
+   "url": "https://www.hellomagazine.com/tags/celebrity-deaths/1/",
+   "canonical_url": "https://hellomagazine.com/tags/celebrity-deaths/1",
+   "title": "Celebrity Deaths News - Page 2",
+   "publisher": "Hello!",
+   "at": "2026-12-18T15:23:00+00:00",
+   "domain": "hellomagazine.com",
+   "snippet": "Kyle was the daughter of Michael Kennedy and Victoria Gifford, and died in her Massachusetts home in September at the age of 42 DeCarla Cain, the wife of Denver Broncos defensive line coach Jamar Cain ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "celebrity death"
+   ],
+   "editor_queries": [
+    "celebrity death"
+   ],
+   "editor_groups": [
+    "Mourning & memory"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "99fef7ba60ea7212": {
+   "id": "99fef7ba60ea7212",
+   "url": "https://www.dojeonmedia.com/post/day-7-the-ultimate-k-pop-christmas-gift-guide-2026-must-have-gifts-every-fan-will-love",
+   "canonical_url": "https://dojeonmedia.com/post/day-7-the-ultimate-k-pop-christmas-gift-guide-2026-must-have-gifts-every-fan-will-love",
+   "title": "[Day 7] The Ultimate K-Pop Christmas Gift Guide 2026: Must-Have Gifts Every Fan Will Love",
+   "publisher": "dojeonmedia.com",
+   "at": "2026-12-18T21:00:00+00:00",
+   "domain": "dojeonmedia.com",
+   "snippet": "Need the perfect Christmas gift for a K-pop fan? From BTS and BLACKPINK albums to official lightsticks, photocards, collectibles, and cute fandom accessories, discover the ultimate K-pop Christmas ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "K-pop fandom"
+   ],
+   "editor_queries": [
+    "K-pop fandom"
+   ],
+   "editor_groups": [
+    "Fans & fandom"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "3bc152fcdee7d082": {
+   "id": "3bc152fcdee7d082",
+   "url": "https://www.ibtimes.co.uk/ai-virtual-influencers-creator-economy-1839390",
+   "canonical_url": "https://ibtimes.co.uk/ai-virtual-influencers-creator-economy-1839390",
+   "title": "The Rise of Virtual Influencers: How AI Is Reshaping Digital Marketing and Online Culture",
+   "publisher": "International Business Times UK",
+   "at": "2026-12-17T05:18:00+00:00",
+   "domain": "ibtimes.co.uk",
+   "snippet": "AI-generated virtual influencers are gaining attention from brands and creators, offering new possibilities for digital marketing while making transparency, authenticity and audience trust ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "virtual influencer"
+   ],
+   "editor_queries": [
+    "virtual influencer"
+   ],
+   "editor_groups": [
+    "Virtual figures"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "8091d2e2420df9e9": {
+   "id": "8091d2e2420df9e9",
+   "url": "https://www.snsinsider.com/press-release/global-virtual-influencer-market",
+   "canonical_url": "https://snsinsider.com/press-release/global-virtual-influencer-market",
+   "title": "Virtual Influencer Market Forecast To 2035, Driven By Generative AI, Social Commerce And Metaverse Retail",
+   "publisher": "snsinsider",
+   "at": "2026-12-15T04:39:00+00:00",
+   "domain": "snsinsider.com",
+   "snippet": "The global Virtual Influencer Market size was valued at USD 8.00 Billion in 2025 and is expected to grow at 40.0% CAGR to reach USD 231.40 Billion by 2035.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "virtual influencer"
+   ],
+   "editor_queries": [
+    "virtual influencer"
+   ],
+   "editor_groups": [
+    "Virtual figures"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "e6f6c88aa2af7c92": {
+   "id": "e6f6c88aa2af7c92",
+   "url": "https://ourculturemag.com/design-virtual-yoga-influencers-for-wellness-brand-campaigns/",
+   "canonical_url": "https://ourculturemag.com/design-virtual-yoga-influencers-for-wellness-brand-campaigns",
+   "title": "Design Virtual Yoga Influencers for Wellness Brand Campaigns",
+   "publisher": "Our Culture Mag",
+   "at": "2026-12-18T07:32:00+00:00",
+   "domain": "ourculturemag.com",
+   "snippet": "Take a breath in for four. Hold it for a moment. Now let it out slowly, and notice that you were probably clenching your jaw before you read this. That small shift is the entire product in wellness ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "virtual influencer"
+   ],
+   "editor_queries": [
+    "virtual influencer"
+   ],
+   "editor_groups": [
+    "Virtual figures"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "4faf49251036edbc": {
+   "id": "4faf49251036edbc",
+   "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
+   "canonical_url": "https://psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests",
+   "title": "Having a “waifu” or “husbando” is not just for single people, study of 1,605 anime fans suggests",
+   "publisher": "PsyPost",
+   "at": "2026-12-19T11:00:00+00:00",
+   "domain": "psypost.org",
+   "snippet": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "parasocial relationships"
+   ],
+   "editor_queries": [
+    "parasocial relationships"
+   ],
+   "editor_groups": [
+    "The tie itself"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "2e816dd4d7b33434": {
+   "id": "2e816dd4d7b33434",
+   "url": "https://bioengineer.org/educational-ai-chatbot-use-linked-to-lower-teen-cognition-scores/",
+   "canonical_url": "https://bioengineer.org/educational-ai-chatbot-use-linked-to-lower-teen-cognition-scores",
+   "title": "Educational AI Chatbot Use Linked to Lower Teen Cognition Scores",
+   "publisher": "BIOENGINEER",
+   "at": "2026-12-15T05:56:00+00:00",
+   "domain": "bioengineer.org",
+   "snippet": "In a cross-sectional study of 780 U.S. adolescents, educational chatbot app use was associated with lower scores on several cognitive measures, but the findings cannot establish cause and effect.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "chatbot companion"
+   ],
+   "editor_queries": [
+    "chatbot companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-20T14:08:27.881869+00:00",
+   "last_seen": "2026-12-20T14:08:27.881869+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  }
+ }
+}

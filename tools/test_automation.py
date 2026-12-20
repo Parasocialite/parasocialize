@@ -52,7 +52,7 @@ def run_counter(tmp, queue, fresh, *, cap=60, key="", classify_fn=None):
     tmp = pathlib.Path(tmp)
     files = {name: tmp / name for name in
              ("queue.json", "reviewed.json", "seen.json", "binned.json",
-              "sweep.json", "shop.json", "feeds.json")}
+              "sweep.json", "shop.json", "feeds.json", "news_candidates.json")}
     jwrite(files["queue.json"], queue)
     jwrite(files["reviewed.json"], {"_note": "test", "items": []})
     jwrite(files["seen.json"], {"ids": {}})
@@ -63,7 +63,7 @@ def run_counter(tmp, queue, fresh, *, cap=60, key="", classify_fn=None):
            counter.SWEEP, counter.SHOP, counter.FEEDS, counter.QUEUE_CAP,
            counter.KEY, counter.PROVIDER, counter.DRYRUN, counter.MODEL,
            counter.sweep_bing, counter.sweeper, counter.fetch_article,
-           counter.classify)
+           counter.classify, counter.NEWS_STORE)
     try:
         counter.DESK = files["queue.json"]
         counter.REVIEWED = files["reviewed.json"]
@@ -72,6 +72,7 @@ def run_counter(tmp, queue, fresh, *, cap=60, key="", classify_fn=None):
         counter.SWEEP = files["sweep.json"]
         counter.SHOP = files["shop.json"]
         counter.FEEDS = files["feeds.json"]
+        counter.NEWS_STORE = files["news_candidates.json"]
         counter.QUEUE_CAP = cap
         counter.KEY = key
         counter.PROVIDER = "anthropic" if key else "none"
@@ -89,7 +90,7 @@ def run_counter(tmp, queue, fresh, *, cap=60, key="", classify_fn=None):
          counter.SWEEP, counter.SHOP, counter.FEEDS, counter.QUEUE_CAP,
          counter.KEY, counter.PROVIDER, counter.DRYRUN, counter.MODEL,
          counter.sweep_bing, counter.sweeper, counter.fetch_article,
-         counter.classify) = old
+         counter.classify, counter.NEWS_STORE) = old
 
 
 def test_queue():

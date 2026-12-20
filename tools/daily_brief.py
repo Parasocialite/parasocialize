@@ -52,6 +52,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 sys.path.insert(0, str(TOOLS))
 import counter as ctr  # noqa: E402  (fetch_article, UA)
+import newswire  # noqa: E402  (shared news candidate store)
 
 DATA = ROOT / "data"
 EDITORIAL = DATA / "editorial_today.json"
@@ -256,15 +257,40 @@ def fetch_wire_sources(ed: dict, day: str, limit: int = 4):
     add(wire[:limit])
     sources, failures = [], []
     text_by_url = {}
+    store = newswire.load_store(newswire.DEFAULT_STORE)
+    fetched_at = now()
+    touched = [False]
+
+    def fetch_one(it):
+        url = str(it.get("url") or "")
+        if not url.startswith(("http://", "https://")):
+            return it, ""
+        if urlparse(url).netloc.lower() == "news.google.com":
+            return it, ""
+        cached = newswire.cached_article(store, url, now=fetched_at,
+                                         max_age_hours=12, min_chars=350)
+        if cached:
+            return it, cached
+        try:
+            text = ctr.fetch_article(url, timeout=12, limit=4200)
+        except Exception:
+            text = ""
+        if newswire.remember_article(store, url, text, now=fetched_at):
+            touched[0] = True
+        return it, text
 
     def run(items):
         if not items:
             return
         with concurrent.futures.ThreadPoolExecutor(
                 max_workers=min(4, len(items))) as ex:
-            for it, text in ex.map(_fetch_one, items):
+            for it, text in ex.map(fetch_one, items):
                 text_by_url[str(it.get("url") or "")] = text
 
+    # Put today's wire items in the shared store if they were not already
+    # there, so fetched text can be reused by the brief and the desk.
+    newswire.merge_items(store, picked, "brief", now=fetched_at, group_key="")
+    touched[0] = True
     run(picked)
     # Today's 20 Dec edition still had Google News redirect links, and a bad
     # publisher day can fail; fall back to fetching real Bing News publisher
@@ -321,6 +347,8 @@ def fetch_wire_sources(ed: dict, day: str, limit: int = 4):
         })
         if len(sources) >= limit:
             break
+    if touched[0]:
+        newswire.save_store(newswire.DEFAULT_STORE, store, now=fetched_at)
     return sources, failures
 
 

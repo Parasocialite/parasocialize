@@ -61,6 +61,7 @@ DATA = ROOT / "data"
 TOOLS = ROOT / "tools"
 sys.path.insert(0, str(TOOLS))
 import atlas  # noqa: E402  (the closed medium list)
+import newswire  # noqa: E402  (shared news candidate store)
 
 EDITORIAL = DATA / "editorial_today.json"
 WAYS_HISTORY = DATA / "ways_history.json"
@@ -108,6 +109,7 @@ WIRE_GROUPS = {
 }
 WIRE_DEFAULT_GROUP = ("The wire", 1)
 WIRE_LIMIT = 6
+WIRE_GROUP_CAPS = {name: cap for name, cap in WIRE_GROUPS.values()}
 # Each group only takes a headline whose own title supports the label: an RSS
 # query for "fan mail" also returns a story about a football fan, and a wire
 # called "Letters & replies" cannot carry that. Empty tuple means any title.
@@ -260,67 +262,45 @@ def _unwrap_bing(link):
     return real or link
 
 
-def fetch_bing_news() -> list[dict]:
-    """Fetch the same RSS angles from Bing News, which returns publisher URLs.
+def fetch_bing_news(persist: bool = True) -> list[dict]:
+    """Fetch the editor's wire queries through the shared newswire path.
 
-    Google News RSS links are news.google.com redirect pages; this site's note
-    says each wire link opens the publisher. Bing's RSS gives the real URL (and
-    often the source name), so the daily wire now stores a link a reader can
-    actually open. If Bing fails or returns too few items, gather_news falls
-    back to Google News RSS as before.
+    Bing returns publisher URLs and RFC 822 dates; newswire unwraps, normalises
+    and merges the results into data/news_candidates.json so the desk and brief
+    share the same candidates. Returns editor-shaped fresh items as before.
     """
-    out = []
-    now = datetime.datetime.now(datetime.timezone.utc)
+    specs = []
     for query, window in QUERIES:
-        days = _window_days(window)
-        url = ("https://www.bing.com/news/search?q="
-               + urllib.parse.quote_plus(query)
-               + "&format=RSS&setmkt=en-US")
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
-            raw = urllib.request.urlopen(req, timeout=15).read()
-            text = raw.decode("utf-8", "replace")
-        except Exception:
+        group = WIRE_GROUPS.get(query, WIRE_DEFAULT_GROUP)[0]
+        specs.append({
+            "query": query,
+            "label": f"editor:{query}",
+            "group": group,
+            "max_age_days": _window_days(window),
+        })
+    now = datetime.datetime.now(datetime.timezone.utc)
+    items, _telemetry = newswire.fetch_bing_queries(specs, now=now)
+    store = newswire.load_store(newswire.DEFAULT_STORE)
+    newswire.merge_items(store, items, "editor", now=now, group_key="group")
+    if persist:
+        newswire.save_store(newswire.DEFAULT_STORE, store, now=now)
+    out = []
+    for n in items:
+        url = str(n.get("url") or "")
+        path = urllib.parse.urlparse(url).path.lower().strip("/")
+        if path in ("", "categories/celebrity-death", "celebrity-death"):
             continue
-        for block in re.findall(r"<item>(.*?)</item>", text, re.S | re.I):
-            t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>",
-                          block, re.S | re.I)
-            l = re.search(r"<link>(.*?)</link>", block, re.S | re.I)
-            p = re.search(r"<pubDate>(.*?)</pubDate>", block, re.S | re.I)
-            src = re.search(r"<News:Source>(.*?)</News:Source>",
-                            block, re.S | re.I)
-            if not (t and l):
-                continue
-            title = plain(t.group(1))
-            link = _unwrap_bing(html.unescape(l.group(1).strip()))
-            publisher = plain(src.group(1)) if src else ""
-            if publisher:
-                for sep in (" - ", " | ", " — ", " – "):
-                    suffix = sep + publisher
-                    if title.endswith(suffix):
-                        title = title[:-len(suffix)].strip()
-                        break
-            if not title or not link.startswith("http"):
-                continue
-            host = urllib.parse.urlparse(link).netloc.lower()
-            if host in ("www.msn.com", "msn.com", "news.google.com",
-                        "www.bing.com", "bing.com"):
-                continue
-            # A bare tag/category landing page is not a news story.
-            path = urllib.parse.urlparse(link).path.lower().strip("/")
-            if path in ("", "categories/celebrity-death", "celebrity-death"):
-                continue
-            when = parse_pubdate(p.group(1)) if p else None
-            if when and (now - when).days > days + 1:
-                continue
-            out.append({"title": title, "url": link,
-                        "publisher": publisher,
-                        "at": when.isoformat() if when else "",
-                        "query": query})
+        out.append({
+            "title": n.get("title") or "",
+            "url": url,
+            "publisher": n.get("publisher") or "",
+            "at": n.get("at") or "",
+            "query": n.get("query") or "",
+        })
     seen, uniq = set(), []
     for n in sorted(out, key=lambda x: x["at"], reverse=True):
         key = re.sub(r"\W+", "", n["title"].lower())[:80]
-        if key in seen:
+        if not key or key in seen:
             continue
         seen.add(key)
         uniq.append(n)
@@ -388,18 +368,23 @@ def queue_news() -> list[dict]:
     return out
 
 
-def gather_news() -> tuple[list[dict], str]:
-    live = fetch_bing_news()
-    if len(live) >= 4:
-        # Bing returns real publisher URLs, so prefer it alone once it has
-        # enough items to run the wire. Falling back to Google at only 3-5
-        # items would silently reintroduce news.google.com redirect links.
-        return live[:80], "bing-news-rss"
+def gather_news(dry: bool = False) -> tuple[list[dict], str]:
+    live = fetch_bing_news(persist=not dry)
+    store = newswire.load_store(newswire.DEFAULT_STORE)
+    now = datetime.datetime.now(datetime.timezone.utc)
+    windows = {q: _window_days(w) for q, w in QUERIES}
+    merged = newswire.editor_candidates(store, now, windows, limit=120)
+    if not merged:
+        merged = live
+    if len(merged) >= 4:
+        # Shared store already includes today's editor queries plus any desk
+        # candidates mapped to a wire group; all links are publisher URLs.
+        return merged[:80], "shared-newswire"
     fallback = fetch_google_news()
-    live = live + [n for n in fallback
-                   if n["url"] not in {x["url"] for x in live}]
+    seen_urls = {x["url"] for x in merged}
+    live = merged + [n for n in fallback if n["url"] not in seen_urls]
     if len(live) >= 4:
-        return live[:80], "bing+google-news-rss"
+        return live[:80], "shared-newswire+google-news-rss"
     fallback = queue_news()
     return (live + fallback)[:80], ("news+queue" if live
                                     else "queue-fallback")
@@ -868,8 +853,12 @@ def choose_wire(news, wire_days, feature_lists, today, limit=WIRE_LIMIT):
             continue
         if url in seen_urls or _norm_title(title) in seen_titles:
             continue
-        group, cap = WIRE_GROUPS.get(str(n.get("query") or ""),
-                                     WIRE_DEFAULT_GROUP)
+        gfield = str(n.get("group") or "")
+        if gfield in WIRE_GROUP_CAPS:
+            group, cap = gfield, WIRE_GROUP_CAPS[gfield]
+        else:
+            group, cap = WIRE_GROUPS.get(str(n.get("query") or ""),
+                                         WIRE_DEFAULT_GROUP)
         low = title.lower()
         if any(b in low for b in WIRE_BAD):
             continue
@@ -1195,7 +1184,7 @@ def build(today, refresh=False, dry=False):
     if not thoughts:
         raise SystemExit("editor: data/practices.json has no practices")
 
-    news, source = gather_news()
+    news, source = gather_news(dry=dry)
     # A refresh of today's edition must be stable: the day being replaced is
     # not "the past" and must not push the chooser away from the selection it
     # made earlier today. Previous days still count.

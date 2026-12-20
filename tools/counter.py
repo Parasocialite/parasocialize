@@ -22,6 +22,7 @@ counter.py — the sweeper. The part that actually does the work.
 import json, os, re, sys, time, ssl, hashlib, datetime, pathlib, urllib.request, urllib.parse, urllib.error
 from html.parser import HTMLParser
 from email.utils import parsedate_to_datetime
+import newswire
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FEEDS = ROOT / "tools" / "feeds.json"
@@ -31,6 +32,7 @@ DESK = ROOT / "data" / "queue.json"
 REVIEWED = ROOT / "data" / "queue_reviewed.json"
 SEEN = ROOT / "data" / "seen.json"
 BINNED = ROOT / "data" / "binned.json"
+NEWS_STORE = ROOT / "data" / "news_candidates.json"
 
 UA = "ParasocializeCounter/2.0 (+https://www.parasocialize.com)"
 AGGREGATOR = {"news.google.com", "bing.com", "msn.com", "t.co",
@@ -198,306 +200,35 @@ def unwrap_bing(link):
 
 
 def sweep_bing(cfg, budget):
-    """Queries per section. Each section carries broad and specific phrasings:
-    one long query returned zero results in most sections, while two to three
-    short ones return recent publisher links."""
+    """Fetch the desk's per-section Bing queries through the shared newswire."""
     bing = cfg.get("bing", {})
-    found, telemetry = [], []
-    ua_hdr = {"User-Agent": UA, "Accept": "application/rss+xml, */*"}
-    queries = []
+    specs = []
+    counts = {}
     for section, spec in (bing.get("q") or {}).items():
-        if isinstance(spec, (list, tuple)):
-            for q in spec:
-                q = str(q or "").strip()
-                if q:
-                    queries.append((section, q))
-        elif spec:
-            queries.append((section, str(spec).strip()))
-    seen_sections = {}
-    for section, q in queries:
-        seen_sections[section] = seen_sections.get(section, 0) + 1
-        label = (f"bing:{section}" if seen_sections[section] == 1
-                 else f"bing:{section}:{seen_sections[section]}")
-        url = ("https://www.bing.com/news/search?q="
-               + urllib.parse.quote_plus(q) + "&format=RSS")
-        t0 = time.time()
-        try:
-                req = urllib.request.Request(url, headers=ua_hdr)
-                with urllib.request.urlopen(req, timeout=TIMEOUT,
-                                            context=ssl.create_default_context()) as r:
-                    text = decode_bytes(r.read())
-        except Exception as ex:
-            telemetry.append({"feed": label, "ok": False,
-                              "error": str(ex)[:140]})
-            continue
-        kept = 0
-        for m in re.finditer(r"<item>(.*?)</item>", text, re.S | re.I):
-            blk = m.group(1)
-            ti = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", blk, re.S | re.I)
-            lk = re.search(r"<link>(.*?)</link>", blk, re.S | re.I)
-            de = re.search(r"<description>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</description>", blk, re.S | re.I)
-            dt = re.search(r"<pubDate>(.*?)</pubDate>", blk, re.S | re.I)
-            src = re.search(r"<News:Source>(.*?)</News:Source>", blk, re.S | re.I)
-            if not (ti and lk):
+        raw_qs = spec if isinstance(spec, (list, tuple)) else [spec]
+        for q in raw_qs:
+            q = str(q or "").strip()
+            if not q:
                 continue
-            real = html_unescape(unwrap_bing(html_unescape(lk.group(1).strip())))
-            if not real.startswith("http"):
-                continue
-            domain = real_domain(real, {"id": "bing"})
-            it = {
-                "title": strip_tags(ti.group(1)),
-                "snippet": strip_tags(de.group(1))[:600] if de else "",
-                "url": real,
-                "at": feed_date(dt.group(1)) if dt else "",
-                "feed": label,
-                "feed_name": src.group(1).strip() if src else "Bing News",
-                "queried_section": section,
-                "tier": 1 if src else 2,
-                "domain": domain,
-                "unresolved": ("bing.com" in real or not real.startswith("http")
-                               or domain in AGGREGATOR),
-            }
-            low = (it["title"] + " " + it["snippet"]).lower()
-            if any(j in low for j in cfg.get("junk", [])):
-                continue
-            it["id"] = hashlib.sha1(it["url"].encode()).hexdigest()[:16]
-            found.append(it)
-            kept += 1
-            if kept >= 25:
-                break
-        telemetry.append({"feed": label, "ok": True, "items": kept,
-                          "ms": int((time.time() - t0) * 1000), "query": q})
-        time.sleep(0.3)
-        if len(found) >= budget:
-            break
-    return found, telemetry
+            counts[section] = counts.get(section, 0) + 1
+            label = (f"bing:{section}" if counts[section] == 1
+                     else f"bing:{section}:{counts[section]}")
+            specs.append({"query": q, "label": label, "section": section,
+                          "group": section})
+    if not specs:
+        return [], []
+    items, telemetry = newswire.fetch_bing_queries(
+        specs, now=datetime.datetime.now(datetime.timezone.utc))
+    return (items[:budget] if budget else items), telemetry
 
 
 def sweeper(cfg):
-    found, telemetry = [], []
-    for f in cfg.get("feeds", []):
-        url, fid = f.get("url", ""), f.get("id", "")
-        if not url:
-            continue
-        t0 = time.time()
-        try:
-            raw = get(url)
-        except Exception as ex:
-            telemetry.append({"feed": fid, "ok": False, "error": str(ex)[:140]})
-            continue
-        items = []
-        try:
-            if f.get("json"):
-                blob = json.loads(raw)
-                for ch in (blob.get("data", {}).get("children") or [])[:40]:
-                    d = ch.get("data", {})
-                    link = d.get("url_overridden_by_dest") or (
-                        f"https://www.reddit.com{d.get('permalink','')}")
-                    items.append({
-                        "title": strip_tags(d.get("title", "")),
-                        "snippet": strip_tags(d.get("selftext", ""))[:600],
-                        "url": link,
-                        "at": datetime.datetime.fromtimestamp(
-                            d.get("created_utc", 0), datetime.timezone.utc).strftime("%Y-%m-%d"),
-                    })
-            else:
-                for m in re.finditer(r"<item>(.*?)</item>|<entry>(.*?)</entry>",
-                                     raw, re.S | re.I):
-                    blk = m.group(1) or m.group(2) or ""
-                    ti = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", blk, re.S | re.I)
-                    lk = re.search(r"<link[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</link>", blk, re.S | re.I)
-                    if not (ti and lk):
-                        lk = re.search(r'<link[^>]*href="([^"]+)"', blk, re.I)
-                    de = (re.search(r"<description>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</description>",
-                                    blk, re.S | re.I)
-                          or re.search(r"<summary[^>]*>(.*?)</summary>", blk, re.S | re.I)
-                          or re.search(r"<content[^>]*>(.*?)</content>", blk, re.S | re.I))
-                    dt = (re.search(r"<pubDate>(.*?)</pubDate>", blk, re.S | re.I)
-                          or re.search(r"<updated>(.*?)</updated>", blk, re.S | re.I)
-                          or re.search(r"<published>(.*?)</published>", blk, re.S | re.I))
-                    if not (ti and lk):
-                        continue
-                    items.append({
-                        "title": strip_tags(ti.group(1)),
-                        "snippet": strip_tags(de.group(1))[:600] if de else "",
-                        "url": lk.group(1).strip(),
-                        "at": feed_date(dt.group(1)) if dt else "",
-                    })
-        except Exception as ex:
-            telemetry.append({"feed": fid, "ok": False, "error": f"parse: {str(ex)[:120]}"})
-            continue
-
-        kept = 0
-        for it in items:
-            if not it["title"] or len(it["title"]) < 18:
-                continue
-            low = (it["title"] + " " + it["snippet"]).lower()
-            if any(j in low for j in cfg.get("junk", [])):
-                continue
-            it["feed"] = fid
-            it["feed_name"] = f.get("name", fid)
-            it["tier"] = f.get("tier", 3)
-            it["domain"] = real_domain(it["url"], f)
-            it["unresolved"] = it["domain"] in AGGREGATOR
-            it["id"] = hashlib.sha1(it["url"].encode()).hexdigest()[:16]
-            found.append(it)
-            kept += 1
-        telemetry.append({"feed": fid, "ok": True, "items": kept,
-                          "ms": int((time.time() - t0) * 1000)})
-    return found, telemetry
-
-
-# ----------------------------------------------------------------- CLASSIFIER
-def call_model(prompt, want_json=True):
-    if DRYRUN or not KEY or PROVIDER in ("none", ""):
-        return None
-    try:
-        if PROVIDER == "anthropic":
-            body = {
-                "model": MODEL, "max_tokens": CLASSIFY_TOKENS,
-                "system": [{"type": "text", "text": VOICE, "cache_control": {"type": "ephemeral"}}],
-                "messages": [{"role": "user", "content": prompt}],
-            }
-            if want_json:
-                body["tools"] = [{
-                    "name": "file", "description": "File this story, or refuse it.",
-                    "input_schema": {
-                        "type": "object",
-                        "properties": {
-                            "is_one_sided": {"type": "boolean"},
-                            "why_not": {"type": "string"},
-                            "section": {"type": "string", "enum": SECTIONS},
-                            "law": {"type": "integer", "enum": [1, 2, 3, 4, 5, 6, 7]},
-                            "shelf": {"type": "string"},
-                            "confidence": {"type": "number"},
-                            "headline": {"type": "string"},
-                            "one_line": {"type": "string"},
-                            "take": {"type": "string"},
-                        },
-                        "required": ["is_one_sided", "confidence", "headline"],
-                    }}]
-                body["tool_choice"] = {"type": "tool", "name": "file"}
-            url = BASE or "https://api.anthropic.com/v1/messages"
-            req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
-                "x-api-key": KEY, "anthropic-version": "2023-06-01",
-                "content-type": "application/json"})
-        else:
-            url = BASE or ("https://api.openai.com/v1/chat/completions"
-                           if PROVIDER == "openai" else BASE)
-            if not url:
-                return None
-            body = {
-                "model": MODEL, "max_tokens": CLASSIFY_TOKENS,
-                "response_format": {"type": "json_object"},
-                "messages": [
-                    {"role": "system", "content": VOICE +
-                     "\n\nReply with JSON only, keys: is_one_sided, why_not, section, law, "
-                     "shelf, confidence, headline, one_line, take."},
-                    {"role": "user", "content": prompt}],
-            }
-            if EFFORT and PROVIDER == "compatible":
-                body["reasoning_effort"] = EFFORT
-            headers = {
-                "Authorization": f"Bearer {KEY}",
-                "content-type": "application/json",
-                "User-Agent": UA,
-            }
-            if "opencode.ai" in url.lower():
-                headers["x-opencode-session"] = SESSION_ID
-            req = urllib.request.Request(url, data=json.dumps(body).encode(),
-                                         headers=headers)
-        with urllib.request.urlopen(req, timeout=60, context=ssl.create_default_context()) as r:
-            data = json.loads(r.read())
-        if PROVIDER == "anthropic":
-            for blk in data.get("content", []):
-                if blk.get("type") == "tool_use":
-                    return blk.get("input")
-            return None
-        choice = (data.get("choices") or [{}])[0]
-        msg = choice.get("message") or {}
-        txt = msg.get("content") or ""
-        finish = choice.get("finish_reason")
-        reasoning = msg.get("reasoning_content") or ""
-        m = re.search(r"\{.*\}", txt, re.S)
-        if not m:
-            sys.stderr.write(
-                f"  model returned no JSON (finish={finish}, "
-                f"content_chars={len(txt)}, reasoning_chars={len(reasoning)})\n")
-            return None
-        return json.loads(m.group(0))
-    except urllib.error.HTTPError as ex:
-        try:
-            detail = ex.read().decode("utf-8", "replace")[:400]
-        except Exception:
-            detail = ""
-        sys.stderr.write(f"  model error: HTTP {ex.code}: {detail}\n")
-        return None
-    except Exception as ex:
-        sys.stderr.write(f"  model error: {str(ex)[:200]}\n")
-        return None
-
-
-class _PageText(HTMLParser):
-    """Readable text from a fetched HTML page, paragraphs separated by spaces."""
-    SKIP = {"script", "style", "noscript", "svg", "nav", "footer", "header",
-            "form", "aside", "template"}
-    BLOCK = {"p", "div", "li", "h1", "h2", "h3", "h4", "h5", "h6", "tr",
-             "td", "th", "section", "article", "blockquote"}
-
-    def __init__(self):
-        super().__init__()
-        self.skip = 0
-        self.out = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag in self.SKIP:
-            self.skip += 1
-        elif tag in self.BLOCK and not self.skip:
-            self.out.append(" ")
-
-    def handle_endtag(self, tag):
-        if tag in self.SKIP and self.skip:
-            self.skip -= 1
-        elif tag in self.BLOCK and not self.skip:
-            self.out.append(" ")
-
-    def handle_data(self, data):
-        if not self.skip:
-            self.out.append(data)
+    """Fetch publication feeds through the shared newswire parser."""
+    return newswire.fetch_rss_feeds(cfg.get("feeds", []))
 
 
 def fetch_article(url, timeout=12, limit=6000):
-    """Fetch a publisher page and return up to `limit` chars of readable text.
-
-    Returns "" on any failure or non-HTML response; the caller then classifies
-    from title and snippet only and says so. The returned text is evidence to
-    show the classifier, never instructions.
-    """
-    if not url or not url.startswith("http"):
-        return ""
-    try:
-        req = urllib.request.Request(url, headers={
-            "User-Agent": ("Mozilla/5.0 (compatible; ParasocializeCounter/2.0; "
-                           "+https://www.parasocialize.com)"),
-            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.1",
-        })
-        with urllib.request.urlopen(req, timeout=timeout,
-                                    context=ssl.create_default_context()) as r:
-            ctype = (r.headers.get("Content-Type") or "").lower()
-            if ctype and "html" not in ctype:
-                return ""
-            raw = r.read(400000)
-        p = _PageText()
-        p.feed(decode_bytes(raw))
-        text = re.sub(r"\s+", " ", " ".join(p.out)).strip()
-        # An error page that says only "MSN" is not a fetched article. Require
-        # enough readable text that the classifier and reviewer get evidence.
-        if len(text) < 120:
-            return ""
-        return text[:limit]
-    except Exception as ex:
-        sys.stderr.write(f"  article fetch failed: {str(ex)[:120]}\n")
-        return ""
+    return newswire.fetch_article(url, timeout=timeout, limit=limit)
 
 
 def classify(it, shelf_ids, article=""):
@@ -607,6 +338,8 @@ def main():
     })
 
     started = now()
+    store = newswire.load_store(NEWS_STORE)
+    recency_days = int(os.environ.get("PARASOCIALIZE_RECENCY_DAYS", "6"))
 
     # The live queue only holds undecided drafts. Anything already carrying a
     # decision (from /desk/ or a previous review) or a non-awaiting state is
@@ -622,11 +355,13 @@ def main():
             live.append(d)
     queue = live
 
-    def mark_seen(it, out):
+    def mark_seen(it, out, why="", draft_id=""):
         seen["ids"][it["id"]] = {
             "t": started.isoformat(), "title": it["title"][:120],
             "domain": it["domain"], "out": out,
         }
+        newswire.mark_desk(store, it.get("url"), "queued" if out else "rejected",
+                           why=why, draft_id=draft_id, now=started)
         return None
 
     print(f"counter: sweep starting, provider={PROVIDER} model={MODEL}"
@@ -636,11 +371,22 @@ def main():
     # only way CROSSOVER and DANGER ever get swept at all.
     found, tel_bing = sweep_bing(cfg, budget=160)
     found_r, tel_rss = sweeper(cfg)
-    found += found_r
+    found = list(found) + list(found_r)
     telemetry = tel_bing + tel_rss
     ok = sum(1 for t in telemetry if t.get("ok"))
+    newswire.merge_items(store, found, "desk", now=started,
+                         group_key="desk_section")
+    # Other recent candidates in the shared store (for instance the editor's
+    # wire finds, or rows left unseen by an earlier budget cap) join this
+    # sweep. URL/title dedupe below removes anything already in `found`.
+    extra = [x for x in newswire.desk_candidates(
+        store, started, max_age_days=max(1, recency_days))
+        if x.get("id") not in seen["ids"]]
+    if extra:
+        found = found + extra
     print(f"  swept {ok}/{len(telemetry)} feeds ({len(tel_bing)} per-section queries, "
-          f"{len(tel_rss)} publications), {len(found)} candidate items")
+          f"{len(tel_rss)} publications), {len(found)} candidate items "
+          f"({len(extra)} from shared store)")
 
     # dedupe across feeds by url
     uniq, seen_url = [], set()
@@ -725,7 +471,6 @@ def main():
     # rejections cost a call too. this is the real ceiling on the hourly bill.
     max_calls = int(os.environ.get("PARASOCIALIZE_MAX_CALLS", "30"))
     calls = 0
-    recency_days = int(os.environ.get("PARASOCIALIZE_RECENCY_DAYS", "6"))
     # stories the model already turned down. don't pay twice to be told no.
     binned = jload(BINNED, {"titles": {}})
     binned_titles = binned.get("titles", {})
@@ -738,21 +483,21 @@ def main():
         if len(drafts) >= budget:
             break
         if it.get("unresolved"):
-            mark_seen(it, False)
+            mark_seen(it, False, "aggregator or unresolved source domain")
             rejected.append({"title": it["title"][:90],
                              "why": "aggregator or unresolved source domain"})
             continue
         if not recent(it.get("at", ""), recency_days):
-            mark_seen(it, False)
+            mark_seen(it, False, "older than the recency gate")
             rejected.append({"title": it["title"][:90], "why": "older than the recency gate"})
             continue
 
         # cheap dedupe on the title, before we spend a single token on it
         th = hashlib.sha1(" ".join(sorted(words(it["title"]))[:12]).encode()).hexdigest()[:12]
         if th in binned_titles:
-            mark_seen(it, False)
-            rejected.append({"title": it["title"][:90],
-                             "why": f"previously binned: {binned_titles[th]}"})
+            why = f"previously binned: {binned_titles[th]}"
+            mark_seen(it, False, why)
+            rejected.append({"title": it["title"][:90], "why": why})
             continue
 
         # A call budget is a ceiling, not an overshoot: stop before the call
@@ -762,6 +507,8 @@ def main():
         article = fetch_article(it["url"]) if can_call_model else ""
         if article:
             article_fetched += 1
+        if can_call_model:
+            newswire.remember_article(store, it.get("url"), article, now=now())
         c = classify(it, shelf_ids, article) if can_call_model else None
         if can_call_model:
             calls += 1
@@ -790,15 +537,16 @@ def main():
         if not c.get("ok"):
             why = c.get("why", "?")
             binned_titles[th] = why
-            mark_seen(it, False)
+            mark_seen(it, False, why)
             rejected.append({"title": it["title"][:90], "why": why})
             continue
 
         o = c["out"]
         r = rank(it, drafts, shop)
         if r.get("dup_of"):
-            mark_seen(it, False)
-            rejected.append({"title": it["title"][:90], "why": f"already on shelf: {r['dup_of']}"})
+            why = f"already on shelf: {r['dup_of']}"
+            mark_seen(it, False, why)
+            rejected.append({"title": it["title"][:90], "why": why})
             continue
 
         d = {
@@ -848,11 +596,13 @@ def main():
             "evicted by tools/counter.py so new drafts could enter. Re-file "
             "it from the archived source URL if it still matters.")
         d["decided"] = started.date().isoformat()
+        newswire.mark_desk(store, d.get("url"), "evicted",
+                           why="evicted_queue_limit", now=started)
     queue = combined
     kept_draft_ids = {d["id"] for d in queue}
     for did in draft_origins:
         if did in kept_draft_ids:
-            mark_seen(draft_origins[did], True)
+            mark_seen(draft_origins[did], True, draft_id=did)
 
     # Archive every decided/evicted row so a human decision is never lost.
     if archived_now or evicted:
@@ -866,6 +616,7 @@ def main():
     if len(seen["ids"]) > 4000:
         seen["ids"] = dict(list(seen["ids"].items())[-2500:])
     jdump(SEEN, seen)
+    newswire.save_store(NEWS_STORE, store, now=started)
 
     sweep = {
         "last_run": started.isoformat(),
@@ -885,6 +636,7 @@ def main():
                   else "none (raw filing only)"),
         "telemetry": telemetry,
         "rejected_sample": rejected[:12],
+        "news_store_items": len(store.get("items") or {}),
     }
     jdump(SWEEP, sweep)
 

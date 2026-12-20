@@ -192,6 +192,40 @@ def main() -> int:
         except Exception as ex:
             bad.append(f"locator_queue.json could not be validated: {str(ex)[:120]}")
 
+    # Shared news candidate store: structural checks and mirror consistency.
+    ns = load("news_candidates.json", {})
+    if ns:
+        try:
+            items = ns.get("items") if isinstance(ns, dict) else None
+            if not isinstance(items, dict):
+                bad.append("news_candidates.json has no items map")
+            else:
+                seen_canon = set()
+                for key, it in items.items():
+                    if not isinstance(it, dict):
+                        bad.append(f"news store item {key!r} is not an object")
+                        continue
+                    for field in ("url", "canonical_url", "title", "source",
+                                  "first_seen", "last_seen"):
+                        if not it.get(field):
+                            bad.append(f"news store item {key!r} missing {field}")
+                            break
+                    st = it.get("desk_state")
+                    if st not in ("", "queued", "rejected", "evicted", None):
+                        bad.append(f"news store item {key!r} has unknown desk_state {st!r}")
+                    fs = it.get("fetch_status")
+                    if fs not in ("", "ok", "failed", None):
+                        bad.append(f"news store item {key!r} has unknown fetch_status {fs!r}")
+                    can = it.get("canonical_url")
+                    if can:
+                        if can in seen_canon:
+                            bad.append(f"news store duplicate canonical_url {can!r}")
+                        seen_canon.add(can)
+                if not items:
+                    warn.append("news_candidates.json is empty")
+        except Exception as ex:
+            bad.append(f"news_candidates.json could not be validated: {str(ex)[:120]}")
+
     for w in warn:
         print(f"  warn {w}")
     if bad:
