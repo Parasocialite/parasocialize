@@ -722,12 +722,19 @@ def update_page_lastmod(root=ROOT, now=None, seed=None, path=PAGE_LASTMOD):
             raw = f.read_bytes()
         except OSError:
             continue
-        # Relative story age ("today" / "3d ago") ticks every day; a change in
-        # that label alone is not a content edit.
-        norm = re.sub(rb"(?:\xc2\xb7|&middot;|\xb7) (?:today|\d+d ago)", b" - age", raw)
+        # Line endings differ between a Windows checkout (CRLF) and the Linux
+        # runner (LF). Normalise to LF before hashing so the same page does not
+        # look newly edited on every platform and reset every lastmod.
+        raw_lf = raw.replace(b"\r\n", b"\n")
+        norm = re.sub(rb"(?:\xc2\xb7|&middot;|\xb7) (?:today|\d+d ago)", b" - age", raw_lf)
         h = hashlib.sha256(norm).hexdigest()
         old = prev.get(rel) or {}
-        if old.get("hash") == h and old.get("lastmod"):
+        # Migration: hashes written before line-ending normalisation were taken
+        # over CRLF on Windows. If the only difference is EOL, keep the date.
+        legacy_norm = re.sub(rb"(?:\xc2\xb7|&middot;|\xb7) (?:today|\d+d ago)",
+                             b" - age", raw)
+        legacy_h = hashlib.sha256(legacy_norm).hexdigest()
+        if (old.get("hash") == h or old.get("hash") == legacy_h) and old.get("lastmod"):
             lm = old["lastmod"]
         elif old:
             lm = today
