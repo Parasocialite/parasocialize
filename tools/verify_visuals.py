@@ -162,6 +162,73 @@ def main() -> int:
     if "viz-node[data-node]" not in js_text:
         bad.append("vitality.js lost the card-to-node hook")
 
+    # --- real-person photograph policy ----------------------------------
+    # A record marked depiction="person" may appear only on its own entry
+    # hero, its own story article photo, or /credits/, and every one of those
+    # appearances must sit inside the subdued block. Any leak onto a card,
+    # feature, section front, hub, redirect page, XML feed or social/meta
+    # image is a failure. This is the post-tier enforcement of img_for()'s
+    # default displacement in build_cards.py and local_image_abs() in
+    # discovery.py.
+    manifest = json.loads((ROOT / "data" / "images.json")
+                          .read_text(encoding="utf-8"))
+    person = {}
+    for it in manifest.get("items") or []:
+        if it.get("depiction") == "person" and it.get("local"):
+            loc = pathlib.Path(str(it["local"])).as_posix()
+            stem = pathlib.Path(loc).stem
+            person[str(it.get("slug"))] = re.compile(
+                r"img/(?:editorial|distilled)/" + re.escape(stem)
+                + r"\.(?:jpe?g|png|webp)",
+                re.I)
+            if not (ROOT / loc).exists():
+                bad.append(f"person image record {it.get('slug')}: missing file {loc}")
+    if not person:
+        bad.append("no image records carry depiction='person' (policy table lost)")
+    scan = sorted(list(DIST.rglob("*.html")) + list(DIST.rglob("*.xml")))
+    for p in scan:
+        rel = p.relative_to(DIST).as_posix()
+        t = read(p)
+        for slug, pat in person.items():
+            if not pat.search(t):
+                continue
+            if rel == f"encyclopedia/{slug}.html":
+                stripped = re.sub(
+                    r'<figure class="ent-hero subdued">.*?</figure>', "",
+                    t, flags=re.S)
+            elif rel == f"radar/{slug}.html":
+                stripped = re.sub(
+                    r'<figure class="fig article-photo subdued">.*?</figure>', "",
+                    t, flags=re.S)
+            elif rel == "credits/index.html":
+                stripped = re.sub(
+                    r'<li class="cr subdued">.*?</li>', "", t, flags=re.S)
+            else:
+                stripped = t
+            if pat.search(stripped):
+                bad.append(f"{rel}: real-person photograph {pat.pattern} appears "
+                           f"outside a subdued documentary figure")
+    # Every existing entry page for a marked record must actually show it in
+    # the subdued hero (a display regression that dropped the photo would
+    # otherwise pass the leak test by showing nothing).
+    for slug, pat in person.items():
+        page = DIST / "encyclopedia" / f"{slug}.html"
+        if page.is_file():
+            t = read(page)
+            ok_hero = any(pat.search(m.group(0)) for m in re.finditer(
+                r'<figure class="ent-hero subdued">.*?</figure>', t, re.S))
+            if not ok_hero:
+                bad.append(f"encyclopedia/{slug}.html: marked person photo is not "
+                           f"in a subdued entry hero")
+        story = DIST / "radar" / f"{slug}.html"
+        if story.is_file():
+            t = read(story)
+            ok_fig = any(pat.search(m.group(0)) for m in re.finditer(
+                r'<figure class="fig article-photo subdued">.*?</figure>', t, re.S))
+            if not ok_fig:
+                bad.append(f"radar/{slug}.html: marked story photo is not in a "
+                           f"subdued article figure")
+
     # --- the functions themselves ---------------------------------------
     e = [{"entry": "replika"}, {"entry": "tay"}]
     c1 = visuals.edition_cover(e, "probe", "2026-12-19")

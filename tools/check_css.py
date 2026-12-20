@@ -199,6 +199,8 @@ CONDITIONAL = {
     ".daily-brief-read": "front-page summary of today's grounded brief when ok",
     ".daily-brief-read h3": "the brief headline in the front-page summary",
     ".daily-brief-read p": "copy inside the front-page summary of the brief",
+    ".fdoor-art img": "rendered only when a feature door resolves a non-person image",
+    ".moment-art img": "rendered only when a moment resolves a non-person image",
 }
 
 

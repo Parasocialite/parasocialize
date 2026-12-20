@@ -340,8 +340,15 @@ def _manifest_map(manifest):
             if isinstance(i, dict)}
 
 
-def local_image_abs(manifest, slug):
+def local_image_abs(manifest, slug, allow_person=False):
+    """Absolute URL for a local image record, or "" if it cannot be shared.
+
+    Open Graph / JSON-LD images are promotional slots, so records marked as
+    depicting real people are displaced here as they are on cards.
+    """
     it = _manifest_map(manifest).get(slug) or {}
+    if it.get("depiction") == "person" and not allow_person:
+        return ""
     local = str(it.get("local") or "").strip()
     if local and (ROOT / local).exists():
         if local.startswith("http"):

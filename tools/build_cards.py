@@ -440,6 +440,10 @@ def cover(c, sections, manifest=None, depth=1):
     it is a licence obligation, not decoration, and it lives on the article page
     and on /credits/ where there is room to be read.
     """
+    # Sourced photographs of real people are not used on story cards: they are
+    # displaced to the documentary surfaces (the entry page, the story page and
+    # /credits/), where the caption and credit carry them. A card falls back to
+    # a non-person section photograph, then to no picture at all.
     f = img_for(manifest or {}, c.get("slug"), depth) or \
         img_aisle(manifest or {}, c.get("section"), depth)
     if not f:
@@ -648,10 +652,14 @@ def build_card(c, sections, laws, shelf, data, manifest=None):
     # own photograph is discharged: same picture, at size, captioned with what is
     # actually in the frame, linked to wherever it came from. A story with no
     # photograph of its own borrows its section's, and says so by being marked.
-    own = img_for(manifest, c.get("slug"), d)
+    # A story's own photograph that depicts real people is still evidence for
+    # this report, so it stays here in the subdued archival treatment; the card
+    # face and index cards displace it.
+    own = img_for(manifest, c.get("slug"), d, allow_person=True)
     article_photo = ""
     if own:
-        article_photo = fig(manifest, c.get("slug"), d, "article-photo")
+        article_photo = fig(manifest, c.get("slug"), d, "article-photo",
+                            allow_person=True)
     else:
         sec = f"aisle-{c.get('section')}"
         if img_for(manifest, sec, d):
@@ -1452,7 +1460,10 @@ def build_credits(data, manifest):
     r = root(1)
     rows = []
     for it in manifest.get("items", []):
-        f = img_for(manifest, it.get("slug"), 1)
+        # A portrait of a real person stays here because attribution is a
+        # licence condition, but its thumbnail is subdued rather than a gallery
+        # card; the person-image policy keeps it out of decorative slots.
+        f = img_for(manifest, it.get("slug"), 1, allow_person=True)
         if not f:
             continue
         src = it.get("src") or {}
@@ -1469,8 +1480,9 @@ def build_credits(data, manifest):
         page = f.get("page", "#")
         link = (f'<a href="{esc(page)}" target="_blank" rel="noopener nofollow">'
                 f'{esc(f["credit"])}</a>') if page != "#" else esc(f["credit"])
+        row_cls = "cr subdued" if f.get("depiction") == "person" else "cr"
         rows.append(
-            f'<li class="cr"><a class="cr-thumb" href="{esc(page)}" target="_blank" '
+            f'<li class="{row_cls}"><a class="cr-thumb" href="{esc(page)}" target="_blank" '
             f'rel="noopener nofollow"><img src="{esc(f["path"])}" alt="" loading="lazy"></a>'
             f'<div><p class="cr-cap">{esc(f["caption"])}</p>'
             f'<p class="cr-by">{link} &middot; used on {esc(it.get("for", "the site"))}'
@@ -3412,15 +3424,26 @@ def build_front(data, feat=None, manifest=None, hist=None):
 
 
 # ------------------------------------------------------------------ images
-def img_for(manifest, slug, depth=1):
+def img_for(manifest, slug, depth=1, allow_person=False):
     """Return local path + credit for a cached editorial image, or None.
+
     Every image on this site was resolved once through the Wikimedia Commons
-    API and cached into img/editorial/ - hotlinking was tested and refused."""
+    API and cached into img/editorial/ - hotlinking was tested and refused.
+
+    Real-person policy: records marked `depiction: "person"` are displaced by
+    default. Decorative and promotional slots (cards, covers, Top 8 lists,
+    hub tiles, way picks, daily-feature art, social images) get no real face;
+    the three documentary positions - an entry's own hero, a story's own
+    article photograph, and the credits page - pass allow_person=True and
+    render it in the subdued archival treatment instead.
+    """
     if not slug:
         return None
     r = root(depth)
     it = next((i for i in manifest.get("items", []) if i["slug"] == slug), None)
     if not it or not it.get("local"):
+        return None
+    if it.get("depiction") == "person" and not allow_person:
         return None
     p = it["local"] if str(it["local"]).startswith("http") else r + it["local"]
     if not (ROOT / it["local"]).exists():
@@ -3441,7 +3464,7 @@ def img_for(manifest, slug, depth=1):
     return {"path": p,
             "credit": f'{src.get("author", "unknown")} · {src.get("licence", "")}'.strip(" ·"),
             "page": page, "caption": it.get("caption", ""),
-            "kind": kind}
+            "kind": kind, "depiction": it.get("depiction") or ""}
 
 
 def img_aisle(manifest, aisle_id, depth=1):
@@ -3451,11 +3474,18 @@ def img_aisle(manifest, aisle_id, depth=1):
     return img_for(manifest, f"aisle-{aisle_id}", depth)
 
 
-def fig(manifest, slug, depth=1, cls="", wide=False):
-    """A figure: the image, and an honest credit line."""
-    f = img_for(manifest, slug, depth)
+def fig(manifest, slug, depth=1, cls="", wide=False, allow_person=False):
+    """A figure: the image, and an honest credit line.
+
+    A record marked as depicting real people is allowed only where the caller
+    passes allow_person=True, and is then classed `subdued` so the stylesheet
+    shrinks and mutes it into archival evidence.
+    """
+    f = img_for(manifest, slug, depth, allow_person=allow_person)
     if not f:
         return ""
+    if f.get("depiction") == "person":
+        cls = f"{cls} subdued".strip()
     return (f'<figure class="fig {esc(cls)}">'
             f'<img src="{esc(f["path"])}" alt="{esc(f["caption"])}" loading="lazy">'
             f'<figcaption>{esc(f["caption"])} · '
@@ -6903,9 +6933,14 @@ def entry_hero(ent, manifest, depth=1):
     plate is drawn from the record rather than fetched, so it is always about
     the entry and never carries a licence, which is the only reason it can
     stand in for a photograph of a show at all.
+
+    A sourced photograph whose subject is a real person is the documentary
+    case: it stays on the entry's own page, but the figure carries `subdued`
+    so CSS caps and mutes it into archival evidence instead of hero art.
+    Cards, hubs and social images never receive it (img_for displaces it).
     """
     slug = ent.get("id")
-    photo = img_for(manifest, slug, depth)
+    photo = img_for(manifest, slug, depth, allow_person=True)
     if photo:
         # `photo` is the DICT img_for returns - path, credit, page, caption,
         # kind. This line escaped the whole dict and put it in the src
@@ -6936,7 +6971,9 @@ def entry_hero(ent, manifest, depth=1):
             else:
                 by = f'<span class="ent-by">{esc(label)}</span>'
         alt = cap or ent["title"]
-        return (f'<figure class="ent-hero"><img src="{src}" alt="{esc(alt)}" '
+        hero_cls = ("ent-hero subdued" if photo.get("depiction") == "person"
+                    else "ent-hero")
+        return (f'<figure class="{hero_cls}"><img src="{src}" alt="{esc(alt)}" '
                 f'loading="lazy" decoding="async">'
                 + (f'<figcaption>{esc(cap)} {by}</figcaption>' if cap else "")
                 + "</figure>")

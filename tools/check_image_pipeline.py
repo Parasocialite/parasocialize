@@ -114,6 +114,28 @@ def main():
             if not (ROOT / rec["local"]).exists():
                 failures.append(f"scout {eid}: accepted file is missing: {rec['local']}")
 
+    # ---- real-person depiction policy -----------------------------------
+    # A sourced photograph whose subject is a real person is marked
+    # `depiction: "person"`. It stays on disk as sourced evidence, but the
+    # build displaces it from promotional slots and shows it only subdued.
+    # Generated art may never carry this mark: no generated people, ever.
+    dep_count = 0
+    for i in items:
+        dep = i.get("depiction")
+        if dep is None:
+            continue
+        slug = i.get("slug")
+        if dep != "person":
+            failures.append(f"{slug}: unknown depiction {dep!r}")
+        if i.get("generation"):
+            failures.append(f"{slug}: generated record may not declare a real-person depiction")
+        if not i.get("local") or not (ROOT / str(i["local"])).exists():
+            failures.append(f"{slug}: real-person record has no local file")
+        src = i.get("src")
+        if not isinstance(src, dict) or not src.get("page") or not src.get("licence"):
+            failures.append(f"{slug}: real-person record lacks a source page/licence")
+        dep_count += 1
+
     # ---- measured coverage -------------------------------------------------
     total = len(enc)
     have = len(by_slug)
@@ -126,6 +148,7 @@ def main():
         return 1
     print(f"ok · image pipeline · {rendered}/{len(prompts)} prompts rendered and matched · "
           f"{accepted} accepted scout candidate(s) matched · "
+          f"{dep_count} real-person depiction(s) subdued/displaced · "
           f"encyclopedia {have}/{total} entries with local images "
           f"({sourced} sourced, {generated} generated)")
     return 0
