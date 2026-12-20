@@ -138,7 +138,8 @@ WIRE_BAD = ("top 10", "top ten", "most-searched", "most searched",
             "horoscope", "quiz", "crossword", "odds", "best bets",
             "how to watch", "where to watch", "photos", "in pictures",
             "live updates", "recap", "predictions", "what time",
-            "tv schedule", "streaming guide")
+            "tv schedule", "streaming guide", "refs ", "referee",
+            "officiating", "phantom call", "penalty flag")
 # Words that are real theme keywords but too ambiguous for matching against a
 # general news headline ("assistant referee" is not an AI assistant).
 NEWS_AMBIGUOUS = {"assistant"}
@@ -246,6 +247,86 @@ def parse_pubdate(s):
         return None
 
 
+def _window_days(window):
+    m = re.search(r"when:(\d+)d", str(window or ""))
+    return int(m.group(1)) if m else 14
+
+
+def _unwrap_bing(link):
+    if "bing.com/news/apiclick" not in (link or ""):
+        return link
+    qs = urllib.parse.urlparse(link).query
+    real = urllib.parse.parse_qs(qs).get("url", [""])[0]
+    return real or link
+
+
+def fetch_bing_news() -> list[dict]:
+    """Fetch the same RSS angles from Bing News, which returns publisher URLs.
+
+    Google News RSS links are news.google.com redirect pages; this site's note
+    says each wire link opens the publisher. Bing's RSS gives the real URL (and
+    often the source name), so the daily wire now stores a link a reader can
+    actually open. If Bing fails or returns too few items, gather_news falls
+    back to Google News RSS as before.
+    """
+    out = []
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for query, window in QUERIES:
+        days = _window_days(window)
+        url = ("https://www.bing.com/news/search?q="
+               + urllib.parse.quote_plus(query)
+               + "&format=RSS&setmkt=en-US")
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            raw = urllib.request.urlopen(req, timeout=15).read()
+            text = raw.decode("utf-8", "replace")
+        except Exception:
+            continue
+        for block in re.findall(r"<item>(.*?)</item>", text, re.S | re.I):
+            t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>",
+                          block, re.S | re.I)
+            l = re.search(r"<link>(.*?)</link>", block, re.S | re.I)
+            p = re.search(r"<pubDate>(.*?)</pubDate>", block, re.S | re.I)
+            src = re.search(r"<News:Source>(.*?)</News:Source>",
+                            block, re.S | re.I)
+            if not (t and l):
+                continue
+            title = plain(t.group(1))
+            link = _unwrap_bing(html.unescape(l.group(1).strip()))
+            publisher = plain(src.group(1)) if src else ""
+            if publisher:
+                for sep in (" - ", " | ", " — ", " – "):
+                    suffix = sep + publisher
+                    if title.endswith(suffix):
+                        title = title[:-len(suffix)].strip()
+                        break
+            if not title or not link.startswith("http"):
+                continue
+            host = urllib.parse.urlparse(link).netloc.lower()
+            if host in ("www.msn.com", "msn.com", "news.google.com",
+                        "www.bing.com", "bing.com"):
+                continue
+            # A bare tag/category landing page is not a news story.
+            path = urllib.parse.urlparse(link).path.lower().strip("/")
+            if path in ("", "categories/celebrity-death", "celebrity-death"):
+                continue
+            when = parse_pubdate(p.group(1)) if p else None
+            if when and (now - when).days > days + 1:
+                continue
+            out.append({"title": title, "url": link,
+                        "publisher": publisher,
+                        "at": when.isoformat() if when else "",
+                        "query": query})
+    seen, uniq = set(), []
+    for n in sorted(out, key=lambda x: x["at"], reverse=True):
+        key = re.sub(r"\W+", "", n["title"].lower())[:80]
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(n)
+    return uniq
+
+
 def fetch_google_news() -> list[dict]:
     out = []
     for query, window in QUERIES:
@@ -308,13 +389,19 @@ def queue_news() -> list[dict]:
 
 
 def gather_news() -> tuple[list[dict], str]:
-    live = fetch_google_news()
-    if len(live) >= 8:
-        # Keep the freshest 80 so the wire can pick fresh items from every
-        # topic group; the edition itself only cites a handful.
-        return live[:80], "google-news-rss"
+    live = fetch_bing_news()
+    if len(live) >= 4:
+        # Bing returns real publisher URLs, so prefer it alone once it has
+        # enough items to run the wire. Falling back to Google at only 3-5
+        # items would silently reintroduce news.google.com redirect links.
+        return live[:80], "bing-news-rss"
+    fallback = fetch_google_news()
+    live = live + [n for n in fallback
+                   if n["url"] not in {x["url"] for x in live}]
+    if len(live) >= 4:
+        return live[:80], "bing+google-news-rss"
     fallback = queue_news()
-    return (live + fallback)[:80], ("google-news-rss+queue" if live
+    return (live + fallback)[:80], ("news+queue" if live
                                     else "queue-fallback")
 
 
@@ -665,8 +752,17 @@ def _norm_title(s) -> str:
     return re.sub(r"\W+", "", str(s or "").lower())[:80]
 
 
-def choose_knowledge_entry(entries, days, today, exclude_ids=None, n=1):
-    """The daily file: an entry never shown here before, least recent after."""
+def choose_knowledge_entry(entries, days, today, exclude_ids=None, n=1,
+                           theme=None, placements=None):
+    """The daily file: never shown here before; today's theme first.
+
+    Rotation is still the floor (an unseen entry, then least recent), but while
+    unseen entries remain the chooser now prefers an entry that actually
+    matches today's edition theme before an unrelated one. Image richness and
+    the stable tie-break rank inside each group. On 2026-12-20 the page picked
+    an ancient-Egypt entry on an AI-companion day because relevance was not a
+    term in this chooser at all.
+    """
     exclude = set(exclude_ids or ())
     last = {}
     for d in days:
@@ -686,22 +782,37 @@ def choose_knowledge_entry(entries, days, today, exclude_ids=None, n=1):
                 pretty.add(it.get("slug"))
     except (AttributeError, TypeError):
         pretty = set()
+
+    def fits_theme(e):
+        if not theme or not placements:
+            return False
+        try:
+            return bool(theme_match(theme, e, placements.get(e["id"]))[0])
+        except Exception:
+            return False
+
+    def best(seq):
+        rich = [e for e in seq if e["id"] in pretty]
+        use = rich or list(seq)
+        return sorted(use, key=lambda e: (
+            -stable(today, "file", e["id"]), e["id"]))[0]
+
     pool = [e for e in entries if e["id"] not in exclude] or list(entries)
     unused = [e for e in pool if e["id"] not in last]
     if unused:
-        # A daily file reads better with a real or current-generation image;
-        # use those first while they are still unseen, then any unseen entry.
-        rich = [e for e in unused if e["id"] in pretty]
-        ranked = sorted(rich or unused, key=lambda e: (
-            -stable(today, "file", e["id"]), e["id"]))
-        return ranked[0]
-    ranked = sorted(pool, key=lambda e: (
+        themed = [e for e in unused if fits_theme(e)]
+        if themed:
+            return best(themed)
+        return best(unused)
+    themed = [e for e in pool if fits_theme(e)]
+    ranked = sorted(themed or pool, key=lambda e: (
         last.get(e["id"], ""), -stable(today, "file", e["id"]), e["id"]))
     return ranked[0]
 
 
-def choose_practice(practices, days, today):
-    """Today's know-how: unseen until the bank has cycled, then least recent."""
+def choose_practice(practices, days, today, theme=None, entries_by_id=None,
+                    placements=None):
+    """Today's know-how: unseen until cycled; prefer the theme when one fits."""
     last = {}
     for d in days:
         date = str(d.get("date"))[:10]
@@ -710,12 +821,26 @@ def choose_practice(practices, days, today):
             continue
         if date > last.get(pid, ""):
             last[pid] = date
+
+    def fits_theme(p):
+        if not theme or not entries_by_id or not placements:
+            return False
+        e = entries_by_id.get(p.get("entry"))
+        if not e:
+            return False
+        try:
+            return bool(theme_match(theme, e, placements.get(e["id"]))[0])
+        except Exception:
+            return False
+
     unused = [p for p in practices if p["id"] not in last]
     if unused:
-        ranked = sorted(unused, key=lambda p: (
+        themed = [p for p in unused if fits_theme(p)]
+        ranked = sorted(themed or unused, key=lambda p: (
             -stable(today, "practice", p["id"]), p["id"]))
         return ranked[0]
-    ranked = sorted(practices, key=lambda p: (
+    themed = [p for p in practices if fits_theme(p)]
+    ranked = sorted(themed or practices, key=lambda p: (
         last.get(p["id"], ""), -stable(today, "practice", p["id"]), p["id"]))
     return ranked[0]
 
@@ -1140,8 +1265,11 @@ def build(today, refresh=False, dry=False):
     if figure.get("entry"):
         exclude.add(figure["entry"])
     k_entry = choose_knowledge_entry(enc["entries"], before_today(kdays),
-                                     today, exclude)
-    practice = choose_practice(thoughts, before_today(prdays), today)
+                                     today, exclude, theme=theme,
+                                     placements=placements)
+    practice = choose_practice(thoughts, before_today(prdays), today,
+                               theme=theme, entries_by_id=byid,
+                               placements=placements)
     k_what = (clip_sentences(k_entry.get("summary"), 240)
               or plain(k_entry.get("title")))
     k_detail = (best_detail(k_entry.get("significance"), 240)

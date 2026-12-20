@@ -1363,19 +1363,23 @@ def build_desk(data):
 
   <p class="kicker" style="margin-top:44px">Signing off</p>
   <div class="note">
-    <p>To publish a draft: edit <b>data/queue.json</b> &mdash; set
-    <b>"state":"signed"</b>, fill in <b>section</b>, <b>law</b> and <b>shelf</b>
-    if the filter left them null &mdash; then run
-    <b>python tools/build_cards.py</b>. <b>This page is generated from that
-    file</b>, so it cannot be edited by hand; an edit here is overwritten on the
-    next build.</p>
-    <p>Give it a real <b>sources[0].url</b>. A card with an unresolved link is
-    rendered with a <em>treat with suspicion</em> note on purpose, and that is a
-    thing to fix rather than leave.</p>
+    <p>To sign and publish one draft, run
+    <b>python tools/sign_draft.py &lt;id&gt; --section ... --law ... --one-line ...
+    --take ... --cat ... --sub ... --why ... --apply</b>, then
+    <b>python tools/build_cards.py</b> (or <b>python tools/daily.py --no-zip</b>).
+    The tool validates the source URL, section, law, shelf, taxonomy placement
+    and slug, adds the card to <b>data/shop.json</b>, records the placement and
+    moves the draft to <b>data/queue_reviewed.json</b>.</p>
+    <p><b>This page is generated from data/queue.json and data/sweep.json</b>,
+    so edits here are overwritten on the next build; the live queue holds only
+    undecided drafts. &ldquo;No lens&rdquo; drafts were filed raw because no
+    <b>PARASOCIALIZE_KEY</b> was configured; a human still writes the one-line
+    and take before signing.</p>
+    <p>Give it a real publisher URL. A redirect or unresolved link is refused by
+    the sign tool and a card with a bad link is flagged in the gates.</p>
     <p>Going away? Set <b>PARASOCIALIZE_BUDGET=0</b> and the queue stops
-    growing. Note that <b>the filter is not running on a schedule</b> &mdash; it
-    runs when it is run, and the last sweep was {_since(sweep.get("last_run", ""))}.
-    Nothing here claims a cadence the site does not keep.</p>
+    growing. The sweeper runs from <b>refresh-hourly.yml</b>; the last sweep was
+    {_since(sweep.get("last_run", ""))}.</p>
   </div>
 </section>
 </main>
@@ -2777,7 +2781,7 @@ def build_today(data, manifest):
     <article class="today-card today-wire" aria-labelledby="today-wire-h">
       <p class="kicker">News &middot; The wire</p>
       <h2 id="today-wire-h">Fresh from the wires.</h2>
-      <p class="today-note">Headlines from Google News RSS, never repeated from an earlier daily. Each opens the publisher; this site adds no claim to a headline.</p>
+      <p class="today-note">Headlines from news search feeds, never repeated from an earlier daily. Each opens its source link; this site adds no claim to a headline.</p>
       {wire_block}
     </article>
     <article class="today-card today-practice" id="practice" aria-labelledby="today-practice-h">

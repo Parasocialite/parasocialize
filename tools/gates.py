@@ -66,6 +66,10 @@ SOURCE = [
     ("test_novelty", ["test_novelty.py"]),
     ("test_register_rotation", ["test_register_rotation.py"]),
     ("test_parasocialite_rotation", ["test_parasocialite_rotation.py"]),
+    # The desk queue: live queue undecided and bounded, reviewed archive
+    # preserved, card placements present, stale-story warning visible.
+    ("automation", ["check_automation.py"]),
+    ("test_automation", ["test_automation.py"]),
     # A front-page video slot promises that a clip has been chosen and that
     # its timestamp is the moment. `watched` is what makes that true, and
     # this fails on a clip that asserts a timestamp nobody has checked.

@@ -156,7 +156,23 @@ def measure(today: datetime.date) -> dict:
         except ValueError:
             sweep_age = None
 
-    awaiting = sum(1 for q in queue if q.get("state") == "awaiting")
+    # Live undecided drafts include raw "awaiting_lens" rows, not only the
+    # lensed "awaiting" ones. Counting only the latter reported 3 waiting when
+    # the desk actually held 60.
+    awaiting = sum(1 for q in queue
+                   if not q.get("decision")
+                   and q.get("state") in ("awaiting", "awaiting_lens"))
+
+    newest_story, newest_story_age = None, None
+    for c in cards:
+        try:
+            day = datetime.date.fromisoformat(str(c.get("filed"))[:10])
+        except ValueError:
+            continue
+        if newest_story is None or day.isoformat() > newest_story:
+            newest_story = day.isoformat()
+    if newest_story:
+        newest_story_age = (today - datetime.date.fromisoformat(newest_story)).days
 
     return {"today": today.isoformat(), "entries": len(entries),
             "stories": len(cards), "media": media_rows, "catch_all": catch_all,
@@ -164,7 +180,9 @@ def measure(today: datetime.date) -> dict:
             "storyless": storyless, "decades": decades,
             "thin_decades": thin_decades, "top8": top8,
             "sweep_age": sweep_age, "queue_awaiting": awaiting,
-            "queue_total": len(queue)}
+            "queue_total": len(queue),
+            "newest_story": newest_story,
+            "newest_story_age_days": newest_story_age}
 
 
 def actions(m: dict) -> list[dict]:
@@ -215,6 +233,13 @@ def actions(m: dict) -> list[dict]:
             "source one dated entry for this decade, or record it as a gap")
 
     for t in m["top8"]:
+        # A daily list is exactly eight entries and is dated; eight entries
+        # always produce one window at stride eight, which is not a defect.
+        # Only a larger rotating pool can honestly fail this check. Before
+        # this skip, 28 of 40 plan actions were warnings about archived daily
+        # lists, burying the real work.
+        if t["pool"] <= bc.TOP8_SLOTS:
+            continue
         if t["windows"] < 3:
             add(84, "top8", t["slug"],
                 f"{t['pool']} moments produce only {t['windows']} distinct "
@@ -232,7 +257,15 @@ def actions(m: dict) -> list[dict]:
     if m["queue_awaiting"] >= 3:
         add(50, "queue", f"{m['queue_awaiting']} drafts awaiting signoff",
             "Nothing reaches the shelf without a person signing it.",
-            "python tools/build_cards.py  # then read /desk/")
+            "python tools/sign_draft.py <id> ... --apply  # then build_cards.py")
+
+    if (m.get("newest_story_age_days") is not None
+            and m["newest_story_age_days"] > 14):
+        add(96, "story", "the story shelf",
+            f"The newest story card is dated {m['newest_story']} "
+            f"({m['newest_story_age_days']} days old). The desk has no fresh "
+            f"signed card; repair or run the sweeper and sign one.",
+            "python tools/counter.py && python tools/sign_draft.py <id> ... --apply")
 
     out.sort(key=lambda a: (-a["score"], a["kind"], a["target"]))
     for i, a in enumerate(out, 1):
@@ -305,6 +338,8 @@ def main() -> int:
             "top8": m["top8"],
             "sweep_age_days": m["sweep_age"],
             "queue_awaiting": m["queue_awaiting"],
+            "newest_story": m.get("newest_story"),
+            "newest_story_age_days": m.get("newest_story_age_days"),
             "actions": actions(m)}
     OUT.write_text(json.dumps(plan, ensure_ascii=False, indent=1) + "\n",
                    encoding="utf-8")

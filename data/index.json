@@ -1453,36 +1453,5 @@
       "url": "https://www.parasocialize.com/radar/stylist-grief-experts-permission.html"
     }
   ],
-  "queue": [
-    {
-      "id": "q-01",
-      "headline": "Draft: A stadium tour's new tier is named after the thing fans say in the chorus",
-      "section": "brand",
-      "law": 5,
-      "conf": 0.71,
-      "from": "sweep / 6 feeds",
-      "why": "Closeness is being sold as a numbered product again, and the naming is the tell. Worth checking whether the tier is actually purchasable before it runs.",
-      "state": "awaiting"
-    },
-    {
-      "id": "q-02",
-      "headline": "Draft: Local news anchor retires, and the comments are worse than I expected",
-      "section": "crossover",
-      "law": 7,
-      "conf": 0.68,
-      "from": "sweep / 4 feeds",
-      "why": "This is the CROSSOVER section and we have nothing in it yet. A neighbour you saw on the news for twenty years is a genuinely different bond from a celebrity. Needs a human to say whether we are the right home for it.",
-      "state": "awaiting"
-    },
-    {
-      "id": "q-03",
-      "headline": "Draft: A game shipped a marriage option and quietly removed it eight months later",
-      "section": "grief",
-      "law": 4,
-      "conf": 0.63,
-      "from": "sweep / 3 feeds",
-      "why": "Law 4 exactly: the companion changed and nobody warned anyone. Two sources, low volume. Might be a real pattern or might be two outlets covering the same forum thread.",
-      "state": "awaiting"
-    }
-  ]
+  "queue": []
 }
