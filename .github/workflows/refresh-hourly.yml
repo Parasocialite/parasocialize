@@ -30,9 +30,14 @@ on:
         description: "Drafts this run (0 = sweep only)"
         required: false
         default: ""
+      retry:
+        description: "Internal: 1 on an automatic retry after a push race"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
+  actions: write   # auto-dispatch a fresh sweep if a push race survives
 
 concurrency:
   # Shared with the daily build: both commit and push the same repository, so
@@ -49,6 +54,7 @@ jobs:
       CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT || 'parasocialize' }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
@@ -106,25 +112,27 @@ jobs:
       - name: Commit
         id: commit
         run: |
+          set -euo pipefail
           git config user.name "counter"
           git config user.email "counter@parasocialize.com"
-          # Stage the whole tree, not a hand-listed subset. The subset left the
-          # pages build_cards.py had just rewritten unstaged, so the rebase
-          # refused with "You have unstaged changes" and the job died before
-          # pushing anything. It also named `aisle`, a directory that no longer
-          # exists, and the `|| true` hid that pathspec error.
-          git add -A
-          if git diff --cached --quiet; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-          else
-            git commit -m "sweep $(date -u +%FT%TZ)"
-            echo "changed=true" >> "$GITHUB_OUTPUT"
+          set +e
+          python tools/git_sync.py \
+            --message "sweep $(date -u +%FT%TZ)" \
+            --output "$GITHUB_OUTPUT"
+          rc=$?
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            exit 0
           fi
-          # Rebase and fail the step on a push failure. `|| echo ::error::`
-          # exits 0, so the last shape could show a green job over a repository
-          # that never received the sweep.
-          git pull --rebase origin main
-          git push
+          if [ "$rc" -ne 10 ]; then
+            exit "$rc"
+          fi
+          if [ "${{ github.event.inputs.retry || '0' }}" = "1" ]; then
+            echo "::warning::main moved again during the auto-retry; next scheduled sweep will pick it up"
+            exit 0
+          fi
+          echo "::warning::push race; dispatching a fresh sweep-only run on latest main"
+          gh workflow run refresh-hourly.yml --repo "$GITHUB_REPOSITORY" --ref main -f budget=0 -f retry=1
 
       - name: Publish to Cloudflare Pages (optional)
         if: steps.commit.outputs.changed == 'true' && env.CF_API_TOKEN != ''

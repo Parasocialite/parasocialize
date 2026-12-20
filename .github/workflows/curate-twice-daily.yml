@@ -42,9 +42,14 @@ on:
         description: "Optional research topic override (blank = auto-select)"
         required: false
         default: ""
+      retry:
+        description: "Internal: 1 on an automatic retry after a push race"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
+  actions: write   # auto-dispatch a fresh run if a push race survives the retry
   # Read public threads from the repository's GitHub Discussions so the
   # Commons feed can be refreshed at build time. Nothing writes to Discussions
   # here; the snapshot is committed with the rest of the day's build.
@@ -110,20 +115,50 @@ jobs:
           retention-days: 14
 
       - name: Commit the rebuilt pages and the day's record
+        env:
+          PARASOCIALIZE_KEY: ${{ secrets.PARASOCIALIZE_KEY }}
+          PARASOCIALIZE_PROVIDER: ${{ vars.PARASOCIALIZE_PROVIDER || 'anthropic' }}
+          PARASOCIALIZE_MODEL: ${{ vars.PARASOCIALIZE_MODEL }}
+          PARASOCIALIZE_BASE: ${{ vars.PARASOCIALIZE_BASE }}
+          PARASOCIALIZE_RESEARCH_TOPIC: ${{ github.event.inputs.topic || '' }}
         run: |
+          set -euo pipefail
           git config user.name "daily"
           git config user.email "daily@parasocialize.com"
-          git add -A
-          git diff --cached --quiet || git commit -m "daily $(date -u +%FT%TZ)"
-          # Rebase onto a push that landed while this job was building, then
-          # fail the step if the push fails. The previous `git push || echo
-          # ::error::` exited 0, so GitHub showed a green job over a repository
-          # that had not received the rebuilt pages.
-          git pull --rebase origin main
-          git push
+          stamp=$(date -u +%FT%TZ)
+          # Commit, rebase onto any push that landed while this job was
+          # building, and push. If main moved into a conflicting generated
+          # file (plan.json, queue.json, seen.json, desk/index.html), git_sync
+          # resets to latest main and re-runs the idempotent daily build once.
+          # Only an unresolved second race returns 10; that dispatches a fresh
+          # run instead of showing a red build that lost a push.
+          set +e
+          python tools/git_sync.py \
+            --message "daily $stamp" \
+            --rebuild-message "daily $stamp (rebuilt on latest main)" \
+            --rebuild-cmd 'python tools/daily.py --zip "$RUNNER_TEMP/parasocialize-SITE.zip"' \
+            --output "$GITHUB_OUTPUT"
+          rc=$?
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            exit 0
+          fi
+          if [ "$rc" -ne 10 ]; then
+            exit "$rc"
+          fi
+          if [ "${{ github.event.inputs.retry || '0' }}" = "1" ]; then
+            echo "::warning::main moved again during the auto-retry; next scheduled build will pick it up"
+            exit 0
+          fi
+          echo "::warning::push race survived the in-job retry; dispatching one fresh daily run"
+          if [ -n "${{ github.event.inputs.topic || '' }}" ]; then
+            gh workflow run curate-twice-daily.yml --repo "$GITHUB_REPOSITORY" --ref main -f retry=1 -f topic="${{ github.event.inputs.topic }}"
+          else
+            gh workflow run curate-twice-daily.yml --repo "$GITHUB_REPOSITORY" --ref main -f retry=1
+          fi
 
       - name: Publish to Cloudflare Pages (optional)
-        if: env.CF_API_TOKEN != ''
+        if: steps.commit.outputs.changed == 'true' && env.CF_API_TOKEN != ''
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ env.CF_API_TOKEN }}
