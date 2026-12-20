@@ -173,7 +173,7 @@ def call_model(system: str, user: str, max_tokens: int = 1400):
                 headers["x-opencode-session"] = c["session"]
             req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                          headers=headers)
-        with urllib.request.urlopen(req, timeout=75,
+        with urllib.request.urlopen(req, timeout=110,
                                     context=socket_ctx()) as r:
             data = json.loads(r.read())
         if c["provider"] == "anthropic" and (
@@ -530,8 +530,7 @@ def build_document(day, ed, entries, limit=4):
             prompt += ("\n\nYour previous answer failed these checks:\n- "
                        + "\n- ".join(errors[:8])
                        + "\nRewrite the JSON and satisfy every rule.")
-        out, err = call_model(system, prompt,
-                              max_tokens=base_tokens * (attempt + 1))
+        out, err = call_model(system, prompt, max_tokens=base_tokens)
         last_err = err or ""
         if out is None:
             if "no model key" in err:
@@ -540,9 +539,13 @@ def build_document(day, ed, entries, limit=4):
                     "reason": err or "no model key configured",
                     "sources": sources, "generated_at": now().isoformat(),
                 }
+            print(f"daily brief: attempt {attempt + 1} model error: {err}")
             errors = [err or "model returned nothing"]
             continue
         errors = validate_brief(out, sources, candidate_ids, entries_by_id)
+        if errors:
+            print(f"daily brief: attempt {attempt + 1} rejected: "
+                  + "; ".join(errors[:8]))
         if not errors:
             c = model_config()
             model_label = f"{c['provider']}/{c['model']}" if c["model"] else c["provider"]
