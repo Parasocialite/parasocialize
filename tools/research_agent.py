@@ -55,6 +55,8 @@ WIKI_UA = ("ParasocializeResearch/1.0 "
            "(https://www.parasocialize.com; editorial research) python-urllib")
 
 ALLOWED_REL_TYPES = {"depicts", "related", "instance_of", "preceded", "succeeded"}
+TOPIC_TOKENS = 4500
+DRAFT_TOKENS = 9000
 STOP_W = db.STOP
 
 
@@ -188,7 +190,7 @@ def propose_topics(entries, plan) -> tuple[list[dict], str]:
             f"Storyless categories: {storyless}\n\n"
             f"EXISTING ENTRY TITLES:\n{existing}\n\n"
             "Suggest 3 candidates, most useful first.")
-    out, err = db.call_model(system, user, max_tokens=1400)
+    out, err = db.call_model(system, user, max_tokens=TOPIC_TOKENS)
     if not out:
         return [], err
     cands = out.get("candidates")
@@ -485,7 +487,8 @@ def main(argv=None) -> int:
         print(f"research: {len(pending)} draft(s) already waiting in "
               f"data/research_queue.json ({queue.get('topic', '')}); skipping")
         return 0
-    if (not a.refresh and str(queue.get("generated")) == day):
+    if (not a.refresh and str(queue.get("generated")) == day
+            and queue.get("status") != "failed"):
         print(f"research: already attempted today ({queue.get('status')}); skipping")
         return 0
     c = db.model_config()
@@ -539,7 +542,7 @@ def main(argv=None) -> int:
         if errors:
             prompt += ("\n\nYour previous answer failed these checks:\n- "
                        + "\n- ".join(errors[:8]) + "\nRewrite the JSON strictly.")
-        out, merr = db.call_model(system, prompt, max_tokens=6500)
+        out, merr = db.call_model(system, prompt, max_tokens=DRAFT_TOKENS)
         if out is None:
             if "no model key" in merr:
                 save(QUEUE, {"_note": "AGENT-DRAFTED research queue. ...",
