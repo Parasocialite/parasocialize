@@ -1497,6 +1497,29 @@
       "due": "2027-01-19",
       "state": "OUT",
       "url": "https://www.parasocialize.com/radar/child-first-chatbot-campaign.html"
+    },
+    {
+      "slug": "character-ai-bankruptcy-chat-protections",
+      "headline": "The confessions were almost part of the sale",
+      "section": "companion",
+      "law": 4,
+      "shelf": "us",
+      "kicker": "",
+      "one_line": "Character.AI's buyers agreed to leave known minors' chats behind and keep adults' conversations out of the sale unless the user opts in.",
+      "take": "The agreement's sharpest line is not the age check; it is that a private conversation with a chatbot can be treated as an asset to transfer unless someone writes a rule stopping it. The attorneys general got one: known minors' histories cannot move at all, adult chats are stored separately until the user opts in, and users keep the ability to download their transcripts. The attachment was always one-sided; the ownership of its record should not be.",
+      "sources": [
+        {
+          "publisher": "New York State Attorney General",
+          "title": "Attorney General James Secures Critical Protections for Children and Consumers in Character.AI Bankruptcy",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+          "via": "report",
+          "at": "2026-12-20"
+        }
+      ],
+      "filed": "2026-12-20",
+      "due": "2027-01-19",
+      "state": "OUT",
+      "url": "https://www.parasocialize.com/radar/character-ai-bankruptcy-chat-protections.html"
     }
   ],
   "queue": []

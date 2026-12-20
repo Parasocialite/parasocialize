@@ -252,6 +252,11 @@
    "cat": "companion",
    "sub": "companion-chatbot",
    "why": "The campaign is about AI companions built to answer children as confidants: chatbots designed for relationship and conversation rather than a discrete task, so companion-chatbot rather than anthropomorphised-tool."
+  },
+  "character-ai-bankruptcy-chat-protections": {
+   "cat": "companion",
+   "sub": "companion-chatbot",
+   "why": "The bankruptcy sale conditions govern Character.AI's companion chatbots directly: age assurance, minors' chat histories left behind, opt-in preservation for adult conversations and downloadable transcripts. The product is built for relationships rather than a task, so companion-chatbot fits."
   }
  }
 }
