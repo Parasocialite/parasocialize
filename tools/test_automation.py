@@ -218,11 +218,26 @@ def test_sign():
              sign_draft.STORY_PLACES, sign_draft.TAXONOMY) = old
 
 
+def test_dates():
+    rfc = "Sat, 19 Dec 2026 08:00:00 GMT"
+    iso = "2026-12-19T08:00:00Z"
+    if counter.feed_date(rfc) != "2026-12-19":
+        fail(f"RFC 822 feed date parsed wrong: {counter.feed_date(rfc)!r}")
+    if counter.feed_date(iso) != "2026-12-19":
+        fail(f"ISO feed date parsed wrong: {counter.feed_date(iso)!r}")
+    if counter.recent("2026-12-19", 6) is not True:
+        fail("recent rejected a six-day-old date")
+    if counter.recent("2024-01-01", 6) is not False:
+        fail("recent accepted a years-old date")
+
+
 def main():
     test_queue()
     test_sign()
+    test_dates()
     print("  ok   queue: decided archived, fresh drafts kept, cap safe, seen only on queue")
     print("  ok   sign_draft: preview refuses nothing silently, apply writes card/placement/review")
+    print("  ok   feed dates: RFC 822 and ISO parse to YYYY-MM-DD; old dates fail recent")
     print("\nautomation pipeline tests hold")
 
 

@@ -4,17 +4,17 @@
   "bing": {
     "_note": "One query per section. This is how the taxonomy does real work: each section is swept on its own terms instead of hoping one keyword finds everything. It is also the only way CROSSOVER ever gets covered.",
     "q": {
-      "general":  "parasocial relationships",
-      "idol":     "celebrity fans parasocial relationship attachment",
-      "creator":  "streamer creator fans emotional attachment",
-      "character":"TV series finale fans grief character fandom",
-      "companion":"AI companion app Replika Character.AI users attachment",
-      "world":    "sports team fans emotional attachment community",
-      "brand":    "brand loyalty program fans obsession customers",
-      "crossover":"teacher students parasocial attachment school",
-      "contest":  "fandom backlash pile on creator online",
-      "grief":    "celebrity death fans grief mourning public",
-      "danger":   "sasaeng stalking idol fan arrested doxxing"
+      "general":  ["parasocial", "parasocial relationship"],
+      "idol":     ["idol fans", "celebrity fans"],
+      "creator":  ["streamer fans", "Twitch streamer fans"],
+      "character":["series finale fans", "anime fans", "soap opera fans"],
+      "companion":["AI companion users", "Replika users", "Character.AI users"],
+      "world":    ["sports fans", "K-pop fans"],
+      "brand":    ["virtual influencer", "brand loyalty program fans obsession customers"],
+      "crossover":["booktok", "teacher students parasocial attachment school"],
+      "contest":  ["fandom backlash", "stan culture"],
+      "grief":    ["grief fans", "celebrity death fans"],
+      "danger":   ["sasaeng fans", "celebrity stalker"]
     }
   },
 

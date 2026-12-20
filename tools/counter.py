@@ -21,6 +21,7 @@ counter.py — the sweeper. The part that actually does the work.
 """
 import json, os, re, sys, time, ssl, hashlib, datetime, pathlib, urllib.request, urllib.parse, urllib.error
 from html.parser import HTMLParser
+from email.utils import parsedate_to_datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FEEDS = ROOT / "tools" / "feeds.json"
@@ -190,12 +191,26 @@ def unwrap_bing(link):
 
 
 def sweep_bing(cfg, budget):
-    """One query per section. This is how the taxonomy earns its keep - each section
-    is swept on its own terms, which is the only reason CROSSOVER gets covered."""
+    """Queries per section. Each section carries broad and specific phrasings:
+    one long query returned zero results in most sections, while two to three
+    short ones return recent publisher links."""
     bing = cfg.get("bing", {})
     found, telemetry = [], []
     ua_hdr = {"User-Agent": UA, "Accept": "application/rss+xml, */*"}
-    for section, q in (bing.get("q") or {}).items():
+    queries = []
+    for section, spec in (bing.get("q") or {}).items():
+        if isinstance(spec, (list, tuple)):
+            for q in spec:
+                q = str(q or "").strip()
+                if q:
+                    queries.append((section, q))
+        elif spec:
+            queries.append((section, str(spec).strip()))
+    seen_sections = {}
+    for section, q in queries:
+        seen_sections[section] = seen_sections.get(section, 0) + 1
+        label = (f"bing:{section}" if seen_sections[section] == 1
+                 else f"bing:{section}:{seen_sections[section]}")
         url = ("https://www.bing.com/news/search?q="
                + urllib.parse.quote_plus(q) + "&format=RSS")
         t0 = time.time()
@@ -205,7 +220,7 @@ def sweep_bing(cfg, budget):
                                             context=ssl.create_default_context()) as r:
                     text = decode_bytes(r.read())
         except Exception as ex:
-            telemetry.append({"feed": f"bing:{section}", "ok": False,
+            telemetry.append({"feed": label, "ok": False,
                               "error": str(ex)[:140]})
             continue
         kept = 0
@@ -225,8 +240,8 @@ def sweep_bing(cfg, budget):
                 "title": strip_tags(ti.group(1)),
                 "snippet": strip_tags(de.group(1))[:600] if de else "",
                 "url": real,
-                "at": (dt.group(1).strip()[:10] if dt else ""),
-                "feed": f"bing:{section}",
+                "at": feed_date(dt.group(1)) if dt else "",
+                "feed": label,
                 "feed_name": src.group(1).strip() if src else "Bing News",
                 "queried_section": section,
                 "tier": 1 if src else 2,
@@ -241,7 +256,7 @@ def sweep_bing(cfg, budget):
             kept += 1
             if kept >= 25:
                 break
-        telemetry.append({"feed": f"bing:{section}", "ok": True, "items": kept,
+        telemetry.append({"feed": label, "ok": True, "items": kept,
                           "ms": int((time.time() - t0) * 1000), "query": q})
         time.sleep(0.3)
         if len(found) >= budget:
@@ -297,7 +312,7 @@ def sweeper(cfg):
                         "title": strip_tags(ti.group(1)),
                         "snippet": strip_tags(de.group(1))[:600] if de else "",
                         "url": lk.group(1).strip(),
-                        "at": (dt.group(1).strip()[:25] if dt else ""),
+                        "at": feed_date(dt.group(1)) if dt else "",
                     })
         except Exception as ex:
             telemetry.append({"feed": fid, "ok": False, "error": f"parse: {str(ex)[:120]}"})
@@ -492,6 +507,27 @@ able to reach anyway. The DANGER section (10) is only for when it turned crimina
     if out.get("law") not in LAWS:
         return {"ok": False, "why": "law out of range"}
     return {"ok": True, "out": out}
+
+
+def feed_date(s):
+    """Normalise RSS/Atom dates to YYYY-MM-DD. Bing returns RFC 822 dates
+    ("Sat, 19 Dec 2026 08:00:00 GMT"), so slicing the first 10 chars made every
+    fromisoformat parse fail and let old articles through the recency gate."""
+    s = str(s or "").strip()
+    if not s:
+        return ""
+    try:
+        return datetime.datetime.fromisoformat(
+            s.replace("Z", "+00:00")).date().isoformat()
+    except Exception:
+        pass
+    try:
+        dt = parsedate_to_datetime(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return dt.date().isoformat()
+    except Exception:
+        return s[:10]
 
 
 def recent(iso, days):
