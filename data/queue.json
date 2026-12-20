@@ -153,5 +153,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section companion, law 3. Shelf evidence: us. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-daa3b212",
+    "state": "awaiting",
+    "headline": "Mariah Carey Calls Her Fans 'Lambs' and 'Lambily'—Here's Why It Matters",
+    "one_line": "A nickname the star coined herself, for a flock that scrapbooks back and waits all year for December.",
+    "take": "The part worth noticing is that the name came from her, not from a forum — she handed her listeners a word for themselves and they kept it, which is a clerk's move in a world of algorithms. I used to shelve the Christmas CD every November and watch the same faces come back for it, year after year, so I know that December is only when the rest of us notice the Lambily. The ones who actually belong stay for 'Outside,' which tells you the bond was never about the sleigh bells.",
+    "section": "idol",
+    "law": 2,
+    "shelf": "old-school",
+    "conf": 0.72,
+    "domain": "yahoo.com",
+    "feed": "Yahoo",
+    "source_title": "Mariah Carey Calls Her Fans 'Lambs' and 'Lambily'—Here's Why It Matters",
+    "publisher": "Yahoo",
+    "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-calls-her-fans-125200486.html",
+    "at": "2026-12-20T04:52:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Mariah Carey Calls Her Fans 'Lambs' and 'Lambily'—Here's Why It Matters Advertisement Advertisement Return to Homepage Entertainment: Chalamet ends 'SNL' with a plea for AI guardrails Avengers: Doomsday' reviews Holiday hate-watches 'Dune: Part Three' reviews YouTuber Ethan Klein's alleged affair 'Doomsday' Easter eggs Timberlake-Biel tensions Where's Nick Fury? Is 'Dune 3' worth IMAX 70mm? Scarlett's singing challenge Mariah Carey Calls Her Fans 'Lambs' and 'Lambily'—Here's Why It Matters Every December, Mariah Carey returns to the center of popular culture as \"All I Want for Christmas Is You",
+    "created": "2026-12-20T19:55:55.748697+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section idol, law 2. Shelf evidence: old-school. 0 independent domain(s) this run."
   }
 ]

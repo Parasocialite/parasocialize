@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-20T16:06:03.896729+00:00",
-  "duration_s": 5.8,
+  "last_run": "2026-12-20T19:55:55.748697+00:00",
+  "duration_s": 161.6,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 150,
-  "fresh": 22,
-  "drafted": 0,
+  "candidates": 148,
+  "fresh": 31,
+  "drafted": 1,
   "filed_raw": 0,
-  "queued": 0,
+  "queued": 1,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 0,
-  "rejected": 0,
-  "awaiting_signoff": 7,
+  "articles_fetched": 13,
+  "rejected": 30,
+  "awaiting_signoff": 8,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
       "items": 8,
-      "ms": 256,
+      "ms": 285,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 8,
-      "ms": 282,
+      "ms": 286,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 4,
-      "ms": 284,
+      "items": 7,
+      "ms": 264,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 4,
-      "ms": 212,
+      "items": 3,
+      "ms": 300,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 9,
-      "ms": 187,
+      "ms": 281,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 8,
-      "ms": 296,
+      "ms": 298,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 4,
-      "ms": 262,
+      "items": 8,
+      "ms": 275,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 9,
-      "ms": 241,
+      "items": 8,
+      "ms": 270,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
       "items": 8,
-      "ms": 198,
+      "ms": 282,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 7,
-      "ms": 305,
+      "items": 0,
+      "ms": 187,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 10,
-      "ms": 283,
+      "items": 7,
+      "ms": 255,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 4,
-      "ms": 187,
+      "ms": 287,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
       "items": 8,
-      "ms": 216,
+      "ms": 291,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 209,
+      "items": 8,
+      "ms": 288,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 11,
-      "ms": 251,
+      "ms": 240,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 218,
+      "ms": 230,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 7,
-      "ms": 285,
+      "items": 5,
+      "ms": 321,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 2,
-      "ms": 200,
+      "items": 0,
+      "ms": 278,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 136,
+      "ms": 184,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 188,
+      "ms": 407,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 5,
-      "ms": 170,
+      "ms": 321,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 233,
+      "ms": 271,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 223,
+      "ms": 285,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 246,
+      "ms": 322,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 79
+      "ms": 240
     },
     {
       "feed": "vitaminek",
@@ -206,6 +206,55 @@
       "error": "HTTP Error 403: Forbidden"
     }
   ],
-  "rejected_sample": [],
-  "news_store_items": 191
+  "rejected_sample": [
+    {
+      "title": "Idol devotion: Inside Seoul’s ‘birthday cafés,’ where fans gather to celebrate their favor",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "[Underground Idol] Is sending heavy DMs to your favorite idol a no-go? The timing for send",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "See the Most Surprising Celebrity Splits of 2026 That Left Pop Culture Fans Heartbroken",
+      "why": "Celebrity breakup roundup; fan heartbreak is a headline flourish, not a documented one-sided attachment"
+    },
+    {
+      "title": "When a Celebrity Hobby Becomes Part of Their Public Persona",
+      "why": "celebrity persona and hobbies, not fan attachment"
+    },
+    {
+      "title": "Why Daredevil MCU Fans Won’t Hate Born Again’s Finale as Much as Netflix Show’s Ending",
+      "why": "previously binned: TV production news, not a story of one-sided attachment"
+    },
+    {
+      "title": "PG's Kyle Davis finishes third on 'The Voice' finale; fans show love",
+      "why": "hometown fans cheering a local contestant is ordinary civic pride and a results story, not one-sided attachment"
+    },
+    {
+      "title": "Demon Slayer Officially Changes Anime Forever With 5 Major Announcements",
+      "why": "Trade news about release dates and franchise announcements, no attachment described"
+    },
+    {
+      "title": "The Best Gifts for Anime Fans",
+      "why": "previously binned: A gift guide is a shopping list, not a story about one-sided attachment."
+    },
+    {
+      "title": "Caitlin Clark Fans Demanding Apology From Female Sports Host Sunday",
+      "why": "section out of range"
+    },
+    {
+      "title": "“This Is Likely the End of Jon Horst in Milwaukee,” “Not punishing Rich Paul and Klutch Sp",
+      "why": "Salary-cap scandal and fan reactions, not a story of one-sided attachment"
+    },
+    {
+      "title": "Millions of followers, but little love for the planet: Virtual influencers largely ignore ",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Virtual Influencer Dynamics in Digital Marketing",
+      "why": "older than the recency gate"
+    }
+  ],
+  "news_store_items": 208
 }
