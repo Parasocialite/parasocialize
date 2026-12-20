@@ -726,13 +726,20 @@ def update_page_lastmod(root=ROOT, now=None, seed=None, path=PAGE_LASTMOD):
         # runner (LF). Normalise to LF before hashing so the same page does not
         # look newly edited on every platform and reset every lastmod.
         raw_lf = raw.replace(b"\r\n", b"\n")
+        # The optional cookieless analytics beacon is boilerplate injected into
+        # every page; enabling/disabling it is not a content edit and must not
+        # move every lastmod to the day it was switched on.
+        def _strip_analytics(b):
+            return re.sub(rb'<script[^>]+cloudflareinsights\.com/beacon\.min\.js'
+                          rb'[^>]*>.*?</script>\s*', b"", b, flags=re.I | re.S)
+        raw_lf = _strip_analytics(raw_lf)
         norm = re.sub(rb"(?:\xc2\xb7|&middot;|\xb7) (?:today|\d+d ago)", b" - age", raw_lf)
         h = hashlib.sha256(norm).hexdigest()
         old = prev.get(rel) or {}
         # Migration: hashes written before line-ending normalisation were taken
         # over CRLF on Windows. If the only difference is EOL, keep the date.
         legacy_norm = re.sub(rb"(?:\xc2\xb7|&middot;|\xb7) (?:today|\d+d ago)",
-                             b" - age", raw)
+                             b" - age", _strip_analytics(raw))
         legacy_h = hashlib.sha256(legacy_norm).hexdigest()
         if (old.get("hash") == h or old.get("hash") == legacy_h) and old.get("lastmod"):
             lm = old["lastmod"]

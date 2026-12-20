@@ -51,13 +51,13 @@
    "missing_locators": 99
   },
   "sweep": {
-   "last_run": "2026-12-20T14:12:54.680996+00:00",
+   "last_run": "2026-12-20T16:06:03.896729+00:00",
    "age_days": 0,
-   "fresh": 62,
+   "fresh": 22,
    "drafted": 0,
    "filed_raw": 0,
-   "rejected": 59,
-   "news_store_items": 156
+   "rejected": 0,
+   "news_store_items": 191
   },
   "commons": {
    "total_threads": 5,
@@ -65,8 +65,18 @@
   }
  },
  "analytics": {
-  "status": "skipped",
-  "reason": "no PARASOCIALIZE_ANALYTICS_TAG configured"
+  "status": "ok",
+  "source": "cloudflare-web-analytics-rum",
+  "period": {
+   "start": "2026-12-14",
+   "end": "2026-12-20"
+  },
+  "pageviews": 0,
+  "visits": 0,
+  "sample_interval": null,
+  "previous_pageviews": 0,
+  "previous_visits": 0,
+  "top_pages": []
  },
  "recommendations": [
   {

@@ -103,6 +103,7 @@ jobs:
           PARASOCIALIZE_RESEARCH_TOPIC: ${{ github.event.inputs.topic || '' }}
           PARASOCIALIZE_ANALYTICS_TAG: ${{ vars.PARASOCIALIZE_ANALYTICS_TAG }}
           PARASOCIALIZE_ANALYTICS_TOKEN: ${{ secrets.PARASOCIALIZE_ANALYTICS_TOKEN }}
+          PARASOCIALIZE_ANALYTICS_ACCOUNT: ${{ vars.PARASOCIALIZE_ANALYTICS_ACCOUNT }}
         run: >
           python tools/daily.py
           --zip "$RUNNER_TEMP/parasocialize-SITE.zip"
@@ -126,6 +127,7 @@ jobs:
           PARASOCIALIZE_RESEARCH_TOPIC: ${{ github.event.inputs.topic || '' }}
           PARASOCIALIZE_ANALYTICS_TAG: ${{ vars.PARASOCIALIZE_ANALYTICS_TAG }}
           PARASOCIALIZE_ANALYTICS_TOKEN: ${{ secrets.PARASOCIALIZE_ANALYTICS_TOKEN }}
+          PARASOCIALIZE_ANALYTICS_ACCOUNT: ${{ vars.PARASOCIALIZE_ANALYTICS_ACCOUNT }}
         run: |
           set -euo pipefail
           git config user.name "daily"
