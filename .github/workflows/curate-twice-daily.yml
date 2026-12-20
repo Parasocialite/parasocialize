@@ -37,6 +37,11 @@ on:
     # slot stops being a dropped day.
     - cron: "17 */3 * * *"
   workflow_dispatch:
+    inputs:
+      topic:
+        description: "Optional research topic override (blank = auto-select)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -90,6 +95,7 @@ jobs:
           PARASOCIALIZE_PROVIDER: ${{ vars.PARASOCIALIZE_PROVIDER || 'anthropic' }}
           PARASOCIALIZE_MODEL: ${{ vars.PARASOCIALIZE_MODEL }}
           PARASOCIALIZE_BASE: ${{ vars.PARASOCIALIZE_BASE }}
+          PARASOCIALIZE_RESEARCH_TOPIC: ${{ github.event.inputs.topic || '' }}
         run: >
           python tools/daily.py
           --zip "$RUNNER_TEMP/parasocialize-SITE.zip"

@@ -121,6 +121,27 @@ def main() -> int:
         except Exception as ex:
             bad.append(f"brief_today.json could not be validated: {str(ex)[:120]}")
 
+    # Research queue: a pending agent-drafted entry must pass expand.validate;
+    # applied entries are ignored here (they are already in the encyclopedia).
+    rqdoc = load("research_queue.json", {})
+    if rqdoc:
+        rent = [e for e in (rqdoc.get("entries") or []) if isinstance(e, dict)]
+        try:
+            import expand
+            enc_doc = load("encyclopedia.json", {"entries": []})
+            tax_doc = load("taxonomy.json", {})
+            have = {e.get("id") for e in enc_doc.get("entries") or []}
+            pending = [e for e in rent if e.get("id") not in have]
+            if pending:
+                probs = expand.validate({"entries": pending}, enc_doc, tax_doc)
+                for p in probs:
+                    bad.append(f"research_queue.json: {p}")
+                if not probs:
+                    warn.append(f"research_queue.json has {len(pending)} pending "
+                                f"research draft(s): {rqdoc.get('topic', '')}")
+        except Exception as ex:
+            bad.append(f"research_queue.json could not be validated: {str(ex)[:120]}")
+
     for w in warn:
         print(f"  warn {w}")
     if bad:

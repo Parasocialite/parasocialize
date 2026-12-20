@@ -263,6 +263,9 @@ def main() -> int:
     # The grounded daily brief reads the day's wire (after editor) and writes
     # data/brief_today.json; with no model key it records an honest skip.
     run("brief", ["daily_brief.py"])
+    # One researched candidate entry goes to data/research_queue.json; it
+    # never enters encyclopedia.json here. Promotion is the human expand.py step.
+    run("research", ["research_agent.py"])
     run("build_cards", ["build_cards.py"])
     run("plate", ["plate.py"])
     run("package", ["build_deploy.py", "--no-build"])
