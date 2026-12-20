@@ -1,12 +1,12 @@
 {
-  "last_run": "2026-12-19T23:49:11.899482+00:00",
-  "duration_s": 6.1,
+  "last_run": "2026-12-20T04:43:45.162033+00:00",
+  "duration_s": 6.5,
   "feeds_total": 15,
-  "feeds_ok": 15,
-  "candidates": 88,
-  "fresh": 0,
+  "feeds_ok": 12,
+  "candidates": 28,
+  "fresh": 4,
   "drafted": 0,
-  "filed_raw": 0,
+  "filed_raw": 4,
   "rejected": 0,
   "awaiting_signoff": 60,
   "model": "none (raw filing only)",
@@ -14,103 +14,100 @@
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 10,
-      "ms": 245,
+      "items": 9,
+      "ms": 422,
       "query": "parasocial relationships"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 1,
-      "ms": 240,
+      "items": 2,
+      "ms": 249,
       "query": "celebrity fans parasocial relationship attachment"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 0,
-      "ms": 213,
+      "ms": 186,
       "query": "streamer creator fans emotional attachment"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 0,
-      "ms": 153,
+      "ms": 211,
       "query": "TV series finale fans grief character fandom"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 3,
-      "ms": 220,
+      "items": 4,
+      "ms": 260,
       "query": "AI companion app Replika Character.AI users attachment"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 1,
-      "ms": 247,
+      "items": 0,
+      "ms": 239,
       "query": "sports team fans emotional attachment community"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 7,
-      "ms": 293,
+      "items": 3,
+      "ms": 242,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 0,
-      "ms": 155,
+      "ms": 207,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 223,
+      "ms": 233,
       "query": "fandom backlash pile on creator online"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 0,
-      "ms": 179,
+      "items": 1,
+      "ms": 290,
       "query": "celebrity death fans grief mourning public"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 0,
-      "ms": 145,
+      "ms": 252,
       "query": "sasaeng stalking idol fan arrested doxxing"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 135
+      "ms": 267
     },
     {
       "feed": "vitaminek",
-      "ok": true,
-      "items": 19,
-      "ms": 67
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "360i",
-      "ok": true,
-      "items": 20,
-      "ms": 184
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "centennial",
-      "ok": true,
-      "items": 20,
-      "ms": 52
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "rejected_sample": []
