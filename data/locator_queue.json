@@ -1,8 +1,8 @@
 {
  "_note": "Locator proposals from tools/locator_agent.py. A proposal is metadata evidence only, never a verified reading. Pending items are reviewed by a person; --accept attaches the URL to the matching encyclopedia record and keeps its status unchanged.",
  "generated": "2026-12-20",
- "updated": "2026-12-20T12:03:11.271840+00:00",
- "missing": 108,
+ "updated": "2026-12-20T12:14:20.521377+00:00",
+ "missing": 99,
  "checked": {
   "60fee47fb2d7d8d5": {
    "entry": "ai-companion",
@@ -13,22 +13,6 @@
     "crossref",
     "openlibrary"
    ]
-  },
-  "6a86a22b9fd1e486": {
-   "entry": "beatlesmania",
-   "citation": "Candy Leonard, Beatleness: George Beatles and the Beatles' Legacy (2014).",
-   "at": "2026-12-20T12:03:11.271734+00:00",
-   "result": "accepted",
-   "provider": "openlibrary",
-   "url": "https://openlibrary.org/works/OL19984942W"
-  },
-  "a5b69e4e1d550808": {
-   "entry": "beatlesmania",
-   "citation": "Ehrenreich, B., Hess, E., & Jacobs, G. (1986). Re-making Love: The Feminization of Sex.",
-   "at": "2026-12-20T12:03:11.271755+00:00",
-   "result": "accepted",
-   "provider": "openlibrary",
-   "url": "https://openlibrary.org/works/OL2520822W"
   },
   "64d350358c2100a4": {
    "entry": "celebrity-endorsement-fatigue",
@@ -110,14 +94,6 @@
     "openlibrary"
    ]
   },
-  "38b83ad9177275df": {
-   "entry": "grief",
-   "citation": "Cuddy, L., & Ellithorpe, M. E. (2025). 'I was Absolutely Devastated at This Death': Refining the Conceptualization and Processes of Parasocial Breakup Distress.",
-   "at": "2026-12-20T12:03:11.271766+00:00",
-   "result": "accepted",
-   "provider": "crossref",
-   "url": "https://doi.org/10.1080/15213269.2025.2554102"
-  },
   "0df077e0ef14cb71": {
    "entry": "hitchcock",
    "citation": "Hitchcock on Hitchcock, ed. François Truffaut, 1966 - the Vertigo chapter covers this directly.",
@@ -177,22 +153,6 @@
     "crossref",
     "openlibrary"
    ]
-  },
-  "8a3df0a9ecf6a53b": {
-   "entry": "myth-and-ritual",
-   "citation": "Turner, V. W. (1969). The Ritual Process: Structure and Meaning.",
-   "at": "2026-12-20T12:03:11.271776+00:00",
-   "result": "accepted",
-   "provider": "openlibrary",
-   "url": "https://openlibrary.org/works/OL1387332W"
-  },
-  "522fc775324a864e": {
-   "entry": "myth-and-ritual",
-   "citation": "Campbell, J. (1949). The Hero with a Thousand Faces.",
-   "at": "2026-12-20T12:03:11.271783+00:00",
-   "result": "accepted",
-   "provider": "openlibrary",
-   "url": "https://openlibrary.org/works/OL2497175W"
   },
   "67242fcd78b42ff7": {
    "entry": "parasocial-persuasion",
@@ -284,14 +244,6 @@
     "openlibrary"
    ]
   },
-  "6a4c9d3510395d7a": {
-   "entry": "radio-serials",
-   "citation": "Simmons, C. (2009). Dear Radio Broadcaster: Fan Mail as a Form of Perceived Interactivity.",
-   "at": "2026-12-20T12:03:11.271792+00:00",
-   "result": "accepted",
-   "provider": "crossref",
-   "url": "https://doi.org/10.1080/08838150903102626"
-  },
   "52c680b206c66401": {
    "entry": "replika-update",
    "citation": "ABC News (Australia), 2023.",
@@ -372,14 +324,6 @@
     "openlibrary"
    ]
   },
-  "d8a0a53f99483a72": {
-   "entry": "the-pile-on",
-   "citation": "Ahn, C., Lelkes, Y., & Levendusky, M. S. (2024). Sanctioning political speech on social media is driven by partisan norms and identity signaling.",
-   "at": "2026-12-20T12:03:11.271802+00:00",
-   "result": "accepted",
-   "provider": "crossref",
-   "url": "https://doi.org/10.1093/pnasnexus/pgae534"
-  },
   "80a95048cb56c11e": {
    "entry": "the-politician",
    "citation": "Spectator Australia, 2026",
@@ -430,14 +374,6 @@
     "openlibrary"
    ]
   },
-  "b080b0872650cd85": {
-   "entry": "transnational-fandom",
-   "citation": "Jenkins, H. (2006). Convergence Culture: Where Old and New Media Collide.",
-   "at": "2026-12-20T12:03:11.271812+00:00",
-   "result": "accepted",
-   "provider": "openlibrary",
-   "url": "https://openlibrary.org/works/OL4292067W"
-  },
   "6ad8e96ec48fbac4": {
    "entry": "tv-cliffhanger-season",
    "citation": "Baranowski et al. 2008.",
@@ -457,14 +393,6 @@
     "crossref",
     "openlibrary"
    ]
-  },
-  "177ce371a52a0246": {
-   "entry": "the-parrot-that-repeats",
-   "citation": "Lorenz, K. (1935). Der Kumpan in der Umwelt des Vogels. Journal für Ornithologie, 83, 137-215, 289-413.",
-   "at": "2026-12-20T12:03:11.271824+00:00",
-   "result": "accepted",
-   "provider": "crossref",
-   "url": "https://doi.org/10.1007/bf01905572"
   },
   "aefd92b4087b61b0": {
    "entry": "the-device-with-a-pet",
