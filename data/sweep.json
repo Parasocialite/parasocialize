@@ -1,173 +1,173 @@
 {
-  "last_run": "2026-12-20T09:16:50.889770+00:00",
-  "duration_s": 172.4,
+  "last_run": "2026-12-20T09:30:54.096888+00:00",
+  "duration_s": 61.7,
   "feeds_total": 25,
   "feeds_ok": 22,
   "candidates": 165,
-  "fresh": 146,
-  "drafted": 6,
-  "filed_raw": 3,
-  "queued": 9,
+  "fresh": 79,
+  "drafted": 2,
+  "filed_raw": 0,
+  "queued": 2,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 26,
-  "rejected": 72,
+  "articles_fetched": 7,
+  "rejected": 13,
   "awaiting_signoff": 9,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 5,
-      "ms": 225,
+      "items": 6,
+      "ms": 215,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 10,
-      "ms": 228,
+      "ms": 246,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 5,
-      "ms": 224,
+      "ms": 249,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
       "items": 3,
-      "ms": 193,
+      "ms": 199,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 12,
-      "ms": 224,
+      "ms": 225,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 10,
-      "ms": 224,
+      "ms": 217,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 11,
-      "ms": 266,
+      "items": 10,
+      "ms": 268,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 10,
-      "ms": 241,
+      "items": 12,
+      "ms": 284,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 10,
-      "ms": 237,
+      "items": 8,
+      "ms": 227,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 8,
-      "ms": 227,
+      "items": 7,
+      "ms": 239,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 10,
-      "ms": 250,
+      "items": 9,
+      "ms": 319,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 12,
-      "ms": 221,
+      "ms": 224,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
       "items": 12,
-      "ms": 225,
+      "ms": 238,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
       "items": 11,
-      "ms": 270,
+      "ms": 258,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 12,
-      "ms": 270,
+      "ms": 256,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 4,
-      "ms": 152,
+      "items": 3,
+      "ms": 169,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 8,
-      "ms": 206,
+      "ms": 209,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 0,
-      "ms": 143,
+      "items": 2,
+      "ms": 163,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
-      "items": 0,
-      "ms": 187,
+      "items": 1,
+      "ms": 258,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 5,
-      "ms": 208,
+      "items": 6,
+      "ms": 232,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 7,
-      "ms": 201,
+      "ms": 203,
       "query": "grief fans"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 124
+      "ms": 193
     },
     {
       "feed": "vitaminek",
@@ -187,52 +187,52 @@
   ],
   "rejected_sample": [
     {
-      "title": "'Parasocial' Crowned Cambridge Dictionary Word Of 2025: What It Means",
+      "title": "Twitter is buzzing about 'parasocial relationships.' Are they unhealthy?",
       "why": "older than the recency gate"
     },
     {
-      "title": "‘It’s all just very strange’: Sofia Wylie calls out ‘parasocial’ The Body fans",
+      "title": "I'm a Celebrity fans concerned as one star missing from wrap party hope he's ok",
       "why": "older than the recency gate"
     },
     {
-      "title": "'Parasocial Relationships' With Celebrities Are Possibly Healthy, Therapists Say",
+      "title": "Twitch CEO on Why Community and Longer Videos Are Critical in the Short-Form Age",
       "why": "older than the recency gate"
     },
     {
-      "title": "Microsoft’s Mico heightens the risks of parasocial LLM relationships",
+      "title": "7 Months After Series Finale, Black Clover’s Creator Breaks Silence On Asta’s Official Rom",
       "why": "older than the recency gate"
     },
     {
-      "title": "Parasocial relationships: Why it's okay you might be taking Malcolm-Jamal Warner's death s",
+      "title": "‘Nocturne’ showrunner teases ‘satisfying’ finale: ‘People will be surprised how Jurek’s st",
+      "why": "TV finale promotion, no one-sided attachment story"
+    },
+    {
+      "title": "Japanese anime thrives in China, but releases stall amid rift",
+      "why": "law out of range"
+    },
+    {
+      "title": "Black Clover Season 2 Picks Up Right Where Fans Left Off",
+      "why": "voice-cast interview, not an attachment story"
+    },
+    {
+      "title": "Bandai Puts Fans in the Pilot's Seat with Two New Gundam Toy Lines",
+      "why": "Product launch announcement, not a story of attachment"
+    },
+    {
+      "title": "Soap opera star exits iconic series after two seasons",
+      "why": "casting exit notice, no attachment story"
+    },
+    {
+      "title": "Tolan snags $30M for its AI companion that helps users navigate life",
       "why": "older than the recency gate"
     },
     {
-      "title": "5 Dangers of Forming a Parasocial Relationship with AI",
+      "title": "AI Companion Users Documentary",
       "why": "older than the recency gate"
     },
     {
-      "title": "Olivia Wilde Blames Fans’ “Parasocial” Obsession With Harry Styles for Age-Gap Backlash",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "American Idol fans, there's a new way to vote for your favorite artists this year",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "“American Idol ”judges and past winner react to shocking elimination delay: 'We broke the ",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "‘American Idol’ Fans ‘Thank God’ After Seeing Zachariah Smith’s Surprise Instagram",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "‘American Idol’ Fans Rally Around Noah Thompson After He Reveals Health Update on IG",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Billie Eilish Has Gained New Fans With ‘Survivor’ Boomerang Idol: “Pretty Surprising And I",
-      "why": "older than the recency gate"
+      "title": "Character.ai bankruptcy sale advances amid fresh concerns over minors’ chat data",
+      "why": "law out of range"
     }
   ]
 }
