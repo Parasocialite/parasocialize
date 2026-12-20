@@ -187,6 +187,18 @@ CONDITIONAL = {
     ".today-fig-art": "rendered only when today's figure has a local image",
     ".today-fig-art img": "the image inside today's figure card",
     ".today-wire-item": "rendered only when the daily wire has fresh items",
+    ".today-brief-para": "rendered only when today's grounded brief is ok",
+    ".today-brief-para+.today-brief-para": "between paragraphs of today's grounded brief",
+    ".today-brief-para p": "paragraph text inside today's grounded brief",
+    ".today-brief-quote": "quote block inside today's grounded brief",
+    ".today-brief-quote a": "source link on a quote inside today's grounded brief",
+    ".today-brief-entries": "record links inside today's grounded brief",
+    ".today-brief-entries a": "record link anchors inside today's grounded brief",
+    ".today-brief-sources": "source list at the bottom of today's grounded brief",
+    ".today-brief-sources a": "source anchors at the bottom of today's grounded brief",
+    ".daily-brief-read": "front-page summary of today's grounded brief when ok",
+    ".daily-brief-read h3": "the brief headline in the front-page summary",
+    ".daily-brief-read p": "copy inside the front-page summary of the brief",
 }
 
 

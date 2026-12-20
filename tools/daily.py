@@ -260,6 +260,9 @@ def main() -> int:
     # no list dated today. The editor is idempotent for a date, so the noon run
     # keeps the morning's edition rather than replacing it mid-day.
     run("editor", ["editor.py"])
+    # The grounded daily brief reads the day's wire (after editor) and writes
+    # data/brief_today.json; with no model key it records an honest skip.
+    run("brief", ["daily_brief.py"])
     run("build_cards", ["build_cards.py"])
     run("plate", ["plate.py"])
     run("package", ["build_deploy.py", "--no-build"])

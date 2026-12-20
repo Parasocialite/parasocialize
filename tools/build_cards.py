@@ -2566,6 +2566,19 @@ def _today_doc():
     return ed if str(ed.get("date"))[:10] == today_iso else {}
 
 
+def _brief_doc(ed=None):
+    """Today's grounded brief if it belongs to today's edition; else {}."""
+    try:
+        b = json.loads((ROOT / "data" / "brief_today.json")
+                       .read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    ed = ed or _today_doc()
+    if not ed or str(b.get("date"))[:10] != str(ed.get("date"))[:10]:
+        return {}
+    return b
+
+
 def _today_label(iso):
     try:
         return _commons_when(str(iso)[:10] + "T00:00:00", with_time=False)
@@ -2630,6 +2643,19 @@ def daily_brief(manifest=None):
             f'<h3><a href="today/index.html#practice">{esc(prac.get("title", ""))}</a></h3>'
             f'<p>{esc(deck(prac.get("body", ""), 30))}</p>'
             f'<p class="today-link"><a href="today/index.html#practice">How to use it &rarr;</a></p>')
+    br = _brief_doc(ed)
+    read_html = ""
+    if br.get("status") == "ok" and (br.get("brief") or {}).get("title"):
+        _b = br["brief"]
+        _paras = _b.get("paragraphs") or []
+        _first = esc(deck(_paras[0].get("text", ""), 42)) if _paras else ""
+        read_html = (
+            f'<div class="daily-brief-read">'
+            f'<p class="daily-brief-k">Today\'s brief &middot; the wire and the record</p>'
+            f'<h3>{esc(_b.get("title", ""))}</h3>'
+            f'<p>{_first}</p>'
+            f'<p class="today-link"><a href="today/index.html#today-brief-h">'
+            f'Read the source-checked brief &rarr;</a></p></div>')
     return f"""<section class="section daily-brief" id="daily" aria-labelledby="daily-h">
   <div class="daily-brief-head">
     <div>
@@ -2638,6 +2664,7 @@ def daily_brief(manifest=None):
     </div>
     <a class="band-link" href="today/index.html">The full daily &rarr;</a>
   </div>
+  {read_html}
   <div class="daily-brief-grid">
     <div class="daily-brief-col daily-brief-wire">
       <p class="daily-brief-k">News &middot; the wire</p>
@@ -2770,10 +2797,63 @@ def build_today(data, manifest):
         ways_block = (f'<div class="today-ways">{"".join(way_cards)}</div>'
                       if way_cards else '<p class="commons-empty">No way picks today.</p>')
 
+        br = _brief_doc(ed)
+        if br.get("status") == "ok" and isinstance(br.get("brief"), dict):
+            bb = br["brief"]
+            bsrc = {int(s["id"]): s for s in (br.get("sources") or [])
+                    if s.get("id") is not None}
+            bparas = []
+            for p in bb.get("paragraphs") or []:
+                sid = p.get("source")
+                try:
+                    sid = int(sid)
+                except (TypeError, ValueError):
+                    sid = -1
+                src = bsrc.get(sid) or {}
+                quote = str(p.get("quote") or "")
+                surl = str(src.get("url") or "")
+                spub = str(src.get("publisher") or src.get("title") or "source")
+                qlink = (f'<a href="{esc(surl)}" target="_blank" rel="noopener nofollow">{esc(spub)}</a>'
+                         if surl.startswith("http") else esc(spub))
+                elinks = []
+                for eid in p.get("entries") or []:
+                    if eid in enc:
+                        elinks.append(
+                            f'<a href="../encyclopedia/{esc(eid)}.html">'
+                            f'{esc(enc[eid].get("title") or eid)}</a>')
+                bparas.append(
+                    f'<div class="today-brief-para"><p>{esc(p.get("text"))}</p>'
+                    + (f'<blockquote class="today-brief-quote">&ldquo;{esc(quote)}&rdquo; '
+                       f'&mdash; {qlink}</blockquote>' if quote else "")
+                    + (f'<p class="today-brief-entries">In the record: '
+                       f'{" &middot; ".join(elinks)}</p>' if elinks else "")
+                    + '</div>')
+            srcs_html = " &middot; ".join(
+                f'<a href="{esc(s.get("url"))}" target="_blank" rel="noopener nofollow">'
+                f'{esc(s.get("publisher") or s.get("title") or "source")}</a>'
+                for s in (br.get("sources") or []) if str(s.get("url") or "").startswith("http"))
+            brief_html = (
+                f'<h2 id="today-brief-h">{esc(bb.get("title"))}</h2>'
+                f'<p class="today-note">Automated wire desk: drafted from the fetched articles below; '
+                f'every quotation is checked against its cited excerpt and every entry link is from the record.</p>'
+                f'{"".join(bparas)}'
+                + (f'<p class="today-brief-sources"><b>Sources read:</b> {srcs_html}</p>' if srcs_html else ""))
+        else:
+            brief_html = ('<h2 id="today-brief-h">No grounded brief today.</h2>'
+                          '<p class="today-note">The automated wire desk could not complete a '
+                          'source-checked brief from today\'s wire. The rest of the edition stands.</p>')
+
         main_html = f"""<section class="section today-hero">
   <p class="kicker">The daily &middot; {esc(label)} &middot; News, knowledge, know-how</p>
   <h1 class="h-title">Today.</h1>
   <p class="sec-lede" style="max-width:66ch">Every UTC day the record gets a fresh edition: wire links that were not shown before, one entry from the encyclopedia, one practice for reading a one-sided tie, a new figure and a new Top 8. Nothing on this page is repeated from yesterday.</p>
+</section>
+
+<section class="section today-brief-sec" aria-labelledby="today-brief-h">
+  <p class="kicker">Today's brief &middot; The wire and the record</p>
+  <article class="today-card today-brief-card">
+    {brief_html}
+  </article>
 </section>
 
 <section class="section today-news" style="padding-top:6px">

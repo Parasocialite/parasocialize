@@ -85,6 +85,11 @@ jobs:
         run: python tools/commons.py --fetch
 
       - name: Daily build, record, gates and package
+        env:
+          PARASOCIALIZE_KEY: ${{ secrets.PARASOCIALIZE_KEY }}
+          PARASOCIALIZE_PROVIDER: ${{ vars.PARASOCIALIZE_PROVIDER || 'anthropic' }}
+          PARASOCIALIZE_MODEL: ${{ vars.PARASOCIALIZE_MODEL }}
+          PARASOCIALIZE_BASE: ${{ vars.PARASOCIALIZE_BASE }}
         run: >
           python tools/daily.py
           --zip "$RUNNER_TEMP/parasocialize-SITE.zip"

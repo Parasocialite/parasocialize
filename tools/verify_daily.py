@@ -68,6 +68,10 @@ def main():
         fig["name"] = _bank[_ph[0]["member"]].get("name", fig.get("name"))
     top8 = ed.get("top8") or {}
     ways = ed.get("ways") or {}
+    brief = load(ROOT / "data" / "brief_today.json", {})
+    brief_ok = (str(brief.get("date") or "")[:10] == today
+                and brief.get("status") == "ok"
+                and isinstance(brief.get("brief"), dict))
     if not isinstance(wire, list):
         bad.append("editorial_today.json `wire` is not a list")
         wire = []
@@ -119,6 +123,31 @@ def main():
             bad.append("/today/: Top 8 title is missing")
         if top8.get("entries") and body.count('<li><a href="../encyclopedia/') < 8:
             bad.append("/today/: Top 8 entry list is missing")
+
+        # ---- today's grounded brief ---------------------------------------
+        if brief_ok:
+            bb = brief["brief"]
+            if html.escape(str(bb.get("title") or "")) not in body:
+                bad.append("/today/: grounded brief title is missing")
+            for i, p in enumerate(bb.get("paragraphs") or [], 1):
+                if html.escape(str(p.get("text") or "")) not in body:
+                    bad.append(f"/today/: grounded brief paragraph {i} text is missing")
+                q = html.escape(str(p.get("quote") or ""))
+                if q and q not in body:
+                    bad.append(f"/today/: grounded brief paragraph {i} quote is missing")
+                for eid in p.get("entries") or []:
+                    if f'../encyclopedia/{eid}.html' not in body:
+                        bad.append(f"/today/: grounded brief paragraph {i} "
+                                   f"does not link entry {eid!r}")
+            bsrcs = {s.get("id"): s for s in brief.get("sources") or []}
+            for p in bb.get("paragraphs") or []:
+                s = bsrcs.get(p.get("source")) or {}
+                u = str(s.get("url") or "")
+                if u and f'href="{html.escape(u)}"' not in body:
+                    bad.append(f"/today/: grounded brief source URL missing: {u[:60]!r}")
+        else:
+            if "No grounded brief today." not in body:
+                bad.append("/today/: no grounded brief and no honest empty line")
         cats = [c.get("id") for c in
                 (load(ROOT / "data" / "taxonomy.json").get("attachment") or [])]
         for cid in cats:
@@ -156,6 +185,16 @@ def main():
                 bad.append("front page: daily brief does not link today's file")
         if prac.get("id") and html.escape(str(prac.get("title") or "")) not in b:
             bad.append("front page: daily brief is missing today's practice")
+        if brief_ok:
+            bb = brief["brief"]
+            if 'class="daily-brief-read"' not in b:
+                bad.append("front page: today's grounded brief summary is missing")
+            if html.escape(str(bb.get("title") or "")) not in b:
+                bad.append("front page: today's grounded brief title is missing")
+            if 'href="today/index.html#today-brief-h"' not in b:
+                bad.append("front page: today's grounded brief does not link #today-brief-h")
+        elif 'class="daily-brief-read"' in b:
+            bad.append("front page: stale grounded brief summary is present")
     hero = re.search(r'<p class="hero-doors">.*?</p>', front, re.S)
     if not hero or 'href="today/index.html">Today</a>' not in hero.group(0):
         bad.append("front page: hero has no Today door")

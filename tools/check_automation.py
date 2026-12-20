@@ -101,6 +101,26 @@ def main() -> int:
     if any(d.get("state") == "awaiting_lens" for d in queue):
         warn.append(f"{sum(1 for d in queue if d.get('state') == 'awaiting_lens')} raw draft(s) wait on a lens (set PARASOCIALIZE_KEY)")
 
+    # Today's grounded brief: every stored ok brief must pass the same
+    # quote/number/entry checks the publisher enforced.
+    brief = load("brief_today.json", {})
+    if brief:
+        try:
+            import daily_brief
+            enc = load("encyclopedia.json", {"entries": []})["entries"]
+            byid = {e["id"]: e for e in enc}
+            for e in daily_brief.validate_stored(brief, byid):
+                bad.append(f"brief_today.json: {e}")
+            bday = str(brief.get("date") or "")[:10]
+            today_iso = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+            if bday and bday != today_iso:
+                warn.append(f"brief_today.json is dated {bday}, not {today_iso}")
+            elif brief.get("status") != "ok":
+                warn.append(f"today's grounded brief is {brief.get('status')!r}: "
+                            f"{str(brief.get('reason') or '')[:120]}")
+        except Exception as ex:
+            bad.append(f"brief_today.json could not be validated: {str(ex)[:120]}")
+
     for w in warn:
         print(f"  warn {w}")
     if bad:
