@@ -1451,6 +1451,29 @@
       "due": "2026-11-05",
       "state": "OUT",
       "url": "https://www.parasocialize.com/radar/stylist-grief-experts-permission.html"
+    },
+    {
+      "slug": "elliq-tabletop-companion-study",
+      "headline": "The robot that remembers your pills",
+      "section": "companion",
+      "law": 2,
+      "shelf": "insight-company",
+      "kicker": "",
+      "one_line": "UTMB is testing ElliQ with older adults for eight weeks, while a state report says 94% of users felt less lonely.",
+      "take": "The promise here is not a cure for loneliness; it is a device that remembers the appointment and starts the conversation. The 94% figure comes from clients in a state program reporting how they felt, not from a trial proving the robot did the work. That distinction is the whole story: a companion can be useful and still need a human nearby who notices when it is not.",
+      "sources": [
+        {
+          "publisher": "WBAP",
+          "title": "A Friend For Christmas? The Promise And Risks Of AI Companions",
+          "url": "https://www.wbap.com/2026/12/19/a-friend-for-christmas-the-promise-and-risks-of-ai-companions/",
+          "via": "report",
+          "at": "2026-12-20"
+        }
+      ],
+      "filed": "2026-12-20",
+      "due": "2027-01-19",
+      "state": "OUT",
+      "url": "https://www.parasocialize.com/radar/elliq-tabletop-companion-study.html"
     }
   ],
   "queue": []
