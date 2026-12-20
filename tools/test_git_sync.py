@@ -63,10 +63,16 @@ def run_helper(a, *extra):
            "--message", "test build", "--output", str(out), *extra]
     p = subprocess.run(cmd, text=True, capture_output=True)
     changed = None
+    deploy = None
     if out.exists():
-        txt = out.read_text(encoding="utf-8").strip()
-        changed = txt.split("=", 1)[1] if "=" in txt else None
-    return p, changed
+        pairs = {}
+        for line in out.read_text(encoding="utf-8").splitlines():
+            if "=" in line:
+                k, v = line.split("=", 1)
+                pairs[k.strip()] = v.strip()
+        changed = pairs.get("changed")
+        deploy = pairs.get("deploy")
+    return p, changed, deploy
 
 
 def test_no_conflict():
@@ -77,9 +83,9 @@ def test_no_conflict():
         git(b, "add", "-A")
         git(b, "commit", "-m", "B")
         git(b, "push", "origin", "main")
-        p, changed = run_helper(a)
-        if p.returncode != 0 or changed != "true":
-            fail(f"non-conflicting race failed: rc={p.returncode} changed={changed}\n{p.stdout}\n{p.stderr}")
+        p, changed, deploy = run_helper(a)
+        if p.returncode != 0 or changed != "true" or deploy != "true":
+            fail(f"non-conflicting race failed: rc={p.returncode} changed={changed} deploy={deploy}\n{p.stdout}\n{p.stderr}")
         git(a, "fetch", "origin", "main")
         if "from-A" not in (b / "data" / "other.txt").read_text(encoding="utf-8"):
             # pull B to inspect the pushed remote tree
@@ -97,10 +103,10 @@ def test_conflict_rebuild():
         git(b, "commit", "-m", "B plan")
         git(b, "push", "origin", "main")
         cmd = f'"{sys.executable}" rebuild.py'
-        p, changed = run_helper(a, "--rebuild-cmd", cmd,
-                                "--rebuild-message", "test rebuild")
-        if p.returncode != 0 or changed != "true":
-            fail(f"conflict rebuild failed: rc={p.returncode} changed={changed}\n{p.stdout}\n{p.stderr}")
+        p, changed, deploy = run_helper(a, "--rebuild-cmd", cmd,
+                                        "--rebuild-message", "test rebuild")
+        if p.returncode != 0 or changed != "true" or deploy != "true":
+            fail(f"conflict rebuild failed: rc={p.returncode} changed={changed} deploy={deploy}\n{p.stdout}\n{p.stderr}")
         git(b, "pull", "--rebase", "origin", "main")
         plan = (b / "data" / "plan.json").read_text(encoding="utf-8")
         if plan.strip() != "plan=from-B-rebuilt":
@@ -120,9 +126,9 @@ def test_conflict_no_rebuild_returns_race():
         git(b, "add", "-A")
         git(b, "commit", "-m", "B2 plan")
         git(b, "push", "origin", "main")
-        p, changed = run_helper(a)
-        if p.returncode != 10 or changed != "false":
-            fail(f"no-rebuild race expected rc10/false, got rc={p.returncode} changed={changed}\n{p.stdout}\n{p.stderr}")
+        p, changed, deploy = run_helper(a)
+        if p.returncode != 10 or changed != "false" or deploy != "false":
+            fail(f"no-rebuild race expected rc10/false/false, got rc={p.returncode} changed={changed} deploy={deploy}\n{p.stdout}\n{p.stderr}")
         git(b, "pull", "--rebase", "origin", "main")
         if (b / "data" / "plan.json").read_text(encoding="utf-8").strip() != "plan=from-B2":
             fail("race path modified remote unexpectedly")
@@ -132,9 +138,9 @@ def test_nothing_to_commit():
     with tempfile.TemporaryDirectory() as tmp:
         remote, a, b = setup(tmp)
         git(a, "pull", "--rebase", "origin", "main")
-        p, changed = run_helper(a)
-        if p.returncode != 0 or changed != "false":
-            fail(f"nothing-to-commit failed: rc={p.returncode} changed={changed}\n{p.stdout}\n{p.stderr}")
+        p, changed, deploy = run_helper(a)
+        if p.returncode != 0 or changed != "false" or deploy != "true":
+            fail(f"nothing-to-commit failed: rc={p.returncode} changed={changed} deploy={deploy}\n{p.stdout}\n{p.stderr}")
 
 
 def main():

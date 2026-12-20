@@ -74,13 +74,14 @@ def _is_race(text: str) -> bool:
     return any(m in low for m in RACE_MARKERS)
 
 
-def _emit(output_path: str, changed: bool) -> None:
-    line = f"changed={'true' if changed else 'false'}\n"
+def _emit(output_path: str, changed: bool, deploy: bool) -> None:
+    lines = [f"changed={'true' if changed else 'false'}",
+             f"deploy={'true' if deploy else 'false'}"]
     if output_path:
         with open(output_path, "a", encoding="utf-8") as fh:
-            fh.write(line)
+            fh.write("\n".join(lines) + "\n")
     else:
-        sys.stdout.write(line)
+        sys.stdout.write("\n".join(lines) + "\n")
 
 
 def _stage_commit(message: str) -> bool:
@@ -147,13 +148,13 @@ def main(argv=None) -> int:
 
     if not _stage_commit(a.message):
         print("git_sync: nothing to commit")
-        _emit(a.output, False)
+        _emit(a.output, False, True)
         return 0
 
     ok, out, kind = _rebase_push()
     if ok:
         print("git_sync: committed, rebased and pushed")
-        _emit(a.output, True)
+        _emit(a.output, True, True)
         return 0
     if not _is_race(out):
         sys.stderr.write(out)
@@ -166,12 +167,12 @@ def main(argv=None) -> int:
             a.rebuild_cmd, a.rebuild_message or a.message)
         if not rebuilt:
             print("git_sync: rebuild produced no changes after reset")
-            _emit(a.output, False)
+            _emit(a.output, False, True)
             return 0
         ok2, out2, kind2 = _rebase_push()
         if ok2:
             print("git_sync: rebuilt commit pushed on latest main")
-            _emit(a.output, True)
+            _emit(a.output, True, True)
             return 0
         if not _is_race(out2):
             sys.stderr.write(out2)
@@ -185,7 +186,7 @@ def main(argv=None) -> int:
 
     print("git_sync: race unresolved; remote kept intact, workflow should "
           "dispatch a fresh run")
-    _emit(a.output, False)
+    _emit(a.output, False, False)
     return RACE_EXIT
 
 
