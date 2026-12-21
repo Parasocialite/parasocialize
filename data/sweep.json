@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-21T14:54:16.374259+00:00",
-  "duration_s": 94.8,
+  "last_run": "2026-12-21T22:29:21.491589+00:00",
+  "duration_s": 43.4,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 155,
-  "fresh": 22,
+  "candidates": 148,
+  "fresh": 13,
   "drafted": 1,
   "filed_raw": 0,
   "queued": 1,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 12,
-  "rejected": 21,
-  "awaiting_signoff": 9,
+  "articles_fetched": 9,
+  "rejected": 12,
+  "awaiting_signoff": 10,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
       "items": 8,
-      "ms": 174,
+      "ms": 203,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 8,
-      "ms": 257,
+      "ms": 187,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 5,
-      "ms": 221,
+      "ms": 216,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
       "items": 2,
-      "ms": 279,
+      "ms": 178,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 10,
-      "ms": 298,
+      "ms": 193,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 8,
-      "ms": 246,
+      "ms": 215,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 8,
-      "ms": 226,
+      "items": 7,
+      "ms": 216,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 9,
-      "ms": 232,
+      "ms": 223,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 10,
-      "ms": 221,
+      "items": 8,
+      "ms": 203,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 6,
-      "ms": 288,
+      "ms": 291,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 7,
-      "ms": 217,
+      "ms": 211,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 4,
-      "ms": 256,
+      "ms": 224,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 9,
-      "ms": 213,
+      "items": 8,
+      "ms": 217,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 7,
-      "ms": 266,
+      "items": 8,
+      "ms": 231,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 11,
-      "ms": 230,
+      "ms": 182,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 233,
+      "ms": 138,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 7,
-      "ms": 207,
+      "ms": 176,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 3,
-      "ms": 256,
+      "ms": 307,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 238,
+      "ms": 125,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 207,
+      "ms": 204,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 4,
-      "ms": 200,
+      "items": 5,
+      "ms": 166,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 4,
-      "ms": 214,
+      "items": 1,
+      "ms": 187,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 9,
-      "ms": 272,
+      "items": 10,
+      "ms": 223,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 242,
+      "ms": 176,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 155
+      "ms": 179
     },
     {
       "feed": "vitaminek",
@@ -208,53 +208,53 @@
   ],
   "rejected_sample": [
     {
-      "title": "'American Idol' Fans Will Be Stunned by How Much Contestants ACTUALLY Make",
+      "title": "“Gilded Age” EP teases what fans can expect next after emotional season 4 finale",
+      "why": "A showrunner teaser for a TV season, not a story of one-sided attachment."
+    },
+    {
+      "title": "Anime is Netflix's $5 billion not-so-secret weapon",
+      "why": "industry revenue story about Netflix's anime strategy, not a story of one-sided attachment"
+    },
+    {
+      "title": "10 Elite Anime To Binge in a Day",
+      "why": "a ranked binge-list of short anime; recommendations, not an attachment story"
+    },
+    {
+      "title": "Crunchyroll Drops Its Anime Streaming Price to Just $3.99 for the Holidays",
+      "why": "A holiday discount notice, no reader attachment in it"
+    },
+    {
+      "title": "SmilePlanet Unveils ROCCO Series of AI Companion Devices for Adults Bringing a Human-Cente",
+      "why": "product launch announcement, not an attachment story"
+    },
+    {
+      "title": "How Should AI Chatbots Be Treated Under The Online Safety Act OSA?",
+      "why": "Legal compliance explainer on chatbot regulation, no attachment story in it"
+    },
+    {
+      "title": "UWF, Pensacola sports weigh in on federal Protect College Sports Act",
+      "why": "Legislation and transfer-portal news; no attachment story, just policy and quotes from officials."
+    },
+    {
+      "title": "More bins, rubbish collection as fans mob National Stadium for BTS concerts",
+      "why": "venue litter and bin logistics, not a story of attachment"
+    },
+    {
+      "title": "WATCH: American NCT ‘Sasaeng’ Enters Jaehyun’s Hotel Room, Now Fans Want Her Reported",
       "why": "older than the recency gate"
     },
     {
-      "title": "'American Idol' Fans Rally Around Noah Thompson After He Reveals Health Update on IG",
+      "title": "'Her Private Life' Explores The Lives And Loves Of Korea's Saesang Fans",
       "why": "older than the recency gate"
     },
     {
-      "title": "‘American Idol’ Winner Hannah Harper Takes Fans Inside Her Brand New Tour Bus",
-      "why": "older than the recency gate"
+      "title": "Walmart Signs P&G as Launch Partner for Creator Ad Pilot",
+      "why": "Trade news about creator ad inventory and affiliate monetisation, not one-sided attachment."
     },
     {
-      "title": "Streamer buys Maple Leafs fans playoff tickets",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Who is T10Nat? Twitch streamer left speechless after fan reportedly donates $15,000",
-      "why": "a donation stunt, not evidence of one-sided attachment"
-    },
-    {
-      "title": "Twitch bans legendary WoW streamer Swifty for unknown reasons",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Energize Lab Highlights Global Expansion of Its AI Companion Robot Portfolio as Eilik Reac",
-      "why": "a company press release about market reach, not attachment"
-    },
-    {
-      "title": "Character.AI Chat Auction Opens Tuesday: $10M Contract Puts No Privacy Duty on Buyer",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Impact CEO: Jesse Cole, Fans First Entertainment / Savannah Bananas",
-      "why": "A business profile of a sports CEO's growth metrics, not a story of one-sided attachment."
-    },
-    {
-      "title": "Impact CEO: Haley Rosen, Just Women’s Sports",
-      "why": "business profile of a media startup, not a story of one-sided attachment"
-    },
-    {
-      "title": "Jemele Hill's new attack on Caitlin Clark fans is part of larger obsession with race in sp",
-      "why": "sports media commentary, not a story of one-sided attachment"
-    },
-    {
-      "title": "K-pop's Biggest Controversies of 2026: Scandals, Feuds and Unexpected Revelations That Sho",
-      "why": "no attachment in it"
+      "title": "Ali Abdaal Staff Exits Show Creator Firms Breed Founders",
+      "why": "Industry story about staff exits and equity, not audience attachment."
     }
   ],
-  "news_store_items": 262
+  "news_store_items": 276
 }

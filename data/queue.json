@@ -199,5 +199,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section grief, law 4. Shelf evidence: athp. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-e74f31d2",
+    "state": "awaiting",
+    "headline": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
+    "one_line": "When the companion is sold, the confessions go with the furniture.",
+    "take": "I keep a shelf for the things we tell machines when nobody is looking. This ruling is really about who inherits those midnight confessions when the company folds. The attachment was real; the asset was the transcript.",
+    "section": "companion",
+    "law": 3,
+    "shelf": "insight-company",
+    "conf": 0.72,
+    "domain": "finance.yahoo.com",
+    "feed": "Yahoo Finance",
+    "source_title": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/court-decrees-bankrupt-character-ai-215000627.html",
+    "at": "2026-12-17T13:50:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead Oops, something went wrong Skip to navigation Skip to main content Skip to right column",
+    "created": "2026-12-21T22:29:21.491589+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section companion, law 3. Shelf evidence: insight-company. 0 independent domain(s) this run."
   }
 ]
