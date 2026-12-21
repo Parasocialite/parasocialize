@@ -176,5 +176,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section idol, law 2. Shelf evidence: old-school. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-3eddc6e3",
+    "state": "awaiting",
+    "headline": "GB News halted for breaking death announcement as fans devastated",
+    "one_line": "Fans mourn Frankie Valli, a voice that became the soundtrack of generations.",
+    "take": "The family's statement says the fans' loyalty carried him, which is a generous way to describe a one-sided thing. I've seen this before: a voice becomes the soundtrack of a life, and when it stops, the grief is real even if the relationship was never mutual. The trick is to let the song be enough without asking it to be a person.",
+    "section": "grief",
+    "law": 4,
+    "shelf": "athp",
+    "conf": 0.8,
+    "domain": "aol.co.uk",
+    "feed": "AOL.co.uk",
+    "source_title": "GB News halted for breaking death announcement as fans devastated",
+    "publisher": "AOL.co.uk",
+    "url": "https://www.aol.co.uk/articles/gb-news-halted-breaking-death-073000000.html",
+    "at": "2026-12-20T23:30:00+00:00",
+    "fetched": true,
+    "source_excerpt": "GB News halted for breaking death announcement as fans devastated - AOL Skip to main content 14 Share Emmanuella Ngimbi Updated Mon, December 21, 2026 at 7:55 AM UTC GB News ' regular programming was interrupted as presenters Alex Armstrong and Ellie Costello announced a major celebrity death. During Monday's (December 21) breakfast show, Alex stated: \"In breaking news overnight, farewell to a legend.\" After a clip from the Four Seasons' 1962 hit, Sherry aired, Ellie continued: \"You know exactly who was singing, don't you. Tributes pouring in this morning to Frankie Valli , the unmistakable vo",
+    "created": "2026-12-21T14:54:16.374259+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section grief, law 4. Shelf evidence: athp. 0 independent domain(s) this run."
   }
 ]
