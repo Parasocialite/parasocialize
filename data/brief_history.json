@@ -59,7 +59,74 @@
     "characterai",
     "replika"
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "status": "ok",
+   "generated_at": "2026-12-21T05:16:01.431113+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "3 cool AI features you can try on your Apple Watch",
+     "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+     "publisher": "Engadget",
+     "at": "2026-12-20T11:30:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 2,
+     "title": "“This Is Likely the End of Jon Horst in Milwaukee,” “Not punishing Rich Paul and Klutch Sports is ridiculous”: Fans React as Bucks Stripped of Two First-Round Picks in ...",
+     "url": "https://sports.yahoo.com/nba/articles/likely-end-jon-horst-milwaukee-184028720.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-20T10:40:00+00:00",
+     "chars": 3922
+    },
+    {
+     "id": 3,
+     "title": "HELLO! Canada edition: Daily news, Celebrity, fashion and beauty",
+     "url": "https://www.hellomagazine.com/ca/",
+     "publisher": "HELLO!",
+     "at": "2026-12-20T07:29:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Companion devices, joined fans, and built stars",
+   "paragraphs": [
+    {
+     "text": "Engadget describes Apple Watch AI features that make it feel more like a companion device, with Audio Intelligence listening throughout the day and Siri Recap summarizing conversations. That promise echoes the amateur-hour ritual, where listeners at home were told they were part of the show, and ALF, a character many wanted to believe was real. In each case, a mediated voice is folded into daily life.",
+     "quote": "make it feel more like a companion device",
+     "source": 1,
+     "entries": [
+      "the-amateur-hour",
+      "alf"
+     ]
+    },
+    {
+     "text": "Yahoo Sports collects fan reactions to the NBA's penalties on the Milwaukee Bucks, including a tweet that \"This is likely the end of Jon Horst in Milwaukee\" and another calling it ridiculous that Rich Paul and Klutch Sports are not punished. The record's first fan clubs suggest that following becomes joining; here, fans are not merely watching but publicly demanding who should answer for the scandal.",
+     "quote": "This is likely the end of Jon Horst in Milwaukee",
+     "source": 2,
+     "entries": [
+      "first-fans"
+     ]
+    },
+    {
+     "text": "HELLO! Canada's front page runs celebrity and royal items, among them the line Kylie Jenner turns heads in a 'sexy spy' leather look, alongside coverage of William, Kate and Harry. The record's Theda Bara entry describes a studio-built star whose invented past the audience kept anyway; the page shows a similar appetite for a star's constructed image.",
+     "quote": "Kylie Jenner turns heads in a 'sexy spy' leather look",
+     "source": 3,
+     "entries": [
+      "theda-bara"
+     ]
+    }
+   ],
+   "entries": [
+    "alf",
+    "first-fans",
+    "the-amateur-hour",
+    "theda-bara"
+   ]
   }
  ],
- "updated": "2026-12-20T08:23:26.108973+00:00"
+ "updated": "2026-12-21T05:16:01.431113+00:00"
 }

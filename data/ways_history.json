@@ -3369,6 +3369,129 @@
      "track": "2 stories · 17 entries · 28 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-21",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "glenn-miller",
+     "title": "The band played without him",
+     "why": "A performer whose work was finished before anyone arrived, because it came to the audience pressed onto records - and whose disappearance made the distance literal. An idol with no grave has exactly one thing to visit, which is the work.",
+     "href": "encyclopedia/glenn-miller.html",
+     "meta": "Music · 1944",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 29 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "deadpool",
+     "title": "He knows you are there and it is not in the script",
+     "why": "A non-human mind the audience cannot edit, and the direct address is a property of the character rather than of the staging. animate rather than made because the relationship is to who he is, not to the person in the suit - which is the distinction the-fourth-wall draws from the other side.",
+     "href": "encyclopedia/deadpool.html",
+     "meta": "Film · 2016",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 29 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "rin-tin-tin",
+     "title": "Most faithfully, Rin Tin Tin",
+     "why": "Alive, non-human, and unable to understand what it was being addressed for - the shelf's own test - while performing the half of the relationship that could be performed. The one other end here that ever physically answered back was the one that could never check what the letter said.",
+     "href": "encyclopedia/rin-tin-tin.html",
+     "meta": "Film · 1922",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 29 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "roman-imagines",
+     "title": "The wax masks in the hall",
+     "why": "A wax likeness of a specific dead relative, kept in the house and never able to answer. Same shelf as neanderthal-burial, and that is deliberate: burying a relative you intend to keep within reach and casting one are the same act at 70,000 years' remove.",
+     "href": "encyclopedia/roman-imagines.html",
+     "meta": "History · 250 BC–550",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 29 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "twitch-ceo-and-the-creator-on-one-stage",
+     "title": "A platform CEO and a 35-million-subscriber creator share one stage",
+     "why": "A creator conference putting platform executives and working creators on one stage and turning away the audience that makes both possible. The institution and the people it is built from, separated by a rope.",
+     "href": "radar/twitch-ceo-and-the-creator-on-one-stage.html",
+     "meta": "Story · creator",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 29,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "Reel Talk Ep. 9: How BookTok and the Creator Economy Are Changing Publishing",
+       "url": "https://www.jdsupra.com/legalnews/reel-talk-ep-9-how-booktok-and-the-cre-22208/",
+       "publisher": "JD Supra"
+      }
+     ],
+     "track": "10 stories · 52 entries · 29 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "myth-and-ritual",
+     "title": "The story told again",
+     "why": "Myths are not stories told once but stories with a fixed shape told to the same audience on a schedule. The oldest parasocial technology and the one with no identifiable proprietor at all.",
+     "href": "encyclopedia/myth-and-ritual.html",
+     "meta": "History · 800 BC",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 29 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-coach",
+     "title": "The coach",
+     "why": "An adult with authority over a child for years, remembered partly by how they made them feel at nine. The compulsory version of the same attachment as the teacher, and the entry that shows the category is about asymmetry of power rather than about proximity.",
+     "href": "encyclopedia/the-coach.html",
+     "meta": "Sport · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 29 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fan-injury",
+     "title": "The crowd injury",
+     "why": "Fans injured or killed attempting to get closer to a performer, in volume, repeatedly, for years. Not one person harming one other: a crowd, and the attachment as the mechanism.",
+     "href": "encyclopedia/fan-injury.html",
+     "meta": "Music · 2005",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 29,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 29 daily cases"
+    }
+   }
   }
  ]
 }

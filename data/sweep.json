@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-20T23:20:59.184312+00:00",
-  "duration_s": 38.7,
+  "last_run": "2026-12-21T05:14:53.518527+00:00",
+  "duration_s": 12.7,
   "feeds_total": 28,
   "feeds_ok": 25,
   "candidates": 144,
-  "fresh": 11,
+  "fresh": 13,
   "drafted": 0,
   "filed_raw": 0,
   "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 6,
-  "rejected": 11,
+  "articles_fetched": 2,
+  "rejected": 13,
   "awaiting_signoff": 8,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 8,
-      "ms": 239,
+      "items": 5,
+      "ms": 259,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 8,
-      "ms": 211,
+      "ms": 195,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 8,
-      "ms": 249,
+      "items": 5,
+      "ms": 279,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 3,
-      "ms": 183,
+      "items": 2,
+      "ms": 248,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 9,
-      "ms": 326,
+      "items": 10,
+      "ms": 200,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 8,
-      "ms": 208,
+      "ms": 200,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 4,
-      "ms": 230,
+      "items": 8,
+      "ms": 253,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 226,
+      "ms": 305,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 8,
-      "ms": 212,
+      "items": 10,
+      "ms": 276,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 7,
-      "ms": 225,
+      "items": 5,
+      "ms": 210,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 8,
-      "ms": 259,
+      "items": 10,
+      "ms": 201,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
-      "items": 4,
-      "ms": 241,
+      "items": 3,
+      "ms": 229,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 8,
-      "ms": 297,
+      "items": 9,
+      "ms": 236,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 242,
+      "items": 7,
+      "ms": 225,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 11,
-      "ms": 226,
+      "ms": 218,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 286,
+      "ms": 188,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 7,
-      "ms": 154,
+      "ms": 193,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 139,
+      "ms": 163,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 154,
+      "ms": 175,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 215,
+      "ms": 185,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 5,
-      "ms": 291,
+      "ms": 280,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 232,
+      "ms": 247,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 266,
+      "ms": 231,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 165,
+      "ms": 171,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 121
+      "ms": 154
     },
     {
       "feed": "vitaminek",
@@ -208,49 +208,53 @@
   ],
   "rejected_sample": [
     {
-      "title": "Teenager who hugged her idol on Iranian pitch becomes a new symbol for women fans",
-      "why": "law out of range"
+      "title": "The Biggest Celebrity Comebacks Of 2026 Were Not All Smooth Sailing",
+      "why": "celebrity comeback roundup with no one-sided attachment story"
     },
     {
-      "title": "What forced VTuber ChaCha to change her face reveal plans? Streamer opens up about alleged",
-      "why": "Alleged blackmail and a face reveal, not one-sided attachment"
+      "title": "The Biggest Celebrity and Pop Culture Stories of 2026",
+      "why": "A year-end celebrity roundup listicle, not a story of one-sided attachment"
     },
     {
-      "title": "10 Anime Universes Beyond Sets We Could See in Magic: The Gathering",
-      "why": "speculative crossover wishlist, no one-sided attachment"
-    },
-    {
-      "title": "My Hero Academia’s New Movie Won’t Be the Story Fans Really Want to See",
-      "why": "law out of range"
-    },
-    {
-      "title": "Soap Opera Holiday Schedule 2026-2027: Christmas Classics, New Year’s Preemptions & New Ep",
-      "why": "a holiday programming schedule, not a story of attachment"
-    },
-    {
-      "title": "AI chatbots are stereotyped as for lonely men. But Replika’s CEO says the products are ‘bu",
+      "title": "Hundreds of fans chase popular YouTube streamer around Hollywood",
       "why": "older than the recency gate"
     },
     {
-      "title": "Everything You Need to Know About the Historic Protect College Sports Act",
-      "why": "Legislative news about NIL and transfer rules, no attachment story"
-    },
-    {
-      "title": "Supercars cements place among leading sports with surging 2026 audiences",
-      "why": "Ratings and streaming totals, not one-sided attachment."
-    },
-    {
-      "title": "Is January 2027 K-Pop's Biggest Concert Month Yet? Stray Kids, NCT WISH, ATEEZ and IVE Lea",
-      "why": "A concert calendar and ticket-sales roundup, not a story about attachment"
-    },
-    {
-      "title": "Fans Mourn the Loss of 3 Beloved Ebenezer Scrooge Actors After Patrick Stewart, Tim Curry ",
+      "title": "The Anime Effect: How Fans Are Travelling Across Asia for Real-World Experiences",
       "why": "older than the recency gate"
     },
     {
-      "title": "Steven Bartlett’s Early Team and the Creator PayPal Mafia",
-      "why": "a creator-economy labour story about staff exits and equity, not about anyone's one-sided attachment"
+      "title": "7 Decade-Defining Anime That Fans Forgot Existed",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Spirit Circle Anime Promises Redemption for Fans of Lucifer and the Biscuit Hammer",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "A Look Back at Where Hayden Panettiere Got Her Soap Opera Start as Fans Remember Her",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "General Hospital Fans Weigh In on the Future of Port Charles’ Mob",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Playing the Field with My A.I. Boyfriends",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Built By The Fans: Branding The Most Valuable Franchises In Women's Sports",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Why sports fans are traveling to Music City",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "GOT7's Jackson urges sasaeng fans to stop following him",
+      "why": "older than the recency gate"
     }
   ],
-  "news_store_items": 220
+  "news_store_items": 236
 }
