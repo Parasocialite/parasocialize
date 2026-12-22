@@ -1,251 +1,260 @@
 {
-  "last_run": "2026-12-22T03:48:09.011660+00:00",
-  "duration_s": 78.3,
+  "last_run": "2026-12-22T11:19:21.423097+00:00",
+  "duration_s": 46.2,
   "feeds_total": 28,
-  "feeds_ok": 28,
-  "candidates": 204,
-  "fresh": 11,
-  "drafted": 2,
+  "feeds_ok": 25,
+  "candidates": 138,
+  "fresh": 15,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 2,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 7,
-  "rejected": 9,
+  "articles_fetched": 5,
+  "rejected": 15,
   "awaiting_signoff": 12,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 8,
-      "ms": 191,
+      "items": 9,
+      "ms": 203,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 8,
-      "ms": 226,
+      "items": 7,
+      "ms": 206,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 5,
-      "ms": 238,
+      "items": 6,
+      "ms": 209,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 3,
-      "ms": 220,
+      "items": 2,
+      "ms": 183,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 10,
-      "ms": 236,
+      "items": 7,
+      "ms": 307,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 7,
-      "ms": 269,
+      "items": 0,
+      "ms": 61,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 8,
-      "ms": 231,
+      "ms": 225,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 9,
-      "ms": 226,
+      "items": 7,
+      "ms": 197,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 8,
-      "ms": 211,
+      "items": 10,
+      "ms": 200,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 8,
-      "ms": 310,
+      "items": 0,
+      "ms": 430,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 8,
-      "ms": 270,
+      "items": 9,
+      "ms": 230,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
-      "items": 5,
-      "ms": 224,
+      "items": 6,
+      "ms": 269,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 6,
-      "ms": 250,
+      "items": 8,
+      "ms": 265,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 276,
+      "items": 9,
+      "ms": 236,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 9,
-      "ms": 248,
+      "items": 0,
+      "ms": 56,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 3,
-      "ms": 168,
+      "items": 6,
+      "ms": 199,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 7,
-      "ms": 271,
+      "ms": 157,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 0,
-      "ms": 183,
+      "items": 3,
+      "ms": 264,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 165,
+      "ms": 166,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 196,
+      "ms": 182,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 5,
-      "ms": 242,
+      "items": 6,
+      "ms": 224,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 193,
+      "ms": 217,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 9,
-      "ms": 231,
+      "ms": 217,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 1,
-      "ms": 304,
+      "items": 5,
+      "ms": 225,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 128
+      "ms": 83
     },
     {
       "feed": "vitaminek",
-      "ok": true,
-      "items": 20,
-      "ms": 215
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "360i",
-      "ok": true,
-      "items": 20,
-      "ms": 225
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "centennial",
-      "ok": true,
-      "items": 20,
-      "ms": 217
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "rejected_sample": [
     {
-      "title": "Fans react as Eriata Ese beats Saida Boj in celebrity boxing match",
-      "why": "celebrity fight coverage with joke reactions, no one-sided attachment"
+      "title": "Watch ‘American Idol’ Runner-up John Foster Give an 80s Christmas Classic a Country Makeov",
+      "why": "Standard music career update with fan praise, no attachment narrative"
     },
     {
-      "title": "Legendary Shonen Jump Creator Breaks Silence on New Anime Return After 20 Years",
-      "why": "Anime announcement news, not a story about attachment"
+      "title": "I’m A Celebrity winner Wayne Rooney to front new football quiz show",
+      "why": "A casting announcement, not a story about attachment"
     },
     {
-      "title": "[Editorial] Trust: The Foundation of a True AI Companion",
-      "why": "Corporate editorial on AI security standards, not a story of attachment"
+      "title": "Kai Cenat Gives $1,000 To Two Young Fans After Learning They Have Never Owned An Xbox",
+      "why": "a celebrity gift story, not one-sided attachment"
     },
     {
-      "title": "Character AI Bankruptcy Sale Could Include 21 Million Users’ Chat Histories, State AGs War",
+      "title": "BBC confirm The Traitors series 5 release schedule – and the finale will have fans fuming",
       "why": "older than the recency gate"
     },
     {
-      "title": "42 attorneys general fight Character.AI’s plan to auction users’ chats",
+      "title": "A Look Back at Where Hayden Panettiere Got Her Soap Opera Start as Fans Remember Her",
       "why": "older than the recency gate"
     },
     {
-      "title": "‘ESPN Has Jumped the Shark,’ ‘Biggest Sports Media Fraud’ — Fans React As Pat McAfee Wins ",
-      "why": "sports-media award and controversy news, not one-sided attachment"
+      "title": "Character.ai Sale Exposes Bankruptcy Code’s Limits in Addressing AI Privacy",
+      "why": "bankruptcy sale and privacy law, not one-sided attachment"
     },
     {
-      "title": "Taj Climbs 78 Spots to No. 20 on the Spotlight 100",
-      "why": "Chart-ranking and metrics report, not a story of one-sided attachment."
+      "title": "Character.AI Plans to Auction Off User Chats, 42 State AGs Move to Stop It",
+      "why": "older than the recency gate"
     },
     {
-      "title": "Narcity Media Bets Its Next Phase on Rally Creator Agency",
-      "why": "Business news about creator agency economics, no attachment dynamic"
+      "title": "Which K-pop Artist Ruled YouTube in 2026? BLACKPINK's Lisa, BTS, ILLIT and BABYMONSTER Lea",
+      "why": "A view-count ranking is a chart, not a story about anyone's attachment"
     },
     {
-      "title": "7 Korean Fashion Brands That’ll Make You the Best-Dressed in Your Friend Group",
+      "title": "Fleetwood Mac guitarist Lindsey Buckingham’s stalker charged after unknown substance horro",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Kris Jenner’s alleged ‘stalker’ has explosive criminal history, bizarre behavior caught on",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Andrew Mountbatten-Windsor gives evidence against alleged stalker in London court",
+      "why": "law out of range"
+    },
+    {
+      "title": "Alyssa Milano Files For Restraining Order Against Alleged Stalker",
       "why": "older than the recency gate"
     }
   ],
-  "news_store_items": 346
+  "news_store_items": 367
 }
