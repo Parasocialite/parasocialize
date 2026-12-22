@@ -126,7 +126,71 @@
     "the-amateur-hour",
     "theda-bara"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "status": "ok",
+   "generated_at": "2026-12-22T03:50:06.285890+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "‘ESPN Has Jumped the Shark,’ ‘Biggest Sports Media Fraud’ — Fans React As Pat McAfee Wins ‘Sports Media Person of the Year’ After Controversial 2026",
+     "url": "https://www.aol.com/articles/espn-jumped-shark-biggest-sports-020305000.html",
+     "publisher": "AOL",
+     "at": "2026-12-21T16:00:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 2,
+     "title": "Character.AI Down? Users Report Outage Monday Night Days After Court Approves Sale of Bankrupt Chatbot App",
+     "url": "https://www.ibtimes.com.au/character-ai-outage-ownership-transition-user-data-1881489",
+     "publisher": "International Business Times AU",
+     "at": "2026-12-21T15:45:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 3,
+     "title": "“Gilded Age” EP teases what fans can expect next after emotional season 4 finale",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/gilded-age-ep-teases-fans-133000800.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-21T05:30:00+00:00",
+     "chars": 4133
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Award Pile-On, Outage Transition, Finale Closure",
+   "paragraphs": [
+    {
+     "text": "Awful Announcing named Pat McAfee its Sports Media Person of the Year for the second time in four years, and fans responded by ripping him and the network. The record's pile-on describes enforcement by volume: a position is declared untenable and many voices make it so. The reaction here is a public pile-on around an award, as the excerpt reports fan criticism rather than a private ranking.",
+     "quote": "Pat McAfee is the biggest sports media fraud by a country mile of 2026!",
+     "source": 1,
+     "entries": [
+      "the-pile-on"
+     ]
+    },
+    {
+     "text": "Character.AI users reported problems on Monday night, less than a week after a bankruptcy judge approved the sale of the platform to a new owner. The record's closure gift describes a company's personal apology when a service ends or changes, so this excerpt describes a transition without that gesture. The supplied text says Character.AI had not publicly commented at the time of writing.",
+     "quote": "Character.AI had not publicly commented on Monday's reports at the time of writing.",
+     "source": 2,
+     "entries": [
+      "the-closure-gift"
+     ]
+    },
+    {
+     "text": "The Gilded Age executive producer David Crockett says it is 'really too early' to think about where the show goes next, even though the season 4 finale tied up many loose ends. The record's closure gift is a company's gesture when a service ends or changes; a season finale's loose ends are narrative closure, not that kind of apology. The excerpt notes a renewal and streaming availability, but no corporate apology.",
+     "quote": "Even though the season 4 finale tied up many loose ends",
+     "source": 3,
+     "entries": [
+      "the-closure-gift"
+     ]
+    }
+   ],
+   "entries": [
+    "the-closure-gift",
+    "the-pile-on"
+   ]
   }
  ],
- "updated": "2026-12-21T05:16:01.431113+00:00"
+ "updated": "2026-12-22T03:50:06.285890+00:00"
 }

@@ -3492,6 +3492,123 @@
      "track": "2 stories · 17 entries · 29 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-22",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "kpop-uae-grief",
+     "title": "A woman died in Seoul and by the next day the argument was about whether the fandom was toxic",
+     "why": "A death in Seoul and, within a day, the argument about whether the fandom was toxic. A diaspora watching a discourse form around a death, which is the archive register meeting the in-group one.",
+     "href": "radar/kpop-uae-grief.html",
+     "meta": "Story · grief",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 30 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "gomer-pyle",
+     "title": "The sitcom family",
+     "why": "A recurring family played by the same cast, five nights a week, for years, in a house you could draw from memory. Domestic fiction with a fixed cast, which is the played-role case without a single performer leaving.",
+     "href": "encyclopedia/gomer-pyle.html",
+     "meta": "Scripted television · 1960",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 30 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "krapp-last-tape",
+     "title": "The tape could not answer",
+     "why": "Filed companion/anthropomorphised-tool: \"a tool that accumulates a name, a history and a tone, and becomes addressed as a person long before anybody designed it to be\", whose test ends \"persistence after the purpose has gone is the test\". A tape recorder fits both halves.",
+     "href": "encyclopedia/krapp-last-tape.html",
+     "meta": "Stage · 1958",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 30 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-book-of-my-first-showings",
+     "title": "The Book of My First Showings",
+     "why": "Dictated by Margery Kempe describing her experiences of Christ's love, her suffering, and her certainty that she had been chosen. The oldest surviving parasocial document on the site, and the reason DIVINE had to be built.",
+     "href": "encyclopedia/the-book-of-my-first-showings.html",
+     "meta": "Theology / Literature · 1438",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 30 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "deepfake-grief",
+     "title": "The dead celebrity, generated",
+     "why": "A voice trained on an archive, a likeness, a song, a speech, generated. Not a hologram, not a tribute, not a person - the entry is explicit about the third, which is the whole argument about the archive register being industrialised.",
+     "href": "encyclopedia/deepfake-grief.html",
+     "meta": "Artificial intelligence · 2024",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 30 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "the-archers",
+     "title": "The Village That Outlasts Its People",
+     "why": "The Archers satisfies the canon test because the excerpt describes a persistent fictional world—Ambridge in Borsetshire—with village institutions and a family farm passed down from Dan to Phil and then to Phil and Jill's children, rather than a single character who carries the attachment.",
+     "href": "encyclopedia/the-archers.html",
+     "meta": "Radio · 1951",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 30 daily cases"
+    },
+    "officer": {
+     "kind": "story",
+     "id": "hugh-jackman-divorce",
+     "title": "A 27-year marriage ends and the coverage is about what the public felt",
+     "why": "A 27-year marriage ends and the coverage is about what the public felt, with readers asked to be honest about it. A person known as a neighbour rather than as a performer, which is why this is the local officer case and not the idol one.",
+     "href": "radar/hugh-jackman-divorce.html",
+     "meta": "Story · crossover",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 30 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fandom-wars",
+     "title": "Fandom wars",
+     "why": "Organised conflict between fanbases with brigading, ratioing and coalition behaviour, conducted with the grammar of war. Two attachments turned on each other, which is the only new thing the contest register does.",
+     "href": "encyclopedia/fandom-wars.html",
+     "meta": "Games · 2012",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 30,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 30 daily cases"
+    }
+   }
   }
  ]
 }

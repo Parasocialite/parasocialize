@@ -3890,6 +3890,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-22-the-2000s",
+   "title": "Top 8: The Fan With a Profile",
+   "home_title": "The Fan With a Profile",
+   "home_hook": "The audience got a page, a handle and a hand to shake.",
+   "dek": "The record from 2000 to 2009: profiles, fan archives, handshake CDs and a virtual singer. The fan stopped being only a reader and became a publisher.",
+   "kicker": "Daily edition · 22 DEC 2026 · The First Internet",
+   "image": null,
+   "law": 2,
+   "standfirst": "In the 2000s the one-sided tie acquired a profile of its own. Fans wrote the songs of a virtual singer, built an archive with its own rules, ranked their friends on a public page and bought CDs for a few seconds of a real handshake. The eight below are concrete entries dated 2000 to 2009, where the audience's own labour or money is part of the arrangement. They are ranked by how clearly the entry shows it.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "A voice released with no songs of its own",
+     "show": "Music / Technology · 2007",
+     "what": "Hatsune Miku is a Vocaloid voicebank released by Crypton Future Media in 2007 with a turquoise-haired avatar and almost no personality.",
+     "why": "She was sold as a voice and a drawing, with the character left blank on purpose. Crypton Future Media, based in Sapporo, released Hatsune Miku on 31 August 2007 as the third commercially sold Vocaloid library and the second built on Yamaha's Vocaloid 2 engine. Her voice was synthesised from samples recorded by the voice actress Saki Fujita.",
+     "law": 2,
+     "entry": "hatsune-miku",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Eight slots on the front of the page",
+     "show": "Technology · 2003",
+     "what": "MySpace launched in 2003 with a profile feature that let users display eight chosen friends, in order, on their front page.",
+     "why": "The feature was a list of eight names with a fixed order. MySpace launched on 1 August 2003 and from 2005 to 2009 was the largest social networking site in the world; News Corporation bought it in July 2005 for $580 million. On a profile, the owner's \"Top 8\" friends appeared on the front page, while everyone else appeared on a separate page.",
+     "law": 2,
+     "entry": "myspace-top-8",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The reply arrived after the bridge",
+     "show": "Music · 2000",
+     "what": "Eminem's 2000 song \"Stan\" is built as a fan's unanswered letters and the artist's reply, which arrives after the fan has driven off a bridge. The song gave English a new word for an obsessive admirer.",
+     "why": "The song is a correspondence in which only one letter was ever going to arrive in time. \"Stan\" was released on 20 November 2000 as the third single from Eminem's album The Marshall Mathers LP. Produced by Eminem and The 45 King, it samples the opening of Dido's \"Thank You\", with Dido singing the chorus.",
+     "law": 2,
+     "entry": "eminem-stan",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "A place of their own for the stories",
+     "show": "Literature / Technology · 2008",
+     "what": "Archive of Our Own (AO3) is a non-profit, non-commercial fanwork archive created by the Organization for Transformative Works in 2008 and built by volunteers.",
+     "why": "It was built after platforms showed fans what a landlord could do. In 2007 a site called FanLib launched to monetise fan fiction; it was run entirely by men, while most fan fiction was written by women, and it drew criticism. At the same time LiveJournal was making policy and design changes that its fanfiction-oriented user base disliked.",
+     "law": 2,
+     "entry": "archive-of-our-own",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Ten seconds and a handshake, with a CD",
+     "show": "Music · 2005",
+     "what": "AKB48 was founded in 2005 on the idea of \"idols you can meet\": a theatre in Akihabara where the group performed almost daily.",
+     "why": "The group was built around a room you could enter. AKB48 is named after Akihabara, the Tokyo district where its theatre sits. The producer and lyricist Yasushi Akimoto held an audition in July 2005; 7,924 people applied and 24 were chosen.",
+     "law": 2,
+     "entry": "akb48-handshake",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The pile-on",
+     "show": "Technology · 2008",
+     "what": "Enforcement by volume: a position is declared untenable, a pile of people makes it so, and the outcome is a fact nobody chose.",
+     "why": "Governance without authority. There is no court, no evidence standard and no appeal, only a critical mass of people who can agree, and the person on the losing end has the same parasocial attachment as everyone else and is treated as the problem.",
+     "law": 2,
+     "entry": "the-pile-on",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The goodwill gesture",
+     "show": "Technology · 2005",
+     "what": "When a service ends or changes, the company sends an apology, sometimes with credit, addressed personally.",
+     "why": "A corporation performing grief at its own users, correctly, because the users are grieving. The apology is not insincere and the technique is nonetheless the most sophisticated parasocial manipulation on this page, and it is free.",
+     "law": 2,
+     "entry": "the-closure-gift",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Transnational fandom",
+     "show": "Games · 2001",
+     "what": "Fans organising across national borders around media, with a shared calendar of releases and a shared language.",
+     "why": "Fandom became infrastructure. When a release date is a global event and the discourse is synchronised across time zones, the parasocial bond stops being a private thing and becomes a public holiday.",
+     "law": 2,
+     "entry": "transnational-fandom",
+     "stage": "featured"
+    }
+   ],
+   "theme": "the-2000s",
+   "released": "2026-12-22",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Who is T10Nat? Twitch streamer left speechless after fan reportedly donates $15,000",
+     "url": "https://timesofindia.indiatimes.com/world/us-streamers/who-is-t10nat-twitch-streamer-left-speechless-after-fan-reportedly-donates-15000/articleshow/136917341.cms",
+     "publisher": "Indiatimes",
+     "at": "2026-12-21T01:38:00+00:00"
+    },
+    {
+     "title": "How Should AI Chatbots Be Treated Under The Online Safety Act OSA?",
+     "url": "https://www.jdsupra.com/legalnews/how-should-ai-chatbots-be-treated-under-3866409/",
+     "publisher": "JD Supra",
+     "at": "2026-12-20T16:00:00+00:00"
+    },
+    {
+     "title": "Packers salute U.S. Air Force veteran Brian Shanley for 'Operation Fan Mail'",
+     "url": "https://www.packers.com/news/packers-salute-u-s-air-force-veteran-brian-shanley-for-operation-fan-mail-dec-20-2026",
+     "publisher": "Green Bay Packers",
+     "at": "2026-12-20T04:18:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

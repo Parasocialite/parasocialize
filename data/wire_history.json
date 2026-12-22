@@ -159,6 +159,59 @@
      "group": "Mourning & memory"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "title": "[Editorial] Trust: The Foundation of a True AI Companion",
+     "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
+     "publisher": "Samsung Global Newsroom",
+     "at": "2026-12-21T16:00:00+00:00",
+     "query": "AI companion",
+     "group": "AI & companions"
+    },
+    {
+     "title": "‘ESPN Has Jumped the Shark,’ ‘Biggest Sports Media Fraud’ — Fans React As Pat McAfee Wins ‘Sports Media Person of the Year’ After Controversial 2026",
+     "url": "https://www.aol.com/articles/espn-jumped-shark-biggest-sports-020305000.html",
+     "publisher": "AOL",
+     "at": "2026-12-21T16:00:00+00:00",
+     "query": "sports fans",
+     "group": "Sport & crowds"
+    },
+    {
+     "title": "Character.AI Down? Users Report Outage Monday Night Days After Court Approves Sale of Bankrupt Chatbot App",
+     "url": "https://www.ibtimes.com.au/character-ai-outage-ownership-transition-user-data-1881489",
+     "publisher": "International Business Times AU",
+     "at": "2026-12-21T15:45:00+00:00",
+     "query": "",
+     "group": "AI & companions"
+    },
+    {
+     "title": "“Gilded Age” EP teases what fans can expect next after emotional season 4 finale",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/gilded-age-ep-teases-fans-133000800.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-21T05:30:00+00:00",
+     "query": "",
+     "group": "Reality & TV"
+    },
+    {
+     "title": "Who is T10Nat? Twitch streamer left speechless after fan reportedly donates $15,000",
+     "url": "https://timesofindia.indiatimes.com/world/us-streamers/who-is-t10nat-twitch-streamer-left-speechless-after-fan-reportedly-donates-15000/articleshow/136917341.cms",
+     "publisher": "Indiatimes",
+     "at": "2026-12-21T01:38:00+00:00",
+     "query": "",
+     "group": "Fans & fandom"
+    },
+    {
+     "title": "GB News halted for breaking death announcement as fans devastated",
+     "url": "https://www.aol.co.uk/articles/gb-news-halted-breaking-death-073000000.html",
+     "publisher": "AOL.co.uk",
+     "at": "2026-12-20T23:30:00+00:00",
+     "query": "",
+     "group": "Mourning & memory"
+    }
+   ]
   }
  ]
 }

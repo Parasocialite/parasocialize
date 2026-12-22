@@ -627,6 +627,21 @@
     "star-wars-holiday",
     "film-serial"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "list": "top8-2026-12-22-the-2000s",
+   "theme": "the-2000s",
+   "items": [
+    "hatsune-miku",
+    "myspace-top-8",
+    "eminem-stan",
+    "archive-of-our-own",
+    "akb48-handshake",
+    "the-pile-on",
+    "the-closure-gift",
+    "transnational-fandom"
+   ]
   }
  ]
 }
