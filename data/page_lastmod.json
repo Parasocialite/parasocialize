@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-23T07:05:22.634934+00:00",
+ "updated": "2026-12-23T13:43:08.499545+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -1131,7 +1131,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "d12fe646b9c8b1b2cd4152a08cf04c06851b70b2fa6148eb5f7d6a111f298e40",
+   "hash": "d89ad479e801bfaa06f052cec60a342a5b5828c68ae05892393eb19e1df8d0df",
    "lastmod": "2026-12-23"
   },
   "ledger/index.html": {
@@ -1915,15 +1915,15 @@
    "lastmod": "2026-12-20"
   },
   "ways/character/index.html": {
-   "hash": "3f82ffeeb4c39e3565d6d0df5d3709544b034914fca1aba536e127cf018c7b98",
+   "hash": "ed16716f19e0d67ba96b974190f8146e19105a9d14e367bbd2d08448c4b9dc80",
    "lastmod": "2026-12-23"
   },
   "ways/companion/index.html": {
-   "hash": "f47a595b54ea6150251ebdbd64a8494c9d7699c25f34a77876d62f9381cf46e2",
+   "hash": "698648c516f7c5e5b7df796650b9994052a0d2c6ca3aa2ecf14fa542317eb8f3",
    "lastmod": "2026-12-23"
   },
   "ways/cosmology/index.html": {
-   "hash": "37cfa93341799a8a47f364c4a4f0dfb6c0a4fc0b4e0964c68958ae0f7a600cbc",
+   "hash": "d7fcb7a80fc45aacedd3aef657aee854767ee469d51299b6c8e15261a64622ac",
    "lastmod": "2026-12-23"
   },
   "ways/divine/index.html": {
@@ -1931,7 +1931,7 @@
    "lastmod": "2026-12-23"
   },
   "ways/institution/index.html": {
-   "hash": "9e4fb99bf5dff46efa7571e14117c4becd229121a84bb7ed70fafd029791def5",
+   "hash": "35f1ebf8978d26979730911355e28e9deff4252180373509fdf89258c2418e57",
    "lastmod": "2026-12-23"
   },
   "ways/officer/index.html": {
@@ -1939,7 +1939,7 @@
    "lastmod": "2026-12-23"
   },
   "ways/persona/index.html": {
-   "hash": "461c6e7648c36f131dd8a7fceba583f804c647858d23292b1b76cc57f35efd80",
+   "hash": "5af6e5e4f18af5bd01b6a81e023db6923fcfcc06602912b8fdc889d19637e8f0",
    "lastmod": "2026-12-23"
   },
   "ways/predator/index.html": {
