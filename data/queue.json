@@ -291,5 +291,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section grief, law 4. Shelf evidence: athp. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-6112f8ea",
+    "state": "awaiting",
+    "headline": "Andrew Mountbatten-Windsor’s stalker tells court he has a ‘crush’ on Princess Catherine",
+    "one_line": "A crush on a princess, a balaclava, and a guilty verdict: attention with a court date.",
+    "take": "A man in a balaclava told a court he had a crush on Catherine Middleton and was found guilty of threatening Andrew Mountbatten-Windsor at Marsh Farm. The crush is the ordinary part; the balaclava and the threat are where one-sided attention stops being private and becomes a public safety matter. I file it under danger because the court already did.",
+    "section": "danger",
+    "law": 1,
+    "shelf": "pennywise",
+    "conf": 0.55,
+    "domain": "thechronicle.com.au",
+    "feed": "The Chronicle",
+    "source_title": "Andrew Mountbatten-Windsor’s stalker tells court he has a ‘crush’ on Princess Catherine",
+    "publisher": "The Chronicle",
+    "url": "https://www.thechronicle.com.au/entertainment/celebrity-life/royals/andrew-mountbattenwindsors-alleged-stalked-tells-court-he-has-a-crush-on-princess-catherine/news-story/f0da3ee5fa1252a2804d74f4d2d8d33f",
+    "at": "2026-12-22T06:41:00+00:00",
+    "fetched": false,
+    "source_excerpt": "A balaclava-clad man who has been found guilty of threatening Andrew Mountbatten-Windsor at his home at Marsh Farm admitted he had a crush on Catherine Middleton and found her “quite sexy”.",
+    "created": "2026-12-23T14:46:27.885726+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section danger, law 1. Shelf evidence: pennywise. 0 independent domain(s) this run."
   }
 ]
