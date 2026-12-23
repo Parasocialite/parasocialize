@@ -268,5 +268,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section character, law 6. Shelf evidence: athp. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-4560231b",
+    "state": "awaiting",
+    "headline": "GB News halted for breaking death announcement as fans devastated",
+    "one_line": "A death announcement turns private fandom into public grief, and the family names the loyalty.",
+    "take": "A breakfast show stops for a death and the family thanks the loyalty that carried him; that is a public performance of a private tie. I filed it under grief because the companion changed, and the audience still has to put the record on.",
+    "section": "grief",
+    "law": 4,
+    "shelf": "athp",
+    "conf": 0.82,
+    "domain": "express.co.uk",
+    "feed": "Daily Express",
+    "source_title": "GB News halted for breaking death announcement as fans devastated",
+    "publisher": "Daily Express",
+    "url": "https://www.express.co.uk/showbiz/tv-radio/2275815/gb-news-breaking-death-frankie-valli",
+    "at": "2026-12-20T23:30:00+00:00",
+    "fetched": true,
+    "source_excerpt": "GB News halted for breaking death announcement as fans devastated | TV & Radio | Showbiz & TV | Express.co.uk Skip to main content Home Showbiz & TV TV & Radio Frankie Valli reveals how he got the Grease theme tune GB News ' regular programming was interrupted as presenters Alex Armstrong and Ellie Costello announced a major celebrity death. During Monday's (December 21) breakfast show, Alex stated: \"In breaking news overnight, farewell to a legend.\" After a clip from the Four Seasons' 1962 hit, Sherry aired, Ellie continued: \"You know exactly who was singing, don't you. Tributes pouring in th",
+    "created": "2026-12-23T00:20:29.709788+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section grief, law 4. Shelf evidence: athp. 0 independent domain(s) this run."
   }
 ]

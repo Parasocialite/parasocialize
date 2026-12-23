@@ -4009,6 +4009,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-23-screen-characters",
+   "title": "Top 8: The Person Who Isn't There",
+   "home_title": "The Person Who Isn't There",
+   "home_hook": "A character cannot leave you. That is the whole appeal.",
+   "dek": "The character is the cleanest case: the far end cannot leave, age, scandal or sue. Ranked by what the audience did with that safety.",
+   "kicker": "Daily edition · 23 DEC 2026 · Screen",
+   "image": null,
+   "law": 6,
+   "standfirst": "A fictional figure is available to everybody at once and obliged to nobody. The eight below are the record of what that freedom produces - fan mail, merchandise, a park where you can meet the drawing, a mirror that answers in your own voice.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The NEST letter",
+     "show": "Scripted television · 1991",
+     "what": "A child writes to a magazine telling them a fictional brand of baby food is real. The NEST never appears. The letter is never answered. The episode ends.",
+     "why": "The single most parasocial thing ever put on television, and it is a joke about wanting the writers to confirm that a fictional place is real. An eight-year-old asking to be told the world is real, dressed as a gag about a cereal. Everything on this site happens because a child did not accept the terms.",
+     "law": 6,
+     "entry": "saturday-cartoons-top8",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "The actor and the character",
+     "show": "Film · 2008",
+     "what": "An actor's persona and a character's persona are widely treated as the same thing, and one retires while the other continues.",
+     "why": "The cleanest test of whether a parasocial bond attaches to a person or a role, and the answer changes depending on who is asked. The character outlives the actor, which is evidence for the fiction and against the man.",
+     "law": 6,
+     "entry": "tony-stark",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Characters move in",
+     "show": "Film · 1970",
+     "what": "The fictional thing rents space in someone's head and starts paying rent in meaning. You rehearse the encounters, you decorate them, you introduce them to friends like a roommate.",
+     "why": "Fiction is the safest place on earth to find out what you actually feel, because nothing in there can disappoint you on purpose. The only line worth drawing is where the room starts making house rules - when the lore thread replaces the friend, or the edit replaces sleep. That line is always felt long before it can be explained.",
+     "law": 6,
+     "entry": "characters-move-in",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The finale nobody wanted",
+     "show": "Scripted television · 2019",
+     "what": "Six million people remain in a public argument about characters who no longer exist, for years, entirely in good faith.",
+     "why": "A parasocial relationship conducted in public with complete strangers, where nobody is pretending and everybody is sincere. It is also the largest documented instance of viewers disagreeing about a shared fiction as if it were a shared fact.",
+     "law": 6,
+     "entry": "got-finale",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Vertigo",
+     "show": "Film · 1958",
+     "what": "A man is asked to follow a woman he can see but not touch, and is eventually given permission to do exactly that.",
+     "why": "The most constructed version of the one-sided bond ever filmed, and a film about the person doing the constructing rather than the person being constructed. Hitchcock understood that the object was never the point.",
+     "law": 6,
+     "entry": "vertigo",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "The comfort rewatch",
+     "show": "Film · 1990",
+     "what": "The show you have already seen, watched again, not for the plot. Familiarity as a nervous system intervention.",
+     "why": "The most functional parasocial behaviour in ordinary life and the one nobody pathologises, because it demonstrably works. Nothing else in a person's week guarantees the outcome. It is also the cleanest evidence that people attach to the accumulation rather than the content.",
+     "law": 6,
+     "entry": "comfort-watch",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The readers who cancelled The Strand",
+     "show": "Literature · 1893",
+     "what": "Arthur Conan Doyle killed Sherlock Holmes at the Reichenbach Falls in December 1893, intending to be done with him.",
+     "why": "The death was an author's decision, and the readers treated it as a breach. \"The Final Problem\" appeared in The Strand Magazine in December 1893, and in McClure's in the United States the same month; the story opens with Watson taking up his pen to record \"the last words\" about his friend.",
+     "law": 6,
+     "entry": "sherlock-final-problem",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Miss Havisham",
+     "show": "Literature · 1861",
+     "what": "A woman in Great Expectations who is left jilted at the altar, stops eating, ages, and arranges to be found the way she was on her wedding day - decades later, in a wedding dress, in a darkened room.",
+     "why": "The most complete fictional treatment of the object of a parasocial bond being a person who was never real, and of the grief outliving the reasons for it. She is not a metaphor for a fictional character, she is a person who has mistaken her own wedding for a plot.",
+     "law": 6,
+     "entry": "dickens-miss-havisham",
+     "stage": "featured"
+    }
+   ],
+   "theme": "screen-characters",
+   "released": "2026-12-23",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Buyer of bankrupt Character.AI agrees not to take kids’ private chats in deal with AG Letitia James",
+     "url": "https://bushwickdaily.com/news/buyer-of-bankrupt-characterai-agrees-not-to-take-kids-private-chats-in-deal-with-ag-letitia-james/",
+     "publisher": "Bushwick Daily",
+     "at": "2026-12-22T14:51:00+00:00"
+    },
+    {
+     "title": "Attorneys general secure privacy terms in Character.AI sale",
+     "url": "https://minnlawyer.com/2026/12/22/minnesota-ag-ellison-secures-privacy-terms-in-character-ai-bankruptcy-sale/",
+     "publisher": "Minnesota Lawyer",
+     "at": "2026-12-22T10:08:00+00:00"
+    },
+    {
+     "title": "Character.AI Down? Users Report Outage Monday Night Days After Court Approves Sale of Bankrupt Chatbot App",
+     "url": "https://www.ibtimes.com.au/character-ai-outage-ownership-transition-user-data-1881489",
+     "publisher": "International Business Times AU",
+     "at": "2026-12-22T05:47:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

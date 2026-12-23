@@ -190,7 +190,47 @@
     "the-closure-gift",
     "the-pile-on"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "status": "failed",
+   "generated_at": "2026-12-23T00:22:37.771682+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "Buyer of bankrupt Character.AI agrees not to take kids’ private chats in deal with AG Letitia James",
+     "url": "https://bushwickdaily.com/news/buyer-of-bankrupt-characterai-agrees-not-to-take-kids-private-chats-in-deal-with-ag-letitia-james/",
+     "publisher": "Bushwick Daily",
+     "at": "2026-12-22T14:51:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 2,
+     "title": "\"AI That Blends Into the Background Needs Trust\": Samsung Bets on Device Ecosystem",
+     "url": "https://www.kmib.co.kr/en/article/20261222501423",
+     "publisher": "KMIB",
+     "at": "2026-12-22T10:35:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 3,
+     "title": "Why K-pop agencies are betting on bands",
+     "url": "https://www.koreaherald.com/article/10977621",
+     "publisher": "The Korea Herald",
+     "at": "2026-12-22T09:15:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 4,
+     "title": "Chiefs Fans Showed Terrible Sportsmanship After Losing Monday Night's Game",
+     "url": "https://sports.yahoo.com/nfl/articles/chiefs-fans-showed-terrible-sportsmanship-164340482.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-22T08:44:00+00:00",
+     "chars": 2538
+    }
+   ],
+   "reason": "brief failed verification: model error: Expecting ',' delimiter: line 1 column 1251 (char 1250)"
   }
  ],
- "updated": "2026-12-22T03:50:06.285890+00:00"
+ "updated": "2026-12-23T00:22:37.771682+00:00"
 }
