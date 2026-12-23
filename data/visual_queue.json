@@ -1,89 +1,6 @@
 {
  "_note": "Visual-gap plan and staging queue written by tools/visual_agent.py. Candidate files are staged in research-cache/visual-agent/ (not deployed). `--accept` writes an unchecked record to data/images.json; tools/look.py is the only path to illustrative/exact.",
  "entries": {
-  "marvel-club": {
-   "entry_title": "Entitled to the adulation of all lesser mortals",
-   "kind": "mechanism",
-   "medium": [
-    "comics"
-   ],
-   "usage": 10,
-   "priority": 23.44,
-   "route": "simulacrum",
-   "queries": [
-    "marvel club",
-    "children comic club awarded"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "queen-for-a-day": {
-   "entry_title": "Registered by the applause meter",
-   "kind": "mechanism",
-   "medium": [
-    "radio"
-   ],
-   "usage": 9,
-   "priority": 21.52,
-   "route": "simulacrum",
-   "queries": [
-    "Registered by the applause meter",
-    "queen for day",
-    "woman misfortune told aloud"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "american-gothic": {
-   "entry_title": "Your face is too well known",
-   "kind": "work",
-   "medium": [
-    "visual_art"
-   ],
-   "usage": 6,
-   "priority": 18.2,
-   "route": "photo",
-   "queries": [
-    "Your face is too well known",
-    "american gothic",
-    "dentist painter sister national"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-league-that-closed": {
-   "entry_title": "The table that carried a club nobody came to",
-   "kind": "event",
-   "medium": [
-    "sport"
-   ],
-   "usage": 10,
-   "priority": 17.82,
-   "route": "photo",
-   "queries": [
-    "league that closed",
-    "twenty clubs left football"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "boybands": {
-   "entry_title": "The boy band",
-   "kind": "work",
-   "medium": [
-    "music"
-   ],
-   "usage": 10,
-   "priority": 17.31,
-   "route": "photo",
-   "queries": [
-    "The boy band",
-    "boybands",
-    "bands assembled market fan"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "sherlock-final-problem": {
    "entry_title": "The readers who cancelled The Strand",
    "kind": "event",
@@ -94,8 +11,6 @@
    "priority": 15.42,
    "route": "photo",
    "queries": [
-    "Reichenbach Falls",
-    "Sherlock Holmes Strand Magazine",
     "The readers who cancelled The Strand",
     "sherlock final problem",
     "arthur conan doyle killed"
@@ -174,40 +89,6 @@
    ],
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:06:59Z"
-  },
-  "amos-n-andy": {
-   "entry_title": "The audience organised against the show",
-   "kind": "work",
-   "medium": [
-    "radio"
-   ],
-   "usage": 7,
-   "priority": 14.33,
-   "route": "photo",
-   "queries": [
-    "The audience organised against the show",
-    "amos n andy",
-    "white broadcasters voiced fictional"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "killing-off": {
-   "entry_title": "The character death",
-   "kind": "mechanism",
-   "medium": [
-    "games"
-   ],
-   "usage": 8,
-   "priority": 13.93,
-   "route": "simulacrum",
-   "queries": [
-    "The character death",
-    "killing off",
-    "killing popular character narrative"
-   ],
-   "candidates": [],
-   "status": "pending"
   },
   "marilyn-diptych": {
    "entry_title": "Fifty copies of a face",
@@ -309,40 +190,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "doxxing": {
-   "entry_title": "Doxxing the person, not the character",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 7,
-   "priority": 12.42,
-   "route": "simulacrum",
-   "queries": [
-    "Doxxing the person, not the character",
-    "doxxing",
-    "jump disliking fictional portrayal"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "grief-extraction": {
-   "entry_title": "Grief as a product surface",
-   "kind": "mechanism",
-   "medium": [
-    "ai"
-   ],
-   "usage": 7,
-   "priority": 12.42,
-   "route": "simulacrum",
-   "queries": [
-    "Grief as a product surface",
-    "grief extraction",
-    "feature requests dead person"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "dickens-miss-havisham": {
    "entry_title": "Miss Havisham",
    "kind": "person",
@@ -377,23 +224,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "vtuber": {
-   "entry_title": "The virtual creator",
-   "kind": "mechanism",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 7,
-   "priority": 12.31,
-   "route": "simulacrum",
-   "queries": [
-    "The virtual creator",
-    "vtuber",
-    "performer animated persona persistent"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "got-finale": {
    "entry_title": "The finale nobody wanted",
    "kind": "event",
@@ -411,23 +241,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "the-local-anchor": {
-   "entry_title": "The local news anchor",
-   "kind": "mechanism",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 7,
-   "priority": 12.3,
-   "route": "simulacrum",
-   "queries": [
-    "The local news anchor",
-    "local anchor",
-    "person your television your"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "tony-stark": {
    "entry_title": "The actor and the character",
    "kind": "event",
@@ -441,78 +254,6 @@
     "The actor and the character",
     "tony stark",
     "actor persona character persona"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "avengers-endgame": {
-   "entry_title": "The ensemble farewell",
-   "kind": "event",
-   "medium": [
-    "film"
-   ],
-   "usage": 7,
-   "priority": 12.27,
-   "route": "photo",
-   "queries": [
-    "The ensemble farewell",
-    "avengers endgame",
-    "film functioned funeral eleven"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "iglesia-maradoniana": {
-   "entry_title": "After Diego",
-   "kind": "institution",
-   "medium": [
-    "sport"
-   ],
-   "usage": 6,
-   "priority": 12.26,
-   "route": "photo",
-   "queries": [
-    "Iglesia Maradoniana Rosario",
-    "Iglesia Maradoniana",
-    "After Diego",
-    "church founded rosario maradona"
-   ],
-   "candidates": [],
-   "status": "no-match",
-   "must": [
-    "maradoniana"
-   ],
-   "searched": "2026-12-23",
-   "searched_at": "2026-12-23T04:05:03Z"
-  },
-  "vertigo": {
-   "entry_title": "Vertigo",
-   "kind": "work",
-   "medium": [
-    "film"
-   ],
-   "usage": 7,
-   "priority": 12.26,
-   "route": "photo",
-   "queries": [
-    "vertigo",
-    "man asked follow woman"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "prince": {
-   "entry_title": "Prince",
-   "kind": "event",
-   "medium": [
-    "music"
-   ],
-   "usage": 7,
-   "priority": 12.15,
-   "route": "photo",
-   "queries": [
-    "prince",
-    "death announced initialism global"
    ],
    "candidates": [],
    "status": "pending"
@@ -611,40 +352,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:05:21Z"
   },
-  "the-archers": {
-   "entry_title": "The Village That Outlasts Its People",
-   "kind": "work",
-   "medium": [
-    "radio"
-   ],
-   "usage": 4,
-   "priority": 11.12,
-   "route": "photo",
-   "queries": [
-    "The Village That Outlasts Its People",
-    "archers",
-    "archers british radio soap"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "hatsune-miku": {
-   "entry_title": "A voice released with no songs of its own",
-   "kind": "work",
-   "medium": [
-    "music",
-    "technology"
-   ],
-   "usage": 4,
-   "priority": 10.63,
-   "route": "photo",
-   "queries": [
-    "hatsune miku",
-    "hatsune miku vocaloid voicebank"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "the-atletefan-bond": {
    "entry_title": "The athlete and the city",
    "kind": "mechanism",
@@ -658,23 +365,6 @@
     "The athlete and the city",
     "atletefan bond",
     "support team athlete bond"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "archive-of-our-own": {
-   "entry_title": "A place of their own for the stories",
-   "kind": "institution",
-   "medium": [
-    "literature",
-    "technology"
-   ],
-   "usage": 4,
-   "priority": 10.57,
-   "route": "photo",
-   "queries": [
-    "archive of our own",
-    "archive our ao3 non"
    ],
    "candidates": [],
    "status": "pending"
@@ -696,23 +386,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "reality-celebrity": {
-   "entry_title": "The reality celebrity",
-   "kind": "person",
-   "medium": [
-    "games"
-   ],
-   "usage": 6,
-   "priority": 10.54,
-   "route": "simulacrum",
-   "queries": [
-    "The reality celebrity",
-    "reality celebrity",
-    "person famous filmed skill"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "the-transfer": {
    "entry_title": "The transfer",
    "kind": "mechanism",
@@ -726,57 +399,6 @@
     "The transfer",
     "transfer",
     "player attached years leaves"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "fan-injury": {
-   "entry_title": "The crowd injury",
-   "kind": "event",
-   "medium": [
-    "music"
-   ],
-   "usage": 6,
-   "priority": 10.48,
-   "route": "photo",
-   "queries": [
-    "The crowd injury",
-    "fan injury",
-    "fans injured killed attempting"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "eminem-stan": {
-   "entry_title": "The reply arrived after the bridge",
-   "kind": "work",
-   "medium": [
-    "music"
-   ],
-   "usage": 4,
-   "priority": 10.18,
-   "route": "photo",
-   "queries": [
-    "The reply arrived after the bridge",
-    "eminem stan",
-    "eminem 2000 song stan"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "blues-clues": {
-   "entry_title": "Will you help me?",
-   "kind": "work",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 3,
-   "priority": 9.3,
-   "route": "photo",
-   "queries": [
-    "Will you help me?",
-    "blues clues",
-    "blue clues premiered 1996"
    ],
    "candidates": [],
    "status": "pending"
@@ -874,225 +496,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:06:34Z"
   },
-  "replika-update": {
-   "entry_title": "The morning the update shipped",
-   "kind": "event",
-   "medium": [
-    "ai"
-   ],
-   "usage": 5,
-   "priority": 9.17,
-   "route": "photo",
-   "queries": [
-    "The morning the update shipped",
-    "replika update",
-    "companion platform changes policy"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "grief": {
-   "entry_title": "Grieving a person you never met",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 5,
-   "priority": 9.11,
-   "route": "simulacrum",
-   "queries": [
-    "Grieving a person you never met",
-    "grief",
-    "collective mourning public figure"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "marvel-letters-page": {
-   "entry_title": "The reply that was printed",
-   "kind": "mechanism",
-   "medium": [
-    "comics"
-   ],
-   "usage": 4,
-   "priority": 9.01,
-   "route": "simulacrum",
-   "queries": [
-    "The reply that was printed",
-    "marvel letters page",
-    "1962 stan lee ran"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "edgic": {
-   "entry_title": "The forum that scored the edit",
-   "kind": "mechanism",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 3,
-   "priority": 8.95,
-   "route": "simulacrum",
-   "queries": [
-    "The forum that scored the edit",
-    "edgic",
-    "edgic editing plus logic"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "akb48-handshake": {
-   "entry_title": "Ten seconds and a handshake, with a CD",
-   "kind": "mechanism",
-   "medium": [
-    "music"
-   ],
-   "usage": 3,
-   "priority": 8.91,
-   "route": "simulacrum",
-   "queries": [
-    "akb48 handshake",
-    "akb48 founded 2005 idea"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "characterai": {
-   "entry_title": "Character.AI",
-   "kind": "event",
-   "medium": [
-    "ai"
-   ],
-   "usage": 5,
-   "priority": 8.85,
-   "route": "photo",
-   "queries": [
-    "Character.AI",
-    "characterai",
-    "user created characters scale"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-amateur-hour": {
-   "entry_title": "You within sound of my voice",
-   "kind": "mechanism",
-   "medium": [
-    "radio"
-   ],
-   "usage": 4,
-   "priority": 8.84,
-   "route": "simulacrum",
-   "queries": [
-    "You within sound of my voice",
-    "amateur hour",
-    "gong wheel mailbag turned"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "myspace-top-8": {
-   "entry_title": "Eight slots on the front of the page",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 8.59,
-   "route": "simulacrum",
-   "queries": [
-    "myspace top 8",
-    "myspace launched 2003 profile"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-truman-show": {
-   "entry_title": "The audience is the last wall",
-   "kind": "work",
-   "medium": [
-    "film"
-   ],
-   "usage": 3,
-   "priority": 8.52,
-   "route": "photo",
-   "queries": [
-    "The audience is the last wall",
-    "truman show",
-    "peter weir 1998 film"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "fireside-chats": {
-   "entry_title": "As if he had joined them in their living rooms",
-   "kind": "mechanism",
-   "medium": [
-    "radio"
-   ],
-   "usage": 3,
-   "priority": 8.2,
-   "route": "simulacrum",
-   "queries": [
-    "fireside chats",
-    "franklin roosevelt talked radio"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "betty-crocker": {
-   "entry_title": "Cordially yours, Betty Crocker",
-   "kind": "person",
-   "medium": [
-    "literature",
-    "radio"
-   ],
-   "usage": 3,
-   "priority": 8.17,
-   "route": "photo",
-   "queries": [
-    "Cordially yours, Betty Crocker",
-    "betty crocker",
-    "1921 flour company advertising"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-confessional-booth": {
-   "entry_title": "The confessional that became a convention",
-   "kind": "mechanism",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 3,
-   "priority": 7.88,
-   "route": "simulacrum",
-   "queries": [
-    "The confessional that became a convention",
-    "confessional booth",
-    "1992 mtv real world"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "death-in-family": {
-   "entry_title": "Robin died by 72 votes",
-   "kind": "event",
-   "medium": [
-    "comics"
-   ],
-   "usage": 3,
-   "priority": 7.8,
-   "route": "photo",
-   "queries": [
-    "Robin died by 72 votes",
-    "death in family",
-    "september 1988 batman readers"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "the-figure-you-buy": {
    "entry_title": "The figure you buy",
    "kind": "mechanism",
@@ -1124,57 +527,6 @@
     "Not all ghosts are bad",
     "casper",
     "answer four year fear"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "live-commentary": {
-   "entry_title": "Live chat, two-way",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 4,
-   "priority": 7.37,
-   "route": "simulacrum",
-   "queries": [
-    "Live chat, two-way",
-    "live commentary",
-    "live stream visible comment"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "twitch-subs": {
-   "entry_title": "The subscription tier",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 4,
-   "priority": 7.35,
-   "route": "simulacrum",
-   "queries": [
-    "The subscription tier",
-    "twitch subs",
-    "monthly payment buys recognition"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "fan-club": {
-   "entry_title": "The fan club",
-   "kind": "mechanism",
-   "medium": [
-    "literature"
-   ],
-   "usage": 4,
-   "priority": 7.31,
-   "route": "simulacrum",
-   "queries": [
-    "The fan club",
-    "fan club",
-    "formal organisation membership dues"
    ],
    "candidates": [],
    "status": "pending"
@@ -1272,72 +624,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:07:58Z"
   },
-  "kpop-parasocial-industry": {
-   "entry_title": "The K-pop intimacy economy",
-   "kind": "mechanism",
-   "medium": [
-    "games"
-   ],
-   "usage": 4,
-   "priority": 7.2,
-   "route": "simulacrum",
-   "queries": [
-    "The K-pop intimacy economy",
-    "kpop parasocial industry",
-    "idol apps paid messaging"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "vshojo": {
-   "entry_title": "The talent agency that is not an agency",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 4,
-   "priority": 7.2,
-   "route": "photo",
-   "queries": [
-    "vshojo",
-    "high profile streaming collective"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "creator-on-tv": {
-   "entry_title": "The creator joins the living room",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 4,
-   "priority": 7.19,
-   "route": "photo",
-   "queries": [
-    "The creator joins the living room",
-    "creator on tv",
-    "creator posts viewer comments"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "swatting": {
-   "entry_title": "Swatting",
-   "kind": "mechanism",
-   "medium": [
-    "games"
-   ],
-   "usage": 4,
-   "priority": 7.17,
-   "route": "simulacrum",
-   "queries": [
-    "swatting",
-    "sending false emergency report"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "replika-launch": {
    "entry_title": "Replika",
    "kind": "event",
@@ -1355,123 +641,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "youtube-launch": {
-   "entry_title": "YouTube launches",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 4,
-   "priority": 7.15,
-   "route": "photo",
-   "queries": [
-    "YouTube launches",
-    "youtube launch",
-    "uploads become trivially cheap"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "twitch-500m": {
-   "entry_title": "The platform executive and the creator, same stage",
-   "kind": "event",
-   "medium": [
-    "technology"
-   ],
-   "usage": 4,
-   "priority": 7.14,
-   "route": "photo",
-   "queries": [
-    "twitch 500m",
-    "vidsummit 2026 bills dan"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "bieber-effect": {
-   "entry_title": "The Bieber effect",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 4,
-   "priority": 7.12,
-   "route": "photo",
-   "queries": [
-    "The Bieber effect",
-    "bieber effect",
-    "performer media infrastructure becomes"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "first-fans": {
-   "entry_title": "The first fans",
-   "kind": "event",
-   "medium": [
-    "history"
-   ],
-   "usage": 4,
-   "priority": 7.12,
-   "route": "photo",
-   "queries": [
-    "The first fans",
-    "first fans",
-    "first documented fan clubs"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-mourning-merch": {
-   "entry_title": "Grief merchandise",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 4,
-   "priority": 7.1,
-   "route": "simulacrum",
-   "queries": [
-    "Grief merchandise",
-    "mourning merch",
-    "apparel prints objects released"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "webcasting": {
-   "entry_title": "Webcasting",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 4,
-   "priority": 7.1,
-   "route": "photo",
-   "queries": [
-    "webcasting",
-    "streaming video network first"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "twitch-launch": {
-   "entry_title": "Justin.tv becomes Twitch",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 4,
-   "priority": 7.08,
-   "route": "photo",
-   "queries": [
-    "Justin.tv becomes Twitch",
-    "twitch launch",
-    "streaming gets category vocabulary"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "peanuts": {
    "entry_title": "The strip about unrequited love",
    "kind": "work",
@@ -1485,156 +654,6 @@
     "The strip about unrequited love",
     "peanuts",
     "peanuts began october 1950"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "eliza-trio": {
-   "entry_title": "The dialogue programs",
-   "kind": "mechanism",
-   "medium": [
-    "ai"
-   ],
-   "usage": 4,
-   "priority": 7.03,
-   "route": "simulacrum",
-   "queries": [
-    "The dialogue programs",
-    "eliza trio",
-    "eliza parry colby three"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "i-want-you": {
-   "entry_title": "The face he painted for the army was his own",
-   "kind": "work",
-   "medium": [
-    "visual_art"
-   ],
-   "usage": 3,
-   "priority": 6.99,
-   "route": "photo",
-   "queries": [
-    "i want you",
-    "james montgomery flagg drew"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-imaginary-friend": {
-   "entry_title": "Sixty-five percent by seven",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 6.88,
-   "route": "simulacrum",
-   "queries": [
-    "Sixty-five percent by seven",
-    "imaginary friend",
-    "named described character air"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "paid-intimacy": {
-   "entry_title": "Paid intimacy",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 5.75,
-   "route": "simulacrum",
-   "queries": [
-    "paid intimacy",
-    "paid message apps window"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-generation-you-belong-to": {
-   "entry_title": "A cohort nobody in it has met",
-   "kind": "event",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.73,
-   "route": "photo",
-   "queries": [
-    "generation you belong to",
-    "attachment large group defined"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "elvis-hologram": {
-   "entry_title": "Elvis, in a hologram, from Hawaii",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 3,
-   "priority": 5.71,
-   "route": "photo",
-   "queries": [
-    "Elvis, in a hologram, from Hawaii",
-    "elvis hologram",
-    "elvis presley filmed dimensional"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "fan-mail": {
-   "entry_title": "The fan mail department",
-   "kind": "mechanism",
-   "medium": [
-    "literature"
-   ],
-   "usage": 3,
-   "priority": 5.71,
-   "route": "simulacrum",
-   "queries": [
-    "The fan mail department",
-    "fan mail",
-    "physical object opened volume"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "parasocial-problem": {
-   "entry_title": "A glimpse mistaken for access",
-   "kind": "event",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 3,
-   "priority": 5.7,
-   "route": "photo",
-   "queries": [
-    "A glimpse mistaken for access",
-    "parasocial problem",
-    "season reality format global"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "power-rangers-handover": {
-   "entry_title": "The Power Rangers handover",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 3,
-   "priority": 5.6,
-   "route": "photo",
-   "queries": [
-    "The Power Rangers handover",
-    "power rangers handover",
-    "costume put actor audience"
    ],
    "candidates": [],
    "status": "pending"
@@ -1666,9 +685,6 @@
    "priority": 5.54,
    "route": "photo",
    "queries": [
-    "floral tributes Kensington Palace",
-    "Kensington Palace flowers Diana",
-    "flowers outside Kensington Palace 1997",
     "The flowers were five feet deep",
     "diana funeral",
     "diana princess wales died"
@@ -1698,78 +714,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "green-shield": {
-   "entry_title": "Green Shield Stamps",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.5,
-   "route": "simulacrum",
-   "queries": [
-    "Green Shield Stamps shop",
-    "Green Shield trading stamps",
-    "Green Shield Stamps catalogue",
-    "Green Shield Stamps",
-    "green shield",
-    "national loyalty scheme britain"
-   ],
-   "candidates": [
-    {
-     "title": "Shop where they distribute Green Shield stamps for the company's advertising supplement (1528291).jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_(1528291).jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_%281528291%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Geoff Charles",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1736,
-     "h": 1198,
-     "description": "Shop where they distribute Green Shield stamps for the company's advertising supplement",
-     "source": "commons-rest",
-     "query": "Green Shield Stamps shop",
-     "score": 25.8,
-     "person_risk": [],
-     "title_low": "file:shop where they distribute green shield stamps for the company's advertising supplement (1528291).jpg",
-     "n": 0,
-     "file": "research-cache/visual-agent/green-shield/00_c6fbf252d0b6.jpg",
-     "bytes": 407505,
-     "hash": "c6fbf252d0b6",
-     "status": "rejected",
-     "note": "people in shop frame; real-person photo displaced from cards"
-    },
-    {
-     "title": "Shop where they distribute Green Shield stamps for the company's advertising supplement (1528292).jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_(1528292).jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_%281528292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "Geoff Charles",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1777,
-     "h": 1199,
-     "description": "Shop where they distribute Green Shield stamps for the company's advertising supplement",
-     "source": "commons-rest",
-     "query": "Green Shield Stamps shop",
-     "score": 25.8,
-     "person_risk": [],
-     "title_low": "file:shop where they distribute green shield stamps for the company's advertising supplement (1528292).jpg",
-     "n": 1,
-     "file": "research-cache/visual-agent/green-shield/01_45b009ceefd9.jpg",
-     "bytes": 324113,
-     "hash": "45b009ceefd9",
-     "status": "rejected",
-     "note": "people in shop frame; duplicate variant"
-    }
-   ],
-   "status": "staged",
-   "must": [
-    "green",
-    "shield",
-    "stamp"
-   ],
-   "searched": "2026-12-23",
-   "searched_at": "2026-12-23T04:05:46Z"
-  },
   "pokemon-go-incident": {
    "entry_title": "The stadium",
    "kind": "event",
@@ -1783,23 +727,6 @@
     "The stadium",
     "pokemon go incident",
     "game event causes physical"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "second-life": {
-   "entry_title": "Second Life",
-   "kind": "event",
-   "medium": [
-    "technology",
-    "games"
-   ],
-   "usage": 3,
-   "priority": 5.49,
-   "route": "photo",
-   "queries": [
-    "second life",
-    "persistent virtual world avatars"
    ],
    "candidates": [],
    "status": "pending"
@@ -2760,124 +1687,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:05:29Z"
   },
-  "the-answered-machine": {
-   "entry_title": "The machine that answered back",
-   "kind": "work",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.71,
-   "route": "photo",
-   "queries": [
-    "telephone answering machine",
-    "cassette answering machine",
-    "answering machine device",
-    "The machine that answered back",
-    "answered machine",
-    "answering machine object agency"
-   ],
-   "candidates": [
-    {
-     "title": "Telia Respit 15 Swedish answering machine produced in June 2005.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Telia_Respit_15_Swedish_answering_machine_produced_in_June_2005.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Telia_Respit_15_Swedish_answering_machine_produced_in_June_2005.jpg/1920px-Telia_Respit_15_Swedish_answering_machine_produced_in_June_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "R. Henrik Nilsson",
-     "licence": "CC BY 4.0",
-     "mime": "image/jpeg",
-     "w": 1920,
-     "h": 1183,
-     "description": "Swedish answering machine Telia Respit 15, produced in June 2005. Ca 8*8*8 cm and 351 gr. Serial number 13990.",
-     "source": "commons-rest",
-     "query": "answered machine",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:telia respit 15 swedish answering machine produced in june 2005.jpg",
-     "n": 0,
-     "file": "research-cache/visual-agent/the-answered-machine/00_b121dbe947c0.jpg",
-     "bytes": 546358,
-     "hash": "b121dbe947c0",
-     "status": "open",
-     "note": ""
-    },
-    {
-     "title": "The Answering Machine (2026) Filmstill 01.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Answering_Machine_(2026)_Filmstill_01.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Answering_Machine_%282026%29_Filmstill_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "José Cortés Opera",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1600,
-     "h": 900,
-     "description": "Filmstill aus dem deutschen Spielfilm The Answering Machine (2026) Regie, José Cortés, Kamera: Dennis Lubig und Martin Kauztsch",
-     "source": "commons-rest",
-     "query": "answered machine",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:the answering machine (2026) filmstill 01.jpg",
-     "n": 1,
-     "file": "research-cache/visual-agent/the-answered-machine/01_ddcf2eab26c1.jpg",
-     "bytes": 107009,
-     "hash": "ddcf2eab26c1",
-     "status": "open",
-     "note": ""
-    },
-    {
-     "title": "The Answering Machine (2026) Filmstill 02.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Answering_Machine_(2026)_Filmstill_02.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Answering_Machine_%282026%29_Filmstill_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "José Cortés Opera",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1600,
-     "h": 900,
-     "description": "Filmstill aus dem deutschen Spielfilm The Answering Machine (2026) Regie, José Cortés, Kamera: Dennis Lubig und Martin Kauztsch",
-     "source": "commons-rest",
-     "query": "answered machine",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:the answering machine (2026) filmstill 02.jpg",
-     "n": 2,
-     "file": "research-cache/visual-agent/the-answered-machine/02_df18c3e39e18.jpg",
-     "bytes": 136097,
-     "hash": "df18c3e39e18",
-     "status": "open",
-     "note": ""
-    },
-    {
-     "title": "The Answering Machine (2026) Filmstill 03.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Answering_Machine_(2026)_Filmstill_03.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_Answering_Machine_%282026%29_Filmstill_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "author": "José Cortés Opera",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1600,
-     "h": 900,
-     "description": "Filmstill aus dem deutschen Spielfilm The Answering Machine (2026) Regie, José Cortés, Kamera: Dennis Lubig und Martin Kauztsch",
-     "source": "commons-rest",
-     "query": "answered machine",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:the answering machine (2026) filmstill 03.jpg",
-     "n": 3,
-     "file": "research-cache/visual-agent/the-answered-machine/03_fdf44761183b.jpg",
-     "bytes": 64294,
-     "hash": "fdf44761183b",
-     "status": "open",
-     "note": ""
-    }
-   ],
-   "status": "staged",
-   "must": [
-    "answering",
-    "machine"
-   ],
-   "searched": "2026-12-23",
-   "searched_at": "2026-12-23T04:28:25Z",
-   "categories": [
-    "Category:Answering machines"
-   ]
-  },
   "crossover": {
    "entry_title": "The people who are supposed to be reachable",
    "kind": "term",
@@ -3438,8 +2247,6 @@
    "priority": 0.34,
    "route": "photo",
    "queries": [
-    "St John the Baptist Church Cambridge",
-    "St John the Baptist Cambridge church",
     "church of john baptist cambridge",
     "parish church kempe attended"
    ],
@@ -3538,124 +2345,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "trading-stamps": {
-   "entry_title": "The trading stamp",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.31,
-   "route": "simulacrum",
-   "queries": [
-    "trading stamps card",
-    "trading stamp booklet",
-    "S&H Green Stamps",
-    "The trading stamp",
-    "trading stamps",
-    "loyalty scheme paper coupon"
-   ],
-   "candidates": [
-    {
-     "title": "BQ trading stamps (5 liter), Winschoten (2022) 02.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:BQ_trading_stamps_(5_liter),_Winschoten_(2022)_02.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BQ_trading_stamps_%285_liter%29%2C_Winschoten_%282022%29_02.jpg/1920px-BQ_trading_stamps_%285_liter%29%2C_Winschoten_%282022%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1920,
-     "h": 1080,
-     "description": "Antiquated trading stamps issued over a decade before they were photographed, that are located in the Groninger city of Winschoten, Oldambt.",
-     "source": "commons-rest",
-     "query": "The trading stamp",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:bq trading stamps (5 liter), winschoten (2022) 02.jpg",
-     "n": 0,
-     "file": "research-cache/visual-agent/trading-stamps/00_136840197295.jpg",
-     "bytes": 596668,
-     "hash": "136840197295",
-     "status": "open",
-     "note": ""
-    },
-    {
-     "title": "Daniël Courtier trading stamp, Hillegersberg, Rotterdam (2021) 02.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dani%C3%ABl_Courtier_trading_stamp,_Hillegersberg,_Rotterdam_(2021)_02.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_02.jpg/1920px-Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1920,
-     "h": 1081,
-     "description": "Trading stamps issued for Daniël Courtier products, that are located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
-     "source": "commons-rest",
-     "query": "The trading stamp",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:daniël courtier trading stamp, hillegersberg, rotterdam (2021) 02.jpg",
-     "n": 1,
-     "file": "research-cache/visual-agent/trading-stamps/01_a0ef737be275.jpg",
-     "bytes": 667596,
-     "hash": "a0ef737be275",
-     "status": "open",
-     "note": ""
-    },
-    {
-     "title": "Daniël Courtier trading stamp, Hillegersberg, Rotterdam (2021) 03.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dani%C3%ABl_Courtier_trading_stamp,_Hillegersberg,_Rotterdam_(2021)_03.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_03.jpg/1920px-Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1920,
-     "h": 1081,
-     "description": "Trading stamps issued for Daniël Courtier products, that are located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
-     "source": "commons-rest",
-     "query": "The trading stamp",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:daniël courtier trading stamp, hillegersberg, rotterdam (2021) 03.jpg",
-     "n": 2,
-     "file": "research-cache/visual-agent/trading-stamps/02_ac55f04e2330.jpg",
-     "bytes": 701951,
-     "hash": "ac55f04e2330",
-     "status": "open",
-     "note": ""
-    },
-    {
-     "title": "Swizzels trading stamp, Hillegersberg, Rotterdam (2021) 01.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Swizzels_trading_stamp,_Hillegersberg,_Rotterdam_(2021)_01.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Swizzels_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_01.jpg/1920px-Swizzels_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
-     "licence": "CC BY-SA 4.0",
-     "mime": "image/jpeg",
-     "w": 1920,
-     "h": 1081,
-     "description": "A trading stamp issued by Swizzels, that is located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
-     "source": "commons-rest",
-     "query": "The trading stamp",
-     "score": 20.2,
-     "person_risk": [],
-     "title_low": "file:swizzels trading stamp, hillegersberg, rotterdam (2021) 01.jpg",
-     "n": 3,
-     "file": "research-cache/visual-agent/trading-stamps/03_4b63a80945db.jpg",
-     "bytes": 425312,
-     "hash": "4b63a80945db",
-     "status": "open",
-     "note": ""
-    }
-   ],
-   "status": "staged",
-   "must": [
-    "trading",
-    "stamp"
-   ],
-   "searched": "2026-12-23",
-   "searched_at": "2026-12-23T04:28:39Z",
-   "categories": [
-    "Category:Trading stamps"
-   ]
-  },
   "fandom-wars": {
    "entry_title": "Fandom wars",
    "kind": "event",
@@ -3708,10 +2397,10 @@
    "status": "pending"
   }
  },
- "updated": "2026-12-23T04:28:39Z",
+ "updated": "2026-12-23T05:51:37Z",
  "coverage": {
-  "with_image": 99,
+  "with_image": 169,
   "total": 266,
-  "missing": 167
+  "missing": 97
  }
 }

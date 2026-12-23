@@ -693,6 +693,16 @@ def cmd_plan(write=False, limit=25):
     man = load_manifest()
     rows, have, total = priority_rows(enc, man)
     q = load_queue()
+    missing_ids = {r["id"] for r in rows}
+    # Drop stale pending rows for entries that now have an image; keep records
+    # with accepted candidates as provenance of what was sourced.
+    for eid in list(q["entries"]):
+        if eid in missing_ids:
+            continue
+        v = q["entries"][eid]
+        if v.get("status") != "accepted" and not any(
+                c.get("status") == "accepted" for c in v.get("candidates") or []):
+            q["entries"].pop(eid, None)
     for r in rows:
         rec = q["entries"].get(r["id"]) or {}
         rec.update({

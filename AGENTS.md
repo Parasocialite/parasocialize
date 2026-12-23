@@ -76,6 +76,10 @@ python tools\add_source.py --apply-provenance
 python tools\citation_audit.py # are the status fields telling the truth
 python tools\cull_audit.py    # does any entry claim the far side perceives the reader
 python tools\image_audit.py   # does any image claim what its photograph shows, unopened
+python tools\visual_agent.py --plan --write   # rank visual gaps; photo vs simulacrum route
+python tools\visual_agent.py --batch --limit 10 --route photo  # Commons/Wikipedia search + stage
+python tools\visual_agent.py --sheet         # labelled contact sheet for review
+python tools\visual_agent.py --accept <eid> <n> --caption "..."  # writes unchecked record
 python tools\look.py --list    # the image queue; QUEUE IS 0, not 25
 python tools\gen_atmosphere.py # encyclopedia atmosphere art. NEVER `exact`, never depiction
 python tools\withdraw_image.py # reject a generated image: removes the record AND the file
