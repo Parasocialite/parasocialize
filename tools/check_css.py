@@ -201,6 +201,7 @@ CONDITIONAL = {
     ".daily-brief-read p": "copy inside the front-page summary of the brief",
     ".fdoor-art img": "rendered only when a feature door resolves a non-person image",
     ".moment-art img": "rendered only when a moment resolves a non-person image",
+    ".t8card-art img": "rendered only when a live Top 8 card resolves a non-person image; a person-photo-only edition has none",
 }
 
 
