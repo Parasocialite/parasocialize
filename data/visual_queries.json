@@ -104,20 +104,24 @@
   "diana-funeral": {
    "queries": [
     "floral tributes Kensington Palace",
-    "Kensington Palace flowers Diana",
-    "flowers outside Kensington Palace 1997"
+    "flowers Kensington Palace Diana"
    ],
    "must": [
-    "flowers"
+    "diana"
+   ],
+   "categories": [
+    "Category:Death of Diana, Princess of Wales"
    ]
   },
   "sherlock-final-problem": {
    "queries": [
-    "Reichenbach Falls",
-    "Sherlock Holmes Strand Magazine"
+    "The Final Problem Paget",
+    "Final Problem Strand Magazine illustration",
+    "Sherlock Holmes Final Problem"
    ],
    "must": [
-    "reichenbach"
+    "final",
+    "problem"
    ]
   },
   "film-serial": {
@@ -158,6 +162,15 @@
    ],
    "must": [
     "microphone"
+   ]
+  },
+  "comic-strip": {
+   "queries": [
+    "Little Nemo in Slumberland",
+    "Little Nemo 1905 comic"
+   ],
+   "must": [
+    "nemo"
    ]
   }
  }

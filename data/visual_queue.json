@@ -11,118 +11,112 @@
    "priority": 15.42,
    "route": "photo",
    "queries": [
+    "The Final Problem Paget",
+    "Final Problem Strand Magazine illustration",
+    "Sherlock Holmes Final Problem",
     "The readers who cancelled The Strand",
     "sherlock final problem",
     "arthur conan doyle killed"
    ],
    "candidates": [
     {
-     "title": "2013-03-29 Suiza 111 - Reichenbachfall (8999197020).jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2013-03-29_Suiza_111_-_Reichenbachfall_(8999197020).jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2013-03-29_Suiza_111_-_Reichenbachfall_%288999197020%29.jpg/1920px-2013-03-29_Suiza_111_-_Reichenbachfall_%288999197020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Luiyo",
-     "licence": "CC BY-SA 2.0",
-     "mime": "image/jpeg",
+     "title": "The Final Problem 02, The Strand Magazine, Vol 6.png",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Final_Problem_02,_The_Strand_Magazine,_Vol_6.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Final_Problem_02%2C_The_Strand_Magazine%2C_Vol_6.png/1920px-The_Final_Problem_02%2C_The_Strand_Magazine%2C_Vol_6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sidney Paget (artist)",
+     "licence": "Public domain",
+     "mime": "image/png",
      "w": 1920,
-     "h": 1440,
-     "description": "Visitando Reichenbachfall <a href=\" http://en.wikipedia.org/wiki/Reichenbachfall \" rel=\"nofollow\">en.wikipedia.org/wiki/Reichenbachfall</a>",
-     "source": "commons-category",
-     "query": "Reichenbach Falls",
-     "score": 14.6,
+     "h": 1423,
+     "description": "Illustration by Sidney Paget from 'The Adventure of the Final Problem', The Strand Magazine, Volume 6",
+     "source": "commons-rest",
+     "query": "The Final Problem Paget",
+     "score": 20.2,
      "person_risk": [],
-     "title_low": "file:2013-03-29 suiza 111 - reichenbachfall (8999197020).jpg",
+     "title_low": "file:the final problem 02, the strand magazine, vol 6.png",
      "n": 0,
-     "file": "research-cache/visual-agent/sherlock-final-problem/00_57485e1db231.jpg",
-     "bytes": 803094,
-     "hash": "57485e1db231",
-     "status": "rejected",
-     "note": "landscape building, not a usable falls/object scene"
+     "file": "research-cache/visual-agent/sherlock-final-problem/00_1a720d342f1f.png",
+     "bytes": 1675938,
+     "hash": "1a720d342f1f",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/sherlock-final-problem-1a720d342f1f.png"
     },
     {
-     "title": "2013-03-29 Suiza 132 - Reichenbachfall (8999179528).jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2013-03-29_Suiza_132_-_Reichenbachfall_(8999179528).jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2013-03-29_Suiza_132_-_Reichenbachfall_%288999179528%29.jpg/1920px-2013-03-29_Suiza_132_-_Reichenbachfall_%288999179528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Luiyo",
-     "licence": "CC BY-SA 2.0",
+     "title": "The Adventure of the Final Problem 02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Adventure_of_the_Final_Problem_02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Adventure_of_the_Final_Problem_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Sidney Paget (1860-1908) / Сидни Паджет",
+     "licence": "Public domain",
      "mime": "image/jpeg",
-     "w": 1920,
-     "h": 1440,
-     "description": "Visitando Reichenbachfall <a href=\" http://en.wikipedia.org/wiki/Reichenbachfall \" rel=\"nofollow\">en.wikipedia.org/wiki/Reichenbachfall</a>",
-     "source": "commons-category",
-     "query": "Reichenbach Falls",
-     "score": 14.6,
+     "w": 1087,
+     "h": 863,
+     "description": "Arthur Conan Doyle, The Adventure of the Final Problem (1893), Illustration by Sidney Paget, in The Strand Magazine .",
+     "source": "commons-rest",
+     "query": "The Final Problem Paget",
+     "score": 19.2,
      "person_risk": [],
-     "title_low": "file:2013-03-29 suiza 132 - reichenbachfall (8999179528).jpg",
+     "title_low": "file:the adventure of the final problem 02.jpg",
      "n": 1,
-     "file": "research-cache/visual-agent/sherlock-final-problem/01_b244f13b434e.jpg",
-     "bytes": 1215874,
-     "hash": "b244f13b434e",
+     "file": "research-cache/visual-agent/sherlock-final-problem/01_d6dd6cdd1050.jpg",
+     "bytes": 602887,
+     "hash": "d6dd6cdd1050",
      "status": "rejected",
-     "note": "no clear match to the entry subject"
+     "note": "smaller duplicate crop of the same illustration"
     },
     {
-     "title": "2013-03-29 Suiza 136 - Reichenbachfall (8997990547).jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2013-03-29_Suiza_136_-_Reichenbachfall_(8997990547).jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2013-03-29_Suiza_136_-_Reichenbachfall_%288997990547%29.jpg/1920px-2013-03-29_Suiza_136_-_Reichenbachfall_%288997990547%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "author": "Luiyo",
-     "licence": "CC BY-SA 2.0",
-     "mime": "image/jpeg",
+     "title": "The Final Problem 04, The Strand Magazine, Vol 6.png",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Final_Problem_04,_The_Strand_Magazine,_Vol_6.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_Final_Problem_04%2C_The_Strand_Magazine%2C_Vol_6.png/1920px-The_Final_Problem_04%2C_The_Strand_Magazine%2C_Vol_6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sidney Paget",
+     "licence": "Public domain",
+     "mime": "image/png",
      "w": 1920,
-     "h": 1440,
-     "description": "Visitando Reichenbachfall <a href=\" http://en.wikipedia.org/wiki/Reichenbachfall \" rel=\"nofollow\">en.wikipedia.org/wiki/Reichenbachfall</a>",
-     "source": "commons-category",
-     "query": "Reichenbach Falls",
-     "score": 14.6,
+     "h": 2054,
+     "description": "\"He turned his rounded back upon me\". Sherlock Holmes and professor James Moriarty, illustration by Sidney Paget from Arthur Conan Doyle's 'The Adventure of the Final Problem', The Strand Magazine , December 1893.",
+     "source": "commons-rest",
+     "query": "The Final Problem Paget",
+     "score": 19.0,
      "person_risk": [],
-     "title_low": "file:2013-03-29 suiza 136 - reichenbachfall (8997990547).jpg",
+     "title_low": "file:the final problem 04, the strand magazine, vol 6.png",
      "n": 2,
-     "file": "research-cache/visual-agent/sherlock-final-problem/02_34f272009bce.jpg",
-     "bytes": 1179248,
-     "hash": "34f272009bce",
+     "file": "research-cache/visual-agent/sherlock-final-problem/02_9c089455f4bd.png",
+     "bytes": 1503517,
+     "hash": "9c089455f4bd",
      "status": "rejected",
-     "note": "no clear match to the entry subject"
+     "note": "not the selected scene"
+    },
+    {
+     "title": "The Final Problem 06, The Strand Magazine, Vol 6.png",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Final_Problem_06,_The_Strand_Magazine,_Vol_6.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_Final_Problem_06%2C_The_Strand_Magazine%2C_Vol_6.png/1920px-The_Final_Problem_06%2C_The_Strand_Magazine%2C_Vol_6.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Sidney Paget (artist)",
+     "licence": "Public domain",
+     "mime": "image/png",
+     "w": 1920,
+     "h": 2348,
+     "description": "Illustration by Sidney Paget from 'The Adventure of the Final Problem', The Strand Magazine, Volume 6",
+     "source": "commons-rest",
+     "query": "The Final Problem Paget",
+     "score": 19.0,
+     "person_risk": [],
+     "title_low": "file:the final problem 06, the strand magazine, vol 6.png",
+     "n": 3,
+     "file": "research-cache/visual-agent/sherlock-final-problem/03_5c5e5ac15fe8.png",
+     "bytes": 2353376,
+     "hash": "5c5e5ac15fe8",
+     "status": "rejected",
+     "note": "not the selected scene"
     }
    ],
-   "status": "staged",
+   "status": "accepted",
    "must": [
-    "reichenbach"
+    "final",
+    "problem"
    ],
    "searched": "2026-12-23",
-   "searched_at": "2026-12-23T04:06:59Z"
-  },
-  "marilyn-diptych": {
-   "entry_title": "Fifty copies of a face",
-   "kind": "work",
-   "medium": [
-    "visual_art"
-   ],
-   "usage": 7,
-   "priority": 13.87,
-   "route": "photo",
-   "queries": [
-    "Fifty copies of a face",
-    "marilyn diptych",
-    "warhol 1962 double panel"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "howdy-doody": {
-   "entry_title": "Say, kids, what time is it?",
-   "kind": "work",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 7,
-   "priority": 13.64,
-   "route": "photo",
-   "queries": [
-    "Say, kids, what time is it?",
-    "howdy doody",
-    "first television character answered"
-   ],
-   "candidates": [],
-   "status": "pending"
+   "searched_at": "2026-12-23T07:50:19Z",
+   "categories": []
   },
   "neanderthal-burial": {
    "entry_title": "The dead kept in the cave",
@@ -171,92 +165,6 @@
    ],
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:05:37Z"
-  },
-  "rocky-horror": {
-   "entry_title": "The audience became the show",
-   "kind": "event",
-   "medium": [
-    "stage",
-    "film"
-   ],
-   "usage": 6,
-   "priority": 12.58,
-   "route": "photo",
-   "queries": [
-    "The audience became the show",
-    "rocky horror",
-    "launched small london stage"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "dickens-miss-havisham": {
-   "entry_title": "Miss Havisham",
-   "kind": "person",
-   "medium": [
-    "literature"
-   ],
-   "usage": 7,
-   "priority": 12.41,
-   "route": "photo",
-   "queries": [
-    "Miss Havisham",
-    "dickens miss havisham",
-    "woman great expectations left"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "saturday-cartoons-top8": {
-   "entry_title": "The NEST letter",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 7,
-   "priority": 12.41,
-   "route": "photo",
-   "queries": [
-    "The NEST letter",
-    "saturday cartoons top8",
-    "child writes magazine telling"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "got-finale": {
-   "entry_title": "The finale nobody wanted",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 7,
-   "priority": 12.3,
-   "route": "photo",
-   "queries": [
-    "The finale nobody wanted",
-    "got finale",
-    "six million people remain"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "tony-stark": {
-   "entry_title": "The actor and the character",
-   "kind": "event",
-   "medium": [
-    "film"
-   ],
-   "usage": 7,
-   "priority": 12.28,
-   "route": "photo",
-   "queries": [
-    "The actor and the character",
-    "tony stark",
-    "actor persona character persona"
-   ],
-   "candidates": [],
-   "status": "pending"
   },
   "paleolithic-figures": {
    "entry_title": "The carved animals",
@@ -352,57 +260,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:05:21Z"
   },
-  "the-atletefan-bond": {
-   "entry_title": "The athlete and the city",
-   "kind": "mechanism",
-   "medium": [
-    "sport"
-   ],
-   "usage": 6,
-   "priority": 10.59,
-   "route": "simulacrum",
-   "queries": [
-    "The athlete and the city",
-    "atletefan bond",
-    "support team athlete bond"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "sports-identification": {
-   "entry_title": "Identification with a team",
-   "kind": "mechanism",
-   "medium": [
-    "sport"
-   ],
-   "usage": 6,
-   "priority": 10.55,
-   "route": "simulacrum",
-   "queries": [
-    "Identification with a team",
-    "sports identification",
-    "supporting club condition belonging"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-transfer": {
-   "entry_title": "The transfer",
-   "kind": "mechanism",
-   "medium": [
-    "sport"
-   ],
-   "usage": 6,
-   "priority": 10.54,
-   "route": "simulacrum",
-   "queries": [
-    "The transfer",
-    "transfer",
-    "player attached years leaves"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "the-phone": {
    "entry_title": "The phone becomes a person",
    "kind": "event",
@@ -495,41 +352,6 @@
    ],
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:06:34Z"
-  },
-  "the-figure-you-buy": {
-   "entry_title": "The figure you buy",
-   "kind": "mechanism",
-   "medium": [
-    "literature",
-    "television_unscripted"
-   ],
-   "usage": 3,
-   "priority": 7.76,
-   "route": "simulacrum",
-   "queries": [
-    "The figure you buy",
-    "figure you buy",
-    "fictional figure whose name"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "casper": {
-   "entry_title": "Not all ghosts are bad",
-   "kind": "work",
-   "medium": [
-    "comics"
-   ],
-   "usage": 3,
-   "priority": 7.4,
-   "route": "photo",
-   "queries": [
-    "Not all ghosts are bad",
-    "casper",
-    "answer four year fear"
-   ],
-   "candidates": [],
-   "status": "pending"
   },
   "podcast-intimacy": {
    "entry_title": "The podcast as an intimate medium",
@@ -641,23 +463,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "peanuts": {
-   "entry_title": "The strip about unrequited love",
-   "kind": "work",
-   "medium": [
-    "comics"
-   ],
-   "usage": 3,
-   "priority": 7.04,
-   "route": "photo",
-   "queries": [
-    "The strip about unrequited love",
-    "peanuts",
-    "peanuts began october 1950"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "werther": {
    "entry_title": "Werther",
    "kind": "person",
@@ -670,46 +475,6 @@
    "queries": [
     "werther",
     "young man goethe novel"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "diana-funeral": {
-   "entry_title": "The flowers were five feet deep",
-   "kind": "event",
-   "medium": [
-    "history",
-    "television_unscripted"
-   ],
-   "usage": 1,
-   "priority": 5.54,
-   "route": "photo",
-   "queries": [
-    "The flowers were five feet deep",
-    "diana funeral",
-    "diana princess wales died"
-   ],
-   "candidates": [],
-   "status": "no-match",
-   "must": [
-    "flowers"
-   ],
-   "searched": "2026-12-23",
-   "searched_at": "2026-12-23T04:06:44Z"
-  },
-  "the-pile-on": {
-   "entry_title": "The pile-on",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 5.51,
-   "route": "simulacrum",
-   "queries": [
-    "The pile-on",
-    "pile on",
-    "enforcement volume position declared"
    ],
    "candidates": [],
    "status": "pending"
@@ -731,56 +496,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "the-priest": {
-   "entry_title": "The priest",
-   "kind": "mechanism",
-   "medium": [
-    "theology"
-   ],
-   "usage": 3,
-   "priority": 5.49,
-   "route": "simulacrum",
-   "queries": [
-    "The priest",
-    "priest",
-    "person hears specifics performs"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "free-trial-bait": {
-   "entry_title": "The free trial",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 5.48,
-   "route": "simulacrum",
-   "queries": [
-    "The free trial",
-    "free trial bait",
-    "relationship competitor offered free"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "shipping": {
-   "entry_title": "Shipping",
-   "kind": "mechanism",
-   "medium": [
-    "games"
-   ],
-   "usage": 3,
-   "priority": 5.48,
-   "route": "simulacrum",
-   "queries": [
-    "shipping",
-    "fans insisting characters together"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "stalker-law": {
    "entry_title": "The stalker statute",
    "kind": "case",
@@ -794,160 +509,6 @@
     "The stalker statute",
     "stalker law",
     "anti stalking legislation passed"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-brand-as-character": {
-   "entry_title": "The brand that has a personality",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 5.48,
-   "route": "simulacrum",
-   "queries": [
-    "The brand that has a personality",
-    "brand as character",
-    "corporations given voice face"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "anime-import": {
-   "entry_title": "The anime import boom",
-   "kind": "event",
-   "medium": [
-    "television_scripted",
-    "comics"
-   ],
-   "usage": 3,
-   "priority": 5.47,
-   "route": "photo",
-   "queries": [
-    "The anime import boom",
-    "anime import",
-    "japanese animation comics reach"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "gomer-pyle": {
-   "entry_title": "The sitcom family",
-   "kind": "mechanism",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 3,
-   "priority": 5.47,
-   "route": "simulacrum",
-   "queries": [
-    "The sitcom family",
-    "gomer pyle",
-    "recurring family played cast"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "star-wars-holiday": {
-   "entry_title": "The holiday special",
-   "kind": "work",
-   "medium": [
-    "film"
-   ],
-   "usage": 3,
-   "priority": 5.47,
-   "route": "photo",
-   "queries": [
-    "The holiday special",
-    "star wars holiday",
-    "television film fictional holiday"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-closure-gift": {
-   "entry_title": "The goodwill gesture",
-   "kind": "mechanism",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 5.47,
-   "route": "simulacrum",
-   "queries": [
-    "The goodwill gesture",
-    "closure gift",
-    "service ends changes company"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "con-culture": {
-   "entry_title": "Convention culture",
-   "kind": "event",
-   "medium": [
-    "games"
-   ],
-   "usage": 3,
-   "priority": 5.46,
-   "route": "photo",
-   "queries": [
-    "Convention culture",
-    "con culture",
-    "fan conventions permanent global"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-politician": {
-   "entry_title": "The political parasocial",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.46,
-   "route": "simulacrum",
-   "queries": [
-    "The political parasocial",
-    "politician",
-    "support politician structured personal"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "superman-comic": {
-   "entry_title": "The first superhero",
-   "kind": "work",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.45,
-   "route": "photo",
-   "queries": [
-    "The first superhero",
-    "superman comic",
-    "character cannot die printed"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "coffee-card": {
-   "entry_title": "The stamp card",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.44,
-   "route": "simulacrum",
-   "queries": [
-    "The stamp card",
-    "coffee card",
-    "buy nine get tenth"
    ],
    "candidates": [],
    "status": "pending"
@@ -968,40 +529,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "airline-miles": {
-   "entry_title": "The distance programme",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.43,
-   "route": "simulacrum",
-   "queries": [
-    "The distance programme",
-    "airline miles",
-    "reward miles accrue against"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-subscription-box": {
-   "entry_title": "The recurring delivery",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 3,
-   "priority": 5.43,
-   "route": "simulacrum",
-   "queries": [
-    "The recurring delivery",
-    "subscription box",
-    "monthly box chosen items"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "star-trek-con": {
    "entry_title": "The first convention",
    "kind": "event",
@@ -1015,22 +542,6 @@
     "The first convention",
     "star trek con",
     "fans gather costume hotel"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "forum-culture": {
-   "entry_title": "Forum culture",
-   "kind": "event",
-   "medium": [
-    "technology"
-   ],
-   "usage": 3,
-   "priority": 5.38,
-   "route": "photo",
-   "queries": [
-    "forum culture",
-    "persistent text spaces per"
    ],
    "candidates": [],
    "status": "pending"
@@ -1145,40 +656,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "guru-disciple": {
-   "entry_title": "Think of nothing but the guru",
-   "kind": "mechanism",
-   "medium": [
-    "theology"
-   ],
-   "usage": 0,
-   "priority": 5.06,
-   "route": "simulacrum",
-   "queries": [
-    "Think of nothing but the guru",
-    "guru disciple",
-    "guru devotion asks disciple"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "unreliable-narrator": {
-   "entry_title": "The voice you distrust",
-   "kind": "term",
-   "medium": [
-    "literature"
-   ],
-   "usage": 0,
-   "priority": 4.18,
-   "route": "simulacrum",
-   "queries": [
-    "The voice you distrust",
-    "unreliable narrator",
-    "wayne booth coined unreliable"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "lisztomania": {
    "entry_title": "A glass or a handkerchief he had used",
    "kind": "event",
@@ -1196,73 +673,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "digital-orphans": {
-   "entry_title": "Digital orphans",
-   "kind": "term",
-   "medium": [
-    "ai"
-   ],
-   "usage": 2,
-   "priority": 3.78,
-   "route": "simulacrum",
-   "queries": [
-    "digital orphans",
-    "problem personal data held"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "neighbours-finale": {
-   "entry_title": "The finale that moved the schedule",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 2,
-   "priority": 3.74,
-   "route": "photo",
-   "queries": [
-    "The finale that moved the schedule",
-    "neighbours finale",
-    "soap opera ends decades"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "mash-finale": {
-   "entry_title": "M*A*S*H",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 2,
-   "priority": 3.73,
-   "route": "photo",
-   "queries": [
-    "M*A*S*H",
-    "mash finale",
-    "twenty eight million people"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "soap-finale-study": {
-   "entry_title": "The finale study",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 2,
-   "priority": 3.7,
-   "route": "simulacrum",
-   "queries": [
-    "The finale study",
-    "soap finale study",
-    "academic work measuring grief"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "lindomania": {
    "entry_title": "The Swedish Nightingale and the $225 ticket",
    "kind": "event",
@@ -1276,23 +686,6 @@
    "queries": [
     "lindomania",
     "barnum brought swedish soprano"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "sasaeng": {
-   "entry_title": "The sasaeng",
-   "kind": "term",
-   "medium": [
-    "games"
-   ],
-   "usage": 1,
-   "priority": 2.3,
-   "route": "simulacrum",
-   "queries": [
-    "The sasaeng",
-    "sasaeng",
-    "fan whose attachment become"
    ],
    "candidates": [],
    "status": "pending"
@@ -1390,124 +783,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:07:44Z"
   },
-  "quarterly-audit": {
-   "entry_title": "The quarterly audit",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 1,
-   "priority": 2.23,
-   "route": "simulacrum",
-   "queries": [
-    "The quarterly audit",
-    "quarterly audit",
-    "intervention site yourself nobody"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "attention-economy": {
-   "entry_title": "The attention economy",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 1,
-   "priority": 2.19,
-   "route": "simulacrum",
-   "queries": [
-    "The attention economy",
-    "attention economy",
-    "shift selling things selling"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "transparasocial": {
-   "entry_title": "Transparasocial interaction",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 1,
-   "priority": 2.18,
-   "route": "simulacrum",
-   "queries": [
-    "Transparasocial interaction",
-    "transparasocial",
-    "1990s extension live people"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "sasaeng-culture": {
-   "entry_title": "Sasaeng culture",
-   "kind": "term",
-   "medium": [
-    "games"
-   ],
-   "usage": 1,
-   "priority": 2.09,
-   "route": "simulacrum",
-   "queries": [
-    "sasaeng culture",
-    "organised commercialised intrusion tracking"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "psr-research-begins": {
-   "entry_title": "Parasocial research on creators begins",
-   "kind": "study",
-   "medium": [
-    "television_unscripted"
-   ],
-   "usage": 1,
-   "priority": 2.08,
-   "route": "simulacrum",
-   "queries": [
-    "Parasocial research on creators begins",
-    "psr research begins",
-    "wave studies measuring parasocial"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "tv-cliffhanger-season": {
-   "entry_title": "The season finale",
-   "kind": "mechanism",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 1,
-   "priority": 2.08,
-   "route": "simulacrum",
-   "queries": [
-    "The season finale",
-    "tv cliffhanger season",
-    "stories resolve fixed date"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "mourn-a-person-you-met": {
-   "entry_title": "Mourning a person you met",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 1,
-   "priority": 2.05,
-   "route": "simulacrum",
-   "queries": [
-    "Mourning a person you met",
-    "mourn person you met",
-    "working vocabulary grief public"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "radio-serials": {
    "entry_title": "Radio and the soap",
    "kind": "work",
@@ -1601,22 +876,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:07:30Z"
   },
-  "the-two-mothers": {
-   "entry_title": "The mother that fed and the mother that held",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 1.05,
-   "route": "simulacrum",
-   "queries": [
-    "two mothers",
-    "infant rhesus monkeys given"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "the-nicene-creed": {
    "entry_title": "A creed held rather than a god addressed",
    "kind": "work",
@@ -1687,54 +946,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:05:29Z"
   },
-  "crossover": {
-   "entry_title": "The people who are supposed to be reachable",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.66,
-   "route": "simulacrum",
-   "queries": [
-    "crossover",
-    "attachment somebody supposed feelings"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-many-to-many": {
-   "entry_title": "The finding that the satisfaction is not in the show",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.66,
-   "route": "simulacrum",
-   "queries": [
-    "many to many",
-    "across several decades television"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "keep-it-or-lose-it": {
-   "entry_title": "Envy, relief, and the two feelings at once",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.64,
-   "route": "simulacrum",
-   "queries": [
-    "keep it or lose it",
-    "envy object attachment simultaneous"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "the-transfer-window": {
    "entry_title": "The window that structures the year",
    "kind": "event",
@@ -1748,105 +959,6 @@
     "The window that structures the year",
     "transfer window",
     "defined period player change"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "saturday-mornings": {
-   "entry_title": "Saturday morning cartoons",
-   "kind": "event",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 0,
-   "priority": 0.61,
-   "route": "photo",
-   "queries": [
-    "Saturday morning cartoons",
-    "saturday mornings",
-    "scheduled block fixed slot"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "parasocial-interaction": {
-   "entry_title": "Parasocial interaction",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.59,
-   "route": "simulacrum",
-   "queries": [
-    "parasocial interaction",
-    "name itself coined describe"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "parasocial-persuasion": {
-   "entry_title": "Parasocial persuasion",
-   "kind": "term",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.58,
-   "route": "simulacrum",
-   "queries": [
-    "parasocial persuasion",
-    "using sided bond move"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "clerks-beat-algorithms": {
-   "entry_title": "Clerks beat algorithms",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.56,
-   "route": "simulacrum",
-   "queries": [
-    "clerks beat algorithms",
-    "difference between known somebody"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "rubin-loneliness": {
-   "entry_title": "Loneliness and local television news",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.56,
-   "route": "simulacrum",
-   "queries": [
-    "Loneliness and local television news",
-    "rubin loneliness",
-    "long running body work"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "loyalty-counter": {
-   "entry_title": "The loyalty counter",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.55,
-   "route": "simulacrum",
-   "queries": [
-    "The loyalty counter",
-    "loyalty counter",
-    "points tiers anniversary date"
    ],
    "candidates": [],
    "status": "pending"
@@ -1868,23 +980,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "parasocial-diagnosis": {
-   "entry_title": "Parasocial interaction disorder",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.54,
-   "route": "simulacrum",
-   "queries": [
-    "Parasocial interaction disorder",
-    "parasocial diagnosis",
-    "clinical name case sided"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "who-holds-the-dream": {
    "entry_title": "Who holds the dream",
    "kind": "term",
@@ -1902,175 +997,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "eudaimonia": {
-   "entry_title": "Is it good for you?",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.52,
-   "route": "simulacrum",
-   "queries": [
-    "Is it good for you?",
-    "eudaimonia",
-    "question underneath reason clinical"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "gazing-at-celebrities": {
-   "entry_title": "Gazing at celebrities",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.51,
-   "route": "simulacrum",
-   "queries": [
-    "gazing at celebrities",
-    "early frames attraction media"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "will-and-want": {
-   "entry_title": "Wishful thinking",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.51,
-   "route": "simulacrum",
-   "queries": [
-    "Wishful thinking",
-    "will and want",
-    "long standing explanation parasocial"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "macy-paradox": {
-   "entry_title": "The counter sits between",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.49,
-   "route": "simulacrum",
-   "queries": [
-    "The counter sits between",
-    "macy paradox",
-    "person knows person profits"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "scale-change": {
-   "entry_title": "The same feeling, larger",
-   "kind": "term",
-   "medium": [
-    "ai"
-   ],
-   "usage": 0,
-   "priority": 0.49,
-   "route": "simulacrum",
-   "queries": [
-    "The same feeling, larger",
-    "scale change",
-    "nothing bond scale persistence"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-fanfic-writer": {
-   "entry_title": "The one who writes back",
-   "kind": "person",
-   "medium": [
-    "literature",
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.45,
-   "route": "simulacrum",
-   "queries": [
-    "The one who writes back",
-    "fanfic writer",
-    "person answers canon register"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "mystical-union": {
-   "entry_title": "Mystical union",
-   "kind": "term",
-   "medium": [
-    "theology"
-   ],
-   "usage": 0,
-   "priority": 0.42,
-   "route": "simulacrum",
-   "queries": [
-    "mystical union",
-    "doctrine human however imperfectly"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "peak-tv": {
-   "entry_title": "Peak TV and the parasocial bargain",
-   "kind": "term",
-   "medium": [
-    "television_scripted"
-   ],
-   "usage": 0,
-   "priority": 0.42,
-   "route": "simulacrum",
-   "queries": [
-    "Peak TV and the parasocial bargain",
-    "peak tv",
-    "prestige television sustained parasocial"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "the-neighbour": {
-   "entry_title": "The neighbour",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.42,
-   "route": "simulacrum",
-   "queries": [
-    "The neighbour",
-    "neighbour",
-    "someone whose kitchen light"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "celebrity-endorsement-fatigue": {
-   "entry_title": "The failing endorsement",
-   "kind": "study",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.4,
-   "route": "simulacrum",
-   "queries": [
-    "The failing endorsement",
-    "celebrity endorsement fatigue",
-    "evidence value celebrity endorsement"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "gamergate": {
    "entry_title": "Gamergate",
    "kind": "event",
@@ -2083,23 +1009,6 @@
    "queries": [
     "gamergate",
     "coordinated harassment women games"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "parasocial-consent": {
-   "entry_title": "Consent in one-sided attachment",
-   "kind": "term",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.39,
-   "route": "simulacrum",
-   "queries": [
-    "Consent in one-sided attachment",
-    "parasocial consent",
-    "whether bond somebody know"
    ],
    "candidates": [],
    "status": "pending"
@@ -2138,23 +1047,6 @@
    "candidates": [],
    "status": "pending"
   },
-  "the-uncanny-corridor": {
-   "entry_title": "The uncanny corridor of companionship",
-   "kind": "term",
-   "medium": [
-    "ai"
-   ],
-   "usage": 0,
-   "priority": 0.38,
-   "route": "simulacrum",
-   "queries": [
-    "The uncanny corridor of companionship",
-    "uncanny corridor",
-    "unsettling quality humanlike thing"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "beatlesmania": {
    "entry_title": "Beatlesmania",
    "kind": "event",
@@ -2167,72 +1059,6 @@
    "queries": [
     "beatlesmania",
     "global mass hysteria documented"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "fandom-doxxing": {
-   "entry_title": "The character is not the person",
-   "kind": "term",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.37,
-   "route": "simulacrum",
-   "queries": [
-    "The character is not the person",
-    "fandom doxxing",
-    "pattern locating publishing private"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "protagonist-parasocial": {
-   "entry_title": "The protagonist is a parasocial object",
-   "kind": "term",
-   "medium": [
-    "film"
-   ],
-   "usage": 0,
-   "priority": 0.37,
-   "route": "simulacrum",
-   "queries": [
-    "The protagonist is a parasocial object",
-    "protagonist parasocial",
-    "first person film subjective"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "cancelling": {
-   "entry_title": "Cancelling",
-   "kind": "term",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.34,
-   "route": "simulacrum",
-   "queries": [
-    "cancelling",
-    "organised refusal engage person"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "loyalty-dark-pattern": {
-   "entry_title": "The dark pattern in the loyalty card",
-   "kind": "term",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.34,
-   "route": "simulacrum",
-   "queries": [
-    "loyalty dark pattern",
-    "exploiting sunk cost earned"
    ],
    "candidates": [],
    "status": "pending"
@@ -2260,40 +1086,6 @@
    "searched": "2026-12-23",
    "searched_at": "2026-12-23T04:04:57Z"
   },
-  "the-landlord": {
-   "entry_title": "The landlord",
-   "kind": "mechanism",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.34,
-   "route": "simulacrum",
-   "queries": [
-    "The landlord",
-    "landlord",
-    "named individual access your"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
-  "candidacy-and-charisma": {
-   "entry_title": "Charisma as a measurable asset",
-   "kind": "study",
-   "medium": [
-    "history"
-   ],
-   "usage": 0,
-   "priority": 0.32,
-   "route": "simulacrum",
-   "queries": [
-    "Charisma as a measurable asset",
-    "candidacy and charisma",
-    "research political candidates reliably"
-   ],
-   "candidates": [],
-   "status": "pending"
-  },
   "comic-strip": {
    "entry_title": "The comic strip",
    "kind": "work",
@@ -2304,12 +1096,110 @@
    "priority": 0.32,
    "route": "photo",
    "queries": [
+    "Little Nemo in Slumberland",
+    "Little Nemo 1905 comic",
     "The comic strip",
     "comic strip",
     "recurring cast characters fixed"
    ],
-   "candidates": [],
-   "status": "pending"
+   "candidates": [
+    {
+     "title": "Little Nemo 1905-11-26 middle five panels.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Little_Nemo_1905-11-26_middle_five_panels.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Little_Nemo_1905-11-26_middle_five_panels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Winsor McCay",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1738,
+     "h": 1083,
+     "description": "Crop of the middle five panels of the 1905-11-26 episode of the comic strip Little Nemo in Slumberland by American cartoonist Winsor McCay",
+     "source": "commons-rest",
+     "query": "Little Nemo 1905 comic",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:little nemo 1905-11-26 middle five panels.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/comic-strip/00_53a568b02bb2.jpg",
+     "bytes": 1797301,
+     "hash": "53a568b02bb2",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/comic-strip-53a568b02bb2.jpg"
+    },
+    {
+     "title": "Little Nemo postcard 2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Little_Nemo_postcard_2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Little_Nemo_postcard_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "The New York Herald-artist-Winsor McCay",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1600,
+     "h": 1021,
+     "description": "Postcard of the comic character Little Nemo from the comic strip Little Nemo in Slumberland.",
+     "source": "commons-category",
+     "query": "Little Nemo 1905 comic",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:little nemo postcard 2.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/comic-strip/01_ed089ffd7912.jpg",
+     "bytes": 842932,
+     "hash": "ed089ffd7912",
+     "status": "rejected",
+     "note": "postcard has hand-lettered text dominating frame"
+    },
+    {
+     "title": "Little Nemo postcard 3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Little_Nemo_postcard_3.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Little_Nemo_postcard_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "The New York Herald-artist-Winsor McCay",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1594,
+     "h": 1008,
+     "description": "Postcard of the comic character Little Nemo from the comic strip Little Nemo in Slumberland.",
+     "source": "commons-category",
+     "query": "Little Nemo 1905 comic",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:little nemo postcard 3.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/comic-strip/02_47b1229b252d.jpg",
+     "bytes": 724595,
+     "hash": "47b1229b252d",
+     "status": "rejected",
+     "note": "postcard has lettering and figures"
+    },
+    {
+     "title": "Little Nemo postcard.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Little_Nemo_postcard.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Little_Nemo_postcard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "The New York Herald-artist-Winsor McCay",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1495,
+     "h": 964,
+     "description": "Postcard of the comic character Little Nemo from the comic strip Little Nemo in Slumberland.",
+     "source": "commons-category",
+     "query": "Little Nemo 1905 comic",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:little nemo postcard.jpg",
+     "n": 3,
+     "file": "research-cache/visual-agent/comic-strip/03_69baf1c37abe.jpg",
+     "bytes": 527691,
+     "hash": "69baf1c37abe",
+     "status": "rejected",
+     "note": "postcard has lettering and figures"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "nemo"
+   ],
+   "categories": [],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T07:50:36Z"
   },
   "sinatra-bobby-soxers": {
    "entry_title": "The bobby-soxers",
@@ -2378,29 +1268,12 @@
    ],
    "candidates": [],
    "status": "pending"
-  },
-  "mob-and-internet-pile": {
-   "entry_title": "A mob is a parasocial event",
-   "kind": "term",
-   "medium": [
-    "technology"
-   ],
-   "usage": 0,
-   "priority": 0.25,
-   "route": "simulacrum",
-   "queries": [
-    "A mob is a parasocial event",
-    "mob and internet pile",
-    "framing online harassment mob"
-   ],
-   "candidates": [],
-   "status": "pending"
   }
  },
- "updated": "2026-12-23T05:51:37Z",
+ "updated": "2026-12-23T13:43:05Z",
  "coverage": {
-  "with_image": 169,
+  "with_image": 245,
   "total": 266,
-  "missing": 97
+  "missing": 21
  }
 }

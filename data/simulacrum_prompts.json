@@ -372,6 +372,302 @@
   "trading-stamps": {
    "prompt": "A kitchen table with a small booklet of plain blank green stamps and a glass jar of saved blank paper stamps on a checked cloth, a cup of tea, no loose papers or letters, warm afternoon light through a window, painterly cinematic still life, unpeopled, blank surfaces, no lettering, no logos.",
    "caption": "A booklet and glass jar of plain green paper stamps on a checked kitchen table."
+  },
+  "airline-miles": {
+   "prompt": "A worn leather suitcase with blank paper luggage tags resting on an empty airport departure lounge seat beside a small stack of blank boarding passes, a large window with an airplane tail outside at sunset, painterly cinematic still life, unpeopled, blank paper, no lettering, no logos.",
+   "caption": "A worn leather suitcase with blank paper tags resting on an empty airport lounge seat at sunset."
+  },
+  "attention-economy": {
+   "prompt": "A dark bedroom with an old CRT television glowing pale blue on a wooden dresser, an empty armchair facing it and venetian-blind light striping the wall, a neglected book on a side table, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "An old CRT television glowing pale blue on a dresser opposite an empty armchair in a dark bedroom."
+  },
+  "cancelling": {
+   "prompt": "A torn blank letter and a cracked hand mirror lying in a metal sink under harsh kitchen light, a single chair tipped back in the dark room beyond, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "A torn blank letter and cracked hand mirror lying in a metal sink under harsh kitchen light."
+  },
+  "candidacy-and-charisma": {
+   "prompt": "An empty campaign podium with microphones and a folded blank banner in a small-town hall, rows of empty folding chairs and bunting overhead, warm stage light, painterly cinematic still life, unpeopled, blank banner, no lettering.",
+   "caption": "An empty campaign podium with microphones and a blank banner in a small hall of folding chairs."
+  },
+  "celebrity-endorsement-fatigue": {
+   "prompt": "A shop window display of glossy blank magazine covers and a single empty spotlight on the floor, peeling placards with blank faces, cool evening light, painterly cinematic still life, unpeopled, blank covers, no lettering.",
+   "caption": "A shop window of glossy blank magazine covers and an empty spotlight on the floor."
+  },
+  "clerks-beat-algorithms": {
+   "prompt": "A wooden shop counter with a small brass service bell, an open blank ledger and a plain wooden cash register with blank unmarked keys, warm afternoon light from a window, painterly cinematic still life, unpeopled, no labels, no lettering.",
+   "caption": "A brass service bell and open blank ledger beside a plain unmarked wooden cash register on a shop counter."
+  },
+  "coffee-card": {
+   "prompt": "A small blank kraft-paper loyalty card with ten empty circles resting on a worn cafe counter beside a brass hole punch and a white ceramic cup, steam rising, warm lamp glow, painterly cinematic still life, unpeopled, blank card, no lettering.",
+   "caption": "A blank ten-circle loyalty card beside a brass hole punch and a cup on a cafe counter."
+  },
+  "crossover": {
+   "prompt": "A narrow hallway of many closed doors with warm light leaking under one door, a single wooden chair outside it and a vacant reception desk in the foreground, painterly cinematic still life, unpeopled, no plaques, no lettering.",
+   "caption": "A hallway of closed doors with light under one door and a lone wooden chair outside."
+  },
+  "digital-orphans": {
+   "prompt": "A shelf of dusty external hard drives and old USB sticks with faint blue LEDs, tangled cables, a framed blank photograph lying face-down beside them, dark study, painterly cinematic still life, unpeopled, blank frame, no lettering.",
+   "caption": "Dusty external drives and cables on a shelf beside a face-down blank picture frame."
+  },
+  "eudaimonia": {
+   "prompt": "A simple wooden table with a bowl of fruit, a glass of water, an open blank book and a small potted plant, calm morning light through a curtain, painterly cinematic still life, unpeopled, blank pages, no lettering.",
+   "caption": "A bowl of fruit, glass of water, open blank book and potted plant on a sunlit wooden table."
+  },
+  "fandom-doxxing": {
+   "prompt": "A closed laptop on a dark desk with a single plain envelope and a pair of binoculars resting on top, blinds drawn, harsh lamp light, painterly cinematic still life, unpeopled, blank envelope, no lettering.",
+   "caption": "A closed laptop topped with a plain envelope and binoculars on a desk in a shuttered room."
+  },
+  "free-trial-bait": {
+   "prompt": "A glass display box with a small glowing key hanging inside and a blank price card beside it, dark shop counter, one spotlight, painterly cinematic still life, unpeopled, blank card, no lettering.",
+   "caption": "A glowing key hanging inside a glass display box beside a blank card on a dark counter."
+  },
+  "gazing-at-celebrities": {
+   "prompt": "A pair of brass opera glasses resting on a red velvet balcony rail, a single distant spotlight on a dark stage beyond, dust in warm light, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "Brass opera glasses on a red velvet balcony rail facing a distant spotlight."
+  },
+  "gomer-pyle": {
+   "prompt": "A 1960s living room with a boxy television set glowing pale blue, a tidy sofa with a crocheted blanket, a dining table and a side lamp in the background, warm afternoon light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A 1960s living room with a glowing television, crocheted sofa blanket and dining table."
+  },
+  "guru-disciple": {
+   "prompt": "A single brass oil lamp burning on worn stone steps beside a folded saffron cloth and a small bowl of marigolds, incense smoke drifting in dawn light, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "A brass oil lamp, folded saffron cloth and marigolds on worn stone steps in dawn light."
+  },
+  "keep-it-or-lose-it": {
+   "prompt": "Two glasses on a windowsill at dusk, one filled with water and one empty, a torn blank paper tag tied to the fuller glass, cool blue and warm indoor light, painterly cinematic still life, unpeopled, blank tag, no lettering.",
+   "caption": "Two glasses of water on a dusk windowsill with a blank tag tied to one glass."
+  },
+  "loyalty-counter": {
+   "prompt": "A simple wooden shop counter with a small brass service bell and a blank white ceramic mug, plain wood background, warm afternoon window light, painterly cinematic still life, unpeopled, no paper, no cards, no text, no lettering.",
+   "caption": "Two brass service bells and a plain white mug on a wooden shop counter."
+  },
+  "loyalty-dark-pattern": {
+   "prompt": "A small stack of blank cream paper cards and a pair of scissors on a dark slate table, one card torn at the corner, cold overhead light, painterly cinematic still life, unpeopled, completely blank cards, no printing, no text, no lettering.",
+   "caption": "Blank cream paper cards, one torn at the corner, beside open scissors on a dark table."
+  },
+  "macy-paradox": {
+   "prompt": "A department store counter split by a glass partition, folded parcels and a ledger on one side, a brass cash register on the other, warm lamps above, painterly cinematic still life, unpeopled, blank ledger, no lettering.",
+   "caption": "A department store counter divided by glass, with parcels and a ledger facing a cash register."
+  },
+  "mob-and-internet-pile": {
+   "prompt": "A towering stack of blank white sheets and torn envelopes rising from a wooden desk under a single cone of light, a toppled ink bottle, dark walls, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "A towering pile of blank sheets and torn envelopes on a desk under a single cone of light."
+  },
+  "mourn-a-person-you-met": {
+   "prompt": "A quiet window seat with a folded black armband, a small vase of white flowers and a plain unlit candle on the sill, grey rain outside, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "A folded black armband, white flowers and an unlit candle on a rainy window seat."
+  },
+  "mystical-union": {
+   "prompt": "A single candle flame reflected in a still dark pool set in a stone chapel floor, a narrow shaft of light from a high window and a glint of gold mosaic on a far wall, painterly cinematic still life, unpeopled, no lettering, no faces.",
+   "caption": "A candle flame reflected in a still dark pool on a stone chapel floor under a shaft of light."
+  },
+  "parasocial-consent": {
+   "prompt": "A blank paper contract and a fountain pen resting on a dark wooden desk beside a small brass seal, heavy afternoon shadow across the page, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "A blank contract and fountain pen beside a small brass seal on a dark desk in afternoon shadow."
+  },
+  "parasocial-diagnosis": {
+   "prompt": "A quiet clinical office desk with a blank notepad, a pair of reading glasses, a glass of water and a small desk lamp, an empty chair across the desk, soft grey light, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "A blank notepad, reading glasses and water glass on a quiet office desk facing an empty chair."
+  },
+  "parasocial-interaction": {
+   "prompt": "A 1950s living room with a rounded television set glowing softly on a wooden console, a knitting basket and an armchair facing it, evening lamp light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A rounded 1950s television glowing softly opposite an armchair and knitting basket."
+  },
+  "parasocial-persuasion": {
+   "prompt": "An empty market stall table under a striped awning at dawn, rows of blank unlabelled jars, a megaphone on a crate and stacks of blank flyers, no people and no signs, warm low sun, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "Rows of blank jars, a megaphone and blank flyers on an empty market stall at dawn."
+  },
+  "peak-tv": {
+   "prompt": "A dark living room wall of stacked television screens glowing with soft different colours, a single remote on a low table in front and cables on the floor, painterly cinematic still life, unpeopled, blank screens, no lettering.",
+   "caption": "A wall of stacked television screens glowing in soft different colours above a single remote."
+  },
+  "protagonist-parasocial": {
+   "prompt": "A vintage film projector casting a cone of pale light across a dark cinema toward a blank screen, empty red seats in the foreground, dust in the beam, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A vintage film projector casting light across empty red seats toward a blank cinema screen."
+  },
+  "psr-research-begins": {
+   "prompt": "A desk with an open laptop glowing blank, a stack of printed survey pages tied with a clip, a coffee mug and a small webcam clipped to the screen, cool blue light, painterly cinematic still life, unpeopled, blank screen and pages, no lettering.",
+   "caption": "An open glowing laptop with a clip-on webcam beside a clipped stack of blank survey pages."
+  },
+  "quarterly-audit": {
+   "prompt": "An open blank ruled notebook with a fountain pen, a small brass bell and a steaming cup of tea on a wooden desk by a rainy window, painterly cinematic still life, unpeopled, blank pages, no lettering.",
+   "caption": "An open blank notebook, fountain pen, brass bell and tea on a desk by a rainy window."
+  },
+  "rubin-loneliness": {
+   "prompt": "A small 1980s television set glowing blank white on a kitchen counter beside a plain black rotary telephone, an empty chair and a glass of water, dim evening window, television casing completely plain with no marks or labels, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A plain television glowing blank beside a black rotary telephone and water glass in a dim kitchen."
+  },
+  "sasaeng": {
+   "prompt": "A black telephoto camera with a long lens resting on a dark car seat at night, a pair of binoculars beside it, blurred orange airport lights through the windshield, no paper or notebook in frame, painterly cinematic still life, unpeopled, plain camera body, no lettering, no logos.",
+   "caption": "A black telephoto camera with a long lens on a car seat at night, blurred airport lights beyond the windshield."
+  },
+  "sasaeng-culture": {
+   "prompt": "A corkboard covered with blank paper sheets connected by red string, plain paper without maps or drawings, a plain camera and recorder on the desk below, cold desk lamp, painterly cinematic still life, unpeopled, all surfaces blank, no text, no lettering.",
+   "caption": "A corkboard of blank papers linked by red string above a plain camera and recorder."
+  },
+  "scale-change": {
+   "prompt": "A small warm desk lamp reflected infinitely in two opposing mirrors in a dark room, dust motes in the amber light, a single wooden chair in silhouette, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "A small desk lamp reflected endlessly between two mirrors in a dark room."
+  },
+  "shipping": {
+   "prompt": "Two porcelain teacups placed side by side on a windowsill with a red ribbon tied between their handles, soft rainlight behind, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "Two white porcelain teacups on a windowsill with a red ribbon bow tied to one handle."
+  },
+  "soap-finale-study": {
+   "prompt": "A 1950s television set glowing in a dark living room beside an armchair and a side table with a box of tissues and a teacup, warm lamp light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A 1950s television glowing softly beside an armchair, tissues and a teacup."
+  },
+  "sports-identification": {
+   "prompt": "A folded wool football scarf with plain stripes draped over a wooden stadium seat beside an enamel flask and a blank match programme, floodlights overhead, painterly cinematic still life, unpeopled, blank programme, no lettering.",
+   "caption": "A plain striped football scarf draped over a stadium seat beside a flask and blank programme."
+  },
+  "the-atletefan-bond": {
+   "prompt": "A worn wooden stadium bench with a folded striped scarf, a tin flask and a faded blank ticket stub tucked under it, empty terraces receding in cold light, painterly cinematic still life, unpeopled, blank ticket, no lettering.",
+   "caption": "A folded striped scarf, tin flask and blank ticket stub on a wooden stadium bench."
+  },
+  "the-brand-as-character": {
+   "prompt": "A glass perfume bottle with a blank label standing on a velvet pedestal under a single spotlight, a bowl of lemons and folded dark cloth beside it, painterly cinematic still life, unpeopled, blank label, no lettering, no logos.",
+   "caption": "A blank-labelled glass perfume bottle on a velvet pedestal under a single spotlight."
+  },
+  "the-closure-gift": {
+   "prompt": "A small pale gift box tied with a dark ribbon with a blank tag, resting beside a folded blank letter on a dark wooden table, soft window light, painterly cinematic still life, unpeopled, blank tag and letter, no lettering.",
+   "caption": "A pale gift box with a blank tag beside a folded blank letter on a dark wooden table."
+  },
+  "the-fanfic-writer": {
+   "prompt": "A cluttered writing desk at night with an open laptop glowing blank, a mug of tea, a notebook and a tall stack of printed manuscript pages, warm lamp light with blue window behind, painterly cinematic still life, unpeopled, blank screen and pages, no lettering.",
+   "caption": "An open laptop glowing blank beside a mug, notebook and tall stack of blank manuscript pages."
+  },
+  "the-figure-you-buy": {
+   "prompt": "A shelf of empty clear acrylic display cases on a dark cabinet, one small blank pedestal in the centre under a narrow spotlight, painterly cinematic still life, unpeopled, no figures, no lettering, no logos.",
+   "caption": "A row of empty clear display cases with a small blank pedestal under a narrow spotlight."
+  },
+  "the-landlord": {
+   "prompt": "A ring of silver keys and a folded blank lease on a kitchen counter beside a gas stove and an envelope, harsh overhead light, dark hallway beyond, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "A ring of silver keys and a folded blank lease on a kitchen counter beside a gas stove."
+  },
+  "the-many-to-many": {
+   "prompt": "A museum gallery wall of old television sets glowing with blank static, a single empty bench in front of them, pale floor and quiet light, painterly cinematic still life, unpeopled, blank screens, no lettering.",
+   "caption": "A gallery wall of old televisions glowing with blank static above a single empty bench."
+  },
+  "the-neighbour": {
+   "prompt": "A view from a dark window across a narrow garden toward a lit kitchen window in the house next door, a wooden fence and a wheelie bin by the path, wet night, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "A dark garden view toward a softly lit kitchen window in the neighbouring house at night."
+  },
+  "the-pile-on": {
+   "prompt": "A tall precarious pile of blank white note cards cascading across a dark desk from an empty computer monitor, single harsh overhead light, painterly cinematic still life, unpeopled, blank cards, no lettering.",
+   "caption": "A precarious tower of blank note cards cascading across a dark desk from an empty monitor."
+  },
+  "the-politician": {
+   "prompt": "An empty campaign podium with two microphones and a folded blank banner in a community hall, rows of empty folding chairs and bunting overhead, warm stage light, painterly cinematic still life, unpeopled, blank banner, no lettering.",
+   "caption": "An empty campaign podium with microphones and a blank banner before rows of folding chairs."
+  },
+  "the-priest": {
+   "prompt": "A dark wooden confessional screen with a small brass bell and a candle on worn stone beside it, a narrow shaft of light falling across the floor, painterly cinematic still life, unpeopled, no lettering, no faces.",
+   "caption": "A wooden confessional screen beside a brass bell and candle on worn stone in a shaft of light."
+  },
+  "the-subscription-box": {
+   "prompt": "An open cardboard box on a kitchen table filled with neatly folded plain tissue paper and small blank wrapped parcels, a roll of twine and a pair of scissors beside it, warm morning light, painterly cinematic still life, unpeopled, no labels, no lettering.",
+   "caption": "An open cardboard box of blank wrapped parcels and tissue paper with twine and scissors."
+  },
+  "the-transfer": {
+   "prompt": "A quiet stadium locker room with one open locker standing empty beside a wooden bench holding a folded plain dark jersey and a canvas duffel bag, locker doors plain with no numbers or plates, harsh fluorescent light, painterly cinematic still life, unpeopled, no numbers, no lettering.",
+   "caption": "An open empty locker with a folded plain jersey on a bench and a duffel bag in a stadium changing room."
+  },
+  "the-uncanny-corridor": {
+   "prompt": "A long empty corridor of identical closed doors under soft yellowish ceiling lights, walls slightly curved and evenly repeating, faint haze in the distance, painterly cinematic still life, unpeopled, no signs, no lettering.",
+   "caption": "A long curved corridor of identical closed doors receding under soft yellow ceiling lights."
+  },
+  "transparasocial": {
+   "prompt": "A streaming desk with a glowing ring light, headphones, a microphone on a boom and a monitor showing a soft violet blank screen, purple-blue bedroom light, painterly cinematic still life, unpeopled, blank screen, no interface, no lettering.",
+   "caption": "A ring light, headphones and microphone facing a softly glowing violet blank monitor."
+  },
+  "tv-cliffhanger-season": {
+   "prompt": "A dark living room with a television set glowing bright blank white in the centre, a half-finished cup of tea and an open book on the coffee table, empty armchair, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A bright blank television screen glowing in a dark living room above tea and an open book."
+  },
+  "unreliable-narrator": {
+   "prompt": "A tilted oval mirror on a writing desk reflecting a dim empty room, with a stack of blank manuscript pages and a fountain pen beneath it, a single candle, painterly cinematic still life, unpeopled, blank pages, no lettering.",
+   "caption": "A tilted oval mirror above blank manuscript pages and a fountain pen by candlelight."
+  },
+  "will-and-want": {
+   "prompt": "A dark stone wishing well with a small wooden bucket on a rope and scattered coins glinting at the bottom, a soft shaft of light from above, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "A stone wishing well with a wooden bucket and scattered coins glinting under a shaft of light."
+  },
+  "the-two-mothers": {
+   "prompt": "Two armchairs in a quiet laboratory room, one beside a glass bottle on a stand under a warm lamp, the other draped in soft white cloth, cool blue window light, painterly cinematic still life, unpeopled, no animals, no people, no lettering.",
+   "caption": "Two armchairs in a quiet lab room, one beside a bottle under a lamp and the other draped in cloth."
+  },
+  "anime-import": {
+   "prompt": "A wooden shelf lined with rows of blank VHS tape cases with plain solid-colour spines and no labels, warm shop light, painterly cinematic still life, unpeopled, blank covers, no boxes, no books, no text, no lettering, no logos.",
+   "caption": "Rows of blank VHS tape cases with plain coloured spines on a wooden shelf."
+  },
+  "casper": {
+   "prompt": "A plain white cardboard ghost silhouette cutout propped against a tree trunk in a backyard at dusk, blank surface with no face, fallen leaves and a cardboard scrap on the grass, cool blue evening light, painterly cinematic still life, unpeopled, no people, no lettering.",
+   "caption": "A blank white ghost-shaped cardboard cutout leaning against a tree in a backyard at dusk."
+  },
+  "con-culture": {
+   "prompt": "A large hotel ballroom with rows of empty folding tables and chairs, blank lanyards hanging on chair backs, stacked cardboard boxes and a rolled banner, bright fluorescent ceiling lights, painterly cinematic still life, unpeopled, blank banners, no lettering.",
+   "caption": "A grand hotel ballroom filled with rows of empty chairs under chandeliers, with a patterned carpet running to a distant stage."
+  },
+  "dickens-miss-havisham": {
+   "prompt": "A dusty wedding banquet table with a cracked tiered cake, a yellowed lace veil and long cobwebs stretching across the chairs, a single candle burning low in a dark room, pale window light, painterly cinematic still life, unpeopled, no people, no lettering.",
+   "caption": "A dusty wedding table with a cracked cake, yellowed lace veil and cobwebs in a dark room."
+  },
+  "forum-culture": {
+   "prompt": "Three beige CRT monitors on a desk showing glowing blank blue screens with faint horizontal dividing lines, a tangle of ethernet cables and empty soda cans, dim basement light, painterly cinematic still life, unpeopled, blank screens, no lettering.",
+   "caption": "Three beige CRT monitors glowing blank blue among cables and cans on a dim desk."
+  },
+  "got-finale": {
+   "prompt": "A dark medieval stone hall with a long banquet table covered in overturned goblets and cold candles, a carved high chair at the head draped in a plain grey cloth, faded dark banners overhead, no figure at the table, painterly cinematic still life, unpeopled, no people, no lettering.",
+   "caption": "A long medieval banquet table strewn with overturned goblets beside a cloth-draped high chair."
+  },
+  "howdy-doody": {
+   "prompt": "A small wooden puppet theatre stage with a plain dark backdrop, a row of warm footlights and a wooden marionette control cross with loose strings lying on the boards, no puppet in frame, painterly cinematic still life, unpeopled, no lettering.",
+   "caption": "A small puppet theatre stage with footlights and a wooden marionette control bar lying on the boards."
+  },
+  "marilyn-diptych": {
+   "prompt": "Two adjoining gallery walls hung with grids of blank square screenprints, the left wall repeating in fading pink, turquoise and gold, the right wall draining to grey and black, one bench between them, painterly cinematic still life, unpeopled, blank squares, no faces, no lettering.",
+   "caption": "Two gallery walls of blank silk-screen squares fading from bright pink and turquoise to grey."
+  },
+  "mash-finale": {
+   "prompt": "A 1970s living room with a wood-panelled television set glowing softly, an empty armchair, a bowl of snacks on a TV tray and a folded blank magazine, warm lamp light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A 1970s living room with a glowing television, empty armchair and snack tray."
+  },
+  "neighbours-finale": {
+   "prompt": "A suburban cul-de-sac of brick houses at dusk, one house with warm windows and the blue glow of a television in the front room, an empty driveway and a parked car, painterly cinematic still life, unpeopled, no people, no lettering.",
+   "caption": "A suburban cul-de-sac at dusk with one house glowing blue from a television."
+  },
+  "peanuts": {
+   "prompt": "A folded sheet of plain off-white newsprint with six empty outlined rectangles arranged like a comic page on a wooden school desk beside a glass of milk, no pictures, no lettering, no speech bubbles, painterly cinematic still life, unpeopled, blank panels, no text.",
+   "caption": "A folded blank comic page of six empty outlined panels on a school desk beside a glass of milk."
+  },
+  "rocky-horror": {
+   "prompt": "A row of red velvet cinema seats under a single spotlight, with a folded paper fan, a pair of white gloves, a slice of toast on a napkin and a small water pistol on the armrests, midnight shadow around, painterly cinematic still life, unpeopled, no people, no lettering.",
+   "caption": "Red cinema seats holding a paper fan, white gloves, toast and a water pistol under a spotlight."
+  },
+  "saturday-cartoons-top8": {
+   "prompt": "A kitchen table with a cereal bowl and spoon, a sealed plain white envelope and a folded plain magazine with a blank cover, morning sunlight through a window, a television set turned off with a dark blank screen in the background, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+   "caption": "A cereal bowl, sealed blank envelope and blank magazine on a sunlit breakfast table."
+  },
+  "star-wars-holiday": {
+   "prompt": "A 1978 wood-panelled living room with a bulky television set glowing warm static, a glass of milk and cookies on a TV tray, tinsel and a string of vintage lights across the wall, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "A 1978 living room with a glowing television, milk and cookies, and tinsel string lights."
+  },
+  "superman-comic": {
+   "prompt": "A 1938 newsstand rack with stacks of plain blank comic books with solid colour covers, folded blank newspapers and a small red toy rocket on the shelf, warm afternoon light, painterly cinematic still life, unpeopled, blank covers, no lettering, no numbers, no logos.",
+   "caption": "A 1938 newsstand rack of plain blank comic books beside a red toy rocket."
+  },
+  "tony-stark": {
+   "prompt": "A high-tech workshop workbench with a glowing circular glass lamp resting on a steel stand, scattered tools and blank blueprints, dark garage and hanging chains behind, cool blue and warm amber light, painterly cinematic still life, unpeopled, blank paper, no lettering, no logos.",
+   "caption": "A glowing circular glass lamp on a steel stand on a workshop bench with blank blueprints and tools."
+  },
+  "diana-funeral": {
+   "prompt": "A palace gate covered in cellophane-wrapped bouquets and a long row of short candles guttering on wet pavement at night, no cards or notes in frame, warm streetlight glow reflected in puddles, painterly cinematic still life, unpeopled, no people, no paper, no lettering.",
+   "caption": "Cellophane-wrapped bouquets and rows of candles lining a palace gate on wet pavement at night."
+  },
+  "saturday-mornings": {
+   "prompt": "A cozy 1970s living room coffee table with a bowl of cereal and a glass of orange juice in front of a television set glowing bright white in a dark wooden cabinet, morning light through curtains, no newspaper or paper on the table, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+   "caption": "Two bowls of cereal and a glass of orange juice on a coffee table facing a glowing television."
   }
  }
 }

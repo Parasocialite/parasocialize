@@ -2312,38 +2312,6 @@
    "look_reason": "A teal field with three broad light beams falling to a lit floor. No people, animals, objects, lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "casper",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: flat ink, bold outlines, halftone dots.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/casper.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261102,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: flat ink, bold outlines, halftone dots. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders two recognisable bird silhouettes; generated art here is atmosphere, not animals. Withheld.",
-   "look_reason": "Generated frame renders two recognisable bird silhouettes; generated art here is atmosphere, not animals. Withheld."
-  },
-  {
    "slug": "alf",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: flat cool studio light, glossy screen reflection, set walls.",
@@ -2429,38 +2397,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A pale teal gradient with a bright horizontal slit low in the frame. No people, animals, objects, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "superman-comic",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/superman-comic.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261130,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders two dogs and a building with a barrel; animals and named objects are outside the atmosphere policy. Withheld.",
-   "look_reason": "Generated frame renders two dogs and a building with a barrel; animals and named objects are outside the atmosphere policy. Withheld."
   },
   {
    "slug": "king-kong",
@@ -2640,38 +2576,6 @@
    "look_reason": "A pale platform under a blue beam of light against a deep blue field. No people, animals, lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "howdy-doody",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: available flat light, cluttered rooms, handheld framing.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/howdy-doody.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261018,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: available flat light, cluttered rooms, handheld framing. flat overcast light, plaster and metal, halftone print texture. something made and finished, seen from outside. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame is a fully furnished room with desk, shelves, window, basket and framed picture: a detailed interior, not atmosphere, and outside the no-architecture rule. Withheld.",
-   "look_reason": "Generated frame is a fully furnished room with desk, shelves, window, basket and framed picture: a detailed interior, not atmosphere, and outside the no-architecture rule. Withheld."
-  },
-  {
    "slug": "the-beaver",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: projected light through dust, heavy film grain, deep shadow.",
@@ -2728,38 +2632,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "An empty dark hall with a single orange spotlight and a lit floor. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "dickens-miss-havisham",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: printed paper, ink and margin, lamplight on a page.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned",
-    "credit": "Generated on this site machine with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/dickens-miss-havisham.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20261053,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: printed paper, ink and margin, lamplight on a page. flat overcast light, plaster and metal, halftone print texture. one presence implied and then not shown. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette beside a street lamp. People are never generated on this site; withheld."
   },
   {
    "slug": "pamela",
@@ -2876,38 +2748,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A soft blue gradient field with a faint horizon band and no objects. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "attention-economy",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned. Generated, not a third-party work.",
-    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/attention-economy.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20266400,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a shape where a definition would go. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders a human silhouette on a plain. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders a human silhouette on a plain. People are never generated on this site; withheld."
   },
   {
    "slug": "comfort-watch",
@@ -3113,38 +2953,6 @@
    "look_reason": "A blank cream-yellow gradient field. No people, animals, objects, lettering or numerals. Atmosphere only."
   },
   {
-   "slug": "coffee-card",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned. Generated, not a third-party work.",
-    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/coffee-card.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20281143,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a pattern repeating with no example. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders two small bird silhouettes against an orange field. Animals are outside the atmosphere policy; withheld.",
-   "look_reason": "Generated frame renders two small bird silhouettes against an orange field. Animals are outside the atmosphere policy; withheld."
-  },
-  {
    "slug": "congregation",
    "for": "encyclopedia",
    "caption": "Atmosphere for this entry: candlelight, worn stone, deep shadow.",
@@ -3201,38 +3009,6 @@
    },
    "looked": "2026-12-19",
    "look_reason": "A blue corridor with a row of lockers and a cyan light line. No people, animals, lettering or numerals. Atmosphere only."
-  },
-  {
-   "slug": "crossover",
-   "for": "encyclopedia",
-   "caption": "Atmosphere for this entry: archival dust, aged paper and stone, low warm light.",
-   "q": "empty landscape atmosphere",
-   "must": [],
-   "kind": "withheld",
-   "note": "GENERATED with FLUX.1-schnell. Author-owned by construction. Never EXACT. Built from the entry's own year and otherness value by tools/gen_atmosphere.py, not written per entry.",
-   "local": null,
-   "src": {
-    "title": "Generated locally: FLUX.1-schnell atmosphere",
-    "author": "Generated on this site",
-    "licence": "Author-owned. Generated, not a third-party work.",
-    "credit": "Generated on this site with FLUX.1-schnell. Author-owned.",
-    "page": "https://www.parasocialize.com/encyclopedia/crossover.html",
-    "usable_as_image": false,
-    "withheld_note": "Openable and freely licensed, but not used as an image. See withdrawn_reason."
-   },
-   "generation": {
-    "model": "flux1-schnell-fp8.safetensors",
-    "seed": 20293151,
-    "steps": 4,
-    "cfg": 1.0,
-    "sampler": "euler/simple",
-    "size": "1152x560",
-    "prompt": "Minimal painterly illustration: archival dust, aged paper and stone, low warm light. cool electric light, glass and plastic, faint screen glow. a shape where a definition would go. Composed as atmosphere rather than subject: wide empty space, a few small unidentifiable shapes far from the viewer, no detail, no focal point, deep distance. Grainy print texture. No text, no lettering, no faces, no recognisable animals, no named objects, no architecture, no signage, not a photograph, nothing that can be dated or counted."
-   },
-   "withdrawn": true,
-   "looked": "2026-10-05",
-   "withdrawn_reason": "Generated frame renders tiny figure-like shapes on the horizon. People are never generated on this site; withheld.",
-   "look_reason": "Generated frame renders tiny figure-like shapes on the horizon. People are never generated on this site; withheld."
   },
   {
    "slug": "digital-bereavement",
@@ -6895,6 +6671,2301 @@
    },
    "looked": "2026-12-23",
    "look_reason": "Generated illustration: a booklet and glass jar of plain green paper stamps on a checked kitchen table. No people, animals, clocks, readable lettering or brand marks."
+  },
+  {
+   "slug": "sherlock-final-problem",
+   "for": "encyclopedia",
+   "caption": "A black-and-white pen-and-ink illustration of two Victorian men seated across a small table in a curtained room, one leaning forward and speaking.",
+   "q": "The Final Problem Paget",
+   "must": [
+    "final",
+    "problem"
+   ],
+   "kind": "illustrative",
+   "note": "Sidney Paget illustration for The Final Problem in The Strand Magazine, identified from the Commons record; illustrative.",
+   "local": "img/editorial/sherlock-final-problem-1a720d342f1f.png",
+   "src": {
+    "title": "The Final Problem 02, The Strand Magazine, Vol 6.png",
+    "author": "Sidney Paget (artist)",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Final_Problem_02,_The_Strand_Magazine,_Vol_6.png"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A black-and-white pen-and-ink illustration of two Victorian men seated across a small table in a curtained room, one leaning forward in an armchair while the other faces him."
+  },
+  {
+   "slug": "comic-strip",
+   "for": "encyclopedia",
+   "caption": "A full-colour comic page of five panels: a giant turkey inside a circular frame above city rooftops, a child asleep in bed, and a kitchen scene with small figures.",
+   "q": "Little Nemo 1905 comic",
+   "must": [
+    "nemo"
+   ],
+   "kind": "illustrative",
+   "note": "Winsor McCay's Little Nemo in Slumberland page of 26 November 1905, identified from the Commons record; public domain, illustrative.",
+   "local": "img/editorial/comic-strip-53a568b02bb2.jpg",
+   "src": {
+    "title": "Little Nemo 1905-11-26 middle five panels.jpg",
+    "author": "Winsor McCay",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Little_Nemo_1905-11-26_middle_five_panels.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A full-colour newspaper comic page with five panels, including a large turkey inside a round glass globe above city roofs, a child asleep in bed, and figures in a kitchen, with small hand-lettered captions."
+  },
+  {
+   "slug": "airline-miles",
+   "for": "encyclopedia",
+   "caption": "A worn leather suitcase with blank paper tags resting on an empty airport lounge seat at sunset.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/airline-miles-b5120ee56c2d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/airline-miles.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20339512,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A worn leather suitcase with blank paper luggage tags resting on an empty airport departure lounge seat beside a small stack of blank boarding passes, a large window with an airplane tail outside at sunset, painterly cinematic still life, unpeopled, blank paper, no lettering, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a worn leather suitcase with blank paper tags resting on an empty airport lounge seat at sunset. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "attention-economy",
+   "for": "encyclopedia",
+   "caption": "An old CRT television glowing pale blue on a dresser opposite an empty armchair in a dark bedroom.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/attention-economy-548d247ad6cf.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/attention-economy.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20356156,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark bedroom with an old CRT television glowing pale blue on a wooden dresser, an empty armchair facing it and venetian-blind light striping the wall, a neglected book on a side table, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an old CRT television glowing pale blue on a dresser opposite an empty armchair in a dark bedroom. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "cancelling",
+   "for": "encyclopedia",
+   "caption": "A torn blank letter and cracked hand mirror lying in a metal sink under harsh kitchen light.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/cancelling-f4ee0fb79709.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/cancelling.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20316649,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A torn blank letter and a cracked hand mirror lying in a metal sink under harsh kitchen light, a single chair tipped back in the dark room beyond, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a torn blank letter and cracked hand mirror lying in a metal sink under harsh kitchen light. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "candidacy-and-charisma",
+   "for": "encyclopedia",
+   "caption": "An empty campaign podium with microphones and a blank banner in a small hall of folding chairs.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/candidacy-and-charisma-b2280a6be4cf.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/candidacy-and-charisma.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20262047,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An empty campaign podium with microphones and a folded blank banner in a small-town hall, rows of empty folding chairs and bunting overhead, warm stage light, painterly cinematic still life, unpeopled, blank banner, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an empty campaign podium with microphones and a blank banner in a small hall of folding chairs. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "celebrity-endorsement-fatigue",
+   "for": "encyclopedia",
+   "caption": "A shop window of glossy blank magazine covers and an empty spotlight on the floor.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/celebrity-endorsement-fatigue-4656efa0f3e1.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/celebrity-endorsement-fatigue.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20341048,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A shop window display of glossy blank magazine covers and a single empty spotlight on the floor, peeling placards with blank faces, cool evening light, painterly cinematic still life, unpeopled, blank covers, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a shop window of glossy blank magazine covers and an empty spotlight on the floor. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "coffee-card",
+   "for": "encyclopedia",
+   "caption": "A blank ten-circle loyalty card beside a brass hole punch and a cup on a cafe counter.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/coffee-card-8775a4ab2de5.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/coffee-card.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20263142,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small blank kraft-paper loyalty card with ten empty circles resting on a worn cafe counter beside a brass hole punch and a white ceramic cup, steam rising, warm lamp glow, painterly cinematic still life, unpeopled, blank card, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a blank ten-circle loyalty card beside a brass hole punch and a cup on a cafe counter. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "crossover",
+   "for": "encyclopedia",
+   "caption": "A hallway of closed doors with light under one door and a lone wooden chair outside.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/crossover-f7e35f1c0f72.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/crossover.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20320668,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A narrow hallway of many closed doors with warm light leaking under one door, a single wooden chair outside it and a vacant reception desk in the foreground, painterly cinematic still life, unpeopled, no plaques, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a hallway of closed doors with light under one door and a lone wooden chair outside. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "digital-orphans",
+   "for": "encyclopedia",
+   "caption": "Dusty external drives and cables on a shelf beside a face-down blank picture frame.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/digital-orphans-63a38f0782c8.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/digital-orphans.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20336784,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A shelf of dusty external hard drives and old USB sticks with faint blue LEDs, tangled cables, a framed blank photograph lying face-down beside them, dark study, painterly cinematic still life, unpeopled, blank frame, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: dusty external drives and cables on a shelf beside a face-down blank picture frame. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "eudaimonia",
+   "for": "encyclopedia",
+   "caption": "A bowl of fruit, glass of water, open blank book and potted plant on a sunlit wooden table.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/eudaimonia-e3bfb599f98d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/eudaimonia.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20318809,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A simple wooden table with a bowl of fruit, a glass of water, an open blank book and a small potted plant, calm morning light through a curtain, painterly cinematic still life, unpeopled, blank pages, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a bowl of fruit, glass of water, open blank book and potted plant on a sunlit wooden table. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "fandom-doxxing",
+   "for": "encyclopedia",
+   "caption": "A closed laptop topped with a plain envelope and binoculars on a desk in a shuttered room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/fandom-doxxing-d7d206b1f940.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/fandom-doxxing.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20294280,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A closed laptop on a dark desk with a single plain envelope and a pair of binoculars resting on top, blinds drawn, harsh lamp light, painterly cinematic still life, unpeopled, blank envelope, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a closed laptop topped with a plain envelope and binoculars on a desk in a shuttered room. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "free-trial-bait",
+   "for": "encyclopedia",
+   "caption": "A glowing key hanging inside a glass display box beside a blank card on a dark counter.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/free-trial-bait-c1c3ae87f7ab.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/free-trial-bait.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20319127,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A glass display box with a small glowing key hanging inside and a blank price card beside it, dark shop counter, one spotlight, painterly cinematic still life, unpeopled, blank card, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a glowing key hanging inside a glass display box beside a blank card on a dark counter. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "gazing-at-celebrities",
+   "for": "encyclopedia",
+   "caption": "Brass opera glasses on a red velvet balcony rail facing a distant spotlight.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/gazing-at-celebrities-77fdf13d8e3a.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/gazing-at-celebrities.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20262942,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A pair of brass opera glasses resting on a red velvet balcony rail, a single distant spotlight on a dark stage beyond, dust in warm light, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: brass opera glasses on a red velvet balcony rail facing a distant spotlight. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "gomer-pyle",
+   "for": "encyclopedia",
+   "caption": "A 1960s living room with a glowing television, crocheted sofa blanket and dining table.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/gomer-pyle-8a4ea895be2d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/gomer-pyle.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20275167,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1960s living room with a boxy television set glowing pale blue, a tidy sofa with a crocheted blanket, a dining table and a side lamp in the background, warm afternoon light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a 1960s living room with a glowing television, crocheted sofa blanket and dining table. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "guru-disciple",
+   "for": "encyclopedia",
+   "caption": "A brass oil lamp, folded saffron cloth and marigolds on worn stone steps in dawn light.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/guru-disciple-22e0eb16526c.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/guru-disciple.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20346160,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A single brass oil lamp burning on worn stone steps beside a folded saffron cloth and a small bowl of marigolds, incense smoke drifting in dawn light, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a brass oil lamp, folded saffron cloth and marigolds on worn stone steps in dawn light. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "keep-it-or-lose-it",
+   "for": "encyclopedia",
+   "caption": "Two glasses of water on a dusk windowsill with a blank tag tied to one glass.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/keep-it-or-lose-it-2990b76c6f41.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/keep-it-or-lose-it.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20346475,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Two glasses on a windowsill at dusk, one filled with water and one empty, a torn blank paper tag tied to the fuller glass, cool blue and warm indoor light, painterly cinematic still life, unpeopled, blank tag, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: two glasses on a dusk windowsill, one full and one empty, with a torn blank tag tied to one. No people, animals, clocks, readable lettering or brand marks in frame.",
+   "caption_corrected": {
+    "from": "Two glasses on a dusk windowsill, one full and one empty, with a torn blank tag tied to one.",
+    "date": "2026-12-23",
+    "why": "Generated illustration: two glasses on a dusk windowsill, one full and one empty, with a torn blank tag tied to one. No people, animals, clocks, readable lettering or brand marks in frame."
+   }
+  },
+  {
+   "slug": "macy-paradox",
+   "for": "encyclopedia",
+   "caption": "A department store counter divided by glass, with parcels and a ledger facing a cash register.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/macy-paradox-2d7fb61f5d9d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/macy-paradox.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20348097,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A department store counter split by a glass partition, folded parcels and a ledger on one side, a brass cash register on the other, warm lamps above, painterly cinematic still life, unpeopled, blank ledger, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a department store counter divided by glass, with parcels and a ledger facing a cash register. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "mob-and-internet-pile",
+   "for": "encyclopedia",
+   "caption": "A towering pile of blank sheets and torn envelopes on a desk under a single cone of light.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/mob-and-internet-pile-eb9c6bd0e474.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/mob-and-internet-pile.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20272591,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A towering stack of blank white sheets and torn envelopes rising from a wooden desk under a single cone of light, a toppled ink bottle, dark walls, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a towering pile of blank sheets and torn envelopes on a desk under a single cone of light. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "mourn-a-person-you-met",
+   "for": "encyclopedia",
+   "caption": "A folded black armband, white flowers and an unlit candle on a rainy window seat.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/mourn-a-person-you-met-57d2adaa74f2.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/mourn-a-person-you-met.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20352259,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A quiet window seat with a folded black armband, a small vase of white flowers and a plain unlit candle on the sill, grey rain outside, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a folded black armband, white flowers and an unlit candle on a rainy window seat. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "mystical-union",
+   "for": "encyclopedia",
+   "caption": "A candle flame reflected in a still dark pool on a stone chapel floor under a shaft of light.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/mystical-union-364caa7ae92e.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/mystical-union.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20358331,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A single candle flame reflected in a still dark pool set in a stone chapel floor, a narrow shaft of light from a high window and a glint of gold mosaic on a far wall, painterly cinematic still life, unpeopled, no lettering, no faces.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a candle flame reflected in a still dark pool on a stone chapel floor under a shaft of light. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "parasocial-consent",
+   "for": "encyclopedia",
+   "caption": "A blank contract and fountain pen beside a small brass seal on a dark desk in afternoon shadow.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/parasocial-consent-306374acdf30.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/parasocial-consent.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20297583,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A blank paper contract and a fountain pen resting on a dark wooden desk beside a small brass seal, heavy afternoon shadow across the page, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a blank contract and fountain pen beside a small brass seal on a dark desk in afternoon shadow. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "parasocial-diagnosis",
+   "for": "encyclopedia",
+   "caption": "A blank notepad, reading glasses and water glass on a quiet office desk facing an empty chair.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/parasocial-diagnosis-2ddd72789b54.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/parasocial-diagnosis.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20305632,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A quiet clinical office desk with a blank notepad, a pair of reading glasses, a glass of water and a small desk lamp, an empty chair across the desk, soft grey light, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a blank notepad, reading glasses and water glass on a quiet office desk facing an empty chair. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "parasocial-interaction",
+   "for": "encyclopedia",
+   "caption": "A rounded 1950s television glowing softly opposite an armchair and knitting basket.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/parasocial-interaction-45a9383adc6f.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/parasocial-interaction.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20338234,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1950s living room with a rounded television set glowing softly on a wooden console, a knitting basket and an armchair facing it, evening lamp light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a rounded 1950s television glowing softly opposite an armchair and knitting basket. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "peak-tv",
+   "for": "encyclopedia",
+   "caption": "A wall of stacked television screens glowing in soft different colours above a single remote.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/peak-tv-c3df2b0cc2fc.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/peak-tv.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20291370,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark living room wall of stacked television screens glowing with soft different colours, a single remote on a low table in front and cables on the floor, painterly cinematic still life, unpeopled, blank screens, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a wall of stacked television screens glowing in soft different colours above a single remote. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "protagonist-parasocial",
+   "for": "encyclopedia",
+   "caption": "A vintage film projector casting light across empty red seats toward a blank cinema screen.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/protagonist-parasocial-c067ecb5995a.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/protagonist-parasocial.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20264189,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A vintage film projector casting a cone of pale light across a dark cinema toward a blank screen, empty red seats in the foreground, dust in the beam, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a vintage film projector casting light across empty red seats toward a blank cinema screen. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "psr-research-begins",
+   "for": "encyclopedia",
+   "caption": "An open glowing laptop with a clip-on webcam beside a clipped stack of blank survey pages.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/psr-research-begins-b1bde8cf7734.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/psr-research-begins.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20325292,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A desk with an open laptop glowing blank, a stack of printed survey pages tied with a clip, a coffee mug and a small webcam clipped to the screen, cool blue light, painterly cinematic still life, unpeopled, blank screen and pages, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an open glowing laptop with a clip-on webcam beside a clipped stack of blank survey pages. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "quarterly-audit",
+   "for": "encyclopedia",
+   "caption": "An open blank notebook, fountain pen, brass bell and tea on a desk by a rainy window.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/quarterly-audit-75ba6fe81433.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/quarterly-audit.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20307139,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An open blank ruled notebook with a fountain pen, a small brass bell and a steaming cup of tea on a wooden desk by a rainy window, painterly cinematic still life, unpeopled, blank pages, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an open blank notebook, fountain pen, brass bell and tea on a desk by a rainy window. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "scale-change",
+   "for": "encyclopedia",
+   "caption": "A small desk lamp reflected endlessly between two mirrors in a dark room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/scale-change-1654787ae8c1.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/scale-change.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20332953,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small warm desk lamp reflected infinitely in two opposing mirrors in a dark room, dust motes in the amber light, a single wooden chair in silhouette, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a small desk lamp reflected endlessly between two mirrors in a dark room. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "shipping",
+   "for": "encyclopedia",
+   "caption": "Two white porcelain teacups on a windowsill with a red ribbon bow tied to one handle.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/shipping-d283f9dfb1b0.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/shipping.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20329340,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Two porcelain teacups placed side by side on a windowsill with a red ribbon tied between their handles, soft rainlight behind, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: two porcelain teacups on a windowsill with a red ribbon tied between their handles. No people, animals, clocks, readable lettering or brand marks in frame.",
+   "caption_corrected": {
+    "from": "Two porcelain teacups on a windowsill with a red ribbon tied between their handles.",
+    "date": "2026-12-23",
+    "why": "Generated illustration: two porcelain teacups on a windowsill with a red ribbon tied between their handles. No people, animals, clocks, readable lettering or brand marks in frame."
+   }
+  },
+  {
+   "slug": "soap-finale-study",
+   "for": "encyclopedia",
+   "caption": "A 1950s television glowing softly beside an armchair, tissues and a teacup.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/soap-finale-study-40036a39fa74.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/soap-finale-study.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20283659,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1950s television set glowing in a dark living room beside an armchair and a side table with a box of tissues and a teacup, warm lamp light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a 1950s television glowing softly beside an armchair, tissues and a teacup. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "sports-identification",
+   "for": "encyclopedia",
+   "caption": "A plain striped football scarf draped over a stadium seat beside a flask and blank programme.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/sports-identification-7de8a019c107.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/sports-identification.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20303952,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A folded wool football scarf with plain stripes draped over a wooden stadium seat beside an enamel flask and a blank match programme, floodlights overhead, painterly cinematic still life, unpeopled, blank programme, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a plain striped football scarf draped over a stadium seat beside a flask and blank programme. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-atletefan-bond",
+   "for": "encyclopedia",
+   "caption": "A folded striped scarf, tin flask and blank ticket stub on a wooden stadium bench.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-atletefan-bond-73c11539d930.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-atletefan-bond.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20272601,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A worn wooden stadium bench with a folded striped scarf, a tin flask and a faded blank ticket stub tucked under it, empty terraces receding in cold light, painterly cinematic still life, unpeopled, blank ticket, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a folded striped scarf, tin flask and blank ticket stub on a wooden stadium bench. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-brand-as-character",
+   "for": "encyclopedia",
+   "caption": "A blank-labelled glass perfume bottle on a velvet pedestal under a single spotlight.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-brand-as-character-f865aaa93d10.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-brand-as-character.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20316254,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A glass perfume bottle with a blank label standing on a velvet pedestal under a single spotlight, a bowl of lemons and folded dark cloth beside it, painterly cinematic still life, unpeopled, blank label, no lettering, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a blank-labelled glass perfume bottle on a velvet pedestal under a single spotlight. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-closure-gift",
+   "for": "encyclopedia",
+   "caption": "A pale gift box with a blank tag beside a folded blank letter on a dark wooden table.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-closure-gift-40c14a320ff4.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-closure-gift.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20283549,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small pale gift box tied with a dark ribbon with a blank tag, resting beside a folded blank letter on a dark wooden table, soft window light, painterly cinematic still life, unpeopled, blank tag and letter, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a pale gift box with a blank tag beside a folded blank letter on a dark wooden table. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-fanfic-writer",
+   "for": "encyclopedia",
+   "caption": "An open laptop glowing blank beside a mug, notebook and tall stack of blank manuscript pages.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-fanfic-writer-e00be0cab488.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-fanfic-writer.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20342352,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A cluttered writing desk at night with an open laptop glowing blank, a mug of tea, a notebook and a tall stack of printed manuscript pages, warm lamp light with blue window behind, painterly cinematic still life, unpeopled, blank screen and pages, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an open laptop glowing blank beside a mug, notebook and tall stack of blank manuscript pages. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-figure-you-buy",
+   "for": "encyclopedia",
+   "caption": "A row of empty clear display cases with a small blank pedestal under a narrow spotlight.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-figure-you-buy-68420eec25f6.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-figure-you-buy.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20269581,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A shelf of empty clear acrylic display cases on a dark cabinet, one small blank pedestal in the centre under a narrow spotlight, painterly cinematic still life, unpeopled, no figures, no lettering, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a row of empty clear display cases with a small blank pedestal under a narrow spotlight. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-landlord",
+   "for": "encyclopedia",
+   "caption": "A ring of silver keys and a folded blank lease on a kitchen counter beside a gas stove.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-landlord-aeb9618582c6.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-landlord.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261296,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A ring of silver keys and a folded blank lease on a kitchen counter beside a gas stove and an envelope, harsh overhead light, dark hallway beyond, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a ring of silver keys and a folded blank lease on a kitchen counter beside a gas stove. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-many-to-many",
+   "for": "encyclopedia",
+   "caption": "A gallery wall of old televisions glowing with blank static above a single empty bench.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-many-to-many-e724ad7750d1.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-many-to-many.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20313368,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A museum gallery wall of old television sets glowing with blank static, a single empty bench in front of them, pale floor and quiet light, painterly cinematic still life, unpeopled, blank screens, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a gallery wall of old televisions glowing with blank static above a single empty bench. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-neighbour",
+   "for": "encyclopedia",
+   "caption": "A dark garden view toward a softly lit kitchen window in the neighbouring house at night.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-neighbour-2f1475fe9479.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-neighbour.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20361039,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A view from a dark window across a narrow garden toward a lit kitchen window in the house next door, a wooden fence and a wheelie bin by the path, wet night, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a dark garden view toward a softly lit kitchen window in the neighbouring house at night. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-pile-on",
+   "for": "encyclopedia",
+   "caption": "A precarious tower of blank note cards cascading across a dark desk from an empty monitor.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-pile-on-3b462195896a.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-pile-on.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20342588,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A tall precarious pile of blank white note cards cascading across a dark desk from an empty computer monitor, single harsh overhead light, painterly cinematic still life, unpeopled, blank cards, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a precarious tower of blank note cards cascading across a dark desk from an empty monitor. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-politician",
+   "for": "encyclopedia",
+   "caption": "An empty campaign podium with microphones and a blank banner before rows of folding chairs.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-politician-0c6a9c6334e9.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-politician.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20330218,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An empty campaign podium with two microphones and a folded blank banner in a community hall, rows of empty folding chairs and bunting overhead, warm stage light, painterly cinematic still life, unpeopled, blank banner, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an empty campaign podium with microphones and a blank banner before rows of folding chairs. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-priest",
+   "for": "encyclopedia",
+   "caption": "A wooden confessional screen beside a brass bell and candle on worn stone in a shaft of light.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-priest-cfb68fbab288.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-priest.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20281420,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark wooden confessional screen with a small brass bell and a candle on worn stone beside it, a narrow shaft of light falling across the floor, painterly cinematic still life, unpeopled, no lettering, no faces.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a wooden confessional screen beside a brass bell and candle on worn stone in a shaft of light. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-subscription-box",
+   "for": "encyclopedia",
+   "caption": "An open cardboard box of blank wrapped parcels and tissue paper with twine and scissors.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-subscription-box-6d20117a95ef.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-subscription-box.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20299064,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An open cardboard box on a kitchen table filled with neatly folded plain tissue paper and small blank wrapped parcels, a roll of twine and a pair of scissors beside it, warm morning light, painterly cinematic still life, unpeopled, no labels, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an open cardboard box of blank wrapped parcels and tissue paper with twine and scissors. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-uncanny-corridor",
+   "for": "encyclopedia",
+   "caption": "A long curved corridor of identical closed doors receding under soft yellow ceiling lights.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-uncanny-corridor-a3123bc00d30.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-uncanny-corridor.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20330659,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A long empty corridor of identical closed doors under soft yellowish ceiling lights, walls slightly curved and evenly repeating, faint haze in the distance, painterly cinematic still life, unpeopled, no signs, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a long curved corridor of identical closed doors receding under soft yellow ceiling lights. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "tv-cliffhanger-season",
+   "for": "encyclopedia",
+   "caption": "A bright blank television screen glowing in a dark living room above tea and an open book.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/tv-cliffhanger-season-fde7cb076c53.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/tv-cliffhanger-season.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20299195,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark living room with a television set glowing bright blank white in the centre, a half-finished cup of tea and an open book on the coffee table, empty armchair, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a bright blank television screen glowing in a dark living room above tea and an open book. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "unreliable-narrator",
+   "for": "encyclopedia",
+   "caption": "A tilted oval mirror above blank manuscript pages and a fountain pen by candlelight.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/unreliable-narrator-f515f7c7ea76.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/unreliable-narrator.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20359686,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A tilted oval mirror on a writing desk reflecting a dim empty room, with a stack of blank manuscript pages and a fountain pen beneath it, a single candle, painterly cinematic still life, unpeopled, blank pages, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a tilted oval mirror above blank manuscript pages and a fountain pen by candlelight. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "will-and-want",
+   "for": "encyclopedia",
+   "caption": "A stone wishing well with a wooden bucket and scattered coins glinting under a shaft of light.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/will-and-want-c6bff811a969.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/will-and-want.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20348880,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark stone wishing well with a small wooden bucket on a rope and scattered coins glinting at the bottom, a soft shaft of light from above, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a stone wishing well with a wooden bucket and scattered coins glinting under a shaft of light. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-two-mothers",
+   "for": "encyclopedia",
+   "caption": "Two armchairs in a quiet lab room, one beside a bottle under a lamp and the other draped in cloth.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-two-mothers-a3bfcba688e6.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-two-mothers.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20303734,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Two armchairs in a quiet laboratory room, one beside a glass bottle on a stand under a warm lamp, the other draped in soft white cloth, cool blue window light, painterly cinematic still life, unpeopled, no animals, no people, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: two armchairs in a quiet lab room, one beside a bottle under a lamp and the other draped in cloth. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "casper",
+   "for": "encyclopedia",
+   "caption": "A blank white ghost-shaped cardboard cutout leaning against a tree in a backyard at dusk.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/casper-bf687e6b527f.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/casper.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20358526,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A plain white cardboard ghost silhouette cutout propped against a tree trunk in a backyard at dusk, blank surface with no face, fallen leaves and a cardboard scrap on the grass, cool blue evening light, painterly cinematic still life, unpeopled, no people, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a blank white ghost-shaped cardboard cutout leaning against a tree in a backyard at dusk. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "con-culture",
+   "for": "encyclopedia",
+   "caption": "A grand hotel ballroom filled with rows of empty chairs under chandeliers, with a patterned carpet running to a distant stage.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/con-culture-4bec4e9e6b99.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/con-culture.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20297400,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A large hotel ballroom with rows of empty folding tables and chairs, blank lanyards hanging on chair backs, stacked cardboard boxes and a rolled banner, bright fluorescent ceiling lights, painterly cinematic still life, unpeopled, blank banners, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an empty hotel ballroom set with folding tables, chairs and blank lanyards. No people, animals, clocks, readable lettering or brand marks in frame.",
+   "caption_corrected": {
+    "from": "An empty hotel ballroom set with folding tables, chairs and blank lanyards.",
+    "date": "2026-12-23",
+    "why": "Generated illustration: an empty hotel ballroom set with folding tables, chairs and blank lanyards. No people, animals, clocks, readable lettering or brand marks in frame."
+   }
+  },
+  {
+   "slug": "dickens-miss-havisham",
+   "for": "encyclopedia",
+   "caption": "A dusty wedding table with a cracked cake, yellowed lace veil and cobwebs in a dark room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/dickens-miss-havisham-0dde6e402748.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/dickens-miss-havisham.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20332979,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dusty wedding banquet table with a cracked tiered cake, a yellowed lace veil and long cobwebs stretching across the chairs, a single candle burning low in a dark room, pale window light, painterly cinematic still life, unpeopled, no people, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a dusty wedding table with a cracked cake, yellowed lace veil and cobwebs in a dark room. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "forum-culture",
+   "for": "encyclopedia",
+   "caption": "Three beige CRT monitors glowing blank blue among cables and cans on a dim desk.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/forum-culture-52f079658bcd.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/forum-culture.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20291286,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Three beige CRT monitors on a desk showing glowing blank blue screens with faint horizontal dividing lines, a tangle of ethernet cables and empty soda cans, dim basement light, painterly cinematic still life, unpeopled, blank screens, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: three beige CRT monitors glowing blank blue among cables and cans on a dim desk. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "howdy-doody",
+   "for": "encyclopedia",
+   "caption": "A small puppet theatre stage with footlights and a wooden marionette control bar lying on the boards.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/howdy-doody-78c2fe0cd947.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/howdy-doody.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20359188,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small wooden puppet theatre stage with a plain dark backdrop, a row of warm footlights and a wooden marionette control cross with loose strings lying on the boards, no puppet in frame, painterly cinematic still life, unpeopled, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a small puppet theatre stage with footlights and a wooden marionette control bar lying on the boards. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "marilyn-diptych",
+   "for": "encyclopedia",
+   "caption": "Two gallery walls of blank silk-screen squares fading from bright pink and turquoise to grey.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/marilyn-diptych-9ecb42ab95dd.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/marilyn-diptych.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20294229,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "Two adjoining gallery walls hung with grids of blank square screenprints, the left wall repeating in fading pink, turquoise and gold, the right wall draining to grey and black, one bench between them, painterly cinematic still life, unpeopled, blank squares, no faces, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: two gallery walls of blank silk-screen squares fading from bright pink and turquoise to grey. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "mash-finale",
+   "for": "encyclopedia",
+   "caption": "A 1970s living room with a glowing television, empty armchair and snack tray.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/mash-finale-2139343a2ecb.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/mash-finale.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20280245,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1970s living room with a wood-panelled television set glowing softly, an empty armchair, a bowl of snacks on a TV tray and a folded blank magazine, warm lamp light, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a 1970s living room with a glowing television, empty armchair and snack tray. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "neighbours-finale",
+   "for": "encyclopedia",
+   "caption": "A suburban cul-de-sac at dusk with one house glowing blue from a television.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/neighbours-finale-31fa02bc5f0d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/neighbours-finale.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20349825,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A suburban cul-de-sac of brick houses at dusk, one house with warm windows and the blue glow of a television in the front room, an empty driveway and a parked car, painterly cinematic still life, unpeopled, no people, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a suburban cul-de-sac at dusk with one house glowing blue from a television. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "rocky-horror",
+   "for": "encyclopedia",
+   "caption": "Red cinema seats holding a paper fan, white gloves, toast and a water pistol under a spotlight.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/rocky-horror-7d5ca39c39f6.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/rocky-horror.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20306437,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A row of red velvet cinema seats under a single spotlight, with a folded paper fan, a pair of white gloves, a slice of toast on a napkin and a small water pistol on the armrests, midnight shadow around, painterly cinematic still life, unpeopled, no people, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: red cinema seats holding a paper fan, white gloves, toast and a water pistol under a spotlight. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "star-wars-holiday",
+   "for": "encyclopedia",
+   "caption": "A 1978 living room with a glowing television, milk and cookies, and tinsel string lights.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/star-wars-holiday-a47d3b58b4f3.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/star-wars-holiday.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20360153,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1978 wood-panelled living room with a bulky television set glowing warm static, a glass of milk and cookies on a TV tray, tinsel and a string of vintage lights across the wall, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a 1978 living room with a glowing television, milk and cookies, and tinsel string lights. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "tony-stark",
+   "for": "encyclopedia",
+   "caption": "A glowing circular glass lamp on a steel stand on a workshop bench with blank blueprints and tools.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/tony-stark-f9e5fac578cd.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/tony-stark.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20261781,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A high-tech workshop workbench with a glowing circular glass lamp resting on a steel stand, scattered tools and blank blueprints, dark garage and hanging chains behind, cool blue and warm amber light, painterly cinematic still life, unpeopled, blank paper, no lettering, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a glowing circular glass lamp on a steel stand on a workshop bench with blank blueprints and tools. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "diana-funeral",
+   "for": "encyclopedia",
+   "caption": "Cellophane-wrapped bouquets and rows of candles lining a palace gate on wet pavement at night.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/diana-funeral-238ebf159ef5.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/diana-funeral.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20357329,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A palace gate covered in cellophane-wrapped bouquets and a long row of short candles guttering on wet pavement at night, no cards or notes in frame, warm streetlight glow reflected in puddles, painterly cinematic still life, unpeopled, no people, no paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: cellophane-wrapped bouquets and rows of candles lining a palace gate on wet pavement at night. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "clerks-beat-algorithms",
+   "for": "encyclopedia",
+   "caption": "A brass service bell and open blank ledger beside a plain unmarked wooden cash register on a shop counter.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/clerks-beat-algorithms-594fcefd41d9.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/clerks-beat-algorithms.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20298323,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A wooden shop counter with a small brass service bell, an open blank ledger and a plain wooden cash register with blank unmarked keys, warm afternoon light from a window, painterly cinematic still life, unpeopled, no labels, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a brass service bell and open blank ledger beside a plain unmarked wooden cash register on a shop counter. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "parasocial-persuasion",
+   "for": "encyclopedia",
+   "caption": "Rows of blank jars, a megaphone and blank flyers on an empty market stall at dawn.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/parasocial-persuasion-31072e22cf3a.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/parasocial-persuasion.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20339865,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "An empty market stall table under a striped awning at dawn, rows of blank unlabelled jars, a megaphone on a crate and stacks of blank flyers, no people and no signs, warm low sun, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: rows of blank jars, a megaphone and blank flyers on an empty market stall at dawn. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "rubin-loneliness",
+   "for": "encyclopedia",
+   "caption": "A plain television glowing blank beside a black rotary telephone and water glass in a dim kitchen.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/rubin-loneliness-3e1bf7bf8180.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/rubin-loneliness.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20325743,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small 1980s television set glowing blank white on a kitchen counter beside a plain black rotary telephone, an empty chair and a glass of water, dim evening window, television casing completely plain with no marks or labels, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a plain television glowing blank beside a black rotary telephone and water glass in a dim kitchen. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "sasaeng-culture",
+   "for": "encyclopedia",
+   "caption": "A corkboard of blank papers linked by red string above a plain camera and recorder.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/sasaeng-culture-9ab949421583.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/sasaeng-culture.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20354664,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A corkboard covered with blank paper sheets connected by red string, plain paper without maps or drawings, a plain camera and recorder on the desk below, cold desk lamp, painterly cinematic still life, unpeopled, all surfaces blank, no text, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a corkboard of blank papers linked by red string above a plain camera and recorder. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "the-transfer",
+   "for": "encyclopedia",
+   "caption": "An open empty locker with a folded plain jersey on a bench and a duffel bag in a stadium changing room.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/the-transfer-c11e1f601e7d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/the-transfer.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20360499,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A quiet stadium locker room with one open locker standing empty beside a wooden bench holding a folded plain dark jersey and a canvas duffel bag, locker doors plain with no numbers or plates, harsh fluorescent light, painterly cinematic still life, unpeopled, no numbers, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: an open empty locker with a folded plain jersey on a bench and a duffel bag in a stadium changing room. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "transparasocial",
+   "for": "encyclopedia",
+   "caption": "A ring light, headphones and microphone facing a softly glowing violet blank monitor.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/transparasocial-77c62cc8389f.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/transparasocial.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20284744,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A streaming desk with a glowing ring light, headphones, a microphone on a boom and a monitor showing a soft violet blank screen, purple-blue bedroom light, painterly cinematic still life, unpeopled, blank screen, no interface, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a ring light, headphones and microphone facing a softly glowing violet blank monitor. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "got-finale",
+   "for": "encyclopedia",
+   "caption": "A long medieval banquet table strewn with overturned goblets beside a cloth-draped high chair.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/got-finale-934923e37941.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/got-finale.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20269467,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A dark medieval stone hall with a long banquet table covered in overturned goblets and cold candles, a carved high chair at the head draped in a plain grey cloth, faded dark banners overhead, no figure at the table, painterly cinematic still life, unpeopled, no people, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a long medieval banquet table strewn with overturned goblets beside a cloth-draped high chair. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "saturday-cartoons-top8",
+   "for": "encyclopedia",
+   "caption": "A cereal bowl, sealed blank envelope and blank magazine on a sunlit breakfast table.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/saturday-cartoons-top8-31a530794b35.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/saturday-cartoons-top8.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20280929,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A kitchen table with a cereal bowl and spoon, a sealed plain white envelope and a folded plain magazine with a blank cover, morning sunlight through a window, a television set turned off with a dark blank screen in the background, painterly cinematic still life, unpeopled, blank paper, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a cereal bowl, sealed blank envelope and blank magazine on a sunlit breakfast table. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "superman-comic",
+   "for": "encyclopedia",
+   "caption": "A 1938 newsstand rack of plain blank comic books beside a red toy rocket.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/superman-comic-6a69235d6866.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/superman-comic.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20321822,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A 1938 newsstand rack with stacks of plain blank comic books with solid colour covers, folded blank newspapers and a small red toy rocket on the shelf, warm afternoon light, painterly cinematic still life, unpeopled, blank covers, no lettering, no numbers, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a 1938 newsstand rack of plain blank comic books beside a red toy rocket. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "loyalty-counter",
+   "for": "encyclopedia",
+   "caption": "Two brass service bells and a plain white mug on a wooden shop counter.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/loyalty-counter-c2108b82356d.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/loyalty-counter.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20311234,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A simple wooden shop counter with a small brass service bell and a blank white ceramic mug, plain wood background, warm afternoon window light, painterly cinematic still life, unpeopled, no paper, no cards, no text, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a brass service bell and a plain white mug on a wooden shop counter. No people, animals, clocks, readable lettering or brand marks in frame.",
+   "caption_corrected": {
+    "from": "A brass service bell and a plain white mug on a wooden shop counter.",
+    "date": "2026-12-23",
+    "why": "Generated illustration: a brass service bell and a plain white mug on a wooden shop counter. No people, animals, clocks, readable lettering or brand marks in frame."
+   }
+  },
+  {
+   "slug": "loyalty-dark-pattern",
+   "for": "encyclopedia",
+   "caption": "Blank cream paper cards, one torn at the corner, beside open scissors on a dark table.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/loyalty-dark-pattern-b490a1a96a79.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/loyalty-dark-pattern.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20303740,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A small stack of blank cream paper cards and a pair of scissors on a dark slate table, one card torn at the corner, cold overhead light, painterly cinematic still life, unpeopled, completely blank cards, no printing, no text, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: blank cream paper cards, one torn at the corner, beside open scissors on a dark table. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "sasaeng",
+   "for": "encyclopedia",
+   "caption": "A black telephoto camera with a long lens on a car seat at night, blurred airport lights beyond the windshield.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/sasaeng-c312eee49a59.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/sasaeng.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20343819,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A black telephoto camera with a long lens resting on a dark car seat at night, a pair of binoculars beside it, blurred orange airport lights through the windshield, no paper or notebook in frame, painterly cinematic still life, unpeopled, plain camera body, no lettering, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a black telephoto camera and binoculars on a car seat facing blurred airport lights. No people, animals, clocks, readable lettering or brand marks in frame.",
+   "caption_corrected": {
+    "from": "A black telephoto camera and binoculars on a car seat facing blurred airport lights.",
+    "date": "2026-12-23",
+    "why": "Generated illustration: a black telephoto camera and binoculars on a car seat facing blurred airport lights. No people, animals, clocks, readable lettering or brand marks in frame."
+   }
+  },
+  {
+   "slug": "anime-import",
+   "for": "encyclopedia",
+   "caption": "Rows of blank VHS tape cases with plain coloured spines on a wooden shelf.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/anime-import-94e7fa824ce0.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/anime-import.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20263504,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A wooden shelf lined with rows of blank VHS tape cases with plain solid-colour spines and no labels, warm shop light, painterly cinematic still life, unpeopled, blank covers, no boxes, no books, no text, no lettering, no logos.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: rows of blank VHS tape cases with plain coloured spines on a wooden shelf. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "peanuts",
+   "for": "encyclopedia",
+   "caption": "A folded blank comic page of six empty outlined panels on a school desk beside a glass of milk.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/peanuts-3c25bc22d63c.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/peanuts.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20318578,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A folded sheet of plain off-white newsprint with six empty outlined rectangles arranged like a comic page on a wooden school desk beside a glass of milk, no pictures, no lettering, no speech bubbles, painterly cinematic still life, unpeopled, blank panels, no text.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a folded blank comic page of six empty outlined panels on a school desk beside a glass of milk. No people, animals, clocks, readable lettering or brand marks in frame."
+  },
+  {
+   "slug": "saturday-mornings",
+   "for": "encyclopedia",
+   "caption": "Two bowls of cereal and a glass of orange juice on a coffee table facing a glowing television.",
+   "q": "generated simulacrum",
+   "must": [],
+   "kind": "illustrative",
+   "note": "Generated illustration; no people, animals, clocks, lettering or marks.",
+   "local": "img/generated/saturday-mornings-64957ad895b2.png",
+   "src": {
+    "title": "Generated on this site: FLUX.1-schnell illustration",
+    "author": "Generated on this site",
+    "licence": "Author-owned. Generated, not a third-party work.",
+    "credit": "Generated on this site · Author-owned",
+    "page": "https://www.parasocialize.com/encyclopedia/saturday-mornings.html"
+   },
+   "generation": {
+    "model": "flux1-schnell-fp8.safetensors",
+    "seed": 20315740,
+    "steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler/simple",
+    "size": "1152x560",
+    "final": "1152x560",
+    "prompt": "A cozy 1970s living room coffee table with a bowl of cereal and a glass of orange juice in front of a television set glowing bright white in a dark wooden cabinet, morning light through curtains, no newspaper or paper on the table, painterly cinematic still life, unpeopled, blank screen, no lettering.",
+    "source": "data/simulacrum_prompts.json"
+   },
+   "looked": "2026-12-23",
+   "look_reason": "Generated illustration: a bowl of cereal and glass of orange juice on a coffee table facing a bright television. No people, animals, clocks, readable lettering or brand marks in frame.",
+   "caption_corrected": {
+    "from": "A bowl of cereal and glass of orange juice on a coffee table facing a bright television.",
+    "date": "2026-12-23",
+    "why": "Generated illustration: a bowl of cereal and glass of orange juice on a coffee table facing a bright television. No people, animals, clocks, readable lettering or brand marks in frame."
+   }
   }
  ]
 }
