@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-23T14:46:27.885726+00:00",
-  "duration_s": 134.3,
+  "last_run": "2026-12-23T20:34:11.518541+00:00",
+  "duration_s": 81.6,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 153,
-  "fresh": 15,
-  "drafted": 1,
+  "candidates": 149,
+  "fresh": 12,
+  "drafted": 2,
   "filed_raw": 0,
-  "queued": 1,
+  "queued": 2,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 8,
-  "rejected": 14,
-  "awaiting_signoff": 14,
+  "articles_fetched": 9,
+  "rejected": 10,
+  "awaiting_signoff": 16,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 8,
-      "ms": 170,
+      "items": 9,
+      "ms": 169,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 7,
-      "ms": 205,
+      "items": 6,
+      "ms": 274,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 5,
-      "ms": 234,
+      "items": 6,
+      "ms": 175,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 5,
-      "ms": 472,
+      "items": 1,
+      "ms": 242,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 10,
-      "ms": 192,
+      "items": 9,
+      "ms": 218,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 5,
-      "ms": 252,
+      "items": 7,
+      "ms": 187,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 10,
-      "ms": 236,
+      "items": 8,
+      "ms": 214,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 231,
+      "ms": 393,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 6,
-      "ms": 225,
+      "items": 9,
+      "ms": 205,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 7,
-      "ms": 214,
+      "ms": 224,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 6,
-      "ms": 211,
+      "items": 9,
+      "ms": 171,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 411,
+      "ms": 206,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 8,
-      "ms": 262,
+      "items": 7,
+      "ms": 250,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 217,
+      "items": 9,
+      "ms": 329,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 11,
-      "ms": 210,
+      "items": 10,
+      "ms": 177,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 205,
+      "ms": 150,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 7,
-      "ms": 199,
+      "ms": 345,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 0,
-      "ms": 168,
+      "items": 2,
+      "ms": 254,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
-      "items": 3,
-      "ms": 255,
+      "items": 0,
+      "ms": 154,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 189,
+      "ms": 184,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 4,
-      "ms": 164,
+      "items": 3,
+      "ms": 217,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 261,
+      "ms": 198,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 9,
-      "ms": 230,
+      "items": 10,
+      "ms": 207,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 5,
-      "ms": 209,
+      "items": 1,
+      "ms": 200,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 107
+      "ms": 97
     },
     {
       "feed": "vitaminek",
@@ -208,53 +208,45 @@
   ],
   "rejected_sample": [
     {
-      "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
-      "why": "a release-format apology and fan complaint, not a story of one-sided attachment"
-    },
-    {
-      "title": "Samsung's CEO Wants You To Trust Its AI With Your Home, Here Is What Indian Users Should A",
-      "why": "consumer privacy and product-policy story, not one-sided attachment"
-    },
-    {
-      "title": "Sports fans, experts ask what new Las Vegas NBA team will look like",
-      "why": "NBA expansion and economic impact, no one-sided attachment"
-    },
-    {
-      "title": "The Best and Worst Gifts That Sports Fans Received This Year",
-      "why": "A sports year-in-review listicle about gifts and memorable moments, not a story about one-sided attachment."
-    },
-    {
-      "title": "MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect Co",
-      "why": "an athletics statement about legislation, not attachment"
-    },
-    {
-      "title": "Weekly photo gallery: Our gifts to high school sports fans across Massachusetts",
-      "why": "A photo gallery of high school sports photos, not a story of one-sided attachment."
-    },
-    {
-      "title": "Sky Sports to broadcast 2027 & 2029 Tours",
-      "why": "A broadcast rights deal, not a story about anyone's attachment."
-    },
-    {
-      "title": "Petoskey Athletic Hall of Fame announces 2027 Class of four athletes, two fans",
-      "why": "Local sports hall-of-fame listing; fandom is only implied, not the story"
-    },
-    {
-      "title": "Create Virtual Gaming Influencers for Streams and Reaction Content",
-      "why": "A tool tutorial for engineering virtual influencers, not an account of actual attachment."
-    },
-    {
-      "title": "Chris Hemsworth Sparks Ridiculous Marvel Fan Backlash for Calling Chris Evans Captain Amer",
-      "why": "law out of range"
-    },
-    {
-      "title": "Robert Pattinson Reveals What ‘Twilight’ Backlash Taught Him About Fame",
+      "title": "Hannah Harper Won ‘american Idol’ and Fans Have A Lot to Say",
       "why": "older than the recency gate"
     },
     {
-      "title": "Star Wars: Starfighter’s Shawn Levy Reacts to Fan Backlash for Ryan Gosling Movie’s Traile",
+      "title": "‘American Idol’ Fans Concerned About Randy Jackson as He Returns to Mentor",
       "why": "older than the recency gate"
+    },
+    {
+      "title": "Kai Cenat wins hearts with $1,000 Christmas gift for two young fans who have never owned a",
+      "why": "A giveaway stunt; fan recognition appears, but one-sided attachment is not the story."
+    },
+    {
+      "title": "One Piece and Jujutsu Kaisen Director Begs Fans to Stop Using AI to Animate Anime or He’ll",
+      "why": "Industry dispute over AI animation and craft substitution, not a one-sided attachment story."
+    },
+    {
+      "title": "Netflix’s Most Dramatic Anime of 2026 Just Broke Fans’ Hearts",
+      "why": "Recap of fictional heartbreak, not real one-sided attachment"
+    },
+    {
+      "title": "$99 Violet Phone Ditches Android for AI-Built Apps",
+      "why": "Product launch spec sheet, no attachment story"
+    },
+    {
+      "title": "TEEN TOP’s Changjo sings Christmas jazz for 150 fans at Flushing mall’s holiday toy drive",
+      "why": "A mall appearance listing, not a story of attachment"
+    },
+    {
+      "title": "How to build virtual automotive influencers for car brand campaigns",
+      "why": "A vendor how-to for building AI marketing avatars, not a story of anyone's attachment."
+    },
+    {
+      "title": "Looze Cannon Retires Big Michael Michael",
+      "why": "section out of range"
+    },
+    {
+      "title": "M. Night Shyamalan Lands No. 11 on a YouTube Growth Chart",
+      "why": "a subscriber-chart business story, no one-sided attachment shown"
     }
   ],
-  "news_store_items": 424
+  "news_store_items": 436
 }
