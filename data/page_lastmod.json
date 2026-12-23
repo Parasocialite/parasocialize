@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-23T01:11:39.126011+00:00",
+ "updated": "2026-12-23T01:14:47.932466+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -22,8 +22,12 @@
    "hash": "2898d443de9a51d36b762a2603966ff35b1a372dd7c42f4c6128f6ee8b4afbad",
    "lastmod": "2026-12-22"
   },
+  "brief/2026-12-23/index.html": {
+   "hash": "4ad9fdf2a04a80967e39aa498b5417f80263bd29702e5ed154570289288fd025",
+   "lastmod": "2026-12-23"
+  },
   "brief/index.html": {
-   "hash": "caeaf96cf9dee702a2a506867ceadb7a59d1d7dacbaa7aed9f682f59b6128616",
+   "hash": "d5ffa4ad381fa3eba80f956a1faa965595441a563876b3b3cc78f29e1c5dca9f",
    "lastmod": "2026-12-23"
   },
   "citations/index.html": {
@@ -43,7 +47,7 @@
    "lastmod": "2026-12-20"
   },
   "desk/index.html": {
-   "hash": "defd9869127a40b3c979edbf2571cd3d0851195b1778c5205225c74c8ee96d05",
+   "hash": "e4a8dba711ae95c97c5a89c706f219cbfc8e7a32152863071a01bad8bac7e7b7",
    "lastmod": "2026-12-23"
   },
   "encyclopedia/ai-acts.html": {
@@ -155,8 +159,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/characters-move-in.html": {
-   "hash": "316e9e5b1f8d87fe0724408d27f71831a6be7dc6a18b2817b183cb1b353fc243",
-   "lastmod": "2026-12-20"
+   "hash": "96ef02658406236421dffd343b464a48434683476803df406fb9f11c522b5c78",
+   "lastmod": "2026-12-23"
   },
   "encyclopedia/charlie-chaplin.html": {
    "hash": "59d463598f0f48ee50948c0a1b2f5e2fdbf8e65f3a2e0e486571f2013812da3c",
@@ -415,8 +419,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/hatsune-miku.html": {
-   "hash": "79d3143bca9ce3df8219b79cf30ac7361cc0ed14a35e72e5170709935c8f8468",
-   "lastmod": "2026-12-20"
+   "hash": "2edf5c644425ebdc332ecef7f5a43bd7e1f996eb027dcf31721af6ddb3fdaf6c",
+   "lastmod": "2026-12-23"
   },
   "encyclopedia/hitchcock.html": {
    "hash": "49a036f4fb6c79ce41b6e1e36ce38ccf65fb67ce34965d8b59340caaaf5c9d6f",
@@ -739,8 +743,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/sherlock-final-problem.html": {
-   "hash": "e744fe5487a8559a3b6d85306b35c69c9e89a969c1e2132f25943761cfe7252b",
-   "lastmod": "2026-12-20"
+   "hash": "4f390f27b507d7f26be8b743e7fbc3fc7c4e205d085b82977e216dedb87b028c",
+   "lastmod": "2026-12-23"
   },
   "encyclopedia/shipping.html": {
    "hash": "0f0d17ba925b60fe3bdda8bd775223c26acfea9c8540ff76bd2bbdffeb349390",
@@ -1015,8 +1019,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/the-truman-show.html": {
-   "hash": "64b85bf1e9f4521c127e42c6739f25259bb0cdd3178d8642ea7c5dd7d1e9c833",
-   "lastmod": "2026-12-20"
+   "hash": "2e1759322c8b16d6388a93928b5bb2da2c19805d768e3ffbd0c2f0b89b7ed360",
+   "lastmod": "2026-12-23"
   },
   "encyclopedia/the-two-mothers.html": {
    "hash": "36efe7cee910890f4837b62373ac1224f7ac4120d7f83439d838dddce78d16fb",
@@ -1127,7 +1131,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "dc96c4a574e7f7f6a5281b6cd8aab099abae8e3e36d2cac4354045ab274c2715",
+   "hash": "13bb89ed8ebcb34b4c3e8411a511421f3f9b7a8a02003d894258dc3e03a06535",
    "lastmod": "2026-12-23"
   },
   "ledger/index.html": {
@@ -1563,7 +1567,7 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "ccdcf742e9eaeeceae9dc3aad326b49b0444e4e1099af373fa3fae6dd3bf3973",
+   "hash": "d8521c3fc5359ebf801c070385e07b8f547a86f66f42f77d92defb5bb18dbb80",
    "lastmod": "2026-12-23"
   },
   "top8/archive/2026-10-19/index.html": {
@@ -1879,24 +1883,24 @@
    "lastmod": "2026-12-23"
   },
   "topics/ai-companions/index.html": {
-   "hash": "87872c0e4fcc8801d2750364a8193b3c4724bb6e98d00ead0b0aaeed831c4be9",
-   "lastmod": "2026-12-22"
+   "hash": "56e36b0d0271e6c4d998bf3d734b5f8c37f2ee3bccd8fd8dd9053208a9ed11c0",
+   "lastmod": "2026-12-23"
   },
   "topics/character-ai/index.html": {
-   "hash": "208cbbf4497d0ecf1c7be9b100f293b770af4fd78e069f1e6b5136539c530458",
-   "lastmod": "2026-12-22"
+   "hash": "b05c8eb5cd767024ac959a435dfd6273e4d555a572c7f10dacab1bc6930a10cc",
+   "lastmod": "2026-12-23"
   },
   "topics/creator-economy/index.html": {
-   "hash": "80bdcec67d79ae00155e8c92a6201614cf2ff0d94401f9c5acb14110b88a2e2b",
-   "lastmod": "2026-12-20"
+   "hash": "69a2ed2cd8a48f6b219437f431d9e02b011f6b6e953a357c4d4339522d22d5a9",
+   "lastmod": "2026-12-23"
   },
   "topics/index.html": {
-   "hash": "a739273882d095f7547325aa6e8bdbd5217bbeb7f22fcca0bd1d23f9ec0ca216",
-   "lastmod": "2026-12-22"
+   "hash": "a6fec7d5508202ab7bf1f2ed63d189e8884e43e8f03f4bd1d5af50c60e0223cf",
+   "lastmod": "2026-12-23"
   },
   "topics/k-pop-and-idols/index.html": {
-   "hash": "5507e3247d801bffe7107b48210197e2f8171904df736aa176fc25b557de7444",
-   "lastmod": "2026-12-21"
+   "hash": "f20344a3a2c3b6da4cfac7d800aa7515752f07aa13f096ef7ac630e209fdd6ac",
+   "lastmod": "2026-12-23"
   },
   "topics/parasocial-grief/index.html": {
    "hash": "87d9ca0c3e2fb052d036ae9bde2e14ea53e0e88e7d01fa3416cce184ef31b15a",

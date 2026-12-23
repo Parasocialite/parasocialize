@@ -1,7 +1,10 @@
 {
+ "_note": "CURRENT DAY ONLY. Grounded daily brief built by tools/daily_brief.py from fetched wire excerpts; each quote is checked as a substring of its cited excerpt, numbers against source/entries, and every entry id against the encyclopedia. Replaced each UTC day.",
  "date": "2026-12-23",
- "status": "failed",
- "reason": "brief failed verification: model error: Expecting ',' delimiter: line 1 column 1251 (char 1250)",
+ "generated_at": "2026-12-23T01:13:28.354856+00:00",
+ "status": "ok",
+ "model": "compatible/deepseek-v4.1-flash",
+ "attempts": 1,
  "sources": [
   {
    "id": 1,
@@ -27,8 +30,8 @@
    "url": "https://www.koreaherald.com/article/10977621",
    "publisher": "The Korea Herald",
    "at": "2026-12-22T09:15:00+00:00",
-   "chars": 4200,
-   "excerpt": "Why K-pop agencies are betting on bands - The Korea Herald K-pop Inside Out Why K-pop agencies are betting on bands Published : Dec. 22, 2026 - 17:15:56 Updated : Dec. 22, 2026 - 17:47:22 Lee Jung-joo Add The Korea Herald on Google Link copied! Blending melodic rock's mainstream appeal with K-pop's fandom power, Korean bands are becoming a promising new bet for entertainment companies Hrtz.wav (Kakao Entertainment) When Hybe Japan announced its latest audition on Friday, the company said it was looking for a different set of skills from its prospective trainees. Alongside vocalists, Hybe Japan said that it was recruiting guitarists, bassists, keyboardists and drummers to form a new band based in Japan. The audition, scheduled to take place in six cities in Korea and Japan early next year, is part of Hybe’s broader strategy to diversify its musical offerings by combining Japan’s established band culture with the company’s artist training and production system. Hybe is among several major entertainment companies seeking to capitalize on the growing popularity of bands. In April, Kakao Entertainment debuted Hrtz.wav, a five-member Korean-Japanese band formed through Mnet’s survival program, “Steal Heart Club.” The company oversees the group’s management, music production, distribution and marketing. Just over seven months after its debut, the band held its first fan concert at Jangchung Arena in Seoul on Nov. 28. Korean bands, once considered the preserve of dedicated rock enthusiasts, are increasingly demonstrating their ability to attract mainstream listeners while cultivating fandoms comparable to those of established K-pop idol groups. Cnblue performs during the 2026 Seoul Jazz Festival on May 22. (FNC Entertainment) From niche audiences to mainstream charts Entertainment agencies have previously experimented with incorporating bands into Korea’s idol production system, with FNC Entertainment enjoying considerable success with FTIsland and Cnblue in the late 2000s and early 2010s. At the forefront of the recent resurgence of bands is JYP Entertainment’s Day6, which has enjoyed strong domestic chart performances and sold-out concerts. Nearly a decade after its 2015 debut, the quartet saw a resurgence in popularity as “You Were Beautiful” (2017) and “Time of Our Life” (2019) climbed domestic music charts in late 2023 and early 2024. The band’s growing popularity has translated into considerable ticket sales. After becoming the first Korean pop rock band to hold a solo concert at Seoul’s Gocheok Sky Dome in December 2024, Day6 became the first Korean band to headline and sell out its two-concert run at Goyang Stadium in Gyeonggi Province in August 2025. The quartet also sold out all three of its year-end concerts at Kspo Dome in southern Seoul last weekend. Day6 performs during its \"The Present\" year-end shows at Kspo Dome in southern Seoul, which took place from Friday to Sunday. (JYP Entertainment) Other bands have had similar success. Four-member girl band QWER, whose breakout hit “T.B.H.” topped YouTube’s list of most popular songs in Korea in 2024, recorded its highest first-week album sales in April this year, selling over 110,000 copies of its fourth EP, “Ceremony.” Boy band Lucy, formed through JTBC’s audition program “SuperBand,” attracted some 25,000 concertgoers to two shows at Kspo Dome in May. What makes Korean bands appealing? According to culture critic Jung Duk-hyun, much of the renewed interest in Korean bands can be attributed to their growing accessibility to general listeners. “The defining characteristic of what we call ‘K-bands’ is their mainstream appeal. They have found a middle ground without making their music overly niche,” Jung told The Korea Herald, adding that Korean bands often produce music with relatable lyrics that revolve around experiences that come with young adulthood and personal growth, exploring themes of first love, heartbreak and uncertainty. “Visually, they are like K-pop idols, while musically, they’ve embraced a more mainstream sound. Such characteristics can be said to have contributed to the growing popularity of these bands,\" he said. The growing popularity of bands “may also "
+   "chars": 4199,
+   "excerpt": "Why K-pop agencies are betting on bands - The Korea Herald K-pop Inside Out Why K-pop agencies are betting on bands Published : Dec. 22, 2026 - 17:15:56 Updated : Dec. 22, 2026 - 17:47:22 Lee Jung-joo Add The Korea Herald on Google Link copied! Blending melodic rock's mainstream appeal with K-pop's fandom power, Korean bands are becoming a promising new bet for entertainment companies Hrtz.wav (Kakao Entertainment) When Hybe Japan announced its latest audition on Friday, the company said it was looking for a different set of skills from its prospective trainees. Alongside vocalists, Hybe Japan said that it was recruiting guitarists, bassists, keyboardists and drummers to form a new band based in Japan. The audition, scheduled to take place in six cities in Korea and Japan early next year, is part of Hybe’s broader strategy to diversify its musical offerings by combining Japan’s established band culture with the company’s artist training and production system. Hybe is among several major entertainment companies seeking to capitalize on the growing popularity of bands. In April, Kakao Entertainment debuted Hrtz.wav, a five-member Korean-Japanese band formed through Mnet’s survival program, “Steal Heart Club.” The company oversees the group’s management, music production, distribution and marketing. Just over seven months after its debut, the band held its first fan concert at Jangchung Arena in Seoul on Nov. 28. Korean bands, once considered the preserve of dedicated rock enthusiasts, are increasingly demonstrating their ability to attract mainstream listeners while cultivating fandoms comparable to those of established K-pop idol groups. Cnblue performs during the 2026 Seoul Jazz Festival on May 22. (FNC Entertainment) From niche audiences to mainstream charts Entertainment agencies have previously experimented with incorporating bands into Korea’s idol production system, with FNC Entertainment enjoying considerable success with FTIsland and Cnblue in the late 2000s and early 2010s. At the forefront of the recent resurgence of bands is JYP Entertainment’s Day6, which has enjoyed strong domestic chart performances and sold-out concerts. Nearly a decade after its 2015 debut, the quartet saw a resurgence in popularity as “You Were Beautiful” (2017) and “Time of Our Life” (2019) climbed domestic music charts in late 2023 and early 2024. The band’s growing popularity has translated into considerable ticket sales. After becoming the first Korean pop rock band to hold a solo concert at Seoul’s Gocheok Sky Dome in December 2024, Day6 became the first Korean band to headline and sell out its two-concert run at Goyang Stadium in Gyeonggi Province in August 2025. The quartet also sold out all three of its year-end concerts at Kspo Dome in southern Seoul last weekend. Day6 performs during its \"The Present\" year-end shows at Kspo Dome in southern Seoul, which took place from Friday to Sunday. (JYP Entertainment) Other bands have had similar success. Four-member girl band QWER, whose breakout hit “T.B.H.” topped YouTube’s list of most popular songs in Korea in 2024, recorded its highest first-week album sales in April this year, selling over 110,000 copies of its fourth EP, “Ceremony.” Boy band Lucy, formed through JTBC’s audition program “SuperBand,” attracted some 25,000 concertgoers to two shows at Kspo Dome in May. What makes Korean bands appealing? According to culture critic Jung Duk-hyun, much of the renewed interest in Korean bands can be attributed to their growing accessibility to general listeners. “The defining characteristic of what we call ‘K-bands’ is their mainstream appeal. They have found a middle ground without making their music overly niche,” Jung told The Korea Herald, adding that Korean bands often produce music with relatable lyrics that revolve around experiences that come with young adulthood and personal growth, exploring themes of first love, heartbreak and uncertainty. “Visually, they are like K-pop idols, while musically, they’ve embraced a more mainstream sound. Such characteristics can be said to have contributed to the growing popularity of these bands,\" he said. The growing popularity of bands “may also"
   },
   {
    "id": 4,
@@ -40,5 +43,47 @@
    "excerpt": "Chiefs Fans Showed Terrible Sportsmanship After Losing Monday Night's Game - Yahoo Sports Advertisement Advertisement Advertisement Advertisement BREAKING NEWS Bucks fire GM Jon Horst after salary cap scandal TRENDING Bucks fire longtime GM NBA approves Las Vegas team KD-Nike fallout NFL Power Rankings Memphis player dies Story by Story by Chiefs Fans Showed Terrible Sportsmanship After Losing Monday Night's Game Andrew Holleran · The Spun Tue, December 22, 2026 at 4:43 PM UTC · 2 min read About Our Ads Advertisement Advertisement Advertisement \"Losers make excuses, winners win.\" That's what Chiefs fans have said after some of their controversial wins in recent years. The Chiefs have been on the receiving end of some big calls in big wins, annoying NFL fans, jealous of their success. Advertisement Advertisement Advertisement But on Monday night, the Chiefs were the ones frustrated by some big calls. This time, though, Kansas City's fan base did not take its own advice. Instead, it complained about the refs. \"Mahomes had the first down. And that was definitely a fumble. Game deciding calls,\" one prominent Chiefs fan wrote on X. The Chiefs and their fans were quickly called out. Rules for thee but not for me? NFL fans are mocking the Chiefs and their fans for complaining about the refs on Monday evening. Advertisement Advertisement Advertisement Chiefs fans mocked for reaction to Monday night's loss Making complaints about the refs following a close loss is not great sportsmanship, that's for sure. \"That dude definitely regrets posting that cause it's used every time the Chiefs lose,\" one fan joked. \"He's never gonna live that one down,\" one fan added. \"Evergreen quote tweet. Can be used every single week,\" one fan added. \"How do they keep making excuses when they know this tweet exists😭I see this (expletive) all the time,\" one fan added. Advertisement Advertisement Advertisement \"I've never seen a tweet backfire on someone worse than this tweet has,\" one fan added. Former Chiefs player Mitchell Schwartz sounded off on X, formerly known as Twitter, making it clear he was unhappy with the refs, too. \"See, the refs just suck. They don't favor a side. They just suck, and sometimes it's for your team and sometimes it's against,\" he posted. The Chiefs dropped to 9-5 on the season with Monday night's loss, while the Patriots improved o 8-6. This story was originally published by The Spun on Dec 22, 2026, where it first appeared in the NFL section. Add The Spun as a Favorite on Google by clicking here."
   }
  ],
- "generated_at": "2026-12-23T00:22:37.771682+00:00"
+ "entries": [
+  "characters-move-in",
+  "hatsune-miku",
+  "sherlock-final-problem",
+  "the-truman-show"
+ ],
+ "brief": {
+  "title": "Private Chats, Background AI, Band Fandoms, and Fan Grievances",
+  "paragraphs": [
+   {
+    "text": "The Character.AI bankruptcy sale agreement reported by Bushwick Daily puts minors’ private data and adult users’ control over conversations at the center of the platform transfer. The record entry on characters moving in describes a fictional thing renting space in someone’s head and encounters being rehearsed and decorated. The settlement’s attention to private chats treats that intimate space as something that can be safeguarded by a buyer.",
+    "quote": "Companies have a duty to safeguard customers’ private data",
+    "source": 1,
+    "entries": [
+     "characters-move-in"
+    ]
+   },
+   {
+    "text": "Samsung’s device chiefs describe agentic AI as something that should quietly blend into daily life, while stressing security transparency and user choice. The record entry on The Truman Show imagines a man whose life is broadcast without his knowledge and an audience that changes the channel when he leaves. The contrast is between background AI that explains data use and a watched life that does not.",
+    "quote": "Transparently explaining what data is used and how it is managed",
+    "source": 2,
+    "entries": [
+     "the-truman-show"
+    ]
+   },
+   {
+    "text": "The Korea Herald reports that Korean bands are drawing mainstream listeners and cultivating fandoms comparable to established K-pop idol groups. The Hatsune Miku entry describes a voicebank released with almost no personality, which fans supplied with songs, drawings, animation and a projected stage presence. The parallel is a fanbase that fills in a performer rather than only receiving one.",
+    "quote": "cultivating fandoms comparable to those of established K-pop idol groups",
+    "source": 3,
+    "entries": [
+     "hatsune-miku"
+    ]
+   },
+   {
+    "text": "Yahoo Sports reports that Chiefs fans were mocked for complaining about officiating after a Monday night loss, with even a former player saying the refs simply suck. The Sherlock entry records readers cancelling subscriptions after Arthur Conan Doyle killed Holmes, a public fan reaction to a loss. Both show audiences treating a shared outcome as grounds for sustained complaint.",
+    "quote": "Making complaints about the refs following a close loss is not great sportsmanship",
+    "source": 4,
+    "entries": [
+     "sherlock-final-problem"
+    ]
+   }
+  ]
+ }
 }

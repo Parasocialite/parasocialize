@@ -1,7 +1,7 @@
 {
  "_note": "Shared news candidate store written by tools/newswire.py; fed by editor.py, daily_brief.py and counter.py. Holds publisher URLs, dates, query/group tags, cached article excerpts and desk state/decisions. Capped by age and count.",
  "schema": 1,
- "updated": "2026-12-23T00:21:33.354440+00:00",
+ "updated": "2026-12-23T01:13:01.031007+00:00",
  "items": {
   "dd8063fe87d5d9a6": {
    "id": "dd8063fe87d5d9a6",
@@ -30,7 +30,7 @@
     "world"
    ],
    "first_seen": "2026-12-23T00:20:29.709788+00:00",
-   "last_seen": "2026-12-23T00:21:33.354440+00:00",
+   "last_seen": "2026-12-23T01:13:01.031007+00:00",
    "fetched": true,
    "fetch_status": "ok",
    "fetched_at": "2026-12-23T00:20:56.862545+00:00",
@@ -65,7 +65,7 @@
    "desk_queries": [],
    "desk_sections": [],
    "first_seen": "2026-12-23T00:21:30.127710+00:00",
-   "last_seen": "2026-12-23T00:21:33.354440+00:00",
+   "last_seen": "2026-12-23T01:13:01.031007+00:00",
    "fetched": true,
    "fetch_status": "ok",
    "fetched_at": "2026-12-23T00:21:33.354440+00:00",
@@ -102,7 +102,7 @@
     "companion"
    ],
    "first_seen": "2026-12-23T00:20:29.709788+00:00",
-   "last_seen": "2026-12-23T00:21:33.354440+00:00",
+   "last_seen": "2026-12-23T01:13:01.031007+00:00",
    "fetched": true,
    "fetch_status": "ok",
    "fetched_at": "2026-12-23T00:20:39.126973+00:00",
@@ -139,7 +139,7 @@
     "companion"
    ],
    "first_seen": "2026-12-22T19:08:03.221626+00:00",
-   "last_seen": "2026-12-23T00:21:33.354440+00:00",
+   "last_seen": "2026-12-23T01:13:01.031007+00:00",
    "fetched": true,
    "fetch_status": "ok",
    "fetched_at": "2026-12-22T19:08:38.696915+00:00",

@@ -193,8 +193,8 @@
   },
   {
    "date": "2026-12-23",
-   "status": "failed",
-   "generated_at": "2026-12-23T00:22:37.771682+00:00",
+   "status": "ok",
+   "generated_at": "2026-12-23T01:13:28.354856+00:00",
    "sources": [
     {
      "id": 1,
@@ -218,7 +218,7 @@
      "url": "https://www.koreaherald.com/article/10977621",
      "publisher": "The Korea Herald",
      "at": "2026-12-22T09:15:00+00:00",
-     "chars": 4200
+     "chars": 4199
     },
     {
      "id": 4,
@@ -229,8 +229,50 @@
      "chars": 2538
     }
    ],
-   "reason": "brief failed verification: model error: Expecting ',' delimiter: line 1 column 1251 (char 1250)"
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Private Chats, Background AI, Band Fandoms, and Fan Grievances",
+   "paragraphs": [
+    {
+     "text": "The Character.AI bankruptcy sale agreement reported by Bushwick Daily puts minors’ private data and adult users’ control over conversations at the center of the platform transfer. The record entry on characters moving in describes a fictional thing renting space in someone’s head and encounters being rehearsed and decorated. The settlement’s attention to private chats treats that intimate space as something that can be safeguarded by a buyer.",
+     "quote": "Companies have a duty to safeguard customers’ private data",
+     "source": 1,
+     "entries": [
+      "characters-move-in"
+     ]
+    },
+    {
+     "text": "Samsung’s device chiefs describe agentic AI as something that should quietly blend into daily life, while stressing security transparency and user choice. The record entry on The Truman Show imagines a man whose life is broadcast without his knowledge and an audience that changes the channel when he leaves. The contrast is between background AI that explains data use and a watched life that does not.",
+     "quote": "Transparently explaining what data is used and how it is managed",
+     "source": 2,
+     "entries": [
+      "the-truman-show"
+     ]
+    },
+    {
+     "text": "The Korea Herald reports that Korean bands are drawing mainstream listeners and cultivating fandoms comparable to established K-pop idol groups. The Hatsune Miku entry describes a voicebank released with almost no personality, which fans supplied with songs, drawings, animation and a projected stage presence. The parallel is a fanbase that fills in a performer rather than only receiving one.",
+     "quote": "cultivating fandoms comparable to those of established K-pop idol groups",
+     "source": 3,
+     "entries": [
+      "hatsune-miku"
+     ]
+    },
+    {
+     "text": "Yahoo Sports reports that Chiefs fans were mocked for complaining about officiating after a Monday night loss, with even a former player saying the refs simply suck. The Sherlock entry records readers cancelling subscriptions after Arthur Conan Doyle killed Holmes, a public fan reaction to a loss. Both show audiences treating a shared outcome as grounds for sustained complaint.",
+     "quote": "Making complaints about the refs following a close loss is not great sportsmanship",
+     "source": 4,
+     "entries": [
+      "sherlock-final-problem"
+     ]
+    }
+   ],
+   "entries": [
+    "characters-move-in",
+    "hatsune-miku",
+    "sherlock-final-problem",
+    "the-truman-show"
+   ]
   }
  ],
- "updated": "2026-12-23T00:22:37.771682+00:00"
+ "updated": "2026-12-23T01:13:28.354856+00:00"
 }
