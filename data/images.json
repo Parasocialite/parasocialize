@@ -4939,6 +4939,193 @@
    },
    "looked": "2026-12-20",
    "look_reason": "A dim room with a long wooden table, glowing teal monitors along both sides reflected in the glossy surface, keyboards and mouse, and a warm lamp in the distance; no people, animals, clocks, readable text or brand marks."
+  },
+  {
+   "slug": "film-serial",
+   "for": "encyclopedia",
+   "caption": "A large film reel mounted on an IMAX 70 mm projector in a dark booth.",
+   "q": "film reel projector",
+   "must": [
+    "film"
+   ],
+   "kind": "illustrative",
+   "note": "Machine identified from the Commons record; illustrative, not a historical film frame.",
+   "local": "img/editorial/film-serial-e0ea0e72c756.jpg",
+   "src": {
+    "title": "Film Reel on an IMAX 15 70 mm Film Projector.jpg",
+    "author": "DiscoA340",
+    "licence": "CC0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Film_Reel_on_an_IMAX_15_70_mm_Film_Projector.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A dark mechanical IMAX film projector head with a large film reel mounted above it. The frame is a close view of the machine, with no people or lettering."
+  },
+  {
+   "slug": "paleolithic-figures",
+   "for": "encyclopedia",
+   "caption": "A small elongated mammoth-ivory carving of a lion mounted on a clear museum stand.",
+   "q": "mammoth ivory figurine",
+   "must": [
+    "ivory"
+   ],
+   "kind": "illustrative",
+   "note": "Object, material and Gravettian attribution rest on the Commons record; illustrative.",
+   "local": "img/editorial/paleolithic-figures-82ceb34c14e3.jpg",
+   "src": {
+    "title": "Statuette of lion. Mammoth ivory, Gravettian, 076870.jpg",
+    "author": "Zde",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Statuette_of_lion._Mammoth_ivory,_Gravettian,_076870.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A small elongated mammoth-ivory carving of a lion resting on a clear museum stand, photographed against a dark display case."
+  },
+  {
+   "slug": "neanderthal-burial",
+   "for": "encyclopedia",
+   "caption": "A cast of a Neanderthal burial lying on its side in brown earth, displayed in a museum case.",
+   "q": "Neanderthal burial cast",
+   "must": [
+    "neanderthal"
+   ],
+   "kind": "illustrative",
+   "note": "Cast identified from the Commons record; illustrative, not a photograph of the original excavation.",
+   "local": "img/editorial/neanderthal-burial-447c71f7cb9a.jpg",
+   "src": {
+    "title": "Neanderthal Burial, Cast (42496831584).jpg",
+    "author": "Gary Todd from Xinzheng, China",
+    "licence": "CC0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Neanderthal_Burial,_Cast_(42496831584).jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A brown museum cast of a Neanderthal burial showing a skeleton lying on its side in an earthen slab, enclosed in a display case."
+  },
+  {
+   "slug": "podcast-intimacy",
+   "for": "encyclopedia",
+   "caption": "A studio condenser microphone in a shock mount behind a round pop filter.",
+   "q": "condenser microphone",
+   "must": [
+    "microphone"
+   ],
+   "kind": "illustrative",
+   "note": "Studio microphone; illustrative of intimate podcast sound, not a specific show.",
+   "local": "img/editorial/podcast-intimacy-43a59bfa5dd5.jpg",
+   "src": {
+    "title": "Aston Origin large diaphragm condenser microphone.jpg",
+    "author": "Bizzarle",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Aston_Origin_large_diaphragm_condenser_microphone.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A black studio condenser microphone in a shock mount behind a round mesh pop filter, against a plain pale wall."
+  },
+  {
+   "slug": "radio-serials",
+   "for": "encyclopedia",
+   "caption": "Two rounded wooden cathedral-style table radios with decorative speaker grilles on a glass shelf.",
+   "q": "1930s radio receiver",
+   "must": [
+    "radio"
+   ],
+   "kind": "illustrative",
+   "note": "Two Flint Radio Company radios identified from the Commons record; illustrative, not a soap-opera still.",
+   "local": "img/editorial/radio-serials-67b879d280fd.jpg",
+   "src": {
+    "title": "Flint Radio Co 1930s radios.jpg",
+    "author": "Joe Mabel",
+    "licence": "CC BY-SA 3.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Flint_Radio_Co_1930s_radios.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "Two 1930s wooden table radios with arched tops and illustrated scenic speaker grilles standing side by side in a museum case."
+  },
+  {
+   "slug": "soap-opera",
+   "for": "encyclopedia",
+   "caption": "A group of early wooden television and radio cabinets displayed against a wood-panelled wall.",
+   "q": "console television set",
+   "must": [
+    "television"
+   ],
+   "kind": "illustrative",
+   "note": "Set identified from the Commons record; illustrative of early television, not a soap-opera still.",
+   "local": "img/editorial/soap-opera-c6674a6a93cc.jpg",
+   "src": {
+    "title": "Marconi 709, Baird T-23, and Baird T-18C at the Early Television Museum June 2022.jpg",
+    "author": "DogsRNice",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Marconi_709,_Baird_T-23,_and_Baird_T-18C_at_the_Early_Television_Museum_June_2022.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "Three early wooden television cabinets of different shapes on a carpet against a wood-panelled wall, two with small pale screens and knobs, one with an open lid."
+  },
+  {
+   "slug": "the-nicene-creed",
+   "for": "encyclopedia",
+   "caption": "A fragment of an ancient papyrus leaf covered in worn columns of writing, mounted on a pale board with a numbered ruler at the bottom.",
+   "q": "Rylands Nicene Creed papyrus",
+   "must": [
+    "nicene",
+    "creed"
+   ],
+   "kind": "illustrative",
+   "note": "Papyrus identified as the Rylands Nicene Creed fragment from the Commons record; illustrative, not a translation or a depiction.",
+   "local": "img/editorial/the-nicene-creed-b22e8f182c39.jpg",
+   "src": {
+    "title": "Rylands Nicene Creed papyrus.jpg",
+    "author": "Council of Nicea",
+    "licence": "Public domain",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Rylands_Nicene_Creed_papyrus.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A fragment of an ancient papyrus leaf covered in worn columns of writing, mounted on a pale board with a numbered ruler at the bottom and a small paper tag at the top.",
+   "caption_corrected": {
+    "from": "A fragment of an ancient papyrus leaf with two worn columns of writing and a small number at the top, photographed against a pale background.",
+    "date": "2026-12-23",
+    "why": "A fragment of an ancient papyrus leaf covered in worn columns of writing, mounted on a pale board with a numbered ruler at the bottom and a small paper tag at the top."
+   }
+  },
+  {
+   "slug": "the-phone",
+   "for": "encyclopedia",
+   "caption": "A hand holding a small black touchscreen candybar mobile phone with three buttons, in front of a bright window.",
+   "q": "candybar mobile phone",
+   "must": [
+    "phone"
+   ],
+   "kind": "illustrative",
+   "note": "Phone model and year rest on the Commons record; illustrative.",
+   "local": "img/editorial/the-phone-dc6878bdf749.jpg",
+   "src": {
+    "title": "LG Cookie candybar-shaped telephone 2012.jpg",
+    "author": "Cookie Nguyen",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:LG_Cookie_candybar-shaped_telephone_2012.jpg"
+   },
+   "cached": "2026-12-23",
+   "looked": "2026-12-23",
+   "look_reason": "A hand holding a small black touchscreen candybar phone with three buttons, in front of a bright window and a radiator.",
+   "caption_corrected": {
+    "from": "A hand holding a small black candybar touchscreen mobile phone above a desk.",
+    "date": "2026-12-23",
+    "why": "A hand holding a small black touchscreen candybar phone with three buttons, in front of a bright window and a radiator."
+   }
   }
  ]
 }

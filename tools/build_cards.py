@@ -7567,8 +7567,9 @@ def _clus(meds, subjs, r):
     {''.join(blocks)}
   </div>"""
 
-def build_encyclopedia(enc, data):
+def build_encyclopedia(enc, data, manifest=None):
     r = root(1)
+    manifest = manifest or {"items": []}
     rows = []
     # Two of the four classification axes were not filterable here at all, which
     # is the gap AGENTS 45 records: `otherness` and `reciprocity` held 24 and 10
@@ -7667,6 +7668,15 @@ def build_encyclopedia(enc, data):
         _pl = _pla.get(e["id"], {})
         _other = _pl.get("other") or ""
         _rec = _pl.get("rec") or ""
+        # A compact thumbnail makes the 266-row database scannable instead of
+        # a wall of text. Person photographs are displaced by img_for's default
+        # policy, so only generated/object illustrations appear here.
+        _thumb = img_for(manifest, e["id"], 1)
+        _thumb_td = (
+            f'<td class="db-thumb"><a href="{r}encyclopedia/{esc(e["id"])}.html" '
+            f'tabindex="-1" aria-hidden="true"><img src="{esc(_thumb["path"])}" '
+            f'alt="" loading="lazy"></a></td>'
+            if _thumb else '<td class="db-thumb"></td>')
         rows.append(
             f'<tr data-lanes="{esc(" ".join(e.get("lanes", [])))}" '
             f'data-kind="{esc(e.get("kind", ""))}" '
@@ -7675,6 +7685,7 @@ def build_encyclopedia(enc, data):
             f'data-rec="{esc(_rec)}" '
             f'data-verified="{esc(str(bool(e.get("verified"))).lower())}" '
             f'data-hay="{esc(_hay(e))}">'
+            + _thumb_td +
             f'<td class="db-y">{esc(_fmt_year(e.get("year")))}</td>'
             f'<td><a href="{r}encyclopedia/{esc(e["id"])}.html">{esc(e["title"])}</a></td>'
             f'<td class="db-k">{esc(enc["kinds"].get(e.get("kind", ""), ""))}</td>'
@@ -9077,7 +9088,8 @@ def main():
     for ent in enc["entries"]:
         (edir / f"{ent['id']}.html").write_text(
             build_entry(ent, enc, data, manifest, coverage), encoding="utf-8")
-    (edir / "index.html").write_text(build_encyclopedia(enc, data), encoding="utf-8")
+    (edir / "index.html").write_text(
+        build_encyclopedia(enc, data, manifest), encoding="utf-8")
     tdir = ROOT / "timeline"
     tdir.mkdir(exist_ok=True)
     curated = json.loads((ROOT / "data" / "timeline.json").read_text(encoding="utf-8"))

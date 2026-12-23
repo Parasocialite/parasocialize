@@ -31,6 +31,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import pathlib
 import re
 import sys
@@ -48,9 +49,39 @@ PROMPTS = ROOT / "data" / "simulacrum_prompts.json"
 ENC = ROOT / "data" / "encyclopedia.json"
 MAN = ROOT / "data" / "images.json"
 GEN = ROOT / "img" / "generated"
-COMFY_OUT = pathlib.Path(
+LEGACY_COMFY_OUT = pathlib.Path(
     r"C:\Users\paras\ComfyUI-Installs\ComfyUI (4)\ComfyUI\output")
 BASE = "http://127.0.0.1:8188"
+
+
+def comfy_output_dir():
+    """Where ComfyUI writes SaveImage output.
+
+    Comfy Desktop's install path, port-forwarded instance and output folder
+    move with each install. The running server reports its own
+    `--output-directory` in /system_stats, so ask it first, then try the
+    environment override and the known Desktop/legacy folders.
+    """
+    candidates = []
+    env = os.environ.get("PARASOCIALIZE_COMFY_OUTPUT", "").strip()
+    if env:
+        candidates.append(pathlib.Path(env))
+    try:
+        stats = ga.api("/system_stats")
+        argv = (stats.get("system") or {}).get("argv") or []
+        for i, arg in enumerate(argv):
+            if arg == "--output-directory" and i + 1 < len(argv):
+                candidates.insert(0, pathlib.Path(argv[i + 1]))
+    except Exception:
+        pass
+    candidates.extend([
+        pathlib.Path(r"C:\Users\paras\Videos\Comfy\output"),
+        LEGACY_COMFY_OUT,
+    ])
+    for c in candidates:
+        if c.is_dir():
+            return c
+    return candidates[0]
 STYLE_NOTE = ("GENERATED with FLUX.1-schnell from an agent-written prompt in "
               "data/simulacrum_prompts.json. Author-owned by construction. "
               "Never EXACT. A visible person, animal, clock or lettering is a "
@@ -146,6 +177,8 @@ def main():
         sys.exit(f"ComfyUI is not responding at {BASE}: {exc}. "
                  f"Start it with tools\\comfyui.ps1 first.")
     print(f"ComfyUI up; rendering {len(targets)} frame(s)")
+    out_root = comfy_output_dir()
+    print(f"ComfyUI output directory: {out_root}")
     GEN.mkdir(parents=True, exist_ok=True)
     man = load(MAN, {"items": []})
     made, failed = [], []
@@ -176,7 +209,7 @@ def main():
             print("  timed out")
             failed.append(eid)
             continue
-        local = COMFY_OUT / got.get("subfolder", "") / got["filename"]
+        local = out_root / got.get("subfolder", "") / got["filename"]
         if not local.exists():
             print(f"  rendered but output missing at {local}")
             failed.append(eid)

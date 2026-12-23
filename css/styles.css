@@ -3013,3 +3013,12 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
   filter:grayscale(1) sepia(.22) contrast(.86) brightness(.82);opacity:.9}
 .cr.subdued .cr-thumb img{filter:grayscale(1) sepia(.22) contrast(.86)
   brightness(.82);opacity:.86}
+
+/* the database's small illustration column: entries with a non-person local
+   image get a 64x40 thumbnail so the 266-row index is scannable, not a wall of
+   text. Empty cells hold the column width; mobile hides the column. */
+table.db td.db-thumb{width:86px;padding:6px 8px 6px 12px;vertical-align:middle}
+.db-thumb a{display:block;line-height:0}
+.db-thumb img{display:block;width:64px;height:40px;object-fit:cover;
+  border-radius:5px;border:1px solid var(--line);background:var(--bg2)}
+@media(max-width:560px){table.db td.db-thumb{display:none}}

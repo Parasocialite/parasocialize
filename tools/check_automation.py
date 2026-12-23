@@ -292,6 +292,58 @@ def main() -> int:
     except Exception as ex:
         bad.append(f"topic_hubs.json could not be validated: {str(ex)[:120]}")
 
+    # Visual sourcing queue and curated query table: structure and ids.
+    enc_ids = {e.get("id") for e in
+               (load("encyclopedia.json", {"entries": []}).get("entries") or [])}
+    vq = load("visual_queries.json", {})
+    if vq:
+        try:
+            ve = vq.get("entries")
+            if not isinstance(ve, dict):
+                bad.append("visual_queries.json has no entries object")
+            else:
+                for eid, spec in ve.items():
+                    if eid not in enc_ids:
+                        bad.append(f"visual_queries.json unknown entry {eid!r}")
+                    if not isinstance(spec, dict) or not isinstance(spec.get("queries"), list) \
+                            or not all(isinstance(q, str) and q.strip() for q in spec.get("queries") or []):
+                        bad.append(f"visual_queries.json {eid!r} needs non-empty queries list")
+                    for m in (spec.get("must") or []) if isinstance(spec, dict) else []:
+                        if not isinstance(m, str) or m != m.lower():
+                            bad.append(f"visual_queries.json {eid!r} must terms must be lowercase")
+                            break
+                    for c in (spec.get("categories") or []) if isinstance(spec, dict) else []:
+                        if not isinstance(c, str) or not c.startswith("Category:"):
+                            bad.append(f"visual_queries.json {eid!r} categories must start with Category:")
+                            break
+        except Exception as ex:
+            bad.append(f"visual_queries.json could not be validated: {str(ex)[:120]}")
+    vqu = load("visual_queue.json", {})
+    if vqu:
+        try:
+            qe = vqu.get("entries")
+            if not isinstance(qe, dict):
+                bad.append("visual_queue.json has no entries object")
+            else:
+                for eid, rec in qe.items():
+                    if eid not in enc_ids:
+                        bad.append(f"visual_queue.json unknown entry {eid!r}")
+                    if not isinstance(rec, dict):
+                        bad.append(f"visual_queue.json {eid!r} record is not an object")
+                        continue
+                    for c in rec.get("candidates") or []:
+                        if not isinstance(c, dict):
+                            bad.append(f"visual_queue.json {eid!r} candidate is not an object")
+                            break
+                        if c.get("status") not in ("open", "accepted", "rejected"):
+                            bad.append(f"visual_queue.json {eid!r} bad candidate status {c.get('status')!r}")
+                        if c.get("file") and ".." in pathlib.PurePosixPath(str(c["file"])).parts:
+                            bad.append(f"visual_queue.json {eid!r} candidate path escapes")
+                        if c.get("status") == "accepted" and not c.get("accepted_local"):
+                            bad.append(f"visual_queue.json {eid!r} accepted candidate lacks accepted_local")
+        except Exception as ex:
+            bad.append(f"visual_queue.json could not be validated: {str(ex)[:120]}")
+
     for w in warn:
         print(f"  warn {w}")
     if bad:

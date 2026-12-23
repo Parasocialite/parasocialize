@@ -1,0 +1,3717 @@
+{
+ "_note": "Visual-gap plan and staging queue written by tools/visual_agent.py. Candidate files are staged in research-cache/visual-agent/ (not deployed). `--accept` writes an unchecked record to data/images.json; tools/look.py is the only path to illustrative/exact.",
+ "entries": {
+  "marvel-club": {
+   "entry_title": "Entitled to the adulation of all lesser mortals",
+   "kind": "mechanism",
+   "medium": [
+    "comics"
+   ],
+   "usage": 10,
+   "priority": 23.44,
+   "route": "simulacrum",
+   "queries": [
+    "marvel club",
+    "children comic club awarded"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "queen-for-a-day": {
+   "entry_title": "Registered by the applause meter",
+   "kind": "mechanism",
+   "medium": [
+    "radio"
+   ],
+   "usage": 9,
+   "priority": 21.52,
+   "route": "simulacrum",
+   "queries": [
+    "Registered by the applause meter",
+    "queen for day",
+    "woman misfortune told aloud"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "american-gothic": {
+   "entry_title": "Your face is too well known",
+   "kind": "work",
+   "medium": [
+    "visual_art"
+   ],
+   "usage": 6,
+   "priority": 18.2,
+   "route": "photo",
+   "queries": [
+    "Your face is too well known",
+    "american gothic",
+    "dentist painter sister national"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-league-that-closed": {
+   "entry_title": "The table that carried a club nobody came to",
+   "kind": "event",
+   "medium": [
+    "sport"
+   ],
+   "usage": 10,
+   "priority": 17.82,
+   "route": "photo",
+   "queries": [
+    "league that closed",
+    "twenty clubs left football"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "boybands": {
+   "entry_title": "The boy band",
+   "kind": "work",
+   "medium": [
+    "music"
+   ],
+   "usage": 10,
+   "priority": 17.31,
+   "route": "photo",
+   "queries": [
+    "The boy band",
+    "boybands",
+    "bands assembled market fan"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "sherlock-final-problem": {
+   "entry_title": "The readers who cancelled The Strand",
+   "kind": "event",
+   "medium": [
+    "literature"
+   ],
+   "usage": 7,
+   "priority": 15.42,
+   "route": "photo",
+   "queries": [
+    "Reichenbach Falls",
+    "Sherlock Holmes Strand Magazine",
+    "The readers who cancelled The Strand",
+    "sherlock final problem",
+    "arthur conan doyle killed"
+   ],
+   "candidates": [
+    {
+     "title": "2013-03-29 Suiza 111 - Reichenbachfall (8999197020).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-03-29_Suiza_111_-_Reichenbachfall_(8999197020).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2013-03-29_Suiza_111_-_Reichenbachfall_%288999197020%29.jpg/1920px-2013-03-29_Suiza_111_-_Reichenbachfall_%288999197020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Luiyo",
+     "licence": "CC BY-SA 2.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "Visitando Reichenbachfall <a href=\" http://en.wikipedia.org/wiki/Reichenbachfall \" rel=\"nofollow\">en.wikipedia.org/wiki/Reichenbachfall</a>",
+     "source": "commons-category",
+     "query": "Reichenbach Falls",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:2013-03-29 suiza 111 - reichenbachfall (8999197020).jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/sherlock-final-problem/00_57485e1db231.jpg",
+     "bytes": 803094,
+     "hash": "57485e1db231",
+     "status": "rejected",
+     "note": "landscape building, not a usable falls/object scene"
+    },
+    {
+     "title": "2013-03-29 Suiza 132 - Reichenbachfall (8999179528).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-03-29_Suiza_132_-_Reichenbachfall_(8999179528).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2013-03-29_Suiza_132_-_Reichenbachfall_%288999179528%29.jpg/1920px-2013-03-29_Suiza_132_-_Reichenbachfall_%288999179528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Luiyo",
+     "licence": "CC BY-SA 2.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "Visitando Reichenbachfall <a href=\" http://en.wikipedia.org/wiki/Reichenbachfall \" rel=\"nofollow\">en.wikipedia.org/wiki/Reichenbachfall</a>",
+     "source": "commons-category",
+     "query": "Reichenbach Falls",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:2013-03-29 suiza 132 - reichenbachfall (8999179528).jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/sherlock-final-problem/01_b244f13b434e.jpg",
+     "bytes": 1215874,
+     "hash": "b244f13b434e",
+     "status": "rejected",
+     "note": "no clear match to the entry subject"
+    },
+    {
+     "title": "2013-03-29 Suiza 136 - Reichenbachfall (8997990547).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-03-29_Suiza_136_-_Reichenbachfall_(8997990547).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2013-03-29_Suiza_136_-_Reichenbachfall_%288997990547%29.jpg/1920px-2013-03-29_Suiza_136_-_Reichenbachfall_%288997990547%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Luiyo",
+     "licence": "CC BY-SA 2.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "Visitando Reichenbachfall <a href=\" http://en.wikipedia.org/wiki/Reichenbachfall \" rel=\"nofollow\">en.wikipedia.org/wiki/Reichenbachfall</a>",
+     "source": "commons-category",
+     "query": "Reichenbach Falls",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:2013-03-29 suiza 136 - reichenbachfall (8997990547).jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/sherlock-final-problem/02_34f272009bce.jpg",
+     "bytes": 1179248,
+     "hash": "34f272009bce",
+     "status": "rejected",
+     "note": "no clear match to the entry subject"
+    }
+   ],
+   "status": "staged",
+   "must": [
+    "reichenbach"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:06:59Z"
+  },
+  "amos-n-andy": {
+   "entry_title": "The audience organised against the show",
+   "kind": "work",
+   "medium": [
+    "radio"
+   ],
+   "usage": 7,
+   "priority": 14.33,
+   "route": "photo",
+   "queries": [
+    "The audience organised against the show",
+    "amos n andy",
+    "white broadcasters voiced fictional"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "killing-off": {
+   "entry_title": "The character death",
+   "kind": "mechanism",
+   "medium": [
+    "games"
+   ],
+   "usage": 8,
+   "priority": 13.93,
+   "route": "simulacrum",
+   "queries": [
+    "The character death",
+    "killing off",
+    "killing popular character narrative"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "marilyn-diptych": {
+   "entry_title": "Fifty copies of a face",
+   "kind": "work",
+   "medium": [
+    "visual_art"
+   ],
+   "usage": 7,
+   "priority": 13.87,
+   "route": "photo",
+   "queries": [
+    "Fifty copies of a face",
+    "marilyn diptych",
+    "warhol 1962 double panel"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "howdy-doody": {
+   "entry_title": "Say, kids, what time is it?",
+   "kind": "work",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 7,
+   "priority": 13.64,
+   "route": "photo",
+   "queries": [
+    "Say, kids, what time is it?",
+    "howdy doody",
+    "first television character answered"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "neanderthal-burial": {
+   "entry_title": "The dead kept in the cave",
+   "kind": "work",
+   "medium": [
+    "history"
+   ],
+   "usage": 7,
+   "priority": 13.1,
+   "route": "photo",
+   "queries": [
+    "Neanderthal burial cast",
+    "Shanidar cave burial",
+    "The dead kept in the cave",
+    "neanderthal burial",
+    "neanderthals repeatedly carried dead"
+   ],
+   "candidates": [
+    {
+     "title": "Neanderthal Burial, Cast (42496831584).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Neanderthal_Burial,_Cast_(42496831584).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Neanderthal_Burial%2C_Cast_%2842496831584%29.jpg/1920px-Neanderthal_Burial%2C_Cast_%2842496831584%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Gary Todd from Xinzheng, China",
+     "licence": "CC0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1280,
+     "description": "Israel Museum, Jerusalem, Israel. Complete indexed photo collection at WorldHistoryPics.com",
+     "source": "commons-rest",
+     "query": "Neanderthal burial cast",
+     "score": 13.0,
+     "person_risk": [],
+     "title_low": "file:neanderthal burial, cast (42496831584).jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/neanderthal-burial/00_447c71f7cb9a.jpg",
+     "bytes": 527226,
+     "hash": "447c71f7cb9a",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/neanderthal-burial-447c71f7cb9a.jpg"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "neanderthal"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:05:37Z"
+  },
+  "rocky-horror": {
+   "entry_title": "The audience became the show",
+   "kind": "event",
+   "medium": [
+    "stage",
+    "film"
+   ],
+   "usage": 6,
+   "priority": 12.58,
+   "route": "photo",
+   "queries": [
+    "The audience became the show",
+    "rocky horror",
+    "launched small london stage"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "doxxing": {
+   "entry_title": "Doxxing the person, not the character",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 7,
+   "priority": 12.42,
+   "route": "simulacrum",
+   "queries": [
+    "Doxxing the person, not the character",
+    "doxxing",
+    "jump disliking fictional portrayal"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "grief-extraction": {
+   "entry_title": "Grief as a product surface",
+   "kind": "mechanism",
+   "medium": [
+    "ai"
+   ],
+   "usage": 7,
+   "priority": 12.42,
+   "route": "simulacrum",
+   "queries": [
+    "Grief as a product surface",
+    "grief extraction",
+    "feature requests dead person"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "dickens-miss-havisham": {
+   "entry_title": "Miss Havisham",
+   "kind": "person",
+   "medium": [
+    "literature"
+   ],
+   "usage": 7,
+   "priority": 12.41,
+   "route": "photo",
+   "queries": [
+    "Miss Havisham",
+    "dickens miss havisham",
+    "woman great expectations left"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "saturday-cartoons-top8": {
+   "entry_title": "The NEST letter",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 7,
+   "priority": 12.41,
+   "route": "photo",
+   "queries": [
+    "The NEST letter",
+    "saturday cartoons top8",
+    "child writes magazine telling"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "vtuber": {
+   "entry_title": "The virtual creator",
+   "kind": "mechanism",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 7,
+   "priority": 12.31,
+   "route": "simulacrum",
+   "queries": [
+    "The virtual creator",
+    "vtuber",
+    "performer animated persona persistent"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "got-finale": {
+   "entry_title": "The finale nobody wanted",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 7,
+   "priority": 12.3,
+   "route": "photo",
+   "queries": [
+    "The finale nobody wanted",
+    "got finale",
+    "six million people remain"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-local-anchor": {
+   "entry_title": "The local news anchor",
+   "kind": "mechanism",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 7,
+   "priority": 12.3,
+   "route": "simulacrum",
+   "queries": [
+    "The local news anchor",
+    "local anchor",
+    "person your television your"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "tony-stark": {
+   "entry_title": "The actor and the character",
+   "kind": "event",
+   "medium": [
+    "film"
+   ],
+   "usage": 7,
+   "priority": 12.28,
+   "route": "photo",
+   "queries": [
+    "The actor and the character",
+    "tony stark",
+    "actor persona character persona"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "avengers-endgame": {
+   "entry_title": "The ensemble farewell",
+   "kind": "event",
+   "medium": [
+    "film"
+   ],
+   "usage": 7,
+   "priority": 12.27,
+   "route": "photo",
+   "queries": [
+    "The ensemble farewell",
+    "avengers endgame",
+    "film functioned funeral eleven"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "iglesia-maradoniana": {
+   "entry_title": "After Diego",
+   "kind": "institution",
+   "medium": [
+    "sport"
+   ],
+   "usage": 6,
+   "priority": 12.26,
+   "route": "photo",
+   "queries": [
+    "Iglesia Maradoniana Rosario",
+    "Iglesia Maradoniana",
+    "After Diego",
+    "church founded rosario maradona"
+   ],
+   "candidates": [],
+   "status": "no-match",
+   "must": [
+    "maradoniana"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:05:03Z"
+  },
+  "vertigo": {
+   "entry_title": "Vertigo",
+   "kind": "work",
+   "medium": [
+    "film"
+   ],
+   "usage": 7,
+   "priority": 12.26,
+   "route": "photo",
+   "queries": [
+    "vertigo",
+    "man asked follow woman"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "prince": {
+   "entry_title": "Prince",
+   "kind": "event",
+   "medium": [
+    "music"
+   ],
+   "usage": 7,
+   "priority": 12.15,
+   "route": "photo",
+   "queries": [
+    "prince",
+    "death announced initialism global"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "paleolithic-figures": {
+   "entry_title": "The carved animals",
+   "kind": "work",
+   "medium": [
+    "history"
+   ],
+   "usage": 6,
+   "priority": 11.24,
+   "route": "photo",
+   "queries": [
+    "Vogelherd horse ivory",
+    "Venus of Hohle Fels",
+    "Upper Paleolithic ivory carving",
+    "mammoth ivory figurine",
+    "The carved animals",
+    "paleolithic figures",
+    "upper paleolithic carvers europe"
+   ],
+   "candidates": [
+    {
+     "title": "Statuette of lion. Mammoth ivory, Gravettian, 076870.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Statuette_of_lion._Mammoth_ivory,_Gravettian,_076870.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Statuette_of_lion._Mammoth_ivory%2C_Gravettian%2C_076870.jpg/1920px-Statuette_of_lion._Mammoth_ivory%2C_Gravettian%2C_076870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Zde",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1280,
+     "description": "Statuette of a feline, probably lion. Mammoth ivory, length 21.5 cm. Original. Pavlov (Břeclav District, Czech Republic), Gravettian. Temporary exhibition the Mammoth hunters in the NM Prague, deposited in ArÚ AVČR Brno.",
+     "source": "commons-rest",
+     "query": "mammoth ivory figurine",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:statuette of lion. mammoth ivory, gravettian, 076870.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/paleolithic-figures/00_82ceb34c14e3.jpg",
+     "bytes": 572139,
+     "hash": "82ceb34c14e3",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/paleolithic-figures-82ceb34c14e3.jpg"
+    },
+    {
+     "title": "Buret' ivory figurine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Buret%27_ivory_figurine.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Buret%27_ivory_figurine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Lbova Liudmila Provided under CC BY 4.0 per notice [2]",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1276,
+     "h": 2288,
+     "description": "Buret' ivory figurine",
+     "source": "commons-rest",
+     "query": "mammoth ivory figurine",
+     "score": 12.6,
+     "person_risk": [],
+     "title_low": "file:buret' ivory figurine.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/paleolithic-figures/01_ac208629cfd6.jpg",
+     "bytes": 1143486,
+     "hash": "ac208629cfd6",
+     "status": "rejected",
+     "note": "rods, not a readable animal carving"
+    },
+    {
+     "title": "Male figurine, mammoth ivory, Anthropos, Brno, 187999.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Male_figurine,_mammoth_ivory,_Anthropos,_Brno,_187999.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Male_figurine%2C_mammoth_ivory%2C_Anthropos%2C_Brno%2C_187999.jpg/1920px-Male_figurine%2C_mammoth_ivory%2C_Anthropos%2C_Brno%2C_187999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Zde",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 2880,
+     "description": "Statuette of a male figurine carved in mammoth ivory from the grave Brno II, at the crossroads of Francouzská and Předlácká streets, Brno (Czech Republic). Gravettian. Length of body 13.5 cm, head 6.7 cm. Anthropos Pavilon, Brno.",
+     "source": "commons-rest",
+     "query": "mammoth ivory figurine",
+     "score": 12.6,
+     "person_risk": [],
+     "title_low": "file:male figurine, mammoth ivory, anthropos, brno, 187999.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/paleolithic-figures/02_9147808d338e.jpg",
+     "bytes": 1565485,
+     "hash": "9147808d338e",
+     "status": "rejected",
+     "note": "human figurine is not the carved animals subject"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "ivory"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:05:21Z"
+  },
+  "the-archers": {
+   "entry_title": "The Village That Outlasts Its People",
+   "kind": "work",
+   "medium": [
+    "radio"
+   ],
+   "usage": 4,
+   "priority": 11.12,
+   "route": "photo",
+   "queries": [
+    "The Village That Outlasts Its People",
+    "archers",
+    "archers british radio soap"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "hatsune-miku": {
+   "entry_title": "A voice released with no songs of its own",
+   "kind": "work",
+   "medium": [
+    "music",
+    "technology"
+   ],
+   "usage": 4,
+   "priority": 10.63,
+   "route": "photo",
+   "queries": [
+    "hatsune miku",
+    "hatsune miku vocaloid voicebank"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-atletefan-bond": {
+   "entry_title": "The athlete and the city",
+   "kind": "mechanism",
+   "medium": [
+    "sport"
+   ],
+   "usage": 6,
+   "priority": 10.59,
+   "route": "simulacrum",
+   "queries": [
+    "The athlete and the city",
+    "atletefan bond",
+    "support team athlete bond"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "archive-of-our-own": {
+   "entry_title": "A place of their own for the stories",
+   "kind": "institution",
+   "medium": [
+    "literature",
+    "technology"
+   ],
+   "usage": 4,
+   "priority": 10.57,
+   "route": "photo",
+   "queries": [
+    "archive of our own",
+    "archive our ao3 non"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "sports-identification": {
+   "entry_title": "Identification with a team",
+   "kind": "mechanism",
+   "medium": [
+    "sport"
+   ],
+   "usage": 6,
+   "priority": 10.55,
+   "route": "simulacrum",
+   "queries": [
+    "Identification with a team",
+    "sports identification",
+    "supporting club condition belonging"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "reality-celebrity": {
+   "entry_title": "The reality celebrity",
+   "kind": "person",
+   "medium": [
+    "games"
+   ],
+   "usage": 6,
+   "priority": 10.54,
+   "route": "simulacrum",
+   "queries": [
+    "The reality celebrity",
+    "reality celebrity",
+    "person famous filmed skill"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-transfer": {
+   "entry_title": "The transfer",
+   "kind": "mechanism",
+   "medium": [
+    "sport"
+   ],
+   "usage": 6,
+   "priority": 10.54,
+   "route": "simulacrum",
+   "queries": [
+    "The transfer",
+    "transfer",
+    "player attached years leaves"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "fan-injury": {
+   "entry_title": "The crowd injury",
+   "kind": "event",
+   "medium": [
+    "music"
+   ],
+   "usage": 6,
+   "priority": 10.48,
+   "route": "photo",
+   "queries": [
+    "The crowd injury",
+    "fan injury",
+    "fans injured killed attempting"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "eminem-stan": {
+   "entry_title": "The reply arrived after the bridge",
+   "kind": "work",
+   "medium": [
+    "music"
+   ],
+   "usage": 4,
+   "priority": 10.18,
+   "route": "photo",
+   "queries": [
+    "The reply arrived after the bridge",
+    "eminem stan",
+    "eminem 2000 song stan"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "blues-clues": {
+   "entry_title": "Will you help me?",
+   "kind": "work",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 3,
+   "priority": 9.3,
+   "route": "photo",
+   "queries": [
+    "Will you help me?",
+    "blues clues",
+    "blue clues premiered 1996"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-phone": {
+   "entry_title": "The phone becomes a person",
+   "kind": "event",
+   "medium": [
+    "technology"
+   ],
+   "usage": 5,
+   "priority": 9.18,
+   "route": "photo",
+   "queries": [
+    "Nokia 3310",
+    "mobile phone 2007",
+    "candybar mobile phone",
+    "The phone becomes a person",
+    "phone",
+    "roughly half billion phone"
+   ],
+   "candidates": [
+    {
+     "title": "20251008 155626 T Phone 3 and T Tablet 2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20251008_155626_T_Phone_3_and_T_Tablet_2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/20251008_155626_T_Phone_3_and_T_Tablet_2.jpg/1920px-20251008_155626_T_Phone_3_and_T_Tablet_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "WrS.tm.pl",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "T Phone 3 i T Tablet 2",
+     "source": "commons-rest",
+     "query": "phone",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:20251008 155626 t phone 3 and t tablet 2.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/the-phone/00_dabe4d425da7.jpg",
+     "bytes": 511699,
+     "hash": "dabe4d425da7",
+     "status": "rejected",
+     "note": "modern store display with brand signage"
+    },
+    {
+     "title": "LG Cookie candybar-shaped telephone 2012.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:LG_Cookie_candybar-shaped_telephone_2012.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/LG_Cookie_candybar-shaped_telephone_2012.jpg/1920px-LG_Cookie_candybar-shaped_telephone_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Cookie Nguyen",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "A man holding an L.G. Cookie mobile telephone.",
+     "source": "commons-rest",
+     "query": "candybar mobile phone",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:lg cookie candybar-shaped telephone 2012.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/the-phone/01_dc6878bdf749.jpg",
+     "bytes": 362443,
+     "hash": "dc6878bdf749",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/the-phone-dc6878bdf749.jpg"
+    },
+    {
+     "title": "Nokia ACP-7X UK charger for 3310 phone (top).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nokia_ACP-7X_UK_charger_for_3310_phone_(top).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nokia_ACP-7X_UK_charger_for_3310_phone_%28top%29.jpg/1920px-Nokia_ACP-7X_UK_charger_for_3310_phone_%28top%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Multicherry",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "Nokia ACP-7X charger (underside and socket). Spec: 230v +/- 10%, with UK-compatible mains plug. Supplied for use with Nokia 3310 phone bought in UK in 2001.",
+     "source": "commons-rest",
+     "query": "Nokia 3310",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:nokia acp-7x uk charger for 3310 phone (top).jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/the-phone/02_8f8b11b1a10f.jpg",
+     "bytes": 341590,
+     "hash": "8f8b11b1a10f",
+     "status": "rejected",
+     "note": "only a charger, not a phone"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "phone"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:06:34Z"
+  },
+  "replika-update": {
+   "entry_title": "The morning the update shipped",
+   "kind": "event",
+   "medium": [
+    "ai"
+   ],
+   "usage": 5,
+   "priority": 9.17,
+   "route": "photo",
+   "queries": [
+    "The morning the update shipped",
+    "replika update",
+    "companion platform changes policy"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "grief": {
+   "entry_title": "Grieving a person you never met",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 5,
+   "priority": 9.11,
+   "route": "simulacrum",
+   "queries": [
+    "Grieving a person you never met",
+    "grief",
+    "collective mourning public figure"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "marvel-letters-page": {
+   "entry_title": "The reply that was printed",
+   "kind": "mechanism",
+   "medium": [
+    "comics"
+   ],
+   "usage": 4,
+   "priority": 9.01,
+   "route": "simulacrum",
+   "queries": [
+    "The reply that was printed",
+    "marvel letters page",
+    "1962 stan lee ran"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "edgic": {
+   "entry_title": "The forum that scored the edit",
+   "kind": "mechanism",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 3,
+   "priority": 8.95,
+   "route": "simulacrum",
+   "queries": [
+    "The forum that scored the edit",
+    "edgic",
+    "edgic editing plus logic"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "akb48-handshake": {
+   "entry_title": "Ten seconds and a handshake, with a CD",
+   "kind": "mechanism",
+   "medium": [
+    "music"
+   ],
+   "usage": 3,
+   "priority": 8.91,
+   "route": "simulacrum",
+   "queries": [
+    "akb48 handshake",
+    "akb48 founded 2005 idea"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "characterai": {
+   "entry_title": "Character.AI",
+   "kind": "event",
+   "medium": [
+    "ai"
+   ],
+   "usage": 5,
+   "priority": 8.85,
+   "route": "photo",
+   "queries": [
+    "Character.AI",
+    "characterai",
+    "user created characters scale"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-amateur-hour": {
+   "entry_title": "You within sound of my voice",
+   "kind": "mechanism",
+   "medium": [
+    "radio"
+   ],
+   "usage": 4,
+   "priority": 8.84,
+   "route": "simulacrum",
+   "queries": [
+    "You within sound of my voice",
+    "amateur hour",
+    "gong wheel mailbag turned"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "myspace-top-8": {
+   "entry_title": "Eight slots on the front of the page",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 8.59,
+   "route": "simulacrum",
+   "queries": [
+    "myspace top 8",
+    "myspace launched 2003 profile"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-truman-show": {
+   "entry_title": "The audience is the last wall",
+   "kind": "work",
+   "medium": [
+    "film"
+   ],
+   "usage": 3,
+   "priority": 8.52,
+   "route": "photo",
+   "queries": [
+    "The audience is the last wall",
+    "truman show",
+    "peter weir 1998 film"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "fireside-chats": {
+   "entry_title": "As if he had joined them in their living rooms",
+   "kind": "mechanism",
+   "medium": [
+    "radio"
+   ],
+   "usage": 3,
+   "priority": 8.2,
+   "route": "simulacrum",
+   "queries": [
+    "fireside chats",
+    "franklin roosevelt talked radio"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "betty-crocker": {
+   "entry_title": "Cordially yours, Betty Crocker",
+   "kind": "person",
+   "medium": [
+    "literature",
+    "radio"
+   ],
+   "usage": 3,
+   "priority": 8.17,
+   "route": "photo",
+   "queries": [
+    "Cordially yours, Betty Crocker",
+    "betty crocker",
+    "1921 flour company advertising"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-confessional-booth": {
+   "entry_title": "The confessional that became a convention",
+   "kind": "mechanism",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 3,
+   "priority": 7.88,
+   "route": "simulacrum",
+   "queries": [
+    "The confessional that became a convention",
+    "confessional booth",
+    "1992 mtv real world"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "death-in-family": {
+   "entry_title": "Robin died by 72 votes",
+   "kind": "event",
+   "medium": [
+    "comics"
+   ],
+   "usage": 3,
+   "priority": 7.8,
+   "route": "photo",
+   "queries": [
+    "Robin died by 72 votes",
+    "death in family",
+    "september 1988 batman readers"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-figure-you-buy": {
+   "entry_title": "The figure you buy",
+   "kind": "mechanism",
+   "medium": [
+    "literature",
+    "television_unscripted"
+   ],
+   "usage": 3,
+   "priority": 7.76,
+   "route": "simulacrum",
+   "queries": [
+    "The figure you buy",
+    "figure you buy",
+    "fictional figure whose name"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "casper": {
+   "entry_title": "Not all ghosts are bad",
+   "kind": "work",
+   "medium": [
+    "comics"
+   ],
+   "usage": 3,
+   "priority": 7.4,
+   "route": "photo",
+   "queries": [
+    "Not all ghosts are bad",
+    "casper",
+    "answer four year fear"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "live-commentary": {
+   "entry_title": "Live chat, two-way",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 4,
+   "priority": 7.37,
+   "route": "simulacrum",
+   "queries": [
+    "Live chat, two-way",
+    "live commentary",
+    "live stream visible comment"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "twitch-subs": {
+   "entry_title": "The subscription tier",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 4,
+   "priority": 7.35,
+   "route": "simulacrum",
+   "queries": [
+    "The subscription tier",
+    "twitch subs",
+    "monthly payment buys recognition"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "fan-club": {
+   "entry_title": "The fan club",
+   "kind": "mechanism",
+   "medium": [
+    "literature"
+   ],
+   "usage": 4,
+   "priority": 7.31,
+   "route": "simulacrum",
+   "queries": [
+    "The fan club",
+    "fan club",
+    "formal organisation membership dues"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "podcast-intimacy": {
+   "entry_title": "The podcast as an intimate medium",
+   "kind": "mechanism",
+   "medium": [
+    "music"
+   ],
+   "usage": 4,
+   "priority": 7.22,
+   "route": "simulacrum",
+   "queries": [
+    "broadcast microphone radio studio",
+    "condenser microphone",
+    "studio microphone",
+    "The podcast as an intimate medium",
+    "podcast intimacy",
+    "voice your ear unedited"
+   ],
+   "candidates": [
+    {
+     "title": "Aston Origin large diaphragm condenser microphone.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Aston_Origin_large_diaphragm_condenser_microphone.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Aston_Origin_large_diaphragm_condenser_microphone.jpg/1920px-Aston_Origin_large_diaphragm_condenser_microphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Bizzarle",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1446,
+     "description": "Aston Origin large diaphragm condenser microphone, with pop shield",
+     "source": "commons-rest",
+     "query": "condenser microphone",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:aston origin large diaphragm condenser microphone.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/podcast-intimacy/00_43a59bfa5dd5.jpg",
+     "bytes": 557222,
+     "hash": "43a59bfa5dd5",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/podcast-intimacy-43a59bfa5dd5.jpg"
+    },
+    {
+     "title": "Behringer C-2 Condenser Microphone and cat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Behringer_C-2_Condenser_Microphone_and_cat.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Behringer_C-2_Condenser_Microphone_and_cat.jpg/1920px-Behringer_C-2_Condenser_Microphone_and_cat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Indi Samarajiva",
+     "licence": "CC BY 2.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1275,
+     "description": "Behringer C-2 Condenser Microphone and cat",
+     "source": "commons-rest",
+     "query": "condenser microphone",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:behringer c-2 condenser microphone and cat.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/podcast-intimacy/01_3fb85ae47d98.jpg",
+     "bytes": 301437,
+     "hash": "3fb85ae47d98",
+     "status": "rejected",
+     "note": "cat in frame; not an object-only studio scene"
+    },
+    {
+     "title": "Condenser Microphone with Pop Filter and Reflection Filter.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Condenser_Microphone_with_Pop_Filter_and_Reflection_Filter.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Condenser_Microphone_with_Pop_Filter_and_Reflection_Filter.jpg/1920px-Condenser_Microphone_with_Pop_Filter_and_Reflection_Filter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Tim Sheerman-Chase",
+     "licence": "CC BY 2.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1280,
+     "description": "Condenser Microphone with Pop Filter and Reflection Filter",
+     "source": "commons-rest",
+     "query": "condenser microphone",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:condenser microphone with pop filter and reflection filter.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/podcast-intimacy/02_475bd5385843.jpg",
+     "bytes": 314052,
+     "hash": "475bd5385843",
+     "status": "rejected",
+     "note": "prominent microphone brand mark in frame"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "microphone"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:07:58Z"
+  },
+  "kpop-parasocial-industry": {
+   "entry_title": "The K-pop intimacy economy",
+   "kind": "mechanism",
+   "medium": [
+    "games"
+   ],
+   "usage": 4,
+   "priority": 7.2,
+   "route": "simulacrum",
+   "queries": [
+    "The K-pop intimacy economy",
+    "kpop parasocial industry",
+    "idol apps paid messaging"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "vshojo": {
+   "entry_title": "The talent agency that is not an agency",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 4,
+   "priority": 7.2,
+   "route": "photo",
+   "queries": [
+    "vshojo",
+    "high profile streaming collective"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "creator-on-tv": {
+   "entry_title": "The creator joins the living room",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 4,
+   "priority": 7.19,
+   "route": "photo",
+   "queries": [
+    "The creator joins the living room",
+    "creator on tv",
+    "creator posts viewer comments"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "swatting": {
+   "entry_title": "Swatting",
+   "kind": "mechanism",
+   "medium": [
+    "games"
+   ],
+   "usage": 4,
+   "priority": 7.17,
+   "route": "simulacrum",
+   "queries": [
+    "swatting",
+    "sending false emergency report"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "replika-launch": {
+   "entry_title": "Replika",
+   "kind": "event",
+   "medium": [
+    "ai"
+   ],
+   "usage": 4,
+   "priority": 7.16,
+   "route": "photo",
+   "queries": [
+    "Replika",
+    "replika launch",
+    "subscription companion app avatar"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "youtube-launch": {
+   "entry_title": "YouTube launches",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 4,
+   "priority": 7.15,
+   "route": "photo",
+   "queries": [
+    "YouTube launches",
+    "youtube launch",
+    "uploads become trivially cheap"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "twitch-500m": {
+   "entry_title": "The platform executive and the creator, same stage",
+   "kind": "event",
+   "medium": [
+    "technology"
+   ],
+   "usage": 4,
+   "priority": 7.14,
+   "route": "photo",
+   "queries": [
+    "twitch 500m",
+    "vidsummit 2026 bills dan"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "bieber-effect": {
+   "entry_title": "The Bieber effect",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 4,
+   "priority": 7.12,
+   "route": "photo",
+   "queries": [
+    "The Bieber effect",
+    "bieber effect",
+    "performer media infrastructure becomes"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "first-fans": {
+   "entry_title": "The first fans",
+   "kind": "event",
+   "medium": [
+    "history"
+   ],
+   "usage": 4,
+   "priority": 7.12,
+   "route": "photo",
+   "queries": [
+    "The first fans",
+    "first fans",
+    "first documented fan clubs"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-mourning-merch": {
+   "entry_title": "Grief merchandise",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 4,
+   "priority": 7.1,
+   "route": "simulacrum",
+   "queries": [
+    "Grief merchandise",
+    "mourning merch",
+    "apparel prints objects released"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "webcasting": {
+   "entry_title": "Webcasting",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 4,
+   "priority": 7.1,
+   "route": "photo",
+   "queries": [
+    "webcasting",
+    "streaming video network first"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "twitch-launch": {
+   "entry_title": "Justin.tv becomes Twitch",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 4,
+   "priority": 7.08,
+   "route": "photo",
+   "queries": [
+    "Justin.tv becomes Twitch",
+    "twitch launch",
+    "streaming gets category vocabulary"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "peanuts": {
+   "entry_title": "The strip about unrequited love",
+   "kind": "work",
+   "medium": [
+    "comics"
+   ],
+   "usage": 3,
+   "priority": 7.04,
+   "route": "photo",
+   "queries": [
+    "The strip about unrequited love",
+    "peanuts",
+    "peanuts began october 1950"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "eliza-trio": {
+   "entry_title": "The dialogue programs",
+   "kind": "mechanism",
+   "medium": [
+    "ai"
+   ],
+   "usage": 4,
+   "priority": 7.03,
+   "route": "simulacrum",
+   "queries": [
+    "The dialogue programs",
+    "eliza trio",
+    "eliza parry colby three"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "i-want-you": {
+   "entry_title": "The face he painted for the army was his own",
+   "kind": "work",
+   "medium": [
+    "visual_art"
+   ],
+   "usage": 3,
+   "priority": 6.99,
+   "route": "photo",
+   "queries": [
+    "i want you",
+    "james montgomery flagg drew"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-imaginary-friend": {
+   "entry_title": "Sixty-five percent by seven",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 6.88,
+   "route": "simulacrum",
+   "queries": [
+    "Sixty-five percent by seven",
+    "imaginary friend",
+    "named described character air"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "paid-intimacy": {
+   "entry_title": "Paid intimacy",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 5.75,
+   "route": "simulacrum",
+   "queries": [
+    "paid intimacy",
+    "paid message apps window"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-generation-you-belong-to": {
+   "entry_title": "A cohort nobody in it has met",
+   "kind": "event",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.73,
+   "route": "photo",
+   "queries": [
+    "generation you belong to",
+    "attachment large group defined"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "elvis-hologram": {
+   "entry_title": "Elvis, in a hologram, from Hawaii",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 3,
+   "priority": 5.71,
+   "route": "photo",
+   "queries": [
+    "Elvis, in a hologram, from Hawaii",
+    "elvis hologram",
+    "elvis presley filmed dimensional"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "fan-mail": {
+   "entry_title": "The fan mail department",
+   "kind": "mechanism",
+   "medium": [
+    "literature"
+   ],
+   "usage": 3,
+   "priority": 5.71,
+   "route": "simulacrum",
+   "queries": [
+    "The fan mail department",
+    "fan mail",
+    "physical object opened volume"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "parasocial-problem": {
+   "entry_title": "A glimpse mistaken for access",
+   "kind": "event",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 3,
+   "priority": 5.7,
+   "route": "photo",
+   "queries": [
+    "A glimpse mistaken for access",
+    "parasocial problem",
+    "season reality format global"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "power-rangers-handover": {
+   "entry_title": "The Power Rangers handover",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 3,
+   "priority": 5.6,
+   "route": "photo",
+   "queries": [
+    "The Power Rangers handover",
+    "power rangers handover",
+    "costume put actor audience"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "werther": {
+   "entry_title": "Werther",
+   "kind": "person",
+   "medium": [
+    "literature"
+   ],
+   "usage": 3,
+   "priority": 5.6,
+   "route": "photo",
+   "queries": [
+    "werther",
+    "young man goethe novel"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "diana-funeral": {
+   "entry_title": "The flowers were five feet deep",
+   "kind": "event",
+   "medium": [
+    "history",
+    "television_unscripted"
+   ],
+   "usage": 1,
+   "priority": 5.54,
+   "route": "photo",
+   "queries": [
+    "floral tributes Kensington Palace",
+    "Kensington Palace flowers Diana",
+    "flowers outside Kensington Palace 1997",
+    "The flowers were five feet deep",
+    "diana funeral",
+    "diana princess wales died"
+   ],
+   "candidates": [],
+   "status": "no-match",
+   "must": [
+    "flowers"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:06:44Z"
+  },
+  "the-pile-on": {
+   "entry_title": "The pile-on",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 5.51,
+   "route": "simulacrum",
+   "queries": [
+    "The pile-on",
+    "pile on",
+    "enforcement volume position declared"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "green-shield": {
+   "entry_title": "Green Shield Stamps",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.5,
+   "route": "simulacrum",
+   "queries": [
+    "Green Shield Stamps shop",
+    "Green Shield trading stamps",
+    "Green Shield Stamps catalogue",
+    "Green Shield Stamps",
+    "green shield",
+    "national loyalty scheme britain"
+   ],
+   "candidates": [
+    {
+     "title": "Shop where they distribute Green Shield stamps for the company's advertising supplement (1528291).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_(1528291).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_%281528291%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Geoff Charles",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1736,
+     "h": 1198,
+     "description": "Shop where they distribute Green Shield stamps for the company's advertising supplement",
+     "source": "commons-rest",
+     "query": "Green Shield Stamps shop",
+     "score": 25.8,
+     "person_risk": [],
+     "title_low": "file:shop where they distribute green shield stamps for the company's advertising supplement (1528291).jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/green-shield/00_c6fbf252d0b6.jpg",
+     "bytes": 407505,
+     "hash": "c6fbf252d0b6",
+     "status": "rejected",
+     "note": "people in shop frame; real-person photo displaced from cards"
+    },
+    {
+     "title": "Shop where they distribute Green Shield stamps for the company's advertising supplement (1528292).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_(1528292).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Shop_where_they_distribute_Green_Shield_stamps_for_the_company%27s_advertising_supplement_%281528292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Geoff Charles",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1777,
+     "h": 1199,
+     "description": "Shop where they distribute Green Shield stamps for the company's advertising supplement",
+     "source": "commons-rest",
+     "query": "Green Shield Stamps shop",
+     "score": 25.8,
+     "person_risk": [],
+     "title_low": "file:shop where they distribute green shield stamps for the company's advertising supplement (1528292).jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/green-shield/01_45b009ceefd9.jpg",
+     "bytes": 324113,
+     "hash": "45b009ceefd9",
+     "status": "rejected",
+     "note": "people in shop frame; duplicate variant"
+    }
+   ],
+   "status": "staged",
+   "must": [
+    "green",
+    "shield",
+    "stamp"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:05:46Z"
+  },
+  "pokemon-go-incident": {
+   "entry_title": "The stadium",
+   "kind": "event",
+   "medium": [
+    "games"
+   ],
+   "usage": 3,
+   "priority": 5.49,
+   "route": "photo",
+   "queries": [
+    "The stadium",
+    "pokemon go incident",
+    "game event causes physical"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "second-life": {
+   "entry_title": "Second Life",
+   "kind": "event",
+   "medium": [
+    "technology",
+    "games"
+   ],
+   "usage": 3,
+   "priority": 5.49,
+   "route": "photo",
+   "queries": [
+    "second life",
+    "persistent virtual world avatars"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-priest": {
+   "entry_title": "The priest",
+   "kind": "mechanism",
+   "medium": [
+    "theology"
+   ],
+   "usage": 3,
+   "priority": 5.49,
+   "route": "simulacrum",
+   "queries": [
+    "The priest",
+    "priest",
+    "person hears specifics performs"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "free-trial-bait": {
+   "entry_title": "The free trial",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 5.48,
+   "route": "simulacrum",
+   "queries": [
+    "The free trial",
+    "free trial bait",
+    "relationship competitor offered free"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "shipping": {
+   "entry_title": "Shipping",
+   "kind": "mechanism",
+   "medium": [
+    "games"
+   ],
+   "usage": 3,
+   "priority": 5.48,
+   "route": "simulacrum",
+   "queries": [
+    "shipping",
+    "fans insisting characters together"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "stalker-law": {
+   "entry_title": "The stalker statute",
+   "kind": "case",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.48,
+   "route": "photo",
+   "queries": [
+    "The stalker statute",
+    "stalker law",
+    "anti stalking legislation passed"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-brand-as-character": {
+   "entry_title": "The brand that has a personality",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 5.48,
+   "route": "simulacrum",
+   "queries": [
+    "The brand that has a personality",
+    "brand as character",
+    "corporations given voice face"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "anime-import": {
+   "entry_title": "The anime import boom",
+   "kind": "event",
+   "medium": [
+    "television_scripted",
+    "comics"
+   ],
+   "usage": 3,
+   "priority": 5.47,
+   "route": "photo",
+   "queries": [
+    "The anime import boom",
+    "anime import",
+    "japanese animation comics reach"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "gomer-pyle": {
+   "entry_title": "The sitcom family",
+   "kind": "mechanism",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 3,
+   "priority": 5.47,
+   "route": "simulacrum",
+   "queries": [
+    "The sitcom family",
+    "gomer pyle",
+    "recurring family played cast"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "star-wars-holiday": {
+   "entry_title": "The holiday special",
+   "kind": "work",
+   "medium": [
+    "film"
+   ],
+   "usage": 3,
+   "priority": 5.47,
+   "route": "photo",
+   "queries": [
+    "The holiday special",
+    "star wars holiday",
+    "television film fictional holiday"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-closure-gift": {
+   "entry_title": "The goodwill gesture",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 5.47,
+   "route": "simulacrum",
+   "queries": [
+    "The goodwill gesture",
+    "closure gift",
+    "service ends changes company"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "con-culture": {
+   "entry_title": "Convention culture",
+   "kind": "event",
+   "medium": [
+    "games"
+   ],
+   "usage": 3,
+   "priority": 5.46,
+   "route": "photo",
+   "queries": [
+    "Convention culture",
+    "con culture",
+    "fan conventions permanent global"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-politician": {
+   "entry_title": "The political parasocial",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.46,
+   "route": "simulacrum",
+   "queries": [
+    "The political parasocial",
+    "politician",
+    "support politician structured personal"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "superman-comic": {
+   "entry_title": "The first superhero",
+   "kind": "work",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.45,
+   "route": "photo",
+   "queries": [
+    "The first superhero",
+    "superman comic",
+    "character cannot die printed"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "coffee-card": {
+   "entry_title": "The stamp card",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.44,
+   "route": "simulacrum",
+   "queries": [
+    "The stamp card",
+    "coffee card",
+    "buy nine get tenth"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "transnational-fandom": {
+   "entry_title": "Transnational fandom",
+   "kind": "event",
+   "medium": [
+    "games"
+   ],
+   "usage": 3,
+   "priority": 5.44,
+   "route": "photo",
+   "queries": [
+    "transnational fandom",
+    "fans organising across national"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "airline-miles": {
+   "entry_title": "The distance programme",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.43,
+   "route": "simulacrum",
+   "queries": [
+    "The distance programme",
+    "airline miles",
+    "reward miles accrue against"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-subscription-box": {
+   "entry_title": "The recurring delivery",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.43,
+   "route": "simulacrum",
+   "queries": [
+    "The recurring delivery",
+    "subscription box",
+    "monthly box chosen items"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "star-trek-con": {
+   "entry_title": "The first convention",
+   "kind": "event",
+   "medium": [
+    "games"
+   ],
+   "usage": 3,
+   "priority": 5.41,
+   "route": "photo",
+   "queries": [
+    "The first convention",
+    "star trek con",
+    "fans gather costume hotel"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "forum-culture": {
+   "entry_title": "Forum culture",
+   "kind": "event",
+   "medium": [
+    "technology"
+   ],
+   "usage": 3,
+   "priority": 5.38,
+   "route": "photo",
+   "queries": [
+    "forum culture",
+    "persistent text spaces per"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "film-serial": {
+   "entry_title": "The film serial",
+   "kind": "work",
+   "medium": [
+    "film"
+   ],
+   "usage": 3,
+   "priority": 5.37,
+   "route": "photo",
+   "queries": [
+    "film reel projector",
+    "35mm film reels",
+    "vintage film projector",
+    "The film serial",
+    "film serial",
+    "episodes released instalments ending"
+   ],
+   "candidates": [
+    {
+     "title": "A display full of vintage film projectors and film memorabilia - 0735.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_display_full_of_vintage_film_projectors_and_film_memorabilia_-_0735.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/A_display_full_of_vintage_film_projectors_and_film_memorabilia_-_0735.jpg/1920px-A_display_full_of_vintage_film_projectors_and_film_memorabilia_-_0735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Jorge Royan",
+     "licence": "CC BY-SA 3.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1280,
+     "description": "A display full of vintage film projectors and film memorabilia",
+     "source": "commons-rest",
+     "query": "vintage film projector",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:a display full of vintage film projectors and film memorabilia - 0735.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/film-serial/00_6eb41aa3215d.jpg",
+     "bytes": 635426,
+     "hash": "6eb41aa3215d",
+     "status": "rejected",
+     "note": "cluttered display, modern projectors and labels"
+    },
+    {
+     "title": "Film Reel on an IMAX 15 70 mm Film Projector.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Film_Reel_on_an_IMAX_15_70_mm_Film_Projector.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Film_Reel_on_an_IMAX_15_70_mm_Film_Projector.jpg/1920px-Film_Reel_on_an_IMAX_15_70_mm_Film_Projector.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "DiscoA340",
+     "licence": "CC0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "Film Reel on an IMAX 15 70 mm Film Projector in the Jeu de Paume in Paris, France.",
+     "source": "commons-rest",
+     "query": "film reel projector",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:film reel on an imax 15 70 mm film projector.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/film-serial/01_e0ea0e72c756.jpg",
+     "bytes": 678799,
+     "hash": "e0ea0e72c756",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/film-serial-e0ea0e72c756.jpg"
+    },
+    {
+     "title": "The Odyssey (2026 film) IMAX 70 mm film reels.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Odyssey_(2026_film)_IMAX_70_mm_film_reels.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Odyssey_%282026_film%29_IMAX_70_mm_film_reels.jpg/1920px-The_Odyssey_%282026_film%29_IMAX_70_mm_film_reels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "WMrapids",
+     "licence": "CC0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "The Odyssey IMAX 70 mm film reels at a Celebration Cinema",
+     "source": "commons-rest",
+     "query": "film reel projector",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:the odyssey (2026 film) imax 70 mm film reels.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/film-serial/02_6527731b7fcb.jpg",
+     "bytes": 756598,
+     "hash": "6527731b7fcb",
+     "status": "rejected",
+     "note": "modern film reels for a 2026 release, not the serial era"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "film"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:07:13Z"
+  },
+  "teen-idols": {
+   "entry_title": "The manufactured teen idol",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 3,
+   "priority": 5.36,
+   "route": "simulacrum",
+   "queries": [
+    "The manufactured teen idol",
+    "teen idols",
+    "label songwriter image assembled"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "guru-disciple": {
+   "entry_title": "Think of nothing but the guru",
+   "kind": "mechanism",
+   "medium": [
+    "theology"
+   ],
+   "usage": 0,
+   "priority": 5.06,
+   "route": "simulacrum",
+   "queries": [
+    "Think of nothing but the guru",
+    "guru disciple",
+    "guru devotion asks disciple"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "unreliable-narrator": {
+   "entry_title": "The voice you distrust",
+   "kind": "term",
+   "medium": [
+    "literature"
+   ],
+   "usage": 0,
+   "priority": 4.18,
+   "route": "simulacrum",
+   "queries": [
+    "The voice you distrust",
+    "unreliable narrator",
+    "wayne booth coined unreliable"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "lisztomania": {
+   "entry_title": "A glass or a handkerchief he had used",
+   "kind": "event",
+   "medium": [
+    "music",
+    "history"
+   ],
+   "usage": 0,
+   "priority": 4.09,
+   "route": "photo",
+   "queries": [
+    "lisztomania",
+    "beatlemania lisztomania franz liszt"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "digital-orphans": {
+   "entry_title": "Digital orphans",
+   "kind": "term",
+   "medium": [
+    "ai"
+   ],
+   "usage": 2,
+   "priority": 3.78,
+   "route": "simulacrum",
+   "queries": [
+    "digital orphans",
+    "problem personal data held"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "neighbours-finale": {
+   "entry_title": "The finale that moved the schedule",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 2,
+   "priority": 3.74,
+   "route": "photo",
+   "queries": [
+    "The finale that moved the schedule",
+    "neighbours finale",
+    "soap opera ends decades"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "mash-finale": {
+   "entry_title": "M*A*S*H",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 2,
+   "priority": 3.73,
+   "route": "photo",
+   "queries": [
+    "M*A*S*H",
+    "mash finale",
+    "twenty eight million people"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "soap-finale-study": {
+   "entry_title": "The finale study",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 2,
+   "priority": 3.7,
+   "route": "simulacrum",
+   "queries": [
+    "The finale study",
+    "soap finale study",
+    "academic work measuring grief"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "lindomania": {
+   "entry_title": "The Swedish Nightingale and the $225 ticket",
+   "kind": "event",
+   "medium": [
+    "music",
+    "history"
+   ],
+   "usage": 0,
+   "priority": 3.62,
+   "route": "photo",
+   "queries": [
+    "lindomania",
+    "barnum brought swedish soprano"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "sasaeng": {
+   "entry_title": "The sasaeng",
+   "kind": "term",
+   "medium": [
+    "games"
+   ],
+   "usage": 1,
+   "priority": 2.3,
+   "route": "simulacrum",
+   "queries": [
+    "The sasaeng",
+    "sasaeng",
+    "fan whose attachment become"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "soap-opera": {
+   "entry_title": "The soap opera",
+   "kind": "work",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 1,
+   "priority": 2.29,
+   "route": "photo",
+   "queries": [
+    "1950s television set",
+    "vintage television set living room",
+    "console television set",
+    "The soap opera",
+    "soap opera",
+    "form built almost entirely"
+   ],
+   "candidates": [
+    {
+     "title": "19\" Crosley television set with NES.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:19%22_Crosley_television_set_with_NES.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/19%22_Crosley_television_set_with_NES.jpg/1920px-19%22_Crosley_television_set_with_NES.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Norfolk757man",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1536,
+     "description": "19\" Crosley television set \"T1905 WA01\" with Nintendo Entertainment System console on top",
+     "source": "commons-rest",
+     "query": "console television set",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:19\" crosley television set with nes.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/soap-opera/00_bf9cd4238220.jpg",
+     "bytes": 439591,
+     "hash": "bf9cd4238220",
+     "status": "rejected",
+     "note": "modern flat CRT with game console, wrong period"
+    },
+    {
+     "title": "Marconi 709, Baird T-23, and Baird T-18C at the Early Television Museum June 2022.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Marconi_709,_Baird_T-23,_and_Baird_T-18C_at_the_Early_Television_Museum_June_2022.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Marconi_709%2C_Baird_T-23%2C_and_Baird_T-18C_at_the_Early_Television_Museum_June_2022.jpg/1920px-Marconi_709%2C_Baird_T-23%2C_and_Baird_T-18C_at_the_Early_Television_Museum_June_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "DogsRNice",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1280,
+     "description": "British television sets from the 30s",
+     "source": "commons-rest",
+     "query": "console television set",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:marconi 709, baird t-23, and baird t-18c at the early television museum june 2022.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/soap-opera/01_c6674a6a93cc.jpg",
+     "bytes": 589300,
+     "hash": "c6674a6a93cc",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/soap-opera-c6674a6a93cc.jpg"
+    },
+    {
+     "title": "Vintage Wood Television Savings Bank, Likely Handcrafted, Measures 7-3-8 Inches Tall (15388600058).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Vintage_Wood_Television_Savings_Bank,_Likely_Handcrafted,_Measures_7-3-8_Inches_Tall_(15388600058).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Vintage_Wood_Television_Savings_Bank%2C_Likely_Handcrafted%2C_Measures_7-3-8_Inches_Tall_%2815388600058%29.jpg/1920px-Vintage_Wood_Television_Savings_Bank%2C_Likely_Handcrafted%2C_Measures_7-3-8_Inches_Tall_%2815388600058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Joe Haupt from USA",
+     "licence": "CC BY-SA 2.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 2568,
+     "description": "Vintage Wood Television Savings Bank, Likely Handcrafted, Measures 7-3/8 Inches Tall",
+     "source": "commons-rest",
+     "query": "console television set",
+     "score": 12.6,
+     "person_risk": [],
+     "title_low": "file:vintage wood television savings bank, likely handcrafted, measures 7-3-8 inches tall (15388600058).jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/soap-opera/02_4539b42b0383.jpg",
+     "bytes": 721172,
+     "hash": "4539b42b0383",
+     "status": "rejected",
+     "note": "novelty wooden bank, not a working set"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "television"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:07:44Z"
+  },
+  "quarterly-audit": {
+   "entry_title": "The quarterly audit",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 1,
+   "priority": 2.23,
+   "route": "simulacrum",
+   "queries": [
+    "The quarterly audit",
+    "quarterly audit",
+    "intervention site yourself nobody"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "attention-economy": {
+   "entry_title": "The attention economy",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 1,
+   "priority": 2.19,
+   "route": "simulacrum",
+   "queries": [
+    "The attention economy",
+    "attention economy",
+    "shift selling things selling"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "transparasocial": {
+   "entry_title": "Transparasocial interaction",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 1,
+   "priority": 2.18,
+   "route": "simulacrum",
+   "queries": [
+    "Transparasocial interaction",
+    "transparasocial",
+    "1990s extension live people"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "sasaeng-culture": {
+   "entry_title": "Sasaeng culture",
+   "kind": "term",
+   "medium": [
+    "games"
+   ],
+   "usage": 1,
+   "priority": 2.09,
+   "route": "simulacrum",
+   "queries": [
+    "sasaeng culture",
+    "organised commercialised intrusion tracking"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "psr-research-begins": {
+   "entry_title": "Parasocial research on creators begins",
+   "kind": "study",
+   "medium": [
+    "television_unscripted"
+   ],
+   "usage": 1,
+   "priority": 2.08,
+   "route": "simulacrum",
+   "queries": [
+    "Parasocial research on creators begins",
+    "psr research begins",
+    "wave studies measuring parasocial"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "tv-cliffhanger-season": {
+   "entry_title": "The season finale",
+   "kind": "mechanism",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 1,
+   "priority": 2.08,
+   "route": "simulacrum",
+   "queries": [
+    "The season finale",
+    "tv cliffhanger season",
+    "stories resolve fixed date"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "mourn-a-person-you-met": {
+   "entry_title": "Mourning a person you met",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 1,
+   "priority": 2.05,
+   "route": "simulacrum",
+   "queries": [
+    "Mourning a person you met",
+    "mourn person you met",
+    "working vocabulary grief public"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "radio-serials": {
+   "entry_title": "Radio and the soap",
+   "kind": "work",
+   "medium": [
+    "radio"
+   ],
+   "usage": 1,
+   "priority": 1.94,
+   "route": "photo",
+   "queries": [
+    "1930s radio receiver",
+    "cathedral radio",
+    "vintage console radio",
+    "Radio and the soap",
+    "radio serials",
+    "broadcast drama fixed daily"
+   ],
+   "candidates": [
+    {
+     "title": "David Jones' entry of a radio float in a procession, c. 1930s, by Sam Hood (6960878263).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:David_Jones%27_entry_of_a_radio_float_in_a_procession,_c._1930s,_by_Sam_Hood_(6960878263).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/David_Jones%27_entry_of_a_radio_float_in_a_procession%2C_c._1930s%2C_by_Sam_Hood_%286960878263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Sam Hood",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1400,
+     "h": 1065,
+     "description": "David Jones' entry of a radio float in a procession. From Hood Collection part II : [Radio stations and broadcasting, including equipment, radio studios and Amalgamated Wireless (AWA), also some motion picture equipment and use of microphones], State Library of New South Wales https://collection.sl.",
+     "source": "commons-rest",
+     "query": "1930s radio receiver",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:david jones' entry of a radio float in a procession, c. 1930s, by sam hood (6960878263).jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/radio-serials/00_60273edc083c.jpg",
+     "bytes": 260689,
+     "hash": "60273edc083c",
+     "status": "rejected",
+     "note": "people in procession float, not the radio object"
+    },
+    {
+     "title": "Flint Radio Co 1930s radios - raw.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Flint_Radio_Co_1930s_radios_-_raw.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flint_Radio_Co_1930s_radios_-_raw.jpg/1920px-Flint_Radio_Co_1930s_radios_-_raw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Joe Mabel",
+     "licence": "CC BY-SA 3.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1440,
+     "description": "Two 1930s Flint Radio Company radios with decorative grilles. Photographed at Shoreline Historical Museum, Shoreline, Washington.",
+     "source": "commons-rest",
+     "query": "1930s radio receiver",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:flint radio co 1930s radios - raw.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/radio-serials/01_03cebd599d6d.jpg",
+     "bytes": 638212,
+     "hash": "03cebd599d6d",
+     "status": "rejected",
+     "note": "raw duplicate of accepted frame"
+    },
+    {
+     "title": "Flint Radio Co 1930s radios.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Flint_Radio_Co_1930s_radios.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flint_Radio_Co_1930s_radios.jpg/1920px-Flint_Radio_Co_1930s_radios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Joe Mabel",
+     "licence": "CC BY-SA 3.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1075,
+     "description": "Two 1930s Flint Radio Company radios with decorative grilles. Photographed at Shoreline Historical Museum, Shoreline, Washington.",
+     "source": "commons-rest",
+     "query": "1930s radio receiver",
+     "score": 14.6,
+     "person_risk": [],
+     "title_low": "file:flint radio co 1930s radios.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/radio-serials/02_67b879d280fd.jpg",
+     "bytes": 447731,
+     "hash": "67b879d280fd",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/radio-serials-67b879d280fd.jpg"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "radio"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:07:30Z"
+  },
+  "the-two-mothers": {
+   "entry_title": "The mother that fed and the mother that held",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 1.05,
+   "route": "simulacrum",
+   "queries": [
+    "two mothers",
+    "infant rhesus monkeys given"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-nicene-creed": {
+   "entry_title": "A creed held rather than a god addressed",
+   "kind": "work",
+   "medium": [
+    "theology"
+   ],
+   "usage": 0,
+   "priority": 0.76,
+   "route": "photo",
+   "queries": [
+    "Rylands Nicene Creed papyrus",
+    "Nicene Creed manuscript",
+    "nicene creed",
+    "statement belief settled council"
+   ],
+   "candidates": [
+    {
+     "title": "Commemorating 1600 years from Nicene Creed in Australia (1925).png",
+     "page": "https://commons.wikimedia.org/wiki/File:Commemorating_1600_years_from_Nicene_Creed_in_Australia_(1925).png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Commemorating_1600_years_from_Nicene_Creed_in_Australia_%281925%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Newspaper \"The Chronicle\"",
+     "licence": "Public domain",
+     "mime": "image/png",
+     "w": 1663,
+     "h": 850,
+     "description": "It is 1.600 years since the Council of Nicaea adopted what is known as the Nicene Creed, and the anniversary was commemorated in St. James's Church, Sydney, by the Primate of Australia and the heads of the Eastern Churches. From left to right — Dr. Wright (Archbishop of Sydney), Mr. A. Wright, Chris",
+     "source": "commons-rest",
+     "query": "nicene creed",
+     "score": 19.2,
+     "person_risk": [],
+     "title_low": "file:commemorating 1600 years from nicene creed in australia (1925).png",
+     "n": 0,
+     "file": "research-cache/visual-agent/the-nicene-creed/00_907895838a37.png",
+     "bytes": 1118809,
+     "hash": "907895838a37",
+     "status": "rejected",
+     "note": "group of bishops is a real-person photo and a 1925 commemoration, not the creed manuscript"
+    },
+    {
+     "title": "Rylands Nicene Creed papyrus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rylands_Nicene_Creed_papyrus.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Rylands_Nicene_Creed_papyrus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "Council of Nicea",
+     "licence": "Public domain",
+     "mime": "image/jpeg",
+     "w": 1318,
+     "h": 1536,
+     "description": "Oldest extant copy of Nicene Creed",
+     "source": "commons-rest",
+     "query": "Rylands Nicene Creed papyrus",
+     "score": 19.0,
+     "person_risk": [],
+     "title_low": "file:rylands nicene creed papyrus.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/the-nicene-creed/01_b22e8f182c39.jpg",
+     "bytes": 759585,
+     "hash": "b22e8f182c39",
+     "status": "accepted",
+     "note": "",
+     "accepted_local": "img/editorial/the-nicene-creed-b22e8f182c39.jpg"
+    }
+   ],
+   "status": "accepted",
+   "must": [
+    "nicene",
+    "creed"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:05:29Z"
+  },
+  "the-answered-machine": {
+   "entry_title": "The machine that answered back",
+   "kind": "work",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.71,
+   "route": "photo",
+   "queries": [
+    "telephone answering machine",
+    "cassette answering machine",
+    "answering machine device",
+    "The machine that answered back",
+    "answered machine",
+    "answering machine object agency"
+   ],
+   "candidates": [
+    {
+     "title": "Telia Respit 15 Swedish answering machine produced in June 2005.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Telia_Respit_15_Swedish_answering_machine_produced_in_June_2005.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Telia_Respit_15_Swedish_answering_machine_produced_in_June_2005.jpg/1920px-Telia_Respit_15_Swedish_answering_machine_produced_in_June_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "R. Henrik Nilsson",
+     "licence": "CC BY 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1183,
+     "description": "Swedish answering machine Telia Respit 15, produced in June 2005. Ca 8*8*8 cm and 351 gr. Serial number 13990.",
+     "source": "commons-rest",
+     "query": "answered machine",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:telia respit 15 swedish answering machine produced in june 2005.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/the-answered-machine/00_b121dbe947c0.jpg",
+     "bytes": 546358,
+     "hash": "b121dbe947c0",
+     "status": "open",
+     "note": ""
+    },
+    {
+     "title": "The Answering Machine (2026) Filmstill 01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Answering_Machine_(2026)_Filmstill_01.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Answering_Machine_%282026%29_Filmstill_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "José Cortés Opera",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1600,
+     "h": 900,
+     "description": "Filmstill aus dem deutschen Spielfilm The Answering Machine (2026) Regie, José Cortés, Kamera: Dennis Lubig und Martin Kauztsch",
+     "source": "commons-rest",
+     "query": "answered machine",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:the answering machine (2026) filmstill 01.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/the-answered-machine/01_ddcf2eab26c1.jpg",
+     "bytes": 107009,
+     "hash": "ddcf2eab26c1",
+     "status": "open",
+     "note": ""
+    },
+    {
+     "title": "The Answering Machine (2026) Filmstill 02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Answering_Machine_(2026)_Filmstill_02.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Answering_Machine_%282026%29_Filmstill_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "José Cortés Opera",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1600,
+     "h": 900,
+     "description": "Filmstill aus dem deutschen Spielfilm The Answering Machine (2026) Regie, José Cortés, Kamera: Dennis Lubig und Martin Kauztsch",
+     "source": "commons-rest",
+     "query": "answered machine",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:the answering machine (2026) filmstill 02.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/the-answered-machine/02_df18c3e39e18.jpg",
+     "bytes": 136097,
+     "hash": "df18c3e39e18",
+     "status": "open",
+     "note": ""
+    },
+    {
+     "title": "The Answering Machine (2026) Filmstill 03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Answering_Machine_(2026)_Filmstill_03.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_Answering_Machine_%282026%29_Filmstill_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "author": "José Cortés Opera",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1600,
+     "h": 900,
+     "description": "Filmstill aus dem deutschen Spielfilm The Answering Machine (2026) Regie, José Cortés, Kamera: Dennis Lubig und Martin Kauztsch",
+     "source": "commons-rest",
+     "query": "answered machine",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:the answering machine (2026) filmstill 03.jpg",
+     "n": 3,
+     "file": "research-cache/visual-agent/the-answered-machine/03_fdf44761183b.jpg",
+     "bytes": 64294,
+     "hash": "fdf44761183b",
+     "status": "open",
+     "note": ""
+    }
+   ],
+   "status": "staged",
+   "must": [
+    "answering",
+    "machine"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:28:25Z",
+   "categories": [
+    "Category:Answering machines"
+   ]
+  },
+  "crossover": {
+   "entry_title": "The people who are supposed to be reachable",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.66,
+   "route": "simulacrum",
+   "queries": [
+    "crossover",
+    "attachment somebody supposed feelings"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-many-to-many": {
+   "entry_title": "The finding that the satisfaction is not in the show",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.66,
+   "route": "simulacrum",
+   "queries": [
+    "many to many",
+    "across several decades television"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "keep-it-or-lose-it": {
+   "entry_title": "Envy, relief, and the two feelings at once",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.64,
+   "route": "simulacrum",
+   "queries": [
+    "keep it or lose it",
+    "envy object attachment simultaneous"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-transfer-window": {
+   "entry_title": "The window that structures the year",
+   "kind": "event",
+   "medium": [
+    "sport"
+   ],
+   "usage": 0,
+   "priority": 0.63,
+   "route": "photo",
+   "queries": [
+    "The window that structures the year",
+    "transfer window",
+    "defined period player change"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "saturday-mornings": {
+   "entry_title": "Saturday morning cartoons",
+   "kind": "event",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 0,
+   "priority": 0.61,
+   "route": "photo",
+   "queries": [
+    "Saturday morning cartoons",
+    "saturday mornings",
+    "scheduled block fixed slot"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "parasocial-interaction": {
+   "entry_title": "Parasocial interaction",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.59,
+   "route": "simulacrum",
+   "queries": [
+    "parasocial interaction",
+    "name itself coined describe"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "parasocial-persuasion": {
+   "entry_title": "Parasocial persuasion",
+   "kind": "term",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.58,
+   "route": "simulacrum",
+   "queries": [
+    "parasocial persuasion",
+    "using sided bond move"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "clerks-beat-algorithms": {
+   "entry_title": "Clerks beat algorithms",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.56,
+   "route": "simulacrum",
+   "queries": [
+    "clerks beat algorithms",
+    "difference between known somebody"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "rubin-loneliness": {
+   "entry_title": "Loneliness and local television news",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.56,
+   "route": "simulacrum",
+   "queries": [
+    "Loneliness and local television news",
+    "rubin loneliness",
+    "long running body work"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "loyalty-counter": {
+   "entry_title": "The loyalty counter",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.55,
+   "route": "simulacrum",
+   "queries": [
+    "The loyalty counter",
+    "loyalty counter",
+    "points tiers anniversary date"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "macy": {
+   "entry_title": "The Macy's counter",
+   "kind": "person",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.54,
+   "route": "photo",
+   "queries": [
+    "The Macy's counter",
+    "macy",
+    "sales clerk remembered recommendation"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "parasocial-diagnosis": {
+   "entry_title": "Parasocial interaction disorder",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.54,
+   "route": "simulacrum",
+   "queries": [
+    "Parasocial interaction disorder",
+    "parasocial diagnosis",
+    "clinical name case sided"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "who-holds-the-dream": {
+   "entry_title": "Who holds the dream",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.53,
+   "route": "simulacrum",
+   "queries": [
+    "Who holds the dream",
+    "who holds dream",
+    "standing question site whenever"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "eudaimonia": {
+   "entry_title": "Is it good for you?",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.52,
+   "route": "simulacrum",
+   "queries": [
+    "Is it good for you?",
+    "eudaimonia",
+    "question underneath reason clinical"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "gazing-at-celebrities": {
+   "entry_title": "Gazing at celebrities",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.51,
+   "route": "simulacrum",
+   "queries": [
+    "gazing at celebrities",
+    "early frames attraction media"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "will-and-want": {
+   "entry_title": "Wishful thinking",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.51,
+   "route": "simulacrum",
+   "queries": [
+    "Wishful thinking",
+    "will and want",
+    "long standing explanation parasocial"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "macy-paradox": {
+   "entry_title": "The counter sits between",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.49,
+   "route": "simulacrum",
+   "queries": [
+    "The counter sits between",
+    "macy paradox",
+    "person knows person profits"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "scale-change": {
+   "entry_title": "The same feeling, larger",
+   "kind": "term",
+   "medium": [
+    "ai"
+   ],
+   "usage": 0,
+   "priority": 0.49,
+   "route": "simulacrum",
+   "queries": [
+    "The same feeling, larger",
+    "scale change",
+    "nothing bond scale persistence"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-fanfic-writer": {
+   "entry_title": "The one who writes back",
+   "kind": "person",
+   "medium": [
+    "literature",
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.45,
+   "route": "simulacrum",
+   "queries": [
+    "The one who writes back",
+    "fanfic writer",
+    "person answers canon register"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "mystical-union": {
+   "entry_title": "Mystical union",
+   "kind": "term",
+   "medium": [
+    "theology"
+   ],
+   "usage": 0,
+   "priority": 0.42,
+   "route": "simulacrum",
+   "queries": [
+    "mystical union",
+    "doctrine human however imperfectly"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "peak-tv": {
+   "entry_title": "Peak TV and the parasocial bargain",
+   "kind": "term",
+   "medium": [
+    "television_scripted"
+   ],
+   "usage": 0,
+   "priority": 0.42,
+   "route": "simulacrum",
+   "queries": [
+    "Peak TV and the parasocial bargain",
+    "peak tv",
+    "prestige television sustained parasocial"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-neighbour": {
+   "entry_title": "The neighbour",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.42,
+   "route": "simulacrum",
+   "queries": [
+    "The neighbour",
+    "neighbour",
+    "someone whose kitchen light"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "celebrity-endorsement-fatigue": {
+   "entry_title": "The failing endorsement",
+   "kind": "study",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.4,
+   "route": "simulacrum",
+   "queries": [
+    "The failing endorsement",
+    "celebrity endorsement fatigue",
+    "evidence value celebrity endorsement"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "gamergate": {
+   "entry_title": "Gamergate",
+   "kind": "event",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.4,
+   "route": "photo",
+   "queries": [
+    "gamergate",
+    "coordinated harassment women games"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "parasocial-consent": {
+   "entry_title": "Consent in one-sided attachment",
+   "kind": "term",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.39,
+   "route": "simulacrum",
+   "queries": [
+    "Consent in one-sided attachment",
+    "parasocial consent",
+    "whether bond somebody know"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "ratio": {
+   "entry_title": "The ratio",
+   "kind": "mechanism",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.38,
+   "route": "simulacrum",
+   "queries": [
+    "The ratio",
+    "ratio",
+    "mass coordinated response metric"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-litigation-year": {
+   "entry_title": "The year of the lawsuits",
+   "kind": "case",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.38,
+   "route": "photo",
+   "queries": [
+    "The year of the lawsuits",
+    "litigation year",
+    "wave cases against companion"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-uncanny-corridor": {
+   "entry_title": "The uncanny corridor of companionship",
+   "kind": "term",
+   "medium": [
+    "ai"
+   ],
+   "usage": 0,
+   "priority": 0.38,
+   "route": "simulacrum",
+   "queries": [
+    "The uncanny corridor of companionship",
+    "uncanny corridor",
+    "unsettling quality humanlike thing"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "beatlesmania": {
+   "entry_title": "Beatlesmania",
+   "kind": "event",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.37,
+   "route": "photo",
+   "queries": [
+    "beatlesmania",
+    "global mass hysteria documented"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "fandom-doxxing": {
+   "entry_title": "The character is not the person",
+   "kind": "term",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.37,
+   "route": "simulacrum",
+   "queries": [
+    "The character is not the person",
+    "fandom doxxing",
+    "pattern locating publishing private"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "protagonist-parasocial": {
+   "entry_title": "The protagonist is a parasocial object",
+   "kind": "term",
+   "medium": [
+    "film"
+   ],
+   "usage": 0,
+   "priority": 0.37,
+   "route": "simulacrum",
+   "queries": [
+    "The protagonist is a parasocial object",
+    "protagonist parasocial",
+    "first person film subjective"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "cancelling": {
+   "entry_title": "Cancelling",
+   "kind": "term",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.34,
+   "route": "simulacrum",
+   "queries": [
+    "cancelling",
+    "organised refusal engage person"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "loyalty-dark-pattern": {
+   "entry_title": "The dark pattern in the loyalty card",
+   "kind": "term",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.34,
+   "route": "simulacrum",
+   "queries": [
+    "loyalty dark pattern",
+    "exploiting sunk cost earned"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-church-of-john-baptist-cambridge": {
+   "entry_title": "St John the Baptist, Church of the Sepulchre, Cambridge",
+   "kind": "institution",
+   "medium": [
+    "theology"
+   ],
+   "usage": 0,
+   "priority": 0.34,
+   "route": "photo",
+   "queries": [
+    "St John the Baptist Church Cambridge",
+    "St John the Baptist Cambridge church",
+    "church of john baptist cambridge",
+    "parish church kempe attended"
+   ],
+   "candidates": [],
+   "status": "no-match",
+   "must": [
+    "john",
+    "baptist",
+    "cambridge"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:04:57Z"
+  },
+  "the-landlord": {
+   "entry_title": "The landlord",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.34,
+   "route": "simulacrum",
+   "queries": [
+    "The landlord",
+    "landlord",
+    "named individual access your"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "candidacy-and-charisma": {
+   "entry_title": "Charisma as a measurable asset",
+   "kind": "study",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.32,
+   "route": "simulacrum",
+   "queries": [
+    "Charisma as a measurable asset",
+    "candidacy and charisma",
+    "research political candidates reliably"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "comic-strip": {
+   "entry_title": "The comic strip",
+   "kind": "work",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.32,
+   "route": "photo",
+   "queries": [
+    "The comic strip",
+    "comic strip",
+    "recurring cast characters fixed"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "sinatra-bobby-soxers": {
+   "entry_title": "The bobby-soxers",
+   "kind": "event",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.32,
+   "route": "photo",
+   "queries": [
+    "The bobby-soxers",
+    "sinatra bobby soxers",
+    "teenagers organised public letterpress"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "stadium-residency": {
+   "entry_title": "The residency",
+   "kind": "event",
+   "medium": [
+    "games"
+   ],
+   "usage": 0,
+   "priority": 0.32,
+   "route": "photo",
+   "queries": [
+    "The residency",
+    "stadium residency",
+    "single artist booking stadium"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "trading-stamps": {
+   "entry_title": "The trading stamp",
+   "kind": "mechanism",
+   "medium": [
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.31,
+   "route": "simulacrum",
+   "queries": [
+    "trading stamps card",
+    "trading stamp booklet",
+    "S&H Green Stamps",
+    "The trading stamp",
+    "trading stamps",
+    "loyalty scheme paper coupon"
+   ],
+   "candidates": [
+    {
+     "title": "BQ trading stamps (5 liter), Winschoten (2022) 02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:BQ_trading_stamps_(5_liter),_Winschoten_(2022)_02.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BQ_trading_stamps_%285_liter%29%2C_Winschoten_%282022%29_02.jpg/1920px-BQ_trading_stamps_%285_liter%29%2C_Winschoten_%282022%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1080,
+     "description": "Antiquated trading stamps issued over a decade before they were photographed, that are located in the Groninger city of Winschoten, Oldambt.",
+     "source": "commons-rest",
+     "query": "The trading stamp",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:bq trading stamps (5 liter), winschoten (2022) 02.jpg",
+     "n": 0,
+     "file": "research-cache/visual-agent/trading-stamps/00_136840197295.jpg",
+     "bytes": 596668,
+     "hash": "136840197295",
+     "status": "open",
+     "note": ""
+    },
+    {
+     "title": "Daniël Courtier trading stamp, Hillegersberg, Rotterdam (2021) 02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dani%C3%ABl_Courtier_trading_stamp,_Hillegersberg,_Rotterdam_(2021)_02.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_02.jpg/1920px-Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1081,
+     "description": "Trading stamps issued for Daniël Courtier products, that are located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
+     "source": "commons-rest",
+     "query": "The trading stamp",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:daniël courtier trading stamp, hillegersberg, rotterdam (2021) 02.jpg",
+     "n": 1,
+     "file": "research-cache/visual-agent/trading-stamps/01_a0ef737be275.jpg",
+     "bytes": 667596,
+     "hash": "a0ef737be275",
+     "status": "open",
+     "note": ""
+    },
+    {
+     "title": "Daniël Courtier trading stamp, Hillegersberg, Rotterdam (2021) 03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dani%C3%ABl_Courtier_trading_stamp,_Hillegersberg,_Rotterdam_(2021)_03.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_03.jpg/1920px-Dani%C3%ABl_Courtier_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1081,
+     "description": "Trading stamps issued for Daniël Courtier products, that are located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
+     "source": "commons-rest",
+     "query": "The trading stamp",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:daniël courtier trading stamp, hillegersberg, rotterdam (2021) 03.jpg",
+     "n": 2,
+     "file": "research-cache/visual-agent/trading-stamps/02_ac55f04e2330.jpg",
+     "bytes": 701951,
+     "hash": "ac55f04e2330",
+     "status": "open",
+     "note": ""
+    },
+    {
+     "title": "Swizzels trading stamp, Hillegersberg, Rotterdam (2021) 01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Swizzels_trading_stamp,_Hillegersberg,_Rotterdam_(2021)_01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Swizzels_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_01.jpg/1920px-Swizzels_trading_stamp%2C_Hillegersberg%2C_Rotterdam_%282021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International...",
+     "licence": "CC BY-SA 4.0",
+     "mime": "image/jpeg",
+     "w": 1920,
+     "h": 1081,
+     "description": "A trading stamp issued by Swizzels, that is located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
+     "source": "commons-rest",
+     "query": "The trading stamp",
+     "score": 20.2,
+     "person_risk": [],
+     "title_low": "file:swizzels trading stamp, hillegersberg, rotterdam (2021) 01.jpg",
+     "n": 3,
+     "file": "research-cache/visual-agent/trading-stamps/03_4b63a80945db.jpg",
+     "bytes": 425312,
+     "hash": "4b63a80945db",
+     "status": "open",
+     "note": ""
+    }
+   ],
+   "status": "staged",
+   "must": [
+    "trading",
+    "stamp"
+   ],
+   "searched": "2026-12-23",
+   "searched_at": "2026-12-23T04:28:39Z",
+   "categories": [
+    "Category:Trading stamps"
+   ]
+  },
+  "fandom-wars": {
+   "entry_title": "Fandom wars",
+   "kind": "event",
+   "medium": [
+    "games"
+   ],
+   "usage": 0,
+   "priority": 0.3,
+   "route": "photo",
+   "queries": [
+    "fandom wars",
+    "organised conflict between fanbases"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "the-ultra": {
+   "entry_title": "The ultra",
+   "kind": "person",
+   "medium": [
+    "sport",
+    "history"
+   ],
+   "usage": 0,
+   "priority": 0.3,
+   "route": "photo",
+   "queries": [
+    "The ultra",
+    "ultra",
+    "organised supporter treats institution"
+   ],
+   "candidates": [],
+   "status": "pending"
+  },
+  "mob-and-internet-pile": {
+   "entry_title": "A mob is a parasocial event",
+   "kind": "term",
+   "medium": [
+    "technology"
+   ],
+   "usage": 0,
+   "priority": 0.25,
+   "route": "simulacrum",
+   "queries": [
+    "A mob is a parasocial event",
+    "mob and internet pile",
+    "framing online harassment mob"
+   ],
+   "candidates": [],
+   "status": "pending"
+  }
+ },
+ "updated": "2026-12-23T04:28:39Z",
+ "coverage": {
+  "with_image": 99,
+  "total": 266,
+  "missing": 167
+ }
+}

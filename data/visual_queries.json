@@ -1,0 +1,164 @@
+{
+ "_note": "Curated Wikimedia Commons query overrides for tools/visual_agent.py. Each entry names search phrases and required lowercase terms that must appear in a candidate's file title or description. Used only when no image record exists; acceptance still goes through visual review and tools/look.py.",
+ "entries": {
+  "the-church-of-john-baptist-cambridge": {
+   "queries": [
+    "St John the Baptist Church Cambridge",
+    "St John the Baptist Cambridge church"
+   ],
+   "must": [
+    "john",
+    "baptist",
+    "cambridge"
+   ]
+  },
+  "iglesia-maradoniana": {
+   "queries": [
+    "Iglesia Maradoniana Rosario",
+    "Iglesia Maradoniana"
+   ],
+   "must": [
+    "maradoniana"
+   ]
+  },
+  "paleolithic-figures": {
+   "queries": [
+    "Vogelherd horse ivory",
+    "Venus of Hohle Fels",
+    "Upper Paleolithic ivory carving",
+    "mammoth ivory figurine"
+   ],
+   "must": [
+    "ivory"
+   ]
+  },
+  "the-nicene-creed": {
+   "queries": [
+    "Rylands Nicene Creed papyrus",
+    "Nicene Creed manuscript"
+   ],
+   "must": [
+    "nicene",
+    "creed"
+   ]
+  },
+  "neanderthal-burial": {
+   "queries": [
+    "Neanderthal burial cast",
+    "Shanidar cave burial"
+   ],
+   "must": [
+    "neanderthal"
+   ]
+  },
+  "green-shield": {
+   "queries": [
+    "Green Shield Stamps shop",
+    "Green Shield trading stamps",
+    "Green Shield Stamps catalogue"
+   ],
+   "must": [
+    "green",
+    "shield",
+    "stamp"
+   ]
+  },
+  "trading-stamps": {
+   "queries": [
+    "trading stamps card",
+    "trading stamp booklet",
+    "S&H Green Stamps"
+   ],
+   "must": [
+    "trading",
+    "stamp"
+   ],
+   "categories": [
+    "Category:Trading stamps"
+   ]
+  },
+  "the-answered-machine": {
+   "queries": [
+    "telephone answering machine",
+    "cassette answering machine",
+    "answering machine device"
+   ],
+   "must": [
+    "answering",
+    "machine"
+   ],
+   "categories": [
+    "Category:Answering machines"
+   ]
+  },
+  "the-phone": {
+   "queries": [
+    "Nokia 3310",
+    "mobile phone 2007",
+    "candybar mobile phone"
+   ],
+   "must": [
+    "phone"
+   ]
+  },
+  "diana-funeral": {
+   "queries": [
+    "floral tributes Kensington Palace",
+    "Kensington Palace flowers Diana",
+    "flowers outside Kensington Palace 1997"
+   ],
+   "must": [
+    "flowers"
+   ]
+  },
+  "sherlock-final-problem": {
+   "queries": [
+    "Reichenbach Falls",
+    "Sherlock Holmes Strand Magazine"
+   ],
+   "must": [
+    "reichenbach"
+   ]
+  },
+  "film-serial": {
+   "queries": [
+    "film reel projector",
+    "35mm film reels",
+    "vintage film projector"
+   ],
+   "must": [
+    "film"
+   ]
+  },
+  "radio-serials": {
+   "queries": [
+    "1930s radio receiver",
+    "cathedral radio",
+    "vintage console radio"
+   ],
+   "must": [
+    "radio"
+   ]
+  },
+  "soap-opera": {
+   "queries": [
+    "1950s television set",
+    "vintage television set living room",
+    "console television set"
+   ],
+   "must": [
+    "television"
+   ]
+  },
+  "podcast-intimacy": {
+   "queries": [
+    "broadcast microphone radio studio",
+    "condenser microphone",
+    "studio microphone"
+   ],
+   "must": [
+    "microphone"
+   ]
+  }
+ }
+}

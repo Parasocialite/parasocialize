@@ -77,6 +77,7 @@ SOURCE = [
     ("test_git_sync", ["test_git_sync.py"]),
     ("test_discovery", ["test_discovery.py"]),
     ("test_weekly_review", ["test_weekly_review.py"]),
+    ("test_visual_agent", ["test_visual_agent.py"]),
     # A front-page video slot promises that a clip has been chosen and that
     # its timestamp is the moment. `watched` is what makes that true, and
     # this fails on a clip that asserts a timestamp nobody has checked.
