@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-24T08:40:36.633839+00:00",
-  "duration_s": 57.3,
+  "last_run": "2026-12-24T16:20:35.837527+00:00",
+  "duration_s": 25.4,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 145,
-  "fresh": 10,
+  "candidates": 152,
+  "fresh": 8,
   "drafted": 0,
   "filed_raw": 0,
   "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 5,
-  "rejected": 10,
+  "articles_fetched": 3,
+  "rejected": 8,
   "awaiting_signoff": 17,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 7,
-      "ms": 187,
+      "items": 9,
+      "ms": 248,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 7,
-      "ms": 197,
+      "items": 6,
+      "ms": 262,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 6,
-      "ms": 222,
+      "items": 8,
+      "ms": 228,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 3,
-      "ms": 242,
+      "items": 6,
+      "ms": 207,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 9,
-      "ms": 221,
+      "items": 8,
+      "ms": 203,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 4,
-      "ms": 243,
+      "items": 7,
+      "ms": 193,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 6,
-      "ms": 228,
+      "items": 8,
+      "ms": 197,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 7,
-      "ms": 239,
+      "ms": 227,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 10,
+      "items": 9,
       "ms": 242,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 6,
-      "ms": 243,
+      "items": 7,
+      "ms": 270,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 6,
-      "ms": 207,
+      "ms": 203,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 230,
+      "ms": 233,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 7,
-      "ms": 231,
+      "items": 8,
+      "ms": 228,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
       "items": 7,
-      "ms": 223,
+      "ms": 260,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 10,
-      "ms": 293,
+      "items": 11,
+      "ms": 280,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 174,
+      "ms": 171,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 6,
-      "ms": 212,
+      "items": 8,
+      "ms": 269,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 155,
+      "ms": 180,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
-      "items": 0,
-      "ms": 163,
+      "items": 1,
+      "ms": 196,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 211,
+      "ms": 209,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 5,
-      "ms": 184,
+      "ms": 194,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 2,
-      "ms": 192,
+      "items": 3,
+      "ms": 292,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 10,
-      "ms": 205,
+      "items": 9,
+      "ms": 220,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 165,
+      "ms": 195,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 185
+      "ms": 193
     },
     {
       "feed": "vitaminek",
@@ -208,45 +208,37 @@
   ],
   "rejected_sample": [
     {
-      "title": "\"I Ship Them\": HasanAbi Reacts To GTA 6 Stars Manni Perez And Dylan Rourke's Rumored Relat",
+      "title": "The Anime Effect: How Fans Are Travelling Across Asia for Real-World Experiences",
       "why": "older than the recency gate"
     },
     {
-      "title": "Carrie Underwood + Motley Crue’s ‘American Idol’ Performance Leaves Fans Divided",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
-      "why": "Subscription price news, not an attachment story."
-    },
-    {
-      "title": "That AI wearable you don't like just got worse (again)",
+      "title": "Sky Sports bring back iconic segment during World Darts Championship as fans beg make it p",
       "why": "law out of range"
     },
     {
-      "title": "South Korea to let human-made AI K-pop parts earn royalties",
-      "why": "Policy story about AI royalties, no one-sided attachment"
+      "title": "'Minnesota really backs their sports teams': New women's volleyball team draws fans in the",
+      "why": "routine sports match report and fan turnout, not a one-sided attachment story"
     },
     {
-      "title": "Click-B members recount sasaeng fans breaking into homes and stealing belongings",
+      "title": "A TikTok star who was functionally illiterate finds a community on BookTok",
       "why": "older than the recency gate"
     },
     {
-      "title": "Friend Turns AI Companion Into $999-per Month Assistant",
-      "why": "section out of range"
+      "title": "Sung Si-kyung Backlash, Lee Seo-jin's Fandom",
+      "why": "older than the recency gate"
     },
     {
-      "title": "Clint Eastwood’s last public appearance before death was in 2024",
-      "why": "celebrity death notice, no one-sided attachment"
+      "title": "Condolences flood in after Umer Shah’s sudden death",
+      "why": "older than the recency gate"
     },
     {
-      "title": "KBS documentary explores fandom across K-pop, sports, esports and dramas",
-      "why": "coverage of a documentary about fandom, not a one-sided attachment story"
+      "title": "Celebrity deaths of 2026: Clint Eastwood, Dolly Parton and more stars",
+      "why": "Celebrity death roundup; no specific one-sided attachment narrative."
     },
     {
-      "title": "From Chatbot to Matchday Companion: How AI Agents Are Changing the Fan Experience",
-      "why": "Industry feature on AI sports agents, not an attachment story"
+      "title": "Notable celebrity deaths of 2026 – Clint Eastwood, Dolly Parton, more",
+      "why": "previously binned: Obituary roundup; no one-sided attachment story."
     }
   ],
-  "news_store_items": 465
+  "news_store_items": 473
 }
