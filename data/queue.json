@@ -360,5 +360,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section world, law 4. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-92638133",
+    "state": "awaiting",
+    "headline": "“Stick to sports” - Fans react to Cubs infielder Matt Shaw’s devotional speech at Turning Point USA",
+    "one_line": "Fans who have never met Matt Shaw tell him what his voice is for.",
+    "take": "I worked the counter through enough pennant races to know the type: the regular who loves a player so hard he thinks he owns the man's Sundays. A homegrown infielder is a shared property, and the crowd builds its own version of him long before he says anything at a convention centre in Arizona. \"Stick to sports\" is a renewal notice on a lease nobody signed — I'd just like to see who's holding the deed.",
+    "section": "world",
+    "law": 3,
+    "shelf": "old-school",
+    "conf": 0.4,
+    "domain": "sportskeeda.com",
+    "feed": "Sportskeeda",
+    "source_title": "“Stick to sports” - Fans react to Cubs infielder Matt Shaw’s devotional speech at Turning Point USA",
+    "publisher": "Sportskeeda",
+    "url": "https://www.sportskeeda.com/baseball/news-stick-sports-fans-react-cubs-infielder-matt-shaw-s-devotional-speech-turning-point-usa",
+    "at": "2026-12-23T12:26:00+00:00",
+    "fetched": false,
+    "source_excerpt": "Chicago Cubs infielder Matt Shaw was recently spotted at the Phoenix Convention Center in Arizona, where he spoke at Turning Point USA’s AmericaFest.",
+    "created": "2026-12-24T01:19:36.728977+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section world, law 3. Shelf evidence: old-school. 0 independent domain(s) this run."
   }
 ]

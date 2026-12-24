@@ -3726,6 +3726,129 @@
      "track": "2 stories · 17 entries · 31 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-24",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "the-figure-you-buy",
+     "title": "The figure you buy",
+     "why": "Filed persona/creator and NOT brand, which is the placement this entry exists to invert. the-brand-as-character at companion/brand is the ordinary direction: a company acquires a voice, a face and a founder narrative so that a customer relationship has a subject.",
+     "href": "encyclopedia/the-figure-you-buy.html",
+     "meta": "Literature / Unscripted television · 1971",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 32 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "peanuts",
+     "title": "The strip about unrequited love",
+     "why": "Filed character/fictional-protagonist, on the shelf's test: \"Is the figure available in more than one place at the same time, to people who have never met?\" Charlie Brown was in hundreds of newspapers at once, read by readers who had never met any of each other.",
+     "href": "encyclopedia/peanuts.html",
+     "meta": "Comics · 1950",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 32 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "siri",
+     "title": "The assistant arrives",
+     "why": "A voice assistant addressing the user by name, knowing the calendar, present in the home. The companion corridor in its most ordinary form, and the case that shows how little technology the effect needs.",
+     "href": "encyclopedia/siri.html",
+     "meta": "Technology / Games · 2011",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 32,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "Friend Turns AI Companion Into $999-per Month Assistant",
+       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/",
+       "publisher": "PYMNTS.com"
+      }
+     ],
+     "track": "10 stories · 35 entries · 32 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "our-lady-of-guadalupe",
+     "title": "Am I not here, I who am your mother?",
+     "why": "Addressed, never met: nobody in the record meets her, and the other end is understood to hear - the founding sentence of the devotion is her answer to a worried man.",
+     "href": "encyclopedia/our-lady-of-guadalupe.html",
+     "meta": "Visual art / Theology · 1531",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 32 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "betty-crocker",
+     "title": "Cordially yours, Betty Crocker",
+     "why": "Filed institution/brand, on the shelf's def: \"A tie to a commercial entity that behaves recognisably like a person\" - and its not is this case almost verbatim.",
+     "href": "encyclopedia/betty-crocker.html",
+     "meta": "Literature / Radio · 1921",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 32 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "film-serial",
+     "title": "The film serial",
+     "why": "Episodes released in instalments, each ending unresolved, the audience expected to return. The cliffhanger before the cliffhanger had a name, and the slot is the whole mechanism.",
+     "href": "encyclopedia/film-serial.html",
+     "meta": "Film · 1912",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 32 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-deaf-beloved",
+     "title": "Shag-eared and deaf",
+     "why": "The shelf this entry opened. The erastes holds no office and runs no institution: his authority is personal, age-based and wholly unaccountable, which is why the tie is unprotected. Filed under officer/teacher it would have looked tidier and been false, because a teacher has duties and he has none.",
+     "href": "encyclopedia/the-deaf-beloved.html",
+     "meta": "Literature · 370 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 32 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "the-pile-on",
+     "title": "The pile-on",
+     "why": "Enforcement by volume: a position is declared untenable and a pile of people makes it so. The outcome is a fact nobody chose, which is what makes it harm rather than argument.",
+     "href": "encyclopedia/the-pile-on.html",
+     "meta": "Technology · 2008",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 32,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 32 daily cases"
+    }
+   }
   }
  ]
 }

@@ -272,7 +272,64 @@
     "sherlock-final-problem",
     "the-truman-show"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "status": "ok",
+   "generated_at": "2026-12-24T01:21:53.184208+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+     "url": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+     "publisher": "CNET",
+     "at": "2026-12-23T16:35:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 2,
+     "title": "Celebrity Parenting Confessions That Left Fans Stunned",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/celebrity-parenting-confessions-left-fans-201500317.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-23T12:15:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Friend's AI Companion Plan and the Cost of Attachment",
+   "paragraphs": [
+    {
+     "text": "CNET reports that Friend's AI pendant will now cost $999 per month for full subscription access to premium features. The article says founder Avi Schiffmann announced the change and describes the pendant as an AI companion. The virtual creator entry describes a persistent character whose audience pays for recognition, which parallels a companion sold through recurring premium access. The Pygmalion entry concerns attachment to a made figure, a useful frame for a companion device marketed as a companion.",
+     "quote": "Friend founder Avi Schiffmann said on X that the pendant would now cost $999 per month",
+     "source": 1,
+     "entries": [
+      "vtuber",
+      "p"
+     ]
+    },
+    {
+     "text": "CNET also reports that Friend's stand-alone chatbot rose from $10 to $199 per month after the first 50 free messages. According to the article, Schiffmann said inference expenses run between $500 and $900 per user each month. That cost math makes the subscription model central to the product, which the virtual creator entry describes as an audience paying for a character's recognition. The record does not settle whether Friend's users see the payment as recognition, but the pricing makes the ongoing fee explicit.",
+     "quote": "inference expenses, including AI compute and related overhead, run between $500 and $900 per user each month",
+     "source": 1,
+     "entries": [
+      "vtuber"
+     ]
+    },
+    {
+     "text": "CNET reports that an online reply to Schiffmann's post said 12K a year could pay for an actual friend. The article also describes an always-listening necklace that texts unsolicited and spends a user's money and calls it a surveillance device nobody asked for. The Pygmalion entry describes a sculptor who falls in love with his own work, with the statue's inability to leave treated as part of the appeal. That frame fits an AI companion whose attachment is built and paid for rather than reciprocal.",
+     "quote": "Bro 12K a year I could pay someone to be my actual friend",
+     "source": 1,
+     "entries": [
+      "p"
+     ]
+    }
+   ],
+   "entries": [
+    "p",
+    "vtuber"
+   ]
   }
  ],
- "updated": "2026-12-23T01:13:28.354856+00:00"
+ "updated": "2026-12-24T01:21:53.184208+00:00"
 }

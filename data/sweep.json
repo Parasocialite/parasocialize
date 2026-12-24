@@ -1,179 +1,179 @@
 {
-  "last_run": "2026-12-23T20:34:11.518541+00:00",
-  "duration_s": 81.6,
+  "last_run": "2026-12-24T01:19:36.728977+00:00",
+  "duration_s": 93.6,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 149,
-  "fresh": 12,
-  "drafted": 2,
+  "candidates": 152,
+  "fresh": 19,
+  "drafted": 1,
   "filed_raw": 0,
-  "queued": 2,
+  "queued": 1,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 9,
-  "rejected": 10,
-  "awaiting_signoff": 16,
+  "articles_fetched": 10,
+  "rejected": 18,
+  "awaiting_signoff": 17,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 9,
-      "ms": 169,
+      "items": 7,
+      "ms": 233,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 6,
-      "ms": 274,
+      "items": 7,
+      "ms": 216,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 6,
-      "ms": 175,
+      "items": 8,
+      "ms": 225,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 1,
-      "ms": 242,
+      "items": 5,
+      "ms": 346,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 9,
-      "ms": 218,
+      "items": 10,
+      "ms": 211,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 7,
-      "ms": 187,
+      "items": 6,
+      "ms": 237,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 8,
-      "ms": 214,
+      "items": 6,
+      "ms": 279,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 393,
+      "ms": 216,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
       "items": 9,
-      "ms": 205,
+      "ms": 215,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 7,
-      "ms": 224,
+      "items": 6,
+      "ms": 245,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 9,
-      "ms": 171,
+      "items": 6,
+      "ms": 208,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 206,
+      "ms": 245,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 7,
-      "ms": 250,
+      "items": 8,
+      "ms": 287,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 329,
+      "items": 8,
+      "ms": 252,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 10,
-      "ms": 177,
+      "items": 11,
+      "ms": 237,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 3,
-      "ms": 150,
+      "items": 5,
+      "ms": 213,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 7,
-      "ms": 345,
+      "ms": 180,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 2,
-      "ms": 254,
+      "items": 0,
+      "ms": 203,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 154,
+      "ms": 234,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 184,
+      "ms": 229,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 3,
-      "ms": 217,
+      "items": 5,
+      "ms": 243,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 1,
-      "ms": 198,
+      "items": 2,
+      "ms": 235,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 10,
+      "items": 9,
       "ms": 207,
       "query": "sasaeng fans"
     },
@@ -181,14 +181,14 @@
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 200,
+      "ms": 220,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 97
+      "ms": 192
     },
     {
       "feed": "vitaminek",
@@ -208,45 +208,53 @@
   ],
   "rejected_sample": [
     {
-      "title": "Hannah Harper Won ‘american Idol’ and Fans Have A Lot to Say",
+      "title": "See American Idol stars David Cook and David Archuleta 18 years later in wild reunion leav",
       "why": "older than the recency gate"
     },
     {
-      "title": "‘American Idol’ Fans Concerned About Randy Jackson as He Returns to Mentor",
+      "title": "Idol devotion: Inside Seoul’s ‘birthday cafés,’ where fans gather to celebrate their favor",
       "why": "older than the recency gate"
     },
     {
-      "title": "Kai Cenat wins hearts with $1,000 Christmas gift for two young fans who have never owned a",
-      "why": "A giveaway stunt; fan recognition appears, but one-sided attachment is not the story."
+      "title": "Celebrity Parenting Confessions That Left Fans Stunned",
+      "why": "celebrity parenting listicle, no one-sided attachment"
     },
     {
-      "title": "One Piece and Jujutsu Kaisen Director Begs Fans to Stop Using AI to Animate Anime or He’ll",
-      "why": "Industry dispute over AI animation and craft substitution, not a one-sided attachment story."
+      "title": "Celebrity Mastermind fans go wild over contestant’s specialist subject: Clive Myrie",
+      "why": "a comedy quiz-show stunt, not sustained one-sided attachment"
     },
     {
-      "title": "Netflix’s Most Dramatic Anime of 2026 Just Broke Fans’ Hearts",
-      "why": "Recap of fictional heartbreak, not real one-sided attachment"
+      "title": "The most viral celebrity fashion moments of 2026",
+      "why": "A fashion roundup of celebrity outfits, not a story about one-sided attachment."
     },
     {
-      "title": "$99 Violet Phone Ditches Android for AI-Built Apps",
-      "why": "Product launch spec sheet, no attachment story"
+      "title": "Bruce Willis' daughter Rumer signs up for The Voice Celebrity but lineup leaves fans confu",
+      "why": "Reality-show casting news with fan confusion, not one-sided attachment."
     },
     {
-      "title": "TEEN TOP’s Changjo sings Christmas jazz for 150 fans at Flushing mall’s holiday toy drive",
-      "why": "A mall appearance listing, not a story of attachment"
+      "title": "12 12 12 Season Finale Review: Start Over Better",
+      "why": "a TV finale review, not a story of attachment"
     },
     {
-      "title": "How to build virtual automotive influencers for car brand campaigns",
-      "why": "A vendor how-to for building AI marketing avatars, not a story of anyone's attachment."
+      "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
+      "why": "previously binned: a release-format apology and fan complaint, not a story of one-sided attachment"
     },
     {
-      "title": "Looze Cannon Retires Big Michael Michael",
-      "why": "section out of range"
+      "title": "“I won’t make anime anymore”: Jujutsu Kaisen and One Piece director warns against using AI",
+      "why": "Industry labour and AI ownership dispute, not one-sided attachment"
     },
     {
-      "title": "M. Night Shyamalan Lands No. 11 on a YouTube Growth Chart",
-      "why": "a subscriber-chart business story, no one-sided attachment shown"
+      "title": "Holiday Soap Opera Spoilers: What To Expect December 24-28 – All 5 Soaps!",
+      "why": "Soap opera plot spoilers and schedule notes, not a story about one-sided attachment."
+    },
+    {
+      "title": "45 Years After Luke and Laura’s ‘General Hospital’ Wedding, Fans Remember Where They Were ",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anon",
+      "why": "older than the recency gate"
     }
   ],
-  "news_store_items": 436
+  "news_store_items": 455
 }

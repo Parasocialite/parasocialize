@@ -4128,6 +4128,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-24-the-character-shelf",
+   "title": "Top 8: The Person Made of Ink",
+   "home_title": "The Person Made of Ink",
+   "home_hook": "A character can be answered by anybody and still never answer back.",
+   "dek": "The character shelf is for figures written, drawn or performed into existence: the ones whose whole body is a text, a frame or a puppet.",
+   "kicker": "Daily edition · 24 DEC 2026 · Character",
+   "image": null,
+   "law": 6,
+   "standfirst": "Every character on this shelf can be known by millions at once and meet none of them. The eight below are filed on the character shelf, where the far end is a made figure rather than a public person. They are ranked by how clearly the entry shows what a made figure can and cannot return.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The death they scheduled",
+     "show": "Comics · 1992",
+     "what": "A publisher announced in advance that its most famous character was about to die, delayed every book in the line so the death could not be disproved by the next issue, and sold the gap.",
+     "why": "It is the clearest case on this site of grief being manufactured and sold as a product, and the direction is unusual: everywhere else the far side is indifferent, unavailable or gone, and the near side does the rest.",
+     "law": 6,
+     "entry": "the-death-they-scheduled",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "The comic strip",
+     "show": "History · 1897",
+     "what": "A recurring cast of characters, in a fixed panel order, appearing every single day without exception for decades.",
+     "why": "The first daily serial in print and the template for the daily TV schedule that followed it. Continuity is the mechanism: you come back because yesterday happened to them too.",
+     "law": 6,
+     "entry": "comic-strip",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "Don Quixote",
+     "show": "Literature · 1605",
+     "what": "An old man who reads so many books about chivalry that he goes out to live as a knight, against all evidence.",
+     "why": "The founding case of a reader who mistakes a book for a world and then lives in it anyway. The whole book's plot is the argument that a person can be entirely sincere about a bond with something that is not there, and the reader is not asked to think less of him for it.",
+     "law": 6,
+     "entry": "don-quixote",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "Charles Dickens",
+     "show": "Literature · 1812–1870",
+     "what": "Serialised fiction to a mass audience, weekly, to people who could not afford a book but could not afford not to read it.",
+     "why": "Built the first audience for fiction that was reliably weekly, enormous, and not present in the room.",
+     "law": 6,
+     "entry": "dickens",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Robin died by 72 votes",
+     "show": "Comics · 1988",
+     "what": "In September 1988 Batman's readers called a premium-rate number, fifty cents a call, to decide whether the Joker's beaten Robin lived or died.",
+     "why": "The audience's attachment to a fictional child was measured in change taken out of pockets, and it was a coin flip. In September 1988 DC Comics asked its readers to settle the lives of the Joker's beaten sidekick by telephone.",
+     "law": 6,
+     "entry": "death-in-family",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Pygmalion",
+     "show": "History · 8",
+     "what": "The sculptor who fell in love with his own work. The statue was never going to be able to leave, and the story treats that as part of the appeal rather than a tragedy to be corrected.",
+     "why": "Not the origin - the archaeology in this file runs tens of thousands of years further back, and Roman wax imagines predate Ovid by two and a half centuries. What this is: the first time the structure was written down deliberately, by a Roman, as a story worth telling about a man who loved something that could not leave.",
+     "law": 6,
+     "entry": "p",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The virtual creator",
+     "show": "Unscripted television · 2016",
+     "what": "A performer with an animated persona, a persistent character and an industry-standard model where the audience pays for the character's recognition.",
+     "why": "Character and person separated, and the character commercialised. It is the first format where the parasocial object is explicitly a designed asset, and it is also the format with the healthiest documented fan boundaries.",
+     "law": 6,
+     "entry": "vtuber",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The character death",
+     "show": "Games · 1994",
+     "what": "Killing a popular character for narrative effect, and the organised reaction that follows.",
+     "why": "The most reliable audience manipulation in fiction, because it is the only one the audience cannot avoid. Grief engineered as a plot device is the writer's oldest trick and the fandom's most reliable grievance.",
+     "law": 6,
+     "entry": "killing-off",
+     "stage": "featured"
+    }
+   ],
+   "theme": "the-character-shelf",
+   "released": "2026-12-24",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Buyer of bankrupt Character.AI agrees not to take kids’ private chats in deal with AG Letitia James",
+     "url": "https://bushwickdaily.com/news/buyer-of-bankrupt-characterai-agrees-not-to-take-kids-private-chats-in-deal-with-ag-letitia-james/",
+     "publisher": "Bushwick Daily",
+     "at": "2026-12-22T14:51:00+00:00"
+    },
+    {
+     "title": "Attorneys general secure privacy terms in Character.AI sale",
+     "url": "https://minnlawyer.com/2026/12/22/minnesota-ag-ellison-secures-privacy-terms-in-character-ai-bankruptcy-sale/",
+     "publisher": "Minnesota Lawyer",
+     "at": "2026-12-22T10:08:00+00:00"
+    },
+    {
+     "title": "Character.AI Down? Users Report Outage Monday Night Days After Court Approves Sale of Bankrupt Chatbot App",
+     "url": "https://www.ibtimes.com.au/character-ai-outage-ownership-transition-user-data-1881489",
+     "publisher": "International Business Times AU",
+     "at": "2026-12-22T05:47:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
