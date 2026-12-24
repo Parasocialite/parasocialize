@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-24T01:19:36.728977+00:00",
-  "duration_s": 93.6,
+  "last_run": "2026-12-24T08:40:36.633839+00:00",
+  "duration_s": 57.3,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 152,
-  "fresh": 19,
-  "drafted": 1,
+  "candidates": 145,
+  "fresh": 10,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 1,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 10,
-  "rejected": 18,
+  "articles_fetched": 5,
+  "rejected": 10,
   "awaiting_signoff": 17,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
@@ -20,175 +20,175 @@
       "feed": "bing:general",
       "ok": true,
       "items": 7,
-      "ms": 233,
+      "ms": 187,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 216,
+      "ms": 197,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 8,
-      "ms": 225,
+      "items": 6,
+      "ms": 222,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 5,
-      "ms": 346,
+      "items": 3,
+      "ms": 242,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 10,
-      "ms": 211,
+      "items": 9,
+      "ms": 221,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 6,
-      "ms": 237,
+      "items": 4,
+      "ms": 243,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 6,
-      "ms": 279,
+      "ms": 228,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 8,
-      "ms": 216,
+      "items": 7,
+      "ms": 239,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 9,
-      "ms": 215,
+      "items": 10,
+      "ms": 242,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 6,
-      "ms": 245,
+      "ms": 243,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 6,
-      "ms": 208,
+      "ms": 207,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 245,
+      "ms": 230,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 8,
-      "ms": 287,
+      "items": 7,
+      "ms": 231,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 252,
+      "items": 7,
+      "ms": 223,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 11,
-      "ms": 237,
+      "items": 10,
+      "ms": 293,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 5,
-      "ms": 213,
+      "items": 3,
+      "ms": 174,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 7,
-      "ms": 180,
+      "items": 6,
+      "ms": 212,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 203,
+      "ms": 155,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 0,
-      "ms": 234,
+      "ms": 163,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 229,
+      "ms": 211,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 5,
-      "ms": 243,
+      "ms": 184,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 2,
-      "ms": 235,
+      "ms": 192,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 9,
-      "ms": 207,
+      "items": 10,
+      "ms": 205,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 220,
+      "ms": 165,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 192
+      "ms": 185
     },
     {
       "feed": "vitaminek",
@@ -208,53 +208,45 @@
   ],
   "rejected_sample": [
     {
-      "title": "See American Idol stars David Cook and David Archuleta 18 years later in wild reunion leav",
+      "title": "\"I Ship Them\": HasanAbi Reacts To GTA 6 Stars Manni Perez And Dylan Rourke's Rumored Relat",
       "why": "older than the recency gate"
     },
     {
-      "title": "Idol devotion: Inside Seoul’s ‘birthday cafés,’ where fans gather to celebrate their favor",
+      "title": "Carrie Underwood + Motley Crue’s ‘American Idol’ Performance Leaves Fans Divided",
       "why": "older than the recency gate"
     },
     {
-      "title": "Celebrity Parenting Confessions That Left Fans Stunned",
-      "why": "celebrity parenting listicle, no one-sided attachment"
+      "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+      "why": "Subscription price news, not an attachment story."
     },
     {
-      "title": "Celebrity Mastermind fans go wild over contestant’s specialist subject: Clive Myrie",
-      "why": "a comedy quiz-show stunt, not sustained one-sided attachment"
+      "title": "That AI wearable you don't like just got worse (again)",
+      "why": "law out of range"
     },
     {
-      "title": "The most viral celebrity fashion moments of 2026",
-      "why": "A fashion roundup of celebrity outfits, not a story about one-sided attachment."
+      "title": "South Korea to let human-made AI K-pop parts earn royalties",
+      "why": "Policy story about AI royalties, no one-sided attachment"
     },
     {
-      "title": "Bruce Willis' daughter Rumer signs up for The Voice Celebrity but lineup leaves fans confu",
-      "why": "Reality-show casting news with fan confusion, not one-sided attachment."
-    },
-    {
-      "title": "12 12 12 Season Finale Review: Start Over Better",
-      "why": "a TV finale review, not a story of attachment"
-    },
-    {
-      "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
-      "why": "previously binned: a release-format apology and fan complaint, not a story of one-sided attachment"
-    },
-    {
-      "title": "“I won’t make anime anymore”: Jujutsu Kaisen and One Piece director warns against using AI",
-      "why": "Industry labour and AI ownership dispute, not one-sided attachment"
-    },
-    {
-      "title": "Holiday Soap Opera Spoilers: What To Expect December 24-28 – All 5 Soaps!",
-      "why": "Soap opera plot spoilers and schedule notes, not a story about one-sided attachment."
-    },
-    {
-      "title": "45 Years After Luke and Laura’s ‘General Hospital’ Wedding, Fans Remember Where They Were ",
+      "title": "Click-B members recount sasaeng fans breaking into homes and stealing belongings",
       "why": "older than the recency gate"
     },
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anon",
-      "why": "older than the recency gate"
+      "title": "Friend Turns AI Companion Into $999-per Month Assistant",
+      "why": "section out of range"
+    },
+    {
+      "title": "Clint Eastwood’s last public appearance before death was in 2024",
+      "why": "celebrity death notice, no one-sided attachment"
+    },
+    {
+      "title": "KBS documentary explores fandom across K-pop, sports, esports and dramas",
+      "why": "coverage of a documentary about fandom, not a one-sided attachment story"
+    },
+    {
+      "title": "From Chatbot to Matchday Companion: How AI Agents Are Changing the Fan Experience",
+      "why": "Industry feature on AI sports agents, not an attachment story"
     }
   ],
-  "news_store_items": 455
+  "news_store_items": 465
 }
