@@ -383,5 +383,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section world, law 3. Shelf evidence: old-school. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-dd2cd948",
+    "state": "awaiting",
+    "headline": "Andrew Mountbatten-Windsor’s stalker tells court he has a ‘crush’ on Princess Catherine",
+    "one_line": "A crush on a princess ends in a balaclava and a courtroom.",
+    "take": "The balaclava is the tell: when a crush needs a disguise, it has stopped being about the other person. I filed this under danger because the only audience left is a judge.",
+    "section": "danger",
+    "law": 1,
+    "shelf": null,
+    "conf": 0.3,
+    "domain": "heraldsun.com.au",
+    "feed": "Herald Sun",
+    "source_title": "Andrew Mountbatten-Windsor’s stalker tells court he has a ‘crush’ on Princess Catherine",
+    "publisher": "Herald Sun",
+    "url": "https://www.heraldsun.com.au/entertainment/celebrity-life/royals/andrew-mountbattenwindsors-alleged-stalked-tells-court-he-has-a-crush-on-princess-catherine/news-story/f0da3ee5fa1252a2804d74f4d2d8d33f",
+    "at": "2026-12-22T06:41:00+00:00",
+    "fetched": false,
+    "source_excerpt": "A balaclava-clad man accused of chasing Andrew Mountbatten-Windsor at his home at Marsh Farm admitted he had a crush on Catherine Middleton and found her “quite sexy”.",
+    "created": "2026-12-25T10:12:35.046622+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section danger, law 1. 0 independent domain(s) this run."
   }
 ]
