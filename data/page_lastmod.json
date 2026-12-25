@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-25T10:26:30.686551+00:00",
+ "updated": "2026-12-25T17:37:54.096409+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -55,7 +55,7 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "e22b2246903996b126788d520bdf42f1b02756ffe33957597ba1406f853c456d",
+   "hash": "98f06fcac262544840df88314f98edc75e128b04f48eff3c568d3f043986409e",
    "lastmod": "2026-12-25"
   },
   "encyclopedia/ai-acts.html": {
@@ -1139,7 +1139,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "81229a6e296c2261fa783508201aaea0d617d86deb71a23edca599ca32d141b5",
+   "hash": "79be5bcc75659c8ce6af982306f3fc0fe51896418abec59b40b28417a2db3cd9",
    "lastmod": "2026-12-25"
   },
   "ledger/index.html": {
@@ -1939,15 +1939,15 @@
    "lastmod": "2026-12-20"
   },
   "ways/character/index.html": {
-   "hash": "f1ef1ec95535637e48e37d958b3b220b03659c6cffa4e941c767ea03ff6e3648",
+   "hash": "fcbd5b4b9cff04bd5972d1f22c94679560a65ebc62f98f1557b25a86c9ce3794",
    "lastmod": "2026-12-25"
   },
   "ways/companion/index.html": {
-   "hash": "60c52d13328cb3cb8ac179dd7938c9304e82a9c6067642df231955326d02c7ee",
+   "hash": "8889ed51796c4c11599cc401d2305622811e9a1c99111c448882ee376b239444",
    "lastmod": "2026-12-25"
   },
   "ways/cosmology/index.html": {
-   "hash": "b47bfffccffc07f2209462be8cf750081d83c2592d6015f4d1705e4532eebe25",
+   "hash": "af6e2310cbe5d787bd97ba47460c82cdd18d3d9fe0904df05fee300b3e06c23a",
    "lastmod": "2026-12-25"
   },
   "ways/divine/index.html": {
@@ -1955,7 +1955,7 @@
    "lastmod": "2026-12-25"
   },
   "ways/institution/index.html": {
-   "hash": "ac5a9189dbb379539c79c967cca6220273a4cd07dd340a0d86e50c83a03a8a9e",
+   "hash": "764b58bfd846d113e1c18af27018025cd8f8b21dac4f4d477b0e6cc75852b36f",
    "lastmod": "2026-12-25"
   },
   "ways/officer/index.html": {
@@ -1963,7 +1963,7 @@
    "lastmod": "2026-12-25"
   },
   "ways/persona/index.html": {
-   "hash": "96d5b8ba23071105b2e7ac77bdf70c4d1c49b2cbf5c23bf42dd4aa5af0708468",
+   "hash": "8e7b1f7c74c1e357819e91d6847e94054656c6716294c2e7befce938d0935975",
    "lastmod": "2026-12-25"
   },
   "ways/predator/index.html": {

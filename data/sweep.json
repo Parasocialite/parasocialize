@@ -1,263 +1,228 @@
 {
-  "last_run": "2026-12-25T10:12:35.046622+00:00",
-  "duration_s": 31.6,
+  "last_run": "2026-12-25T17:36:55.173744+00:00",
+  "duration_s": 57.1,
   "feeds_total": 28,
-  "feeds_ok": 28,
-  "candidates": 209,
-  "fresh": 18,
+  "feeds_ok": 25,
+  "candidates": 145,
+  "fresh": 5,
   "drafted": 1,
   "filed_raw": 0,
   "queued": 1,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 4,
-  "rejected": 17,
-  "awaiting_signoff": 18,
+  "articles_fetched": 5,
+  "rejected": 4,
+  "awaiting_signoff": 19,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 6,
-      "ms": 246,
+      "items": 8,
+      "ms": 300,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 7,
-      "ms": 232,
+      "items": 6,
+      "ms": 231,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 7,
-      "ms": 247,
+      "items": 6,
+      "ms": 330,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
       "items": 3,
-      "ms": 253,
+      "ms": 304,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 10,
-      "ms": 243,
+      "ms": 216,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 7,
-      "ms": 244,
+      "items": 6,
+      "ms": 201,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 7,
-      "ms": 228,
+      "ms": 213,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 6,
-      "ms": 235,
+      "ms": 207,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 9,
-      "ms": 224,
+      "items": 10,
+      "ms": 231,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 4,
-      "ms": 245,
+      "items": 6,
+      "ms": 225,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 7,
-      "ms": 224,
+      "ms": 202,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 7,
-      "ms": 235,
+      "ms": 282,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 7,
-      "ms": 265,
+      "items": 8,
+      "ms": 369,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 265,
+      "items": 7,
+      "ms": 283,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 12,
-      "ms": 225,
+      "items": 8,
+      "ms": 216,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 3,
-      "ms": 202,
+      "items": 5,
+      "ms": 234,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 7,
-      "ms": 250,
+      "items": 8,
+      "ms": 179,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 153,
+      "ms": 193,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 193,
+      "ms": 268,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 5,
-      "ms": 222,
+      "ms": 243,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 5,
-      "ms": 225,
+      "items": 6,
+      "ms": 222,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 266,
+      "ms": 191,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 279,
+      "ms": 200,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 6,
-      "ms": 210,
+      "items": 1,
+      "ms": 172,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 141
+      "ms": 140
     },
     {
       "feed": "vitaminek",
-      "ok": true,
-      "items": 20,
-      "ms": 234
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "360i",
-      "ok": true,
-      "items": 20,
-      "ms": 170
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "centennial",
-      "ok": true,
-      "items": 20,
-      "ms": 54
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "rejected_sample": [
     {
-      "title": "Kurihara: I got a text!: parasocial relationships are out",
-      "why": "older than the recency gate"
+      "title": "From TWICE to Seventeen, K-pop turns concerts into interactive playgrounds",
+      "why": "section out of range"
     },
     {
-      "title": "Cicis Pizza teams up with Twitch streamer for specialty pizza",
-      "why": "older than the recency gate"
+      "title": "CDs make unlikely comeback as younger fans buy music they may never play",
+      "why": "a physical-media sales trend, not one-sided attachment"
     },
     {
-      "title": "29 Years Later, Dragon Ball Ended Its Controversial 64-Episode Long Series That Fans Still",
-      "why": "older than the recency gate"
+      "title": "Dutch Court Halts Meta Ray-Ban Glasses Sales Over Privacy",
+      "why": "privacy and surveillance litigation, not one-sided attachment"
     },
     {
-      "title": "5 Great Long-Running Anime that Ended in 2026",
-      "why": "A release-date roundup of anime finales, not a story about anyone's attachment"
-    },
-    {
-      "title": "‘Home Improvement’ Fans Never Saw His Face — but Soap Viewers Watched Him for 11 Years",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "NWSL boss says all fans are 'welcome' ahead of final after multiple ejections of women's s",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Did 2026 Change K-pop Forever? AI Music, Viral Hits, BTS' Return and the Biggest Trends Th",
-      "why": "an industry year-in-review about charts, sales and AI, not a story of one-sided attachment"
-    },
-    {
-      "title": "K-pop music show defends awarding AI-generated song",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "All the Best #BookTok Viral Books Are Up to 60% Off for Prime Day",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "BookTok Shakes Up the Literary World",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "BookTok Influencer ‘ChaptersWithThais’ Reveals Husband Drowned While Saving Their 2 Childr",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "How New Age Stan Culture is Destroying the Fun of Pop Culture",
-      "why": "older than the recency gate"
+      "title": "Meta Adds Teen Limits on Instagram, Urges Rivals to Match",
+      "why": "platform policy news with no one-sided attachment story"
     }
   ],
-  "news_store_items": 582
+  "news_store_items": 588
 }

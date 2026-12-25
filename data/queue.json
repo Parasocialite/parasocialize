@@ -406,5 +406,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section danger, law 1. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-9a49cb9f",
+    "state": "awaiting",
+    "headline": "NFL Fans Rip Nick Sirianni After Zach Ertz Is Denied Chance To Make Eagles History On Special Night",
+    "one_line": "Fans wanted Ertz’s farewell record; the coach owned the moment and missed it.",
+    "take": "I used to rent the same tape to people who wanted a goodbye they never got. This is that, with shoulder pads: the crowd wanted a moment held for them, and the man with the headset owned it.",
+    "section": "world",
+    "law": 3,
+    "shelf": null,
+    "conf": 0.42,
+    "domain": "sports.yahoo.com",
+    "feed": "Yahoo Sports",
+    "source_title": "NFL Fans Rip Nick Sirianni After Zach Ertz Is Denied Chance To Make Eagles History On Special Night",
+    "publisher": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-fans-rip-nick-sirianni-170000034.html",
+    "at": "2026-12-25T08:59:00+00:00",
+    "fetched": true,
+    "source_excerpt": "NFL Fans Rip Nick Sirianni After Zach Ertz Is Denied Chance To Make Eagles History On Special Night - Yahoo Sports Advertisement Advertisement Advertisement Advertisement TRENDING Packers vs. Bears live updates Spurs vs. Knicks live updates Seahawks to start Joe Mixon What now for Jake Paul? NFL Mock Draft 3.0 Story by Story by NFL Fans Rip Nick Sirianni After Zach Ertz Is Denied Chance To Make Eagles History On Special Night Jacquez Printup · TheBlast Fri, December 25, 2026 at 5:00 PM UTC · 5 min read About Our Ads Advertisement Advertisement Advertisement NFL fans are slamming Philadelphia E",
+    "created": "2026-12-25T17:36:55.173744+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section world, law 3. 0 independent domain(s) this run."
   }
 ]
