@@ -353,10 +353,16 @@
    "title": "Top 8: The Person Made of Ink",
    "pool": 8,
    "windows": 1
+  },
+  {
+   "slug": "top8-2026-12-25-sport-faith",
+   "title": "Top 8: The Team That Owns You",
+   "pool": 8,
+   "windows": 1
   }
  ],
  "sweep_age_days": 0,
- "queue_awaiting": 17,
+ "queue_awaiting": 18,
  "newest_story": "2026-12-20",
  "newest_story_age_days": 5,
  "weekly_review": {
@@ -489,7 +495,7 @@
    "rank": 16,
    "score": 50,
    "kind": "queue",
-   "target": "17 drafts awaiting signoff",
+   "target": "18 drafts awaiting signoff",
    "why": "Nothing reaches the shelf without a person signing it.",
    "command": "python tools/sign_draft.py <id> ... --apply  # then build_cards.py"
   }

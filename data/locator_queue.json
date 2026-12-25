@@ -1,7 +1,7 @@
 {
  "_note": "Locator proposals from tools/locator_agent.py. A proposal is metadata evidence only, never a verified reading. Pending items are reviewed by a person; --accept attaches the URL to the matching encyclopedia record and keeps its status unchanged.",
  "generated": "2026-12-25",
- "updated": "2026-12-25T01:18:36.178836+00:00",
+ "updated": "2026-12-25T10:24:35.453583+00:00",
  "missing": 99,
  "checked": {
   "60fee47fb2d7d8d5": {
