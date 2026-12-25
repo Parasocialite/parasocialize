@@ -4247,6 +4247,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-25-sport-faith",
+   "title": "Top 8: The Team That Owns You",
+   "home_title": "The Team That Owns You",
+   "home_hook": "You did not choose it. It chose the town you were born in.",
+   "dek": "The bond that survives a transfer, a defeat and a change of owner. Ranked by how completely the club replaced the person.",
+   "kicker": "Daily edition · 25 DEC 2026 · Sport",
+   "image": null,
+   "law": 1,
+   "standfirst": "Sport is the one fandom where the object is supposed to change every season and the attachment is supposed to stay. The eight below are the mechanism at work: the chant, the shirt, the stadium, the player who is loved as a position rather than a man.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The ultra",
+     "show": "Sport / History",
+     "what": "The organised supporter who treats an institution as a person, buys a seat, keeps a flag, and grieves in public on a schedule.",
+     "why": "The oldest continuous parasocial institution in Europe, complete with its own membership, its own object of attachment, and its own funeral rites.",
+     "law": 1,
+     "entry": "the-ultra",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Identification with a team",
+     "show": "Sport · 1880",
+     "what": "Supporting a club as a condition of belonging to a place, a class, a family, or a city.",
+     "why": "A parasocial bond with an address. The team is the only large-scale attachment in modern life that arrives with geography attached, which is why a relegation is felt as a personal event by people who have never met the players.",
+     "law": 1,
+     "entry": "sports-identification",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The transfer",
+     "show": "Sport · 1900",
+     "what": "A player who has been attached to for years leaves, and the grievance is felt as betrayal by the entire locality.",
+     "why": "The standard parasocial grievance story, and the one nobody frames as parasocial. The word for the feeling is betrayal, which is a relationship word, applied to a person who never signed anything.",
+     "law": 1,
+     "entry": "the-transfer",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The athlete and the city",
+     "show": "Sport · 1920",
+     "what": "Support for a team or an athlete as a bond with a person, a place and a lineage, frequently inherited from a parent.",
+     "why": "The most durable parasocial bond in the world and the one least discussed as parasocial, because it is assumed to be about sport. The transfer window is the standard betrayal story, which is a parasocial grievance wearing a football shirt.",
+     "law": 1,
+     "entry": "the-atletefan-bond",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The baseball the papers built",
+     "show": "Sport · 1927",
+     "what": "In 1927 Babe Ruth hit sixty home runs and became the most replayed figure in a game most fans knew through print.",
+     "why": "The season the man and the persona arrived together. Ruth's 1927 season - sixty home runs in a 154-game schedule, a single-season record that stood until Roger Maris hit sixty-one in 1961, with the Yankees' Murderers' Row around him - is the on-field anchor this entry leans on without being about.",
+     "law": 1,
+     "entry": "babe-ruth",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "After Diego",
+     "show": "Sport · 1998",
+     "what": "A church founded in Rosario on Maradona's thirty-eighth birthday, with a calendar counted from him and a baptism performed with a football - the fan bond that wrote itself a liturgy while its god was still alive.",
+     "why": "They built a church out of a football player, and they date everything from him. The Iglesia Maradoniana describes itself as a parody religion centred on Diego Maradona, and it was founded in Rosario, Argentina, on 30 October 1998 - his thirty-eighth birthday - by Héctor Campomar, Alejandro Verón and Hernán Amez. Its years are counted from his name: d.",
+     "law": 1,
+     "entry": "iglesia-maradoniana",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The coach",
+     "show": "Sport · 1900",
+     "what": "An adult with authority over a child for years, who is remembered partly by how they made them feel at nine.",
+     "why": "A bond that shapes adult attachment patterns decades later, entirely outside anything the parasocial literature studies. Most people's template for one-sided attachment is a coach and they have never been asked about it.",
+     "law": 1,
+     "entry": "the-coach",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The table that carried a club nobody came to",
+     "show": "Sport · 1992",
+     "what": "Twenty-two clubs left the Football League in one move to found a closed competition, and in its first season the twelfth-placed club was the one with the smallest crowds in the division.",
+     "why": "This is the league-world shelf in its purest documented form: the object is the arrangement, not anyone in it. Wimbledon played a Premier League fixture on 26 January 1993 before a crowd of just over 3,000 - still the lowest attendance recorded in the competition - and finished twelfth, clear of the relegation battle.",
+     "law": 1,
+     "entry": "the-league-that-closed",
+     "stage": "featured"
+    }
+   ],
+   "theme": "sport-faith",
+   "released": "2026-12-25",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "NASCAR Fans Split After Unsealed Lakers TV Contract Takes a Shot at the Sport",
+     "url": "https://sports.yahoo.com/nascar/articles/nascar-fans-split-unsealed-lakers-203513708.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-24T12:35:00+00:00"
+    },
+    {
+     "title": "'Minnesota really backs their sports teams': New women's volleyball team draws fans in the thousands",
+     "url": "https://www.mprnews.org/story/2026/12/23/lovb-minnesota-beats-lovb-miami-at-home-31-in-home-opener",
+     "publisher": "MPR News",
+     "at": "2026-12-23T04:31:00+00:00"
+    },
+    {
+     "title": "KBS documentary explores fandom across K-pop, sports, esports and dramas",
+     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/23/QM43UTSO7FG3BM7VJW4IO73DQQ/",
+     "publisher": "Chosunbiz",
+     "at": "2026-12-23T02:10:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

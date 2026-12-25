@@ -329,7 +329,72 @@
     "p",
     "vtuber"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "status": "ok",
+   "generated_at": "2026-12-25T01:18:36.011887+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "Christmas Day brings full slate of NFL and NBA games for sports fans",
+     "url": "https://www.crossroadstoday.com/sports/national-sports/christmas-day-brings-full-slate-of-nfl-and-nba-games-for-sports-fans/article_3af799ea-9946-40bf-9def-dd1361568d77.html",
+     "publisher": "Crossroads Today",
+     "at": "2026-12-24T16:04:00+00:00",
+     "chars": 3422
+    },
+    {
+     "id": 2,
+     "title": "Friend CEO raises AI pendant price to $999 a month, says investors aren’t concerned",
+     "url": "https://americanbazaaronline.com/2026/12/24/friend-ceo-avi-schiffmann-raises-ai-pendant-price-999-monthly-495359/",
+     "publisher": "The American Bazaar",
+     "at": "2026-12-24T14:35:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 3,
+     "title": "Sky Sports bring back iconic segment during World Darts Championship as fans beg make it permanent",
+     "url": "https://www.thesun.co.uk/sport/41498982/darts-news-world-championship-sky-sports-waynes-world/",
+     "publisher": "The Sun",
+     "at": "2026-12-24T04:00:00+00:00",
+     "chars": 3350
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Today's brief: holiday sports, an AI companion, and a darts revival",
+   "paragraphs": [
+    {
+     "text": "The Christmas Day slate brings NFL and NBA games into the holiday routine. The sports-identification entry describes team support as a condition of belonging to a place, class, family, or city; the schedule shows that attachment being given a shared calendar. The link is the way a fan's holiday can be organized around games rather than only around the day.",
+     "quote": "Christmas Day has become one of the biggest days of the year for sports fans",
+     "source": 1,
+     "entries": [
+      "sports-identification"
+     ]
+    },
+    {
+     "text": "Friend is described as a personal AI companion, and the article notes reviewer concerns about social isolation. The hatsune-miku entry records a voicebank released with almost no personality, with fans supplying songs, drawings, and performance. The link is an unfinished companion whose users fill in the relationship; the source does not claim Friend works the same way.",
+     "quote": "some of whom have raised concerns that AI companions such as Friend could make people more socially isolated.",
+     "source": 2,
+     "entries": [
+      "hatsune-miku"
+     ]
+    },
+    {
+     "text": "Sky Sports brought back a beloved darts segment for a brief run, and fans responded with calls for it to stay. The sherlock-final-problem entry records readers cancelling The Strand after Sherlock Holmes was killed, followed by the detective's return years later. The link is public attachment to a familiar broadcast or character and the demand that it be brought back.",
+     "quote": "Darts fans were equally as thrilled by the brief return of the segment",
+     "source": 3,
+     "entries": [
+      "sherlock-final-problem"
+     ]
+    }
+   ],
+   "entries": [
+    "hatsune-miku",
+    "sherlock-final-problem",
+    "sports-identification"
+   ]
   }
  ],
- "updated": "2026-12-24T01:21:53.184208+00:00"
+ "updated": "2026-12-25T01:18:36.011887+00:00"
 }

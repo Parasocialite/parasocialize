@@ -1,9 +1,9 @@
 {
  "_note": "Weekly measurement and planner feedback written by tools/weekly_review.py. Repository metrics are measured aggregates; analytics is Cloudflare Web Analytics RUM (cookieless aggregate counts) only when configured, otherwise an honest skipped/failed status. No cookies, user ids or search queries are collected here. Recommendations are evidence-backed work items, not published claims.",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "window": {
-  "start": "2026-12-18",
-  "end": "2026-12-24"
+  "start": "2026-12-19",
+  "end": "2026-12-25"
  },
  "metrics": {
   "brief": {
@@ -20,7 +20,7 @@
     "companion": 3
    },
    "newest": "2026-12-20",
-   "newest_age_days": 4
+   "newest_age_days": 5
   },
   "entries": {
    "total": 266,
@@ -37,7 +37,7 @@
    "live": 17,
    "awaiting": 14,
    "raw_awaiting_lens": 3,
-   "oldest_draft_age_days": 4
+   "oldest_draft_age_days": 5
   },
   "research": {
    "status": "draft",
@@ -51,13 +51,13 @@
    "missing_locators": 99
   },
   "sweep": {
-   "last_run": "2026-12-24T01:19:36.728977+00:00",
-   "age_days": 0,
-   "fresh": 19,
-   "drafted": 1,
+   "last_run": "2026-12-24T21:56:01.330223+00:00",
+   "age_days": 1,
+   "fresh": 9,
+   "drafted": 0,
    "filed_raw": 0,
-   "rejected": 18,
-   "news_store_items": 455
+   "rejected": 9,
+   "news_store_items": 482
   },
   "commons": {
    "total_threads": 5,
@@ -68,8 +68,8 @@
   "status": "ok",
   "source": "cloudflare-web-analytics-rum",
   "period": {
-   "start": "2026-12-18",
-   "end": "2026-12-24"
+   "start": "2026-12-19",
+   "end": "2026-12-25"
   },
   "pageviews": 0,
   "visits": 0,
@@ -126,7 +126,7 @@
      "live": 17,
      "awaiting": 14,
      "raw_awaiting_lens": 3,
-     "oldest_draft_age_days": 4
+     "oldest_draft_age_days": 5
     }
    }
   }

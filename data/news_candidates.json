@@ -1,17 +1,86 @@
 {
  "_note": "Shared news candidate store written by tools/newswire.py; fed by editor.py, daily_brief.py and counter.py. Holds publisher URLs, dates, query/group tags, cached article excerpts and desk state/decisions. Capped by age and count.",
  "schema": 1,
- "updated": "2026-12-24T21:56:01.330223+00:00",
+ "updated": "2026-12-25T01:18:08.930274+00:00",
  "items": {
-  "c4a743e19772dbcb": {
-   "id": "c4a743e19772dbcb",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/celebrity-parenting-confessions-left-fans-201500317.html",
-   "canonical_url": "https://yahoo.com/entertainment/celebrity/articles/celebrity-parenting-confessions-left-fans-201500317.html",
-   "title": "Celebrity Parenting Confessions That Left Fans Stunned",
-   "publisher": "Yahoo",
-   "at": "2026-12-23T12:15:00+00:00",
-   "domain": "yahoo.com",
-   "snippet": "From unusual bathing routines to breastfeeding revelations, these 10 celebrity parenting confessions sparked plenty of conversation.",
+  "8cfa8f7202b26efd": {
+   "id": "8cfa8f7202b26efd",
+   "url": "https://www.forbes.com/sites/johnwerner/2026/12/24/the-familiar-a-new-face-in-companion-robotics/",
+   "canonical_url": "https://forbes.com/sites/johnwerner/2026/12/24/the-familiar-a-new-face-in-companion-robotics",
+   "title": "The Familiar: A New Face In Companion Robotics",
+   "publisher": "Forbes",
+   "at": "2026-12-24T10:05:00+00:00",
+   "domain": "forbes.com",
+   "snippet": "Roomba pioneer Colin Angle explores physical AI’s potential to foster human connection through intelligent companions.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-25T01:18:05.356831+00:00",
+   "last_seen": "2026-12-25T01:18:08.930274+00:00",
+   "fetched": false,
+   "fetch_status": "failed",
+   "fetched_at": "2026-12-25T01:18:08.930274+00:00",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "5818d95556c9173e": {
+   "id": "5818d95556c9173e",
+   "url": "https://www.crossroadstoday.com/sports/national-sports/christmas-day-brings-full-slate-of-nfl-and-nba-games-for-sports-fans/article_3af799ea-9946-40bf-9def-dd1361568d77.html",
+   "canonical_url": "https://crossroadstoday.com/sports/national-sports/christmas-day-brings-full-slate-of-nfl-and-nba-games-for-sports-fans/article_3af799ea-9946-40bf-9def-dd1361568d77.html",
+   "title": "Christmas Day brings full slate of NFL and NBA games for sports fans",
+   "publisher": "Crossroads Today",
+   "at": "2026-12-24T16:04:00+00:00",
+   "domain": "crossroadstoday.com",
+   "snippet": "Christmas Day has become one of the biggest days of the year for sports fans, with the NFL and NBA providing a full schedule of games throughout the holiday.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "sports fans"
+   ],
+   "editor_queries": [
+    "sports fans"
+   ],
+   "editor_groups": [
+    "Sport & crowds"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-25T01:18:05.356831+00:00",
+   "last_seen": "2026-12-25T01:18:08.930274+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-25T01:18:08.930274+00:00",
+   "article_chars": 3422,
+   "article_excerpt": "Christmas Day brings full slate of NFL and NBA games for sports fans | National Sports | crossroadstoday.com Skip to main content You are the owner of this article. Edit Article Add New Article Close You have permission to edit this article. Edit Close Previous Next 24/7 News Resize: × Latest Videos Freeze Watch and Freeze Warning Alert Day Future Tracker Temperatures Facebook Twitter WhatsApp SMS Email Facebook Twitter WhatsApp SMS Email Print Copy article link Save Christmas Day has become one of the biggest days of the year for sports fans, with the NFL and NBA providing a full schedule of games throughout the holiday. This year's Christmas Day lineup features eight games, including three NFL matchups and five NBA contests, giving fans nearly 11 hours of professional sports action. The holiday sports schedule begins Christmas Eve when the Houston Texans travel to Philadelphia to face the Eagles. Houston enters the matchup with a 5-9 record and has already been eliminated from postseason contention. Philadelphia will turn to its third quarterback, Tanner McKee, who is expected to start against the Texans. On Christmas Day, the San Antonio Spurs will open the NBA's five-game schedule with a road matchup against the defending champion New York Knicks. San Antonio enters the contest leading the Western Conference with a 26-6 record. The matchup will mark the first meeting between the teams since the Spurs lost to New York in the NBA Finals in June 2025. The Spurs and Knicks are scheduled to tip off at 11 a.m. The NFL's Christmas Day schedule begins at noon when the Green Bay Packers travel to Chicago to face the Bears in an NFC North rivalry matchup. Meanwhile, the NBA will continue its holiday showcase with four additional games. FULL CHRISTMAS DAY SCHEDULE 11:00 A.M. – SPURS @ KNICKS (NBA) 12:00 P.M. – PACKERS @ BEARS (NFL) 1:30 P.M. – HEAT @ CELTICS (NBA) 3:30 P.M. – BILLS @ BRONCOS (NFL) 4:00 P.M. – 76ERS @ LAKERS (NBA) 7:00 P.M. – THUNDER @ TIMBERWOLVES (NBA) 7:15 P.M. – RAMS @ SEAHAWKS (NFL) 9:30 P.M. – NUGGETS @ WARRIORS (NBA) Merry Christmas Sports Fans! Got a news tip or story idea? Email us at staff@crossroadstoday.com and include the best way to reach you. See breaking news call the 25 News Now newsroom 361-576-0026. ​COPYRIGHT 2026 BY CROSSROADS TODAY. ALL RIGHTS RESERVED. THIS MATERIAL MAY NOT BE PUBLISHED, BROADCAST, REWRITTEN OR REDISTRIBUTED. Facebook Twitter WhatsApp SMS Email Print Copy article link Save William Tyler Author email Follow William Tyler Most Popular Brasas Mexican Kitchen and Bar set to open in Victoria Edna meat processing business loses close to $30,000 in statewide theft scheme Can you keep a package delivered to your house by mistake? What the law says Two hurt after train collides with car Victoria resident wins $1 million on Texas Lottery scratch ticket Latest News Last-minute Christmas shoppers head to Victoria Mall Kamin Furniture seeks nominations for annual holiday furniture giveaway Victoria's traffic lights bring year-round holiday colors to city streets Baskin-Robbins in Victoria closes immediately and indefinitely Damaged Cuero archway returns to Christmas in the Park after community effort More News TOP VIDEOS © Copyright 2026 KAVU CrossroadsToday.com 3808 N Navarro St, Victoria, TX | Terms of Use | Privacy Policy | Do Not Sell My Info Your California Privacy Rights | Advertise | FCC Applications | FCC EEO Records",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "1c379f23f53221f2": {
+   "id": "1c379f23f53221f2",
+   "url": "https://thehockeywriters.com/10-celebrities-who-are-edmonton-oilers-fans/",
+   "canonical_url": "https://thehockeywriters.com/10-celebrities-who-are-edmonton-oilers-fans",
+   "title": "10 Celebrities Who Are Edmonton Oilers Fans",
+   "publisher": "The Hockey Writers",
+   "at": "2026-12-24T06:45:00+00:00",
+   "domain": "thehockeywriters.com",
+   "snippet": "Avengers star Anthony Mackie recently gave a shoutout to the Oilers, joining the list of celebs who've shown support for Edmonton's NHL team.",
    "source": "bing-news",
    "unresolved": false,
    "queries": [
@@ -27,18 +96,53 @@
    "desk_sections": [
     "idol"
    ],
-   "first_seen": "2026-12-24T01:19:36.728977+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-24T01:19:43.209579+00:00",
-   "article_chars": 4550,
-   "article_excerpt": "Celebrity Parenting Confessions That Left Fans Stunned Advertisement Advertisement Return to Homepage Entertainment: Clint Eastwood's life in photos Clint Eastwood's Oscars legacy Scott Eastwood on his father Tributes to Clint Eastwood Clint Eastwood dies 'Harry Potter' cast handoff Rowling meets new 'HP' stars I watched 140 seasons of TV in 2026 Timberlake-Biel tensions 'Werwulf' review Mila Kunis and Ashton Kutcher described an open-door bathroom policy with their children. BY: MEGA Celebrity parents often shared family stories that challenged expectations about everyday parenting. From bathroom privacy and bathing routines to breastfeeding and birthday celebrations, some stars revealed household rules that looked very different from traditional approaches. A December post from E! News revisited memorable admissions from well-known parents . Their comments covered everything from personal boundaries to food, hygiene, and family relationships. 'I'm a big fan of waiting for the stink,' Kristen Bell said of her family's approach to bathing. BY: MEGA Mila Kunis, Ashton Kutcher, and Kristen Bell Shared Unusual Household Rules Mila Kunis and Ashton Kutcher described an open-door bathroom policy with their children, Wyatt and Dimitri. Kunis explained that the arrangement became a family norm as the children regularly knocked and asked to come inside. Advertisement Advertisement Advertisement Advertisement In a 2022 interview , Kunis said, \"That includes the bathroom.\" Kristen Bell and Dax Shepard also shared an unconventional household routine. They said they sometimes waited several days before bathing their daughters, Lincoln and Delta, rather than following a daily schedule. Bell also admitted that she occasionally adjusted her children's birthday celebrations when work schedules got in the way. If their actual birthday fell on a busy weekday, she told them they could celebrate on Saturday. Alicia Silverstone discussed pre-chewing food for her son, Bear, when he was a toddler. BY: MEGA Celebrity Parents Opened Up About Food, Breastfeeding, and Sleep Some confessions focused on choices that attracted particularly strong public reactions. Alicia Silverstone discussed pre-chewing food for her son, Bear, when he was a toddler. She defended the practice by saying it had existed across generations. She also spoke publicly about continuing to share a bed with her son when he was older. Advertisement Advertisement Coco Austin revealed that she breastfed her daughter, Chanel, until she was six. Austin described the experience as a source of closeness and said she allowed her daughter to decide when to stop. Other stars shared strong opinions about children's diets. Jenny Mollen expressed her dislike of juice and said she did not want her sons, Sid and Lazlo, drinking it. Michelle Obama , meanwhile, recalled receiving sex-toy shopping advice from her adult daughters, Malia and Sasha. Celebrity experiences, however, do not replace pediatric guidance. The American Academy of Pediatrics recommends avoiding fruit juice before a child's first birthday and limiting juice for older children. Its guidance on fruit juice encourages parents to favor whole fruit. Jillian Michaels explained that she allowed her children to use some swear words at home. BY: MEGA The Confessions Highlighted How Different Family Life Can Look Jillian Michaels explained that she allowed her children to use some swear words at home, provided they avoided insults and certain expressions. She said she wanted to avoid applying rules that contradicted her own language. Advertisement Advertisement Nicky Hilton recalled feeling embarrassed after a former nanny ordered an expensive lobster salad while dining with her family. Hilton later apologized for comments that critics considered insensitive. The stories also raised an important distinction between celebrity anecdotes and practical parenting guidance. For example, Silverstone's comments about sharing a bed with her older child did not change infant sleep recommendations. The American Academy of Pediatrics advises parents to keep babies in the same room but on a separate sleep surface, ideally for at least the first six ",
+   "first_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:08.930274+00:00",
+   "fetched": false,
+   "fetch_status": "failed",
+   "fetched_at": "2026-12-25T01:18:08.930274+00:00",
+   "article_chars": 0,
+   "article_excerpt": "",
    "desk_state": "rejected",
-   "desk_why": "celebrity parenting listicle, no one-sided attachment",
-   "desk_at": "2026-12-24T01:19:36.728977+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
+   "desk_why": "Celebrity sports-fan listicle, not one-sided attachment",
+   "desk_at": "2026-12-24T21:56:01.330223+00:00",
+   "desk_draft_id": ""
+  },
+  "2bde8d39722b1c84": {
+   "id": "2bde8d39722b1c84",
+   "url": "https://www.detroitnews.com/story/opinion/2026/12/24/ai-chatbots-can-help-teens-learn-social-skills-opinion/93346398007/",
+   "canonical_url": "https://detroitnews.com/story/opinion/2026/12/24/ai-chatbots-can-help-teens-learn-social-skills-opinion/93346398007",
+   "title": "AI shouldn’t replace human connection. It should help us practice it. | Opinion",
+   "publisher": "The Detroit News",
+   "at": "2026-12-24T11:47:00+00:00",
+   "domain": "detroitnews.com",
+   "snippet": "Psychology has decades of research on healthy relationships and conflict resolution. AI could help translate that knowledge into practice.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion users"
+   ],
+   "editor_queries": [],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [
+    "AI companion users"
+   ],
+   "desk_sections": [
+    "companion"
+   ],
+   "first_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:08.930274+00:00",
+   "fetched": false,
+   "fetch_status": "failed",
+   "fetched_at": "2026-12-25T01:18:08.930274+00:00",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "rejected",
+   "desk_why": "AI as a relationship-practice tool, not a one-sided attachment",
+   "desk_at": "2026-12-24T21:56:01.330223+00:00",
+   "desk_draft_id": ""
   },
   "9adbd0a5690d4b0a": {
    "id": "9adbd0a5690d4b0a",
@@ -69,10 +173,10 @@
     "world"
    ],
    "first_seen": "2026-12-20T14:12:54.680996+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": false,
-   "fetch_status": "",
-   "fetched_at": "",
+   "fetch_status": "failed",
+   "fetched_at": "2026-12-25T01:18:08.930274+00:00",
    "article_chars": 0,
    "article_excerpt": "",
    "desk_state": "",
@@ -107,7 +211,7 @@
     "brand"
    ],
    "first_seen": "2026-12-20T14:08:27.881869+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": false,
    "fetch_status": "",
    "fetched_at": "",
@@ -145,7 +249,7 @@
     "brand"
    ],
    "first_seen": "2026-12-20T14:12:54.680996+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": false,
    "fetch_status": "",
    "fetched_at": "",
@@ -184,7 +288,7 @@
     "companion"
    ],
    "first_seen": "2026-12-21T22:29:21.491589+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": false,
    "fetch_status": "failed",
    "fetched_at": "2026-12-21T22:29:38.055393+00:00",
@@ -222,7 +326,7 @@
     "world"
    ],
    "first_seen": "2026-12-23T14:46:27.885726+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": false,
    "fetch_status": "failed",
    "fetched_at": "2026-12-23T14:46:48.938744+00:00",
@@ -260,7 +364,7 @@
     "brand"
    ],
    "first_seen": "2026-12-23T14:46:27.885726+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": true,
    "fetch_status": "ok",
    "fetched_at": "2026-12-23T14:47:09.702614+00:00",
@@ -299,7 +403,7 @@
     "brand"
    ],
    "first_seen": "2026-12-23T20:34:11.518541+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
    "fetched": true,
    "fetch_status": "ok",
    "fetched_at": "2026-12-23T20:35:18.465589+00:00",
@@ -308,6 +412,504 @@
    "desk_state": "rejected",
    "desk_why": "A vendor how-to for building AI marketing avatars, not a story of anyone's attachment.",
    "desk_at": "2026-12-23T20:34:11.518541+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "2476e8fd246099bd": {
+   "id": "2476e8fd246099bd",
+   "url": "https://www.thesun.co.uk/sport/41498982/darts-news-world-championship-sky-sports-waynes-world/",
+   "canonical_url": "https://thesun.co.uk/sport/41498982/darts-news-world-championship-sky-sports-waynes-world",
+   "title": "Sky Sports bring back iconic segment during World Darts Championship as fans beg make it permanent",
+   "publisher": "The Sun",
+   "at": "2026-12-24T04:00:00+00:00",
+   "domain": "thesun.co.uk",
+   "snippet": "DARTS fans were left in awe after Sky Sports briefly brought back a beloved segment. The PDC Darts World Championship is currently on its festive break but will resume on Sunday. Emma Paton was on ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "sports fans"
+   ],
+   "editor_queries": [
+    "sports fans"
+   ],
+   "editor_groups": [
+    "Sport & crowds"
+   ],
+   "desk_queries": [
+    "sports fans"
+   ],
+   "desk_sections": [
+    "world"
+   ],
+   "first_seen": "2026-12-24T16:20:35.837527+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-24T16:20:42.040055+00:00",
+   "article_chars": 3350,
+   "article_excerpt": "Sky Sports bring back iconic segment during World Darts Championship as fans beg make it permanent Comment now Next DARTS fans were left in awe after Sky Sports briefly brought back a beloved segment. The PDC Darts World Championship is currently on its festive break but will resume on Sunday. Emma Paton stunned Wayne Mardle by introducing the brief return of a beloved segement The broadcast then started playing the intro to the old ‘Wayne’s World’ Advertisement Emma Paton was on presenting duties for Sky Sports during Wednesday’s second round action from Ally Pally. The beloved Wayne Mardle was also on the desk, giving his expert takes on all the action. Sign up for the Sport newsletter Thank you! And during the broadcast, Paton shocked Mardle by revealing the return of the beloved ‘Wayne’s World’ segment for one night only. Mardle was left stunned by her revelation before a clip of the fan favourite donning his famous Hawaiian styled shirt started playing. READ MORE IN DARTS WHO’S HOO? Ex-Prem ace, 21, goes undercover at World Darts Championship in GRINCH outfit SPLASH OUT BetMGM free spins: 200 no wagering spins when you play £10 The package then turned into a montage of fans in fancy dress having a whale of a time at Ally Pally. After it finished playing, a stunned Mardle said: “Why wasn’t I told? No one told me it was coming back.” Paton asked him: “Did you enjoy that?” He replied: “I did.” Mardle later added: “Oh my goodness, ‘Wayne’s World.’ That’s amazing.” Advertisement Most read in Sport BEACH VIEW Katie Sigmond goes completely nude and grips giant stalk in saucy snap CURTAIN CALL Premier League winner puts stunning £4million mansion with cinema up for sale 'so badass' NASCAR driver Natalie Decker stars in daring new ad wearing tiny bikini COURT EMERGENCY Shocking moment dancer collapses during halftime show on basketball court SUN VEGAS WELCOME OFFER: GET UP TO £100 BONUS World Darts Championship 2027 - all the info The World Darts Championship has got off to a thrilling start at Ally Pally! Defending champ Luke Littler is the favourite – but Luke Humphries is in red-hot form and Beau Greaves has risen to stardom after epic wins over James Wade and Gabriel Clemens. SunSport will be at every session bringing you breaking news, live blogs, behind-the-scenes video, post-match interviews and much more. LIVE BLOG Follow all the action from Ally Pally! ALL THE INFO Full schedule, dates, TV channel and live stream info Get your hi-res wallchart to follow the tournament LATEST NEWS Sky Sports commentator signs off for World Darts Championship Sky Sports bring back iconic segment during Worlds Bray backs Greaves for Ally Pally glory Archie Self getting help from Wayne Rooney Justin Hood lifts lid on secret darts feud PREMIER LEAGUE DARTS TICKETS WATCH the world’s finest darts players at the Premier League Darts for just £160pp including hotel GET WALLCHART Darts fans were equally as thrilled by the brief return of the segment, with one saying: “Darts heritage.” Another said: “Why is it only one night?” And another said: “Loved this yesterday, don’t know why they. ever got rid of it.” One remarked: “Should be brought back. “It was brilliant and gave the fans an incentive to dress up well.” Advertisement Another chimed in: “Pure nostalgia in the last session before Christmas .” Comment now",
+   "desk_state": "rejected",
+   "desk_why": "law out of range",
+   "desk_at": "2026-12-24T16:20:35.837527+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "3ea87e932956f5be": {
+   "id": "3ea87e932956f5be",
+   "url": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+   "canonical_url": "https://cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription",
+   "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+   "publisher": "CNET",
+   "at": "2026-12-23T16:35:00+00:00",
+   "domain": "cnet.com",
+   "snippet": "The upgraded AI pendant is clearly aimed at a niche market of wealthy early adopters with money to burn, not the general public.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion",
+    "AI companion users"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [
+    "AI companion users"
+   ],
+   "desk_sections": [
+    "companion"
+   ],
+   "first_seen": "2026-12-24T01:21:10.473090+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-24T08:40:42.371371+00:00",
+   "article_chars": 6000,
+   "article_excerpt": "Friend's $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent - CNET Skip to content Our expert, award-winning staff selects the products we cover and rigorously researches and tests our top picks. If you buy through our links, we may earn a commission. Friend's AI services are becoming astronomically more expensive. Friend Friend, the AI companion and pendant-maker, announced major changes to its AI subscriptions on Tuesday. Friend founder Avi Schiffmann said on X that the pendant would now cost $999 per month for full subscription access to the premium features. Yes. Per month. That means the talkative AI necklace will now cost about as much as a new truck payment or, if you’re lucky, your portion of the monthly rent check. No wonder Friend has so many enemies defacing its advertisements in New York City. The Friend pendant used to rely on a one-time $249 user fee (it originally launched at $129). The Friend stand-alone chatbot, accessible via a web portal, also skyrocketed in price, from $10 to $199 per month (after the first 50 free messages). More from CNET Schiffmann announced that he has spent the past few months personally overhauling Friend’s software from scratch to create an optimal companion for users. According to his post, the upgraded version offers “a more premium experience” with “greater intelligence and emotion than before,” along with new capabilities, like initiating text conversations, browsing the web and making purchases on a user’s behalf. The upgraded pendant also promises a 40-hour battery life, better speaker recognition and what the company calls a “nicer experience and onboarding” — assuming you have an extra $1,000 a month to spare for chatty jewelry. That’s a steep premium over rivals like Alexa Plus and Gemini for Home , which start at around $20 a month for conversational AI that can also order food or call an Uber . In a culture already exhausted by AI fatigue and subscription overload, paying $999 a month, nearly $12,000 a year, for an always-listening necklace that texts you unsolicited and spends your money feels less like the future of companionship and more like the ultimate surveillance device nobody asked for. Online reaction was swift. “Bro 12K a year I could pay someone to be my actual friend,” read the top reply to Schiffmann’s post on X, echoing the broader sentiment in the comments. A representative from Friend did not immediately respond to CNET’s request for comment. Comments to the price hike are quite relatable. X/Screenshot by CNET Opening the books The alleged reason for this meteoric rise in costs is something many AI services face : They’re expensive to run. According to Schiffmann, inference expenses, including AI compute and related overhead, run between $500 and $900 per user each month, which is the math behind the high price tag. So why don’t everyday tools like Claude or Gemini charge that much? For one, the Friend pendant is built to be autonomous and agentic, handling tasks on its own rather than just responding to prompts, which drives up resource use. Running advanced AI is genuinely expensive. Complex, multistep tasks burn through massive amounts of tokens, and every time a user asks an agent to revise its work, those costs multiply. But right now, the companies offering these AI services have an incentive to keep consumer prices low and encourage adoption, even if that means they have to eat the extra cost along the way. Friend’s sudden change is a harbinger of what’s to come: These low usage costs can’t last forever if AI companies ever want to generate a profit. And the resulting prices for users might be exorbitant. Enterprise-level clients may be able to afford this about-face in charging for AI, but everyday consumers are more likely to be priced out. Improvements in chip and algorithm efficiency are gradually bringing down the cost of running agentic AI, making it less prohibitive to use overall, though likely not fast enough to close the profit gap for providers anytime soon. At the same time, local AI models are becoming more capable, offering an alternative that avoids ongoing subscription fees, much to the frustration of companies th",
+   "desk_state": "rejected",
+   "desk_why": "Subscription price news, not an attachment story.",
+   "desk_at": "2026-12-24T08:40:36.633839+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "85522ad82e2d6d96": {
+   "id": "85522ad82e2d6d96",
+   "url": "https://sports.yahoo.com/college-sports/articles/mm-12-23-maryland-athletics-113000353.html",
+   "canonical_url": "https://sports.yahoo.com/college-sports/articles/mm-12-23-maryland-athletics-113000353.html",
+   "title": "MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect College Sports Act",
+   "publisher": "Yahoo Sports",
+   "at": "2026-12-23T03:30:00+00:00",
+   "domain": "sports.yahoo.com",
+   "snippet": "Maryland standout linebacker Daniel Wingate is expected to enter the NFL draft instead of returning for a fifth college season, sources tell @CBSSports. The 6-foot-5, 240-pounder was an honorable ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "sports fans"
+   ],
+   "editor_queries": [
+    "sports fans"
+   ],
+   "editor_groups": [
+    "Sport & crowds"
+   ],
+   "desk_queries": [
+    "sports fans"
+   ],
+   "desk_sections": [
+    "world"
+   ],
+   "first_seen": "2026-12-23T14:46:27.885726+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-23T14:46:51.667213+00:00",
+   "article_chars": 3128,
+   "article_excerpt": "MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect College Sports Act - Yahoo Sports Advertisement Advertisement Advertisement Advertisement TRENDING Bucks fire longtime GM NBA approves Las Vegas team KD-Nike fallout NFL Power Rankings Memphis player dies Story by Story by MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect College Sports Act Maryland football head coach Lance Taylor addresses media and fans during his introductory press conference at Jones-Hill House in College Park on December 10, 2026. | Lauren Epstein/Testudo Times Testudo Times Staff · SB Nation Wed, December 23, 2026 at 11:30 AM UTC · 3 min read About Our Ads Advertisement Advertisement Advertisement Advertisement On Monday, Dec. 21, Maryland athletics director Jim Smith issued a letter to the Maryland community regarding the Protect College Sports Act. Smith began his letter by declaring that Maryland is a proactive program that has the people, drive and support to prepare for the future of college sports. He also expressed gratitude to members of Congress who passed the Protect College Sports Act. Smith voiced his openness to exploring a new framework for the program to work within and its potential opportunities to make Maryland Athletics stronger. Advertisement Advertisement Advertisement He continued to explain that the Act now awaits President Donald Trump's signature and, if put into practice, there will be multiple changes to college sports. From here, Smith mentioned five distinct areas that will be subject to change as the proposed law is put into practice. These areas include what he describes as more consistent rules, more ways to build and retain Maryland teams, continued NIL opportunities, more protections for student-athletes, and a provision affecting international student-athletes. After going into slight detail of each area, Smith reassured fans that they are looking into the implications of what the proposed law would mean for each Maryland program and how the university can use it to their advantage. Smith reaffirmed that Maryland Athletics' goal is \"to give every Terp the chance to thrive in competition, in the classroom and in life after Maryland.\" Advertisement Advertisement Advertisement He believes that Maryland is in a good position to become forerunners in the future of college sports and that the school plans to approach it with the same dedication and care that Maryland student-athletes bring in their representation of the University of Maryland. Closing his letter, Smith expressed his utmost appreciation for the entire Maryland community, thanking it for its generosity, loyalty and belief in Maryland. In other news Maryland football freshman Zion Elee entered the transfer portal. Maryland linebacker Daniel Wingate is entering the NFL Draft. Maryland football safety Gavin Edwards is entering the transfer portal. Maryland women's basketball guard Addi Mack was named Solomon Eye Terp of the Week. Maryland linebacker Sidney Stewart hosted a Holiday Giveaway at a Walmart in Catonsville over the weekend.",
+   "desk_state": "rejected",
+   "desk_why": "an athletics statement about legislation, not attachment",
+   "desk_at": "2026-12-23T14:46:27.885726+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "8723d25f861d4b3c": {
+   "id": "8723d25f861d4b3c",
+   "url": "https://www.koreaherald.com/article/10977621",
+   "canonical_url": "https://koreaherald.com/article/10977621",
+   "title": "Why K-pop agencies are betting on bands",
+   "publisher": "The Korea Herald",
+   "at": "2026-12-22T09:15:00+00:00",
+   "domain": "koreaherald.com",
+   "snippet": "When Hybe Japan announced its latest audition on Friday, the company said it was looking for a different set of skills from its prospective trainees. Alongside ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "K-pop fandom"
+   ],
+   "editor_queries": [
+    "K-pop fandom"
+   ],
+   "editor_groups": [
+    "Fans & fandom"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-23T00:21:30.127710+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-23T07:05:01.375503+00:00",
+   "article_chars": 6000,
+   "article_excerpt": "Why K-pop agencies are betting on bands - The Korea Herald K-pop Inside Out Why K-pop agencies are betting on bands Published : Dec. 22, 2026 - 17:15:56 Updated : Dec. 22, 2026 - 17:47:22 Lee Jung-joo Add The Korea Herald on Google Link copied! Blending melodic rock's mainstream appeal with K-pop's fandom power, Korean bands are becoming a promising new bet for entertainment companies Hrtz.wav (Kakao Entertainment) When Hybe Japan announced its latest audition on Friday, the company said it was looking for a different set of skills from its prospective trainees. Alongside vocalists, Hybe Japan said that it was recruiting guitarists, bassists, keyboardists and drummers to form a new band based in Japan. The audition, scheduled to take place in six cities in Korea and Japan early next year, is part of Hybe’s broader strategy to diversify its musical offerings by combining Japan’s established band culture with the company’s artist training and production system. Hybe is among several major entertainment companies seeking to capitalize on the growing popularity of bands. In April, Kakao Entertainment debuted Hrtz.wav, a five-member Korean-Japanese band formed through Mnet’s survival program, “Steal Heart Club.” The company oversees the group’s management, music production, distribution and marketing. Just over seven months after its debut, the band held its first fan concert at Jangchung Arena in Seoul on Nov. 28. Korean bands, once considered the preserve of dedicated rock enthusiasts, are increasingly demonstrating their ability to attract mainstream listeners while cultivating fandoms comparable to those of established K-pop idol groups. Cnblue performs during the 2026 Seoul Jazz Festival on May 22. (FNC Entertainment) From niche audiences to mainstream charts Entertainment agencies have previously experimented with incorporating bands into Korea’s idol production system, with FNC Entertainment enjoying considerable success with FTIsland and Cnblue in the late 2000s and early 2010s. At the forefront of the recent resurgence of bands is JYP Entertainment’s Day6, which has enjoyed strong domestic chart performances and sold-out concerts. Nearly a decade after its 2015 debut, the quartet saw a resurgence in popularity as “You Were Beautiful” (2017) and “Time of Our Life” (2019) climbed domestic music charts in late 2023 and early 2024. The band’s growing popularity has translated into considerable ticket sales. After becoming the first Korean pop rock band to hold a solo concert at Seoul’s Gocheok Sky Dome in December 2024, Day6 became the first Korean band to headline and sell out its two-concert run at Goyang Stadium in Gyeonggi Province in August 2025. The quartet also sold out all three of its year-end concerts at Kspo Dome in southern Seoul last weekend. Day6 performs during its \"The Present\" year-end shows at Kspo Dome in southern Seoul, which took place from Friday to Sunday. (JYP Entertainment) Other bands have had similar success. Four-member girl band QWER, whose breakout hit “T.B.H.” topped YouTube’s list of most popular songs in Korea in 2024, recorded its highest first-week album sales in April this year, selling over 110,000 copies of its fourth EP, “Ceremony.” Boy band Lucy, formed through JTBC’s audition program “SuperBand,” attracted some 25,000 concertgoers to two shows at Kspo Dome in May. What makes Korean bands appealing? According to culture critic Jung Duk-hyun, much of the renewed interest in Korean bands can be attributed to their growing accessibility to general listeners. “The defining characteristic of what we call ‘K-bands’ is their mainstream appeal. They have found a middle ground without making their music overly niche,” Jung told The Korea Herald, adding that Korean bands often produce music with relatable lyrics that revolve around experiences that come with young adulthood and personal growth, exploring themes of first love, heartbreak and uncertainty. “Visually, they are like K-pop idols, while musically, they’ve embraced a more mainstream sound. Such characteristics can be said to have contributed to the growing popularity of these bands,\" he said. The growing popularity of bands “may also ",
+   "desk_state": "rejected",
+   "desk_why": "Music-industry business trend piece; fandom appears only as the monetization mechanism, not as the story.",
+   "desk_at": "2026-12-23T07:03:23.127574+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "01f6bf10c2d0421e": {
+   "id": "01f6bf10c2d0421e",
+   "url": "https://www.sammobile.com/news/tm-roh-ai-privacy-new-companion-device-coming-ces-2027/",
+   "canonical_url": "https://sammobile.com/news/tm-roh-ai-privacy-new-companion-device-coming-ces-2027",
+   "title": "TM Roh discusses AI privacy and a new companion device coming at CES 2027",
+   "publisher": "SamMobile",
+   "at": "2026-12-21T15:00:00+00:00",
+   "domain": "sammobile.com",
+   "snippet": "Samsung CEO TM Roh discusses 2027 TVs with agentic AI, enhanced privacy features, and a new companion device ahead of CES 2027.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-23T00:21:30.127710+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "failed",
+   "fetched_at": "2026-12-23T07:05:16.732783+00:00",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "rejected",
+   "desk_why": "Product announcement only; no described attachment or bond.",
+   "desk_at": "2026-12-23T07:03:23.127574+00:00",
+   "desk_draft_id": ""
+  },
+  "6153c82d855b59e9": {
+   "id": "6153c82d855b59e9",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/21/3425118/0/en/bigc-and-1million-join-forces-to-take-k-dance-global-from-the-show-content-to-worldwide-class-tours-8u7uhd",
+   "canonical_url": "https://markets.businessinsider.com/news-release/2026/12/21/3425118/0/en/bigc-and-1million-join-forces-to-take-k-dance-global-from-the-show-content-to-worldwide-class-tours-8u7uhd",
+   "title": "BIGC and 1MILLION Join Forces to Take K-Dance Global, from \"THE SHOW\" Content to Worldwide Class Tours",
+   "publisher": "Markets Insider",
+   "at": "2026-12-21T05:16:00+00:00",
+   "domain": "markets.businessinsider.com",
+   "snippet": "BIGC and 1MILLION sign a strategic partnership MOU spanning K-content, dance, and fandom business The two companies will collaborate in six areas, including dance content linked to \"THE SHOW,\" a ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "K-pop fandom"
+   ],
+   "editor_queries": [
+    "K-pop fandom"
+   ],
+   "editor_groups": [
+    "Fans & fandom"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-22T03:49:27.378719+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "rejected",
+   "desk_why": "previously binned: A corporate MOU between two companies about dance content and fandom business, not a story of one-sided attachment.",
+   "desk_at": "2026-12-22T11:19:21.423097+00:00",
+   "desk_draft_id": ""
+  },
+  "ca6ac39b07a116d9": {
+   "id": "ca6ac39b07a116d9",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/",
+   "canonical_url": "https://pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant",
+   "title": "Friend Turns AI Companion Into $999-per Month Assistant",
+   "publisher": "PYMNTS.com",
+   "at": "2026-12-23T09:51:00+00:00",
+   "domain": "pymnts.com",
+   "snippet": "Artificial intelligence pendant startup Friend is giving itself a makeover, transforming its product into an AI assistant, TechCrunch reported Tuesday ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-24T01:21:10.473090+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-24T08:41:06.478567+00:00",
+   "article_chars": 5499,
+   "article_excerpt": "PYMNTS | Friend Turns AI Companion Into $999-per Month Assistant Friend Turns AI Companion Into $999-per Month Assistant By PYMNTS | December 23, 2026 | Listen to Article Listen Artificial intelligence pendant startup Friend is giving itself a makeover, transforming its product into an AI assistant , TechCrunch reported Tuesday (Dec. 22). The company overhauled the original product in July to add voice features to its previously text-only function, according to the report. Now, it has undertaken a new redesign. “Over the last few months, I’ve taken over the task of engineering Friend and have completely rebuilt our software from the ground up to be the best possible friend for everyone,” Friend Founder and CEO Avi Schiffmann wrote in a post on social platform X Tuesday. “Friend is now a much more premium experience,” Schiffmann added in the post. “They will text you first throughout the day, can browse the internet and make purchases for you, and overall has much greater intelligence and emotion than before.” A new era for friend. Over the last few months I’ve taken over the task of engineering friend, and have completely rebuilt our software from the ground up to be the best possible friend for everyone. In the past, I hired teams and tried lots of things. Unfortunately I am just not the best operator at times and it’s hard to wrangle humans… but I’ve learned a lot about what makes a great friend and a great product & im really excited to share the new & improved https://t.co/ho4sfA1h9D with you today. Friend is now a much more premium experience. They will text you first throughout the day, can browse the internet & make purchases for you, and overall has much greater intelligence & emotion than before. However, we can only offer 50 messages for free. Our new service is now $199/month, which barely covers our inference costs, but certainly allows us to ship you a 10x improvement over any other friend you’ve tried. We’ve also redesigned the pendants software and are relaunching that this Christmas (in 3 days!). We have significantly upgraded the wearable experience, now offering 40 hours of battery life, much improved speaker recognition, & just overall a nicer experience and onboarding. Wearing the pendant allows Friend to hear your day and text you about it, with far more depth than anything purely digital would allow. Friend will now be available for purchase on https://t.co/2YYTlrUkT0 (by Christmas) and will ship next week. The package also now includes 5 beautiful colored accessories to enjoy together. Friend’s pendant now costs $999/month, with free replacements & upgrades included. I am confident this is now the most advanced “AI wearable” on the market. Available soon on iOS. Thank you for reading and VIVA friend! Chat now at https://t.co/tltjUF2IHg. — Avi (@AviSchiffmann) December 22, 2026 The new features come with a new price tag, Schiffmann said in the post. The company can only offer 50 free messages and will now charge $199 per month. The price “barely covers our inference costs, but certainly allows us to ship you a 10x improvement over any other friend you’ve tried,” Schiffmann said in the post. Friend’s pendant now costs $999 per month, including free replacements and upgrades, Schiffman said in the post. The figure was not well received by commenters on X. One person wrote that “for $999/month it better pick me up from the airport.” “Bro 12k a year I could pay someone to be my actual friend,” said another. Schiffmann explained the rationale behind the pricing in the TechCrunch report, saying it “broadens the market if anything.” “Friendship is a premium experience, and doing it right costs a lot,” Schiffmann said, per the report. “For our customers, it’s certainly worth it.” The company has 5,000 users, a couple of hundred who own their pendants, according to the report. Many of these customers have worn the pendants for a year straight. Writing about Friend’s earlier overhaul in July, PYMNTS said the move from text to voice is not a minor update. “A pendant that types out responses in an app is something a user checks,” the report said. “A pendant that talks back out loud is something a user has an ongo",
+   "desk_state": "rejected",
+   "desk_why": "section out of range",
+   "desk_at": "2026-12-24T08:40:36.633839+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "707b778aa90c5941": {
+   "id": "707b778aa90c5941",
+   "url": "https://biz.chosun.com/en/en-entertainment/2026/12/23/QM43UTSO7FG3BM7VJW4IO73DQQ/",
+   "canonical_url": "https://biz.chosun.com/en/en-entertainment/2026/12/23/QM43UTSO7FG3BM7VJW4IO73DQQ",
+   "title": "KBS documentary explores fandom across K-pop, sports, esports and dramas",
+   "publisher": "Chosunbiz",
+   "at": "2026-12-23T02:10:00+00:00",
+   "domain": "biz.chosun.com",
+   "snippet": "Korean Broadcasting System's (KBS) four-part special documentary \"Fandom\" is winning praise from viewers for its wide-ranging look at sports, gaming and dramas, as well as K-pop.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "K-pop fandom"
+   ],
+   "editor_queries": [
+    "K-pop fandom"
+   ],
+   "editor_groups": [
+    "Fans & fandom"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-24T01:21:10.473090+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-24T08:41:26.102940+00:00",
+   "article_chars": 4309,
+   "article_excerpt": "KBS documentary explores fandom across K-pop, sports, esports and dramas - CHOSUNBIZ English Entertainment KBS documentary explores fandom across K-pop, sports, esports and dramas 입력 2026.12.23. 10:10 조선비즈 구글 검색 먼저 보기 Korean Broadcasting System's (KBS) four-part special documentary \"Fandom\" is winning praise from viewers for its wide-ranging look at sports, gaming and dramas, as well as K-pop. The first episode of \"Fandom,\" \"Timeless,\" aired on the 21st and looked back on more than 30 years of Korean fandom culture, from its beginnings to the changes it has undergone, stirring viewers' memories and drawing their empathy. A segment highlighting the rivalry between the fandoms of H.O.T. and Sechs Kies drew particular attention, recording a peak audience rating of 2.0%. The first episode traced the history of fandom through archival material uncovered by KBS' AI search system, \"Kairos (KAIROS),\" and vivid accounts from leading figures in the popular culture of the time. The episode brought to life the 1990s music scene, from the emergence of Seo Taiji and Boys to the cheering culture of H.O.T. and Sechs Kies, symbolized by white and yellow balloons. Stories about fandom at the time, shared by H.O.T.'s Moon Heejun and Sechs Kies' Eun Ji-won, brought warmth and nostalgia to viewers who remember those days. What stood out most was the breadth of the subject matter, which went beyond K-pop idol fandom. The documentary also explored fandom culture across different fields, from the \"Oppa Brigade\" that electrified basketball arenas in the 1990s to the esports fandom that grew around professional gamer Lim Yo-hwan and the \"Yonsama\" craze in Japan sparked by the drama \"Winter Sonata.\" After the broadcast, online communities and YouTube were filled with positive reactions to the documentary's coverage of fandoms in different fields. Viewers recalled stars they had loved and the fandom culture of the time, with comments including, \"I was surprised to see basketball and esports, too,\" \"The Yonsama craze was even bigger than I remembered,\" and \"It's been ages since I heard anyone mention Ongamenet.\" Others shared sentiments such as, \"This is moving. They mean so much to each other,\" adding voices that related to the years fans and stars had built together. The documentary drew a positive response for examining fandom as part of the growth of popular culture across sports, gaming and dramas, rather than limiting it to the culture of supporting a particular star. By weaving generations' memories of being passionate about different things into a single story, it resonated with a broad range of viewers. The second episode, \"Borderless,\" aired on the 22nd and portrayed fandom as a way to understand each other's cultures across generations and borders. It featured global fans making pilgrimages to cultural landmarks, as well as the story of a longtime soccer-loving grandfather in Barcelona, Spain, and his granddaughters, who love K-pop. Viewers related to overseas fans' affection for Korean culture and the family story, with comments such as, \"It's so nice that people from our country are loved that much,\" and \"The ending was touching.\" Presenter Sung Si Kyung also drew praise for his immersive narration, and viewers expressed anticipation for the third episode, which will show scenes from his concert in Japan. The remaining third and fourth episodes will take a broader look at fandom's influence on people's everyday lives, culture and industries. The third episode, \"Endless,\" airing today (the 23rd), will show presenter Sung Si Kyung preparing for his concert in Japan and performing there. It will explore his special relationship with local fans, built over many years, and tell the stories of people who find enjoyment in everyday life through interests such as characters and games. The fourth episode, \"Fearless,\" airing on the 24th, is expected to raise anticipation with a special conversation between Sung Si Kyung and \"volleyball queen\" Kim Yeon-koung, as well as a look at how fandom has helped drive the growth of sports and industries. Photo = Screenshot from Korean Broadcasting System's (KBS) special documentary \"Fandom\" [OSEN] ※ This artic",
+   "desk_state": "rejected",
+   "desk_why": "coverage of a documentary about fandom, not a one-sided attachment story",
+   "desk_at": "2026-12-24T08:40:36.633839+00:00",
+   "desk_draft_id": "",
+   "article_pruned": false
+  },
+  "f3ad581df1a9691c": {
+   "id": "f3ad581df1a9691c",
+   "url": "https://www.yahoo.com/lifestyle/videos/zendaya-dune-part-three-cast-153406126.html",
+   "canonical_url": "https://yahoo.com/lifestyle/videos/zendaya-dune-part-three-cast-153406126.html",
+   "title": "Zendaya and the ‘Dune: Part Three’ Cast Answer Fan Mail | InStyle",
+   "publisher": "Yahoo",
+   "at": "2026-12-11T07:34:00+00:00",
+   "domain": "yahoo.com",
+   "snippet": "Part Three’ is here to answer your fan mail as we prepare for our final return to Arrakis. Zendaya (Chani), Anya Taylor-Joy (Alia Atreides) and Jason Momoa (Duncan Idaho/Hayt) ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "fan mail"
+   ],
+   "editor_queries": [
+    "fan mail"
+   ],
+   "editor_groups": [
+    "Letters & replies"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-22T03:49:27.378719+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "1690f3cdd6a47ee4": {
+   "id": "1690f3cdd6a47ee4",
+   "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/why-still-celebrity-crushes-adults-202000228.html",
+   "canonical_url": "https://yahoo.com/lifestyle/family-relationships/articles/why-still-celebrity-crushes-adults-202000228.html",
+   "title": "Why Do We Still Have Celebrity Crushes as Adults?",
+   "publisher": "Yahoo",
+   "at": "2026-12-24T12:20:00+00:00",
+   "domain": "yahoo.com",
+   "snippet": "For adult women in particular, hormonal states across the lifespan, including perimenopause, postpartum periods, and cyclical fluctuations, can heighten novelty-seeking and intensify emotional ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "parasocial"
+   ],
+   "editor_queries": [
+    "parasocial"
+   ],
+   "editor_groups": [
+    "The tie itself"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-25T01:18:05.356831+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "987779216fa7d946": {
+   "id": "987779216fa7d946",
+   "url": "https://www.usatoday.com/press-release/story/63309/whalesbot-launches-ai-companion-robot-pubbo-for-children/",
+   "canonical_url": "https://usatoday.com/press-release/story/63309/whalesbot-launches-ai-companion-robot-pubbo-for-children",
+   "title": "WhalesBot Launches AI Companion Robot Pubbo for Children",
+   "publisher": "USA TODAY",
+   "at": "2026-12-24T04:08:00+00:00",
+   "domain": "usatoday.com",
+   "snippet": "SHANGHAI, China — December 24, 2026 — WhalesBot, a Shanghai-based educational robotics company, has launched Pubbo, an artificial intelligence (AI) companion robot for children ages 3 to 11.The robot ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "AI companion"
+   ],
+   "editor_queries": [
+    "AI companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-25T01:18:05.356831+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "failed",
+   "fetched_at": "2026-12-25T01:18:08.930274+00:00",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "e5492b1420ba6250": {
+   "id": "e5492b1420ba6250",
+   "url": "https://www.flashscore.com/news/top-10-usa-sports-moments-of-2026/fuso5dx2/",
+   "canonical_url": "https://flashscore.com/news/top-10-usa-sports-moments-of-2026/fuso5dx2",
+   "title": "The top 10 USA sports moments of 2026",
+   "publisher": "Flashscore",
+   "at": "2026-12-24T16:39:00+00:00",
+   "domain": "flashscore.com",
+   "snippet": "There's no denying that 2026 will go down in United States sports history as one of the most memorable. From the Olympics to the World Cup, and everything in between, this was a defining year for ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "sports fans"
+   ],
+   "editor_queries": [
+    "sports fans"
+   ],
+   "editor_groups": [
+    "Sport & crowds"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-25T01:18:05.356831+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "b8405ffddda459c0": {
+   "id": "b8405ffddda459c0",
+   "url": "https://toybook.com/statement-on-ai-chatbot-companion-toys/",
+   "canonical_url": "https://toybook.com/statement-on-ai-chatbot-companion-toys",
+   "title": "STATEMENT ON AI CHATBOT COMPANION TOYS",
+   "publisher": "The Toy Book",
+   "at": "2026-12-23T04:41:00+00:00",
+   "domain": "toybook.com",
+   "snippet": "STATEMENT ON AI CHATBOT COMPANION TOYS COVERAGE FOR A DEVELOPING CATEGORY Adventure Media & Events believes that kids of all ages should have access to safe play experiences At The Toy Book and The ...",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "chatbot companion"
+   ],
+   "editor_queries": [
+    "chatbot companion"
+   ],
+   "editor_groups": [
+    "AI & companions"
+   ],
+   "desk_queries": [],
+   "desk_sections": [],
+   "first_seen": "2026-12-25T01:18:05.356831+00:00",
+   "last_seen": "2026-12-25T01:18:05.356831+00:00",
+   "fetched": false,
+   "fetch_status": "",
+   "fetched_at": "",
+   "article_chars": 0,
+   "article_excerpt": "",
+   "desk_state": "",
+   "desk_why": "",
+   "desk_at": "",
+   "desk_draft_id": ""
+  },
+  "c4a743e19772dbcb": {
+   "id": "c4a743e19772dbcb",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/celebrity-parenting-confessions-left-fans-201500317.html",
+   "canonical_url": "https://yahoo.com/entertainment/celebrity/articles/celebrity-parenting-confessions-left-fans-201500317.html",
+   "title": "Celebrity Parenting Confessions That Left Fans Stunned",
+   "publisher": "Yahoo",
+   "at": "2026-12-23T12:15:00+00:00",
+   "domain": "yahoo.com",
+   "snippet": "From unusual bathing routines to breastfeeding revelations, these 10 celebrity parenting confessions sparked plenty of conversation.",
+   "source": "bing-news",
+   "unresolved": false,
+   "queries": [
+    "celebrity fans"
+   ],
+   "editor_queries": [],
+   "editor_groups": [
+    "Fans & fandom"
+   ],
+   "desk_queries": [
+    "celebrity fans"
+   ],
+   "desk_sections": [
+    "idol"
+   ],
+   "first_seen": "2026-12-24T01:19:36.728977+00:00",
+   "last_seen": "2026-12-24T21:56:01.330223+00:00",
+   "fetched": true,
+   "fetch_status": "ok",
+   "fetched_at": "2026-12-24T01:19:43.209579+00:00",
+   "article_chars": 4550,
+   "article_excerpt": "Celebrity Parenting Confessions That Left Fans Stunned Advertisement Advertisement Return to Homepage Entertainment: Clint Eastwood's life in photos Clint Eastwood's Oscars legacy Scott Eastwood on his father Tributes to Clint Eastwood Clint Eastwood dies 'Harry Potter' cast handoff Rowling meets new 'HP' stars I watched 140 seasons of TV in 2026 Timberlake-Biel tensions 'Werwulf' review Mila Kunis and Ashton Kutcher described an open-door bathroom policy with their children. BY: MEGA Celebrity parents often shared family stories that challenged expectations about everyday parenting. From bathroom privacy and bathing routines to breastfeeding and birthday celebrations, some stars revealed household rules that looked very different from traditional approaches. A December post from E! News revisited memorable admissions from well-known parents . Their comments covered everything from personal boundaries to food, hygiene, and family relationships. 'I'm a big fan of waiting for the stink,' Kristen Bell said of her family's approach to bathing. BY: MEGA Mila Kunis, Ashton Kutcher, and Kristen Bell Shared Unusual Household Rules Mila Kunis and Ashton Kutcher described an open-door bathroom policy with their children, Wyatt and Dimitri. Kunis explained that the arrangement became a family norm as the children regularly knocked and asked to come inside. Advertisement Advertisement Advertisement Advertisement In a 2022 interview , Kunis said, \"That includes the bathroom.\" Kristen Bell and Dax Shepard also shared an unconventional household routine. They said they sometimes waited several days before bathing their daughters, Lincoln and Delta, rather than following a daily schedule. Bell also admitted that she occasionally adjusted her children's birthday celebrations when work schedules got in the way. If their actual birthday fell on a busy weekday, she told them they could celebrate on Saturday. Alicia Silverstone discussed pre-chewing food for her son, Bear, when he was a toddler. BY: MEGA Celebrity Parents Opened Up About Food, Breastfeeding, and Sleep Some confessions focused on choices that attracted particularly strong public reactions. Alicia Silverstone discussed pre-chewing food for her son, Bear, when he was a toddler. She defended the practice by saying it had existed across generations. She also spoke publicly about continuing to share a bed with her son when he was older. Advertisement Advertisement Coco Austin revealed that she breastfed her daughter, Chanel, until she was six. Austin described the experience as a source of closeness and said she allowed her daughter to decide when to stop. Other stars shared strong opinions about children's diets. Jenny Mollen expressed her dislike of juice and said she did not want her sons, Sid and Lazlo, drinking it. Michelle Obama , meanwhile, recalled receiving sex-toy shopping advice from her adult daughters, Malia and Sasha. Celebrity experiences, however, do not replace pediatric guidance. The American Academy of Pediatrics recommends avoiding fruit juice before a child's first birthday and limiting juice for older children. Its guidance on fruit juice encourages parents to favor whole fruit. Jillian Michaels explained that she allowed her children to use some swear words at home. BY: MEGA The Confessions Highlighted How Different Family Life Can Look Jillian Michaels explained that she allowed her children to use some swear words at home, provided they avoided insults and certain expressions. She said she wanted to avoid applying rules that contradicted her own language. Advertisement Advertisement Nicky Hilton recalled feeling embarrassed after a former nanny ordered an expensive lobster salad while dining with her family. Hilton later apologized for comments that critics considered insensitive. The stories also raised an important distinction between celebrity anecdotes and practical parenting guidance. For example, Silverstone's comments about sharing a bed with her older child did not change infant sleep recommendations. The American Academy of Pediatrics advises parents to keep babies in the same room but on a separate sleep surface, ideally for at least the first six ",
+   "desk_state": "rejected",
+   "desk_why": "celebrity parenting listicle, no one-sided attachment",
+   "desk_at": "2026-12-24T01:19:36.728977+00:00",
    "desk_draft_id": "",
    "article_pruned": false
   },
@@ -4448,43 +5050,6 @@
    "desk_at": "2026-12-24T16:20:35.837527+00:00",
    "desk_draft_id": ""
   },
-  "2476e8fd246099bd": {
-   "id": "2476e8fd246099bd",
-   "url": "https://www.thesun.co.uk/sport/41498982/darts-news-world-championship-sky-sports-waynes-world/",
-   "canonical_url": "https://thesun.co.uk/sport/41498982/darts-news-world-championship-sky-sports-waynes-world",
-   "title": "Sky Sports bring back iconic segment during World Darts Championship as fans beg make it permanent",
-   "publisher": "The Sun",
-   "at": "2026-12-24T04:00:00+00:00",
-   "domain": "thesun.co.uk",
-   "snippet": "DARTS fans were left in awe after Sky Sports briefly brought back a beloved segment. The PDC Darts World Championship is currently on its festive break but will resume on Sunday. Emma Paton was on ...",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "sports fans"
-   ],
-   "editor_queries": [],
-   "editor_groups": [
-    "Sport & crowds"
-   ],
-   "desk_queries": [
-    "sports fans"
-   ],
-   "desk_sections": [
-    "world"
-   ],
-   "first_seen": "2026-12-24T16:20:35.837527+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-24T16:20:42.040055+00:00",
-   "article_chars": 3350,
-   "article_excerpt": "Sky Sports bring back iconic segment during World Darts Championship as fans beg make it permanent Comment now Next DARTS fans were left in awe after Sky Sports briefly brought back a beloved segment. The PDC Darts World Championship is currently on its festive break but will resume on Sunday. Emma Paton stunned Wayne Mardle by introducing the brief return of a beloved segement The broadcast then started playing the intro to the old ‘Wayne’s World’ Advertisement Emma Paton was on presenting duties for Sky Sports during Wednesday’s second round action from Ally Pally. The beloved Wayne Mardle was also on the desk, giving his expert takes on all the action. Sign up for the Sport newsletter Thank you! And during the broadcast, Paton shocked Mardle by revealing the return of the beloved ‘Wayne’s World’ segment for one night only. Mardle was left stunned by her revelation before a clip of the fan favourite donning his famous Hawaiian styled shirt started playing. READ MORE IN DARTS WHO’S HOO? Ex-Prem ace, 21, goes undercover at World Darts Championship in GRINCH outfit SPLASH OUT BetMGM free spins: 200 no wagering spins when you play £10 The package then turned into a montage of fans in fancy dress having a whale of a time at Ally Pally. After it finished playing, a stunned Mardle said: “Why wasn’t I told? No one told me it was coming back.” Paton asked him: “Did you enjoy that?” He replied: “I did.” Mardle later added: “Oh my goodness, ‘Wayne’s World.’ That’s amazing.” Advertisement Most read in Sport BEACH VIEW Katie Sigmond goes completely nude and grips giant stalk in saucy snap CURTAIN CALL Premier League winner puts stunning £4million mansion with cinema up for sale 'so badass' NASCAR driver Natalie Decker stars in daring new ad wearing tiny bikini COURT EMERGENCY Shocking moment dancer collapses during halftime show on basketball court SUN VEGAS WELCOME OFFER: GET UP TO £100 BONUS World Darts Championship 2027 - all the info The World Darts Championship has got off to a thrilling start at Ally Pally! Defending champ Luke Littler is the favourite – but Luke Humphries is in red-hot form and Beau Greaves has risen to stardom after epic wins over James Wade and Gabriel Clemens. SunSport will be at every session bringing you breaking news, live blogs, behind-the-scenes video, post-match interviews and much more. LIVE BLOG Follow all the action from Ally Pally! ALL THE INFO Full schedule, dates, TV channel and live stream info Get your hi-res wallchart to follow the tournament LATEST NEWS Sky Sports commentator signs off for World Darts Championship Sky Sports bring back iconic segment during Worlds Bray backs Greaves for Ally Pally glory Archie Self getting help from Wayne Rooney Justin Hood lifts lid on secret darts feud PREMIER LEAGUE DARTS TICKETS WATCH the world’s finest darts players at the Premier League Darts for just £160pp including hotel GET WALLCHART Darts fans were equally as thrilled by the brief return of the segment, with one saying: “Darts heritage.” Another said: “Why is it only one night?” And another said: “Loved this yesterday, don’t know why they. ever got rid of it.” One remarked: “Should be brought back. “It was brilliant and gave the fans an incentive to dress up well.” Advertisement Another chimed in: “Pure nostalgia in the last session before Christmas .” Comment now",
-   "desk_state": "rejected",
-   "desk_why": "law out of range",
-   "desk_at": "2026-12-24T16:20:35.837527+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
-  },
   "37eb633692f2e474": {
    "id": "37eb633692f2e474",
    "url": "https://www.npr.org/2023/01/25/1150611048/oliver-james-learning-to-read-tiktok",
@@ -5063,42 +5628,6 @@
    "desk_at": "",
    "desk_draft_id": ""
   },
-  "1c379f23f53221f2": {
-   "id": "1c379f23f53221f2",
-   "url": "https://thehockeywriters.com/10-celebrities-who-are-edmonton-oilers-fans/",
-   "canonical_url": "https://thehockeywriters.com/10-celebrities-who-are-edmonton-oilers-fans",
-   "title": "10 Celebrities Who Are Edmonton Oilers Fans",
-   "publisher": "The Hockey Writers",
-   "at": "2026-12-24T06:45:00+00:00",
-   "domain": "thehockeywriters.com",
-   "snippet": "Avengers star Anthony Mackie recently gave a shoutout to the Oilers, joining the list of celebs who've shown support for Edmonton's NHL team.",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "celebrity fans"
-   ],
-   "editor_queries": [],
-   "editor_groups": [
-    "Fans & fandom"
-   ],
-   "desk_queries": [
-    "celebrity fans"
-   ],
-   "desk_sections": [
-    "idol"
-   ],
-   "first_seen": "2026-12-24T21:56:01.330223+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
-   "fetched": false,
-   "fetch_status": "failed",
-   "fetched_at": "2026-12-24T21:56:07.961452+00:00",
-   "article_chars": 0,
-   "article_excerpt": "",
-   "desk_state": "rejected",
-   "desk_why": "Celebrity sports-fan listicle, not one-sided attachment",
-   "desk_at": "2026-12-24T21:56:01.330223+00:00",
-   "desk_draft_id": ""
-  },
   "f06b33ea40c8ab87": {
    "id": "f06b33ea40c8ab87",
    "url": "https://www.the-sun.com/entertainment/17494007/susan-lucci-today-now-photos-age-all-my-children/",
@@ -5135,42 +5664,6 @@
    "desk_at": "2026-12-24T21:56:01.330223+00:00",
    "desk_draft_id": "",
    "article_pruned": false
-  },
-  "2bde8d39722b1c84": {
-   "id": "2bde8d39722b1c84",
-   "url": "https://www.detroitnews.com/story/opinion/2026/12/24/ai-chatbots-can-help-teens-learn-social-skills-opinion/93346398007/",
-   "canonical_url": "https://detroitnews.com/story/opinion/2026/12/24/ai-chatbots-can-help-teens-learn-social-skills-opinion/93346398007",
-   "title": "AI shouldn’t replace human connection. It should help us practice it. | Opinion",
-   "publisher": "The Detroit News",
-   "at": "2026-12-24T11:47:00+00:00",
-   "domain": "detroitnews.com",
-   "snippet": "Psychology has decades of research on healthy relationships and conflict resolution. AI could help translate that knowledge into practice.",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "AI companion users"
-   ],
-   "editor_queries": [],
-   "editor_groups": [
-    "AI & companions"
-   ],
-   "desk_queries": [
-    "AI companion users"
-   ],
-   "desk_sections": [
-    "companion"
-   ],
-   "first_seen": "2026-12-24T21:56:01.330223+00:00",
-   "last_seen": "2026-12-24T21:56:01.330223+00:00",
-   "fetched": false,
-   "fetch_status": "failed",
-   "fetched_at": "2026-12-24T21:56:13.758577+00:00",
-   "article_chars": 0,
-   "article_excerpt": "",
-   "desk_state": "rejected",
-   "desk_why": "AI as a relationship-practice tool, not a one-sided attachment",
-   "desk_at": "2026-12-24T21:56:01.330223+00:00",
-   "desk_draft_id": ""
   },
   "37965ff7adc3489f": {
    "id": "37965ff7adc3489f",
@@ -6380,46 +6873,6 @@
    "desk_at": "2026-12-24T16:20:35.837527+00:00",
    "desk_draft_id": ""
   },
-  "3ea87e932956f5be": {
-   "id": "3ea87e932956f5be",
-   "url": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
-   "canonical_url": "https://cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription",
-   "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
-   "publisher": "CNET",
-   "at": "2026-12-23T16:35:00+00:00",
-   "domain": "cnet.com",
-   "snippet": "The upgraded AI pendant is clearly aimed at a niche market of wealthy early adopters with money to burn, not the general public.",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "AI companion",
-    "AI companion users"
-   ],
-   "editor_queries": [
-    "AI companion"
-   ],
-   "editor_groups": [
-    "AI & companions"
-   ],
-   "desk_queries": [
-    "AI companion users"
-   ],
-   "desk_sections": [
-    "companion"
-   ],
-   "first_seen": "2026-12-24T01:21:10.473090+00:00",
-   "last_seen": "2026-12-24T08:40:36.633839+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-24T08:40:42.371371+00:00",
-   "article_chars": 6000,
-   "article_excerpt": "Friend's $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent - CNET Skip to content Our expert, award-winning staff selects the products we cover and rigorously researches and tests our top picks. If you buy through our links, we may earn a commission. Friend's AI services are becoming astronomically more expensive. Friend Friend, the AI companion and pendant-maker, announced major changes to its AI subscriptions on Tuesday. Friend founder Avi Schiffmann said on X that the pendant would now cost $999 per month for full subscription access to the premium features. Yes. Per month. That means the talkative AI necklace will now cost about as much as a new truck payment or, if you’re lucky, your portion of the monthly rent check. No wonder Friend has so many enemies defacing its advertisements in New York City. The Friend pendant used to rely on a one-time $249 user fee (it originally launched at $129). The Friend stand-alone chatbot, accessible via a web portal, also skyrocketed in price, from $10 to $199 per month (after the first 50 free messages). More from CNET Schiffmann announced that he has spent the past few months personally overhauling Friend’s software from scratch to create an optimal companion for users. According to his post, the upgraded version offers “a more premium experience” with “greater intelligence and emotion than before,” along with new capabilities, like initiating text conversations, browsing the web and making purchases on a user’s behalf. The upgraded pendant also promises a 40-hour battery life, better speaker recognition and what the company calls a “nicer experience and onboarding” — assuming you have an extra $1,000 a month to spare for chatty jewelry. That’s a steep premium over rivals like Alexa Plus and Gemini for Home , which start at around $20 a month for conversational AI that can also order food or call an Uber . In a culture already exhausted by AI fatigue and subscription overload, paying $999 a month, nearly $12,000 a year, for an always-listening necklace that texts you unsolicited and spends your money feels less like the future of companionship and more like the ultimate surveillance device nobody asked for. Online reaction was swift. “Bro 12K a year I could pay someone to be my actual friend,” read the top reply to Schiffmann’s post on X, echoing the broader sentiment in the comments. A representative from Friend did not immediately respond to CNET’s request for comment. Comments to the price hike are quite relatable. X/Screenshot by CNET Opening the books The alleged reason for this meteoric rise in costs is something many AI services face : They’re expensive to run. According to Schiffmann, inference expenses, including AI compute and related overhead, run between $500 and $900 per user each month, which is the math behind the high price tag. So why don’t everyday tools like Claude or Gemini charge that much? For one, the Friend pendant is built to be autonomous and agentic, handling tasks on its own rather than just responding to prompts, which drives up resource use. Running advanced AI is genuinely expensive. Complex, multistep tasks burn through massive amounts of tokens, and every time a user asks an agent to revise its work, those costs multiply. But right now, the companies offering these AI services have an incentive to keep consumer prices low and encourage adoption, even if that means they have to eat the extra cost along the way. Friend’s sudden change is a harbinger of what’s to come: These low usage costs can’t last forever if AI companies ever want to generate a profit. And the resulting prices for users might be exorbitant. Enterprise-level clients may be able to afford this about-face in charging for AI, but everyday consumers are more likely to be priced out. Improvements in chip and algorithm efficiency are gradually bringing down the cost of running agentic AI, making it less prohibitive to use overall, though likely not fast enough to close the profit gap for providers anytime soon. At the same time, local AI models are becoming more capable, offering an alternative that avoids ongoing subscription fees, much to the frustration of companies th",
-   "desk_state": "rejected",
-   "desk_why": "Subscription price news, not an attachment story.",
-   "desk_at": "2026-12-24T08:40:36.633839+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
-  },
   "0294df3888d118b3": {
    "id": "0294df3888d118b3",
    "url": "https://www.digitaltrends.com/wearables/friend-jacks-up-ai-companion-prices-to-999-month-at-12000-a-year-you-could-just-buy-a-real-friend/",
@@ -6534,45 +6987,6 @@
    "desk_state": "rejected",
    "desk_why": "holiday merchandise sales roundup, not one-sided attachment",
    "desk_at": "2026-12-23T07:03:23.127574+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
-  },
-  "85522ad82e2d6d96": {
-   "id": "85522ad82e2d6d96",
-   "url": "https://sports.yahoo.com/college-sports/articles/mm-12-23-maryland-athletics-113000353.html",
-   "canonical_url": "https://sports.yahoo.com/college-sports/articles/mm-12-23-maryland-athletics-113000353.html",
-   "title": "MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect College Sports Act",
-   "publisher": "Yahoo Sports",
-   "at": "2026-12-23T03:30:00+00:00",
-   "domain": "sports.yahoo.com",
-   "snippet": "Maryland standout linebacker Daniel Wingate is expected to enter the NFL draft instead of returning for a fifth college season, sources tell @CBSSports. The 6-foot-5, 240-pounder was an honorable ...",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "sports fans"
-   ],
-   "editor_queries": [
-    "sports fans"
-   ],
-   "editor_groups": [
-    "Sport & crowds"
-   ],
-   "desk_queries": [
-    "sports fans"
-   ],
-   "desk_sections": [
-    "world"
-   ],
-   "first_seen": "2026-12-23T14:46:27.885726+00:00",
-   "last_seen": "2026-12-24T08:40:36.633839+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-23T14:46:51.667213+00:00",
-   "article_chars": 3128,
-   "article_excerpt": "MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect College Sports Act - Yahoo Sports Advertisement Advertisement Advertisement Advertisement TRENDING Bucks fire longtime GM NBA approves Las Vegas team KD-Nike fallout NFL Power Rankings Memphis player dies Story by Story by MM 12.23: Maryland athletics director Jim Smith addresses fans after passage of Protect College Sports Act Maryland football head coach Lance Taylor addresses media and fans during his introductory press conference at Jones-Hill House in College Park on December 10, 2026. | Lauren Epstein/Testudo Times Testudo Times Staff · SB Nation Wed, December 23, 2026 at 11:30 AM UTC · 3 min read About Our Ads Advertisement Advertisement Advertisement Advertisement On Monday, Dec. 21, Maryland athletics director Jim Smith issued a letter to the Maryland community regarding the Protect College Sports Act. Smith began his letter by declaring that Maryland is a proactive program that has the people, drive and support to prepare for the future of college sports. He also expressed gratitude to members of Congress who passed the Protect College Sports Act. Smith voiced his openness to exploring a new framework for the program to work within and its potential opportunities to make Maryland Athletics stronger. Advertisement Advertisement Advertisement He continued to explain that the Act now awaits President Donald Trump's signature and, if put into practice, there will be multiple changes to college sports. From here, Smith mentioned five distinct areas that will be subject to change as the proposed law is put into practice. These areas include what he describes as more consistent rules, more ways to build and retain Maryland teams, continued NIL opportunities, more protections for student-athletes, and a provision affecting international student-athletes. After going into slight detail of each area, Smith reassured fans that they are looking into the implications of what the proposed law would mean for each Maryland program and how the university can use it to their advantage. Smith reaffirmed that Maryland Athletics' goal is \"to give every Terp the chance to thrive in competition, in the classroom and in life after Maryland.\" Advertisement Advertisement Advertisement He believes that Maryland is in a good position to become forerunners in the future of college sports and that the school plans to approach it with the same dedication and care that Maryland student-athletes bring in their representation of the University of Maryland. Closing his letter, Smith expressed his utmost appreciation for the entire Maryland community, thanking it for its generosity, loyalty and belief in Maryland. In other news Maryland football freshman Zion Elee entered the transfer portal. Maryland linebacker Daniel Wingate is entering the NFL Draft. Maryland football safety Gavin Edwards is entering the transfer portal. Maryland women's basketball guard Addi Mack was named Solomon Eye Terp of the Week. Maryland linebacker Sidney Stewart hosted a Holiday Giveaway at a Walmart in Catonsville over the weekend.",
-   "desk_state": "rejected",
-   "desk_why": "an athletics statement about legislation, not attachment",
-   "desk_at": "2026-12-23T14:46:27.885726+00:00",
    "desk_draft_id": "",
    "article_pruned": false
   },
@@ -7343,41 +7757,6 @@
    "desk_at": "2026-12-23T14:46:27.885726+00:00",
    "desk_draft_id": ""
   },
-  "8723d25f861d4b3c": {
-   "id": "8723d25f861d4b3c",
-   "url": "https://www.koreaherald.com/article/10977621",
-   "canonical_url": "https://koreaherald.com/article/10977621",
-   "title": "Why K-pop agencies are betting on bands",
-   "publisher": "The Korea Herald",
-   "at": "2026-12-22T09:15:00+00:00",
-   "domain": "koreaherald.com",
-   "snippet": "When Hybe Japan announced its latest audition on Friday, the company said it was looking for a different set of skills from its prospective trainees. Alongside ...",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "K-pop fandom"
-   ],
-   "editor_queries": [
-    "K-pop fandom"
-   ],
-   "editor_groups": [
-    "Fans & fandom"
-   ],
-   "desk_queries": [],
-   "desk_sections": [],
-   "first_seen": "2026-12-23T00:21:30.127710+00:00",
-   "last_seen": "2026-12-24T01:21:10.473090+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-23T07:05:01.375503+00:00",
-   "article_chars": 6000,
-   "article_excerpt": "Why K-pop agencies are betting on bands - The Korea Herald K-pop Inside Out Why K-pop agencies are betting on bands Published : Dec. 22, 2026 - 17:15:56 Updated : Dec. 22, 2026 - 17:47:22 Lee Jung-joo Add The Korea Herald on Google Link copied! Blending melodic rock's mainstream appeal with K-pop's fandom power, Korean bands are becoming a promising new bet for entertainment companies Hrtz.wav (Kakao Entertainment) When Hybe Japan announced its latest audition on Friday, the company said it was looking for a different set of skills from its prospective trainees. Alongside vocalists, Hybe Japan said that it was recruiting guitarists, bassists, keyboardists and drummers to form a new band based in Japan. The audition, scheduled to take place in six cities in Korea and Japan early next year, is part of Hybe’s broader strategy to diversify its musical offerings by combining Japan’s established band culture with the company’s artist training and production system. Hybe is among several major entertainment companies seeking to capitalize on the growing popularity of bands. In April, Kakao Entertainment debuted Hrtz.wav, a five-member Korean-Japanese band formed through Mnet’s survival program, “Steal Heart Club.” The company oversees the group’s management, music production, distribution and marketing. Just over seven months after its debut, the band held its first fan concert at Jangchung Arena in Seoul on Nov. 28. Korean bands, once considered the preserve of dedicated rock enthusiasts, are increasingly demonstrating their ability to attract mainstream listeners while cultivating fandoms comparable to those of established K-pop idol groups. Cnblue performs during the 2026 Seoul Jazz Festival on May 22. (FNC Entertainment) From niche audiences to mainstream charts Entertainment agencies have previously experimented with incorporating bands into Korea’s idol production system, with FNC Entertainment enjoying considerable success with FTIsland and Cnblue in the late 2000s and early 2010s. At the forefront of the recent resurgence of bands is JYP Entertainment’s Day6, which has enjoyed strong domestic chart performances and sold-out concerts. Nearly a decade after its 2015 debut, the quartet saw a resurgence in popularity as “You Were Beautiful” (2017) and “Time of Our Life” (2019) climbed domestic music charts in late 2023 and early 2024. The band’s growing popularity has translated into considerable ticket sales. After becoming the first Korean pop rock band to hold a solo concert at Seoul’s Gocheok Sky Dome in December 2024, Day6 became the first Korean band to headline and sell out its two-concert run at Goyang Stadium in Gyeonggi Province in August 2025. The quartet also sold out all three of its year-end concerts at Kspo Dome in southern Seoul last weekend. Day6 performs during its \"The Present\" year-end shows at Kspo Dome in southern Seoul, which took place from Friday to Sunday. (JYP Entertainment) Other bands have had similar success. Four-member girl band QWER, whose breakout hit “T.B.H.” topped YouTube’s list of most popular songs in Korea in 2024, recorded its highest first-week album sales in April this year, selling over 110,000 copies of its fourth EP, “Ceremony.” Boy band Lucy, formed through JTBC’s audition program “SuperBand,” attracted some 25,000 concertgoers to two shows at Kspo Dome in May. What makes Korean bands appealing? According to culture critic Jung Duk-hyun, much of the renewed interest in Korean bands can be attributed to their growing accessibility to general listeners. “The defining characteristic of what we call ‘K-bands’ is their mainstream appeal. They have found a middle ground without making their music overly niche,” Jung told The Korea Herald, adding that Korean bands often produce music with relatable lyrics that revolve around experiences that come with young adulthood and personal growth, exploring themes of first love, heartbreak and uncertainty. “Visually, they are like K-pop idols, while musically, they’ve embraced a more mainstream sound. Such characteristics can be said to have contributed to the growing popularity of these bands,\" he said. The growing popularity of bands “may also ",
-   "desk_state": "rejected",
-   "desk_why": "Music-industry business trend piece; fandom appears only as the monetization mechanism, not as the story.",
-   "desk_at": "2026-12-23T07:03:23.127574+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
-  },
   "ae4668f0fa18ea2f": {
    "id": "ae4668f0fa18ea2f",
    "url": "https://www.usatoday.com/press-release/story/63001/energize-lab-highlights-global-expansion-of-its-ai-companion-robot-portfolio-as-eilik-reaches-consumers-in-more-than-80-countries/",
@@ -7417,40 +7796,6 @@
    "desk_at": "2026-12-21T14:54:16.374259+00:00",
    "desk_draft_id": ""
   },
-  "01f6bf10c2d0421e": {
-   "id": "01f6bf10c2d0421e",
-   "url": "https://www.sammobile.com/news/tm-roh-ai-privacy-new-companion-device-coming-ces-2027/",
-   "canonical_url": "https://sammobile.com/news/tm-roh-ai-privacy-new-companion-device-coming-ces-2027",
-   "title": "TM Roh discusses AI privacy and a new companion device coming at CES 2027",
-   "publisher": "SamMobile",
-   "at": "2026-12-21T15:00:00+00:00",
-   "domain": "sammobile.com",
-   "snippet": "Samsung CEO TM Roh discusses 2027 TVs with agentic AI, enhanced privacy features, and a new companion device ahead of CES 2027.",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "AI companion"
-   ],
-   "editor_queries": [
-    "AI companion"
-   ],
-   "editor_groups": [
-    "AI & companions"
-   ],
-   "desk_queries": [],
-   "desk_sections": [],
-   "first_seen": "2026-12-23T00:21:30.127710+00:00",
-   "last_seen": "2026-12-24T01:21:10.473090+00:00",
-   "fetched": false,
-   "fetch_status": "failed",
-   "fetched_at": "2026-12-23T07:05:16.732783+00:00",
-   "article_chars": 0,
-   "article_excerpt": "",
-   "desk_state": "rejected",
-   "desk_why": "Product announcement only; no described attachment or bond.",
-   "desk_at": "2026-12-23T07:03:23.127574+00:00",
-   "desk_draft_id": ""
-  },
   "b16f3fd916a5de75": {
    "id": "b16f3fd916a5de75",
    "url": "https://www.ibtimes.sg/btss-10b-streams-stray-kids-billboard-triumph-how-blackpink-jennie-more-made-k-pop-history-97891",
@@ -7483,75 +7828,6 @@
    "desk_state": "rejected",
    "desk_why": "a year-end streaming and chart records roundup with no attachment story",
    "desk_at": "2026-12-23T07:03:23.127574+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
-  },
-  "6153c82d855b59e9": {
-   "id": "6153c82d855b59e9",
-   "url": "https://markets.businessinsider.com/news-release/2026/12/21/3425118/0/en/bigc-and-1million-join-forces-to-take-k-dance-global-from-the-show-content-to-worldwide-class-tours-8u7uhd",
-   "canonical_url": "https://markets.businessinsider.com/news-release/2026/12/21/3425118/0/en/bigc-and-1million-join-forces-to-take-k-dance-global-from-the-show-content-to-worldwide-class-tours-8u7uhd",
-   "title": "BIGC and 1MILLION Join Forces to Take K-Dance Global, from \"THE SHOW\" Content to Worldwide Class Tours",
-   "publisher": "Markets Insider",
-   "at": "2026-12-21T05:16:00+00:00",
-   "domain": "markets.businessinsider.com",
-   "snippet": "BIGC and 1MILLION sign a strategic partnership MOU spanning K-content, dance, and fandom business The two companies will collaborate in six areas, including dance content linked to \"THE SHOW,\" a ...",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "K-pop fandom"
-   ],
-   "editor_queries": [
-    "K-pop fandom"
-   ],
-   "editor_groups": [
-    "Fans & fandom"
-   ],
-   "desk_queries": [],
-   "desk_sections": [],
-   "first_seen": "2026-12-22T03:49:27.378719+00:00",
-   "last_seen": "2026-12-24T01:21:10.473090+00:00",
-   "fetched": false,
-   "fetch_status": "",
-   "fetched_at": "",
-   "article_chars": 0,
-   "article_excerpt": "",
-   "desk_state": "rejected",
-   "desk_why": "previously binned: A corporate MOU between two companies about dance content and fandom business, not a story of one-sided attachment.",
-   "desk_at": "2026-12-22T11:19:21.423097+00:00",
-   "desk_draft_id": ""
-  },
-  "ca6ac39b07a116d9": {
-   "id": "ca6ac39b07a116d9",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/",
-   "canonical_url": "https://pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant",
-   "title": "Friend Turns AI Companion Into $999-per Month Assistant",
-   "publisher": "PYMNTS.com",
-   "at": "2026-12-23T09:51:00+00:00",
-   "domain": "pymnts.com",
-   "snippet": "Artificial intelligence pendant startup Friend is giving itself a makeover, transforming its product into an AI assistant, TechCrunch reported Tuesday ...",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "AI companion"
-   ],
-   "editor_queries": [
-    "AI companion"
-   ],
-   "editor_groups": [
-    "AI & companions"
-   ],
-   "desk_queries": [],
-   "desk_sections": [],
-   "first_seen": "2026-12-24T01:21:10.473090+00:00",
-   "last_seen": "2026-12-24T01:21:10.473090+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-24T08:41:06.478567+00:00",
-   "article_chars": 5499,
-   "article_excerpt": "PYMNTS | Friend Turns AI Companion Into $999-per Month Assistant Friend Turns AI Companion Into $999-per Month Assistant By PYMNTS | December 23, 2026 | Listen to Article Listen Artificial intelligence pendant startup Friend is giving itself a makeover, transforming its product into an AI assistant , TechCrunch reported Tuesday (Dec. 22). The company overhauled the original product in July to add voice features to its previously text-only function, according to the report. Now, it has undertaken a new redesign. “Over the last few months, I’ve taken over the task of engineering Friend and have completely rebuilt our software from the ground up to be the best possible friend for everyone,” Friend Founder and CEO Avi Schiffmann wrote in a post on social platform X Tuesday. “Friend is now a much more premium experience,” Schiffmann added in the post. “They will text you first throughout the day, can browse the internet and make purchases for you, and overall has much greater intelligence and emotion than before.” A new era for friend. Over the last few months I’ve taken over the task of engineering friend, and have completely rebuilt our software from the ground up to be the best possible friend for everyone. In the past, I hired teams and tried lots of things. Unfortunately I am just not the best operator at times and it’s hard to wrangle humans… but I’ve learned a lot about what makes a great friend and a great product & im really excited to share the new & improved https://t.co/ho4sfA1h9D with you today. Friend is now a much more premium experience. They will text you first throughout the day, can browse the internet & make purchases for you, and overall has much greater intelligence & emotion than before. However, we can only offer 50 messages for free. Our new service is now $199/month, which barely covers our inference costs, but certainly allows us to ship you a 10x improvement over any other friend you’ve tried. We’ve also redesigned the pendants software and are relaunching that this Christmas (in 3 days!). We have significantly upgraded the wearable experience, now offering 40 hours of battery life, much improved speaker recognition, & just overall a nicer experience and onboarding. Wearing the pendant allows Friend to hear your day and text you about it, with far more depth than anything purely digital would allow. Friend will now be available for purchase on https://t.co/2YYTlrUkT0 (by Christmas) and will ship next week. The package also now includes 5 beautiful colored accessories to enjoy together. Friend’s pendant now costs $999/month, with free replacements & upgrades included. I am confident this is now the most advanced “AI wearable” on the market. Available soon on iOS. Thank you for reading and VIVA friend! Chat now at https://t.co/tltjUF2IHg. — Avi (@AviSchiffmann) December 22, 2026 The new features come with a new price tag, Schiffmann said in the post. The company can only offer 50 free messages and will now charge $199 per month. The price “barely covers our inference costs, but certainly allows us to ship you a 10x improvement over any other friend you’ve tried,” Schiffmann said in the post. Friend’s pendant now costs $999 per month, including free replacements and upgrades, Schiffman said in the post. The figure was not well received by commenters on X. One person wrote that “for $999/month it better pick me up from the airport.” “Bro 12k a year I could pay someone to be my actual friend,” said another. Schiffmann explained the rationale behind the pricing in the TechCrunch report, saying it “broadens the market if anything.” “Friendship is a premium experience, and doing it right costs a lot,” Schiffmann said, per the report. “For our customers, it’s certainly worth it.” The company has 5,000 users, a couple of hundred who own their pendants, according to the report. Many of these customers have worn the pendants for a year straight. Writing about Friend’s earlier overhaul in July, PYMNTS said the move from text to voice is not a minor update. “A pendant that types out responses in an app is something a user checks,” the report said. “A pendant that talks back out loud is something a user has an ongo",
-   "desk_state": "rejected",
-   "desk_why": "section out of range",
-   "desk_at": "2026-12-24T08:40:36.633839+00:00",
    "desk_draft_id": "",
    "article_pruned": false
   },
@@ -7588,41 +7864,6 @@
    "desk_why": "celebrity death notice, no one-sided attachment",
    "desk_at": "2026-12-24T08:40:36.633839+00:00",
    "desk_draft_id": ""
-  },
-  "707b778aa90c5941": {
-   "id": "707b778aa90c5941",
-   "url": "https://biz.chosun.com/en/en-entertainment/2026/12/23/QM43UTSO7FG3BM7VJW4IO73DQQ/",
-   "canonical_url": "https://biz.chosun.com/en/en-entertainment/2026/12/23/QM43UTSO7FG3BM7VJW4IO73DQQ",
-   "title": "KBS documentary explores fandom across K-pop, sports, esports and dramas",
-   "publisher": "Chosunbiz",
-   "at": "2026-12-23T02:10:00+00:00",
-   "domain": "biz.chosun.com",
-   "snippet": "Korean Broadcasting System's (KBS) four-part special documentary \"Fandom\" is winning praise from viewers for its wide-ranging look at sports, gaming and dramas, as well as K-pop.",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "K-pop fandom"
-   ],
-   "editor_queries": [
-    "K-pop fandom"
-   ],
-   "editor_groups": [
-    "Fans & fandom"
-   ],
-   "desk_queries": [],
-   "desk_sections": [],
-   "first_seen": "2026-12-24T01:21:10.473090+00:00",
-   "last_seen": "2026-12-24T01:21:10.473090+00:00",
-   "fetched": true,
-   "fetch_status": "ok",
-   "fetched_at": "2026-12-24T08:41:26.102940+00:00",
-   "article_chars": 4309,
-   "article_excerpt": "KBS documentary explores fandom across K-pop, sports, esports and dramas - CHOSUNBIZ English Entertainment KBS documentary explores fandom across K-pop, sports, esports and dramas 입력 2026.12.23. 10:10 조선비즈 구글 검색 먼저 보기 Korean Broadcasting System's (KBS) four-part special documentary \"Fandom\" is winning praise from viewers for its wide-ranging look at sports, gaming and dramas, as well as K-pop. The first episode of \"Fandom,\" \"Timeless,\" aired on the 21st and looked back on more than 30 years of Korean fandom culture, from its beginnings to the changes it has undergone, stirring viewers' memories and drawing their empathy. A segment highlighting the rivalry between the fandoms of H.O.T. and Sechs Kies drew particular attention, recording a peak audience rating of 2.0%. The first episode traced the history of fandom through archival material uncovered by KBS' AI search system, \"Kairos (KAIROS),\" and vivid accounts from leading figures in the popular culture of the time. The episode brought to life the 1990s music scene, from the emergence of Seo Taiji and Boys to the cheering culture of H.O.T. and Sechs Kies, symbolized by white and yellow balloons. Stories about fandom at the time, shared by H.O.T.'s Moon Heejun and Sechs Kies' Eun Ji-won, brought warmth and nostalgia to viewers who remember those days. What stood out most was the breadth of the subject matter, which went beyond K-pop idol fandom. The documentary also explored fandom culture across different fields, from the \"Oppa Brigade\" that electrified basketball arenas in the 1990s to the esports fandom that grew around professional gamer Lim Yo-hwan and the \"Yonsama\" craze in Japan sparked by the drama \"Winter Sonata.\" After the broadcast, online communities and YouTube were filled with positive reactions to the documentary's coverage of fandoms in different fields. Viewers recalled stars they had loved and the fandom culture of the time, with comments including, \"I was surprised to see basketball and esports, too,\" \"The Yonsama craze was even bigger than I remembered,\" and \"It's been ages since I heard anyone mention Ongamenet.\" Others shared sentiments such as, \"This is moving. They mean so much to each other,\" adding voices that related to the years fans and stars had built together. The documentary drew a positive response for examining fandom as part of the growth of popular culture across sports, gaming and dramas, rather than limiting it to the culture of supporting a particular star. By weaving generations' memories of being passionate about different things into a single story, it resonated with a broad range of viewers. The second episode, \"Borderless,\" aired on the 22nd and portrayed fandom as a way to understand each other's cultures across generations and borders. It featured global fans making pilgrimages to cultural landmarks, as well as the story of a longtime soccer-loving grandfather in Barcelona, Spain, and his granddaughters, who love K-pop. Viewers related to overseas fans' affection for Korean culture and the family story, with comments such as, \"It's so nice that people from our country are loved that much,\" and \"The ending was touching.\" Presenter Sung Si Kyung also drew praise for his immersive narration, and viewers expressed anticipation for the third episode, which will show scenes from his concert in Japan. The remaining third and fourth episodes will take a broader look at fandom's influence on people's everyday lives, culture and industries. The third episode, \"Endless,\" airing today (the 23rd), will show presenter Sung Si Kyung preparing for his concert in Japan and performing there. It will explore his special relationship with local fans, built over many years, and tell the stories of people who find enjoyment in everyday life through interests such as characters and games. The fourth episode, \"Fearless,\" airing on the 24th, is expected to raise anticipation with a special conversation between Sung Si Kyung and \"volleyball queen\" Kim Yeon-koung, as well as a look at how fandom has helped drive the growth of sports and industries. Photo = Screenshot from Korean Broadcasting System's (KBS) special documentary \"Fandom\" [OSEN] ※ This artic",
-   "desk_state": "rejected",
-   "desk_why": "coverage of a documentary about fandom, not a one-sided attachment story",
-   "desk_at": "2026-12-24T08:40:36.633839+00:00",
-   "desk_draft_id": "",
-   "article_pruned": false
   },
   "2ad219f571cea6d9": {
    "id": "2ad219f571cea6d9",
@@ -11829,40 +12070,6 @@
    "desk_at": "2026-12-22T11:19:21.423097+00:00",
    "desk_draft_id": "",
    "article_pruned": false
-  },
-  "f3ad581df1a9691c": {
-   "id": "f3ad581df1a9691c",
-   "url": "https://www.yahoo.com/lifestyle/videos/zendaya-dune-part-three-cast-153406126.html",
-   "canonical_url": "https://yahoo.com/lifestyle/videos/zendaya-dune-part-three-cast-153406126.html",
-   "title": "Zendaya and the ‘Dune: Part Three’ Cast Answer Fan Mail | InStyle",
-   "publisher": "Yahoo",
-   "at": "2026-12-11T07:34:00+00:00",
-   "domain": "yahoo.com",
-   "snippet": "Part Three’ is here to answer your fan mail as we prepare for our final return to Arrakis. Zendaya (Chani), Anya Taylor-Joy (Alia Atreides) and Jason Momoa (Duncan Idaho/Hayt) ...",
-   "source": "bing-news",
-   "unresolved": false,
-   "queries": [
-    "fan mail"
-   ],
-   "editor_queries": [
-    "fan mail"
-   ],
-   "editor_groups": [
-    "Letters & replies"
-   ],
-   "desk_queries": [],
-   "desk_sections": [],
-   "first_seen": "2026-12-22T03:49:27.378719+00:00",
-   "last_seen": "2026-12-22T03:49:27.378719+00:00",
-   "fetched": false,
-   "fetch_status": "",
-   "fetched_at": "",
-   "article_chars": 0,
-   "article_excerpt": "",
-   "desk_state": "",
-   "desk_why": "",
-   "desk_at": "",
-   "desk_draft_id": ""
   },
   "1fd912eadd7a8d66": {
    "id": "1fd912eadd7a8d66",

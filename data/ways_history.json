@@ -3849,6 +3849,129 @@
      "track": "2 stories · 17 entries · 32 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-25",
+   "picks": {
+    "persona": {
+     "kind": "story",
+     "id": "swifties-power-record-sales",
+     "title": "Swifties moved units and now there is a chart proving it",
+     "why": "Luminate numbers making loyalty a measurable force, twenty years of Swift and a data release. An idol relationship that turned into a chart, which is the archive register on an industrial scale.",
+     "href": "radar/swifties-power-record-sales.html",
+     "meta": "Story · idol",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 33 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "killing-off",
+     "title": "The character death",
+     "why": "Killing a popular character for narrative effect, and the organised reaction that follows. Grief with an author, which is the archive register on a figure somebody owns the rights to.",
+     "href": "encyclopedia/killing-off.html",
+     "meta": "Games · 1994",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 33 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "child-first-chatbot-campaign",
+     "title": "The chatbot answered like someone in the house",
+     "why": "The campaign is about AI companions built to answer children as confidants: chatbots designed for relationship and conversation rather than a discrete task, so companion-chatbot rather than anthropomorphised-tool.",
+     "href": "radar/child-first-chatbot-campaign.html",
+     "meta": "Story · companion",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 33,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "STATEMENT ON AI CHATBOT COMPANION TOYS",
+       "url": "https://toybook.com/statement-on-ai-chatbot-companion-toys/",
+       "publisher": "The Toy Book"
+      }
+     ],
+     "track": "10 stories · 35 entries · 33 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-icon",
+     "title": "The icon answers nothing",
+     "why": "Filed divine/christ, on the shelf's own test: \"Is the relationship expressed by being addressed rather than by being watched, and is the other end understood to hear?\" The icon is not watched; it is venerated, kissed, carried in procession and censed.",
+     "href": "encyclopedia/the-icon.html",
+     "meta": "Visual art / Theology · 787",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 33 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "archive-of-our-own",
+     "title": "A place of their own for the stories",
+     "why": "The archive has rules that are not a platform's - its own Terms of Service, Content Policy and maximum-inclusiveness principle - and it can act on members and non-members alike by hosting, removing or preserving works.",
+     "href": "encyclopedia/archive-of-our-own.html",
+     "meta": "Literature / Technology · 2008",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 33 daily cases"
+    },
+    "cosmology": {
+     "kind": "story",
+     "id": "neighbours-kids-and-finale",
+     "title": "The Neighbours finale broke something in the schedule",
+     "why": "Not just grief: the shape of a whole country's week rearranged around a soap ending. The clearest documented case that the slot can matter more than the thing in it.",
+     "href": "radar/neighbours-kids-and-finale.html",
+     "meta": "Story · world",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 33 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-landlord",
+     "title": "The landlord",
+     "why": "A named individual with access to your home, your deposits and your address, met in person, repeatedly, under stress. A duty, a door, and no room in the role for reciprocity.",
+     "href": "encyclopedia/the-landlord.html",
+     "meta": "History · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 33 daily cases"
+    },
+    "predator": {
+     "kind": "story",
+     "id": "parasocial-problem-visibility",
+     "title": "A glimpse is not a full picture and the comments decided otherwise",
+     "why": "Love Island and the World Cup producing millions of viewers who went on to investigate strangers. A relationship with an edited construct becoming a licence to intervene, and the in-group is the mechanism.",
+     "href": "radar/parasocial-problem-visibility.html",
+     "meta": "Story · contest",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 33,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 33 daily cases"
+    }
+   }
   }
  ]
 }
