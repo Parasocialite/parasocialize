@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-25T17:36:55.173744+00:00",
-  "duration_s": 57.1,
+  "last_run": "2026-12-25T22:43:50.445714+00:00",
+  "duration_s": 24.5,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 145,
-  "fresh": 5,
-  "drafted": 1,
+  "candidates": 149,
+  "fresh": 7,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 1,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 5,
-  "rejected": 4,
+  "articles_fetched": 6,
+  "rejected": 7,
   "awaiting_signoff": 19,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
@@ -20,175 +20,175 @@
       "feed": "bing:general",
       "ok": true,
       "items": 8,
-      "ms": 300,
+      "ms": 222,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 6,
-      "ms": 231,
+      "items": 7,
+      "ms": 271,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 6,
-      "ms": 330,
+      "ms": 232,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 3,
-      "ms": 304,
+      "items": 5,
+      "ms": 246,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 10,
-      "ms": 216,
+      "ms": 208,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 6,
-      "ms": 201,
+      "ms": 298,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 7,
-      "ms": 213,
+      "items": 6,
+      "ms": 262,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 6,
-      "ms": 207,
+      "items": 7,
+      "ms": 278,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 10,
-      "ms": 231,
+      "items": 9,
+      "ms": 226,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 6,
-      "ms": 225,
+      "ms": 232,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 7,
-      "ms": 202,
+      "ms": 200,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
-      "items": 7,
-      "ms": 282,
+      "items": 6,
+      "ms": 227,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 8,
-      "ms": 369,
+      "items": 7,
+      "ms": 288,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 7,
-      "ms": 283,
+      "items": 9,
+      "ms": 298,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 8,
-      "ms": 216,
+      "items": 12,
+      "ms": 307,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 5,
-      "ms": 234,
+      "items": 3,
+      "ms": 253,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 8,
-      "ms": 179,
+      "ms": 199,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 193,
+      "ms": 138,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 268,
+      "ms": 187,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 5,
-      "ms": 243,
+      "items": 4,
+      "ms": 334,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 6,
-      "ms": 222,
+      "ms": 176,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 191,
+      "ms": 232,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 200,
+      "ms": 242,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 172,
+      "ms": 178,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 140
+      "ms": 206
     },
     {
       "feed": "vitaminek",
@@ -208,21 +208,33 @@
   ],
   "rejected_sample": [
     {
-      "title": "From TWICE to Seventeen, K-pop turns concerts into interactive playgrounds",
-      "why": "section out of range"
+      "title": "New York Jets Celebrity Fans Are Nothing If Not Loyal",
+      "why": "older than the recency gate"
     },
     {
-      "title": "CDs make unlikely comeback as younger fans buy music they may never play",
-      "why": "a physical-media sales trend, not one-sided attachment"
+      "title": "6 Best Soap Opera Villains Of 2026: Twisted Schemes, Deadly Betrayals & Deliciously Evil D",
+      "why": "A villain-of-the-year listicle, not a story of one-sided attachment"
     },
     {
-      "title": "Dutch Court Halts Meta Ray-Ban Glasses Sales Over Privacy",
-      "why": "privacy and surveillance litigation, not one-sided attachment"
+      "title": "‘Days of Our Lives’ Star Deidre Hall Shares Heartfelt Holiday Message to Fans",
+      "why": "a holiday greeting, not a story of one-sided attachment"
     },
     {
-      "title": "Meta Adds Teen Limits on Instagram, Urges Rivals to Match",
-      "why": "platform policy news with no one-sided attachment story"
+      "title": "Delaware bill would bar minors from using AI companion chatbots",
+      "why": "law out of range"
+    },
+    {
+      "title": "The greatest gifts college sports fans received in 2026",
+      "why": "A highlights listicle of lucky game breaks, not a story about attachment."
+    },
+    {
+      "title": "LNGSHOT’s ‘S.W.I.S.H.’ Sells Over 384,000 Copies, Enters Billboard 200 As Standout K-Pop R",
+      "why": "album sales and chart report, no attachment story"
+    },
+    {
+      "title": "Kalogeras Sisters’ Tossi Heads to Nearly 1,600 Target Stores",
+      "why": "creator brand retail rollout, no one-sided attachment"
     }
   ],
-  "news_store_items": 588
+  "news_store_items": 595
 }
