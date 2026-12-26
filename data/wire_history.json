@@ -371,6 +371,51 @@
      "group": "Reality & TV"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "title": "Hidden loneliness crisis pushing AI companions, sex robots and hired companionship",
+     "url": "https://www.news.com.au/technology/hidden-loneliness-crisis-pushing-ai-companions-sex-robots-and-hired-companionship/news-story/7e1af8464e8f4222430aa6bbc3aca4cd",
+     "publisher": "news.com.au",
+     "at": "2026-12-25T15:42:00+00:00",
+     "query": "AI companion",
+     "group": "AI & companions"
+    },
+    {
+     "title": "Delaware bill would bar minors from using AI companion chatbots",
+     "url": "https://www.wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html",
+     "publisher": "WBOC TV",
+     "at": "2026-12-25T12:00:00+00:00",
+     "query": "",
+     "group": "AI & companions"
+    },
+    {
+     "title": "Francesca Eastwood Breaks Silence After Father Clint Eastwood’s Death at 96: ‘The Best Dad’",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/francesca-eastwood-breaks-silence-father-195714030.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-25T11:56:00+00:00",
+     "query": "celebrity death",
+     "group": "Mourning & memory"
+    },
+    {
+     "title": "The greatest gifts college sports fans received in 2026",
+     "url": "https://sports.yahoo.com/college-sports/articles/greatest-gifts-college-sports-fans-180734093.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-25T10:07:00+00:00",
+     "query": "",
+     "group": "Sport & crowds"
+    },
+    {
+     "title": "Celebrity Mastermind fans go wild over contestant’s specialist subject: Clive Myrie",
+     "url": "https://www.aol.com/articles/celebrity-mastermind-fans-wild-over-112552000.html",
+     "publisher": "AOL",
+     "at": "2026-12-23T03:25:00+00:00",
+     "query": "",
+     "group": "Fans & fandom"
+    }
+   ]
   }
  ]
 }

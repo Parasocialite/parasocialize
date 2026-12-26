@@ -4366,6 +4366,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-26-dead-stars",
+   "title": "Top 8: The Dead Star Still Working",
+   "home_title": "The Dead Star Still Working",
+   "home_hook": "They buried the person. The relationship kept going.",
+   "dek": "The death is the moment the one-sided bond becomes public property. Ranked by how completely the record shows the mechanism.",
+   "kicker": "Daily edition · 26 DEC 2026 · Obituary",
+   "image": null,
+   "law": 4,
+   "standfirst": "Nobody is buried alone any more. The eight below are the ways a dead figure keeps working: the funeral that belonged to the audience, the estate that licenses the voice, the grave that becomes a destination. None of them requires the dead person to have agreed to any of it.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The flowers were five feet deep",
+     "show": "History / Unscripted television · 1997",
+     "what": "Diana, Princess of Wales, died in a car crash in Paris on 31 August 1997.",
+     "why": "The death arrived as a personal loss to people who had only seen her. In the early hours of 31 August 1997 Diana, Princess of Wales, died from injuries sustained in a car crash in the Pont de l'Alma tunnel in Paris. She was 36.",
+     "law": 4,
+     "entry": "diana-funeral",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "The most widely known citizen",
+     "show": "Radio · 1935",
+     "what": "When Will Rogers died with Wiley Post in Alaska, flags went to half-staff and twelve thousand cinema screens went dark - for a man most of the country knew only as a column and a Sunday-night voice.",
+     "why": "The country mourned him the way it mourns presidents, and almost nobody who mourned him had ever been in a room with him. Rogers died on 15 August 1935 near Point Barrow, Alaska, in a plane flown by his friend Wiley Post; it failed on take-off from a lagoon in fog.",
+     "law": 4,
+     "entry": "will-rogers",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The finale that moved the schedule",
+     "show": "Scripted television · 2023",
+     "what": "A soap opera ends after decades and national broadcast schedules were rearranged around it.",
+     "why": "Not an attachment to a character but to a piece of shared civic infrastructure, and grief measured academically in the same weeks. It is the clearest evidence that parasocial bonds can attach to a place, not a person.",
+     "law": 4,
+     "entry": "neighbours-finale",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "MASH",
+     "show": "Scripted television · 1983",
+     "what": "Twenty-eight million people watched a television finale and the largest audience for a broadcast in history.",
+     "why": "The high-water mark of collective parasocial grief in broadcast television, watched by people who had never met a single person in it. Everything since has been smaller and more numerous.",
+     "law": 4,
+     "entry": "mash-finale",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The dead celebrity, generated",
+     "show": "Artificial intelligence · 2024",
+     "what": "A voice trained on an archive, a likeness, a song, a speech, an appearance at a festival, all generated. Not a hologram, not a tribute, not a person.",
+     "why": "The interesting fact is not that this happens without permission. Mostly it does not: the documented 2024 cases are licensed, one by an estate and one by the person himself while he was alive, which is a harder thing to argue with than the entry used to claim. Consent has moved to the licensor, and that is where the problem now lives.",
+     "law": 4,
+     "entry": "deepfake-grief",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "They were not his, and they had never been",
+     "show": "Film · 1921",
+     "what": "A screen persona called the Latin Lover, and a death at thirty-one that produced public mourning on a scale nothing before it had managed - including a woman claiming an engagement he had never mentioned to anyone.",
+     "why": "The template for every celebrity death since, and the first case where the bereavement was demonstrably about the relationship rather than the work.",
+     "law": 4,
+     "entry": "rudolph-valentino",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Grief as a product surface",
+     "show": "Artificial intelligence · 2020",
+     "what": "The feature requests of a dead person, the licensing, the posthumous releases, the reunion tour built from a member who cannot appear, and the deepfake resurrection that follows within a year of every death.",
+     "why": "There was a widely held assumption that you cannot monetise grief because the bereaved will not tolerate it. That assumption was wrong, and the gap between what the industry expected and what happened is one of the more reliable findings in this whole file.",
+     "law": 4,
+     "entry": "grief-extraction",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Grieving a person you never met",
+     "show": "History · 1970",
+     "what": "Collective mourning of a public figure, and the persistent argument about whether it counts. Measured in studies of soap opera finales finding grief markers the same shape as the end of a relationship.",
+     "why": "The largest and most defensible category on this site. Losing somebody is what happens when the people you love die, and a very large number of people grieve in public and are told it is a symptom. The only unusual thing about parasocial grief is that the person could not have known you were there, and that deserves care rather than condescension.",
+     "law": 4,
+     "entry": "grief",
+     "stage": "featured"
+    }
+   ],
+   "theme": "dead-stars",
+   "released": "2026-12-26",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Francesca Eastwood Breaks Silence After Father Clint Eastwood’s Death at 96: ‘The Best Dad’",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/francesca-eastwood-breaks-silence-father-195714030.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-25T11:56:00+00:00"
+    },
+    {
+     "title": "Manner of Death Revealed for Influencer Kevin Coltrain, Known as Kev Train, Who Died at 41 (Exclusive)",
+     "url": "https://people.com/kev-train-manner-of-death-kevin-coltrain-suicide-exclusive-12413975",
+     "publisher": "People",
+     "at": "2026-12-25T07:36:00+00:00"
+    },
+    {
+     "title": "Robert Carradine's family will settle 'Lizzie McGuire' star's wrongful death lawsuit",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/robert-carradine-death-lawsuit-settlement/93366005007/",
+     "publisher": "USA TODAY",
+     "at": "2026-12-23T15:35:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

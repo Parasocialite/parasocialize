@@ -3972,6 +3972,129 @@
      "track": "2 stories · 17 entries · 33 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-26",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "babe-ruth",
+     "title": "The baseball the papers built",
+     "why": "Filed persona/idol, against the obvious persona/sport-figure reading, and the shelf's own not is the line: \"The athlete's object is in motion.\" Ruth's 60-home-run season in 1927 is a finished body of work - the record stood until Maris in 1961 and the attachment resolved onto a number and a legend.",
+     "href": "encyclopedia/babe-ruth.html",
+     "meta": "Sport · 1927",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 34,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "Major League Baseball is misleading fans again, says the league has been losing money with record revenues",
+       "url": "https://www.foxnews.com/outkick-sports/major-league-baseball-misleading-fans-league-losing-money-record-revenues",
+       "publisher": "Fox News"
+      }
+     ],
+     "track": "20 stories · 60 entries · 34 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "lugosi-burial",
+     "title": "He did not ask to be buried as Dracula",
+     "why": "A man interred in his character's costume, where the costume's owner chose nothing at all: his son and mother decided. played-role because the entry is entirely about where a role ends and a person starts.",
+     "href": "encyclopedia/lugosi-burial.html",
+     "meta": "Film · 1956",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 34 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "digital-bereavement",
+     "title": "Keeping what the update cannot take",
+     "why": "Copy the conversation somewhere the company cannot reach, screenshot the birthday, tell one person what it was for. The practical advice that follows from the companion era, and the clearest statement that the relationship is real even when the other end is a policy.",
+     "href": "encyclopedia/digital-bereavement.html",
+     "meta": "Artificial intelligence · 2023",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 34 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "grief",
+     "title": "Grieving a person you never met",
+     "why": "Grieving a person you never met. The nearest attachment target is the one who is gone and still addressed - the saint and the ancestor. The register is archive; the object is the departed.",
+     "href": "encyclopedia/grief.html",
+     "meta": "History · 1970",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 34 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "the-mourning-merch",
+     "title": "Grief merchandise",
+     "why": "Apparel, prints and objects released after a death, quickly, at a profit. Grief as a product surface, and the same institution that filed grief-extraction.",
+     "href": "encyclopedia/the-mourning-merch.html",
+     "meta": "Technology · 2010",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 34 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "cliffhanger",
+     "title": "The cliffhanger",
+     "why": "End before the answer, fix the slot, leave the question open. The mechanism is the schedule, and the schedule is the thing the bond is actually made of - which is the claim continuity below then dismantles.",
+     "href": "encyclopedia/cliffhanger.html",
+     "meta": "Scripted television · 1930",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 34 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-teacher",
+     "title": "The teacher",
+     "why": "An authority figure seen daily for years who knows your name, your mood and your home situation. The densest single setting for involuntary one-sided attachment, and the least discussed anywhere.",
+     "href": "encyclopedia/the-teacher.html",
+     "meta": "History · 1900",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 34 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "parasocial-problem",
+     "title": "A glimpse mistaken for access",
+     "why": "Millions of viewers take a relationship with an edited construct and treat it as a licence to investigate a real life. The mechanism is the audience, and the target is a person who never agreed to be constructed.",
+     "href": "encyclopedia/parasocial-problem.html",
+     "meta": "Unscripted television · 2026",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 34,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 34 daily cases"
+    }
+   }
   }
  ]
 }

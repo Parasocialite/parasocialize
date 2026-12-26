@@ -394,7 +394,74 @@
     "sherlock-final-problem",
     "sports-identification"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "status": "ok",
+   "generated_at": "2026-12-26T02:53:51.155537+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "Delaware bill would bar minors from using AI companion chatbots",
+     "url": "https://www.wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html",
+     "publisher": "WBOC TV",
+     "at": "2026-12-25T12:00:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 2,
+     "title": "Francesca Eastwood Breaks Silence After Father Clint Eastwood’s Death at 96: ‘The Best Dad’",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/francesca-eastwood-breaks-silence-father-195714030.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-25T11:56:00+00:00",
+     "chars": 3842
+    },
+    {
+     "id": 3,
+     "title": "The greatest gifts college sports fans received in 2026",
+     "url": "https://sports.yahoo.com/college-sports/articles/greatest-gifts-college-sports-fans-180734093.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-25T10:07:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "The Brief: Bonds, Grief, and Fan Ledgers",
+   "paragraphs": [
+    {
+     "text": "A Delaware bill would bar minors from AI chatbots built to form emotional bonds and would require age checks for some features. The record's Mister Rogers entry describes a television host talking slowly into the camera at young children, while the Truman Show entry describes an audience watching a man grow up. The bill's concern with bond-forming chatbots sits alongside those mediated attachments without equating them.",
+     "quote": "bar children and teens from using artificial intelligence chatbots designed to form emotional bonds with users",
+     "source": 1,
+     "entries": [
+      "mister-rogers",
+      "the-truman-show"
+     ]
+    },
+    {
+     "text": "Francesca Eastwood's public tribute to her father, Clint Eastwood, followed his death at 96, with a family statement and an Instagram post calling him \"The best dad in the world.\" The record's grief entry tracks the debate over collective mourning of public figures and notes studies of soap opera finales. The article is a family mourning a famous father, not a crowd grieving a stranger, but it shows how a public death gathers private grief into public text.",
+     "quote": "The best dad in the world",
+     "source": 2,
+     "entries": [
+      "grief"
+     ]
+    },
+    {
+     "text": "The college sports roundup frames fan rewards as gifts, listing wins and turnovers that delighted fans. The record's quarterly audit asks readers to list their strongest one-sided ties, score joy and cost, and redirect time toward a person in the room. That audit is not about sports, but it offers a way to weigh the cost and joy of fan attachment the roundup celebrates.",
+     "quote": "College sports fans were spoiled in 2026.",
+     "source": 3,
+     "entries": [
+      "quarterly-audit"
+     ]
+    }
+   ],
+   "entries": [
+    "grief",
+    "mister-rogers",
+    "quarterly-audit",
+    "the-truman-show"
+   ]
   }
  ],
- "updated": "2026-12-25T01:18:36.011887+00:00"
+ "updated": "2026-12-26T02:53:51.155537+00:00"
 }
