@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-26T16:14:24.819198+00:00",
+ "updated": "2026-12-26T20:45:53.089346+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -59,7 +59,7 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "52dda0cfb895a51c331c762edd2b21d6a71d5b87dffc19fbd1d2336c120892c5",
+   "hash": "c8eda9c613f8c3ae6192516bba78a72b9bfde208c3ff5870ba7f9726c1fd45d3",
    "lastmod": "2026-12-26"
   },
   "encyclopedia/ai-acts.html": {

@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-26T16:13:30.069344+00:00",
-  "duration_s": 53.5,
+  "last_run": "2026-12-26T20:45:34.069375+00:00",
+  "duration_s": 17.7,
   "feeds_total": 28,
-  "feeds_ok": 25,
-  "candidates": 148,
-  "fresh": 9,
-  "drafted": 2,
+  "feeds_ok": 28,
+  "candidates": 211,
+  "fresh": 6,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 2,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 6,
-  "rejected": 7,
+  "articles_fetched": 3,
+  "rejected": 6,
   "awaiting_signoff": 21,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
@@ -20,220 +20,219 @@
       "feed": "bing:general",
       "ok": true,
       "items": 10,
-      "ms": 228,
+      "ms": 207,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 6,
-      "ms": 222,
+      "items": 7,
+      "ms": 211,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 7,
-      "ms": 265,
+      "ms": 248,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 4,
-      "ms": 193,
+      "items": 7,
+      "ms": 215,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 9,
-      "ms": 207,
+      "ms": 238,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 4,
-      "ms": 291,
+      "items": 5,
+      "ms": 201,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 8,
-      "ms": 288,
+      "items": 7,
+      "ms": 221,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 6,
-      "ms": 210,
+      "items": 7,
+      "ms": 267,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
       "items": 9,
-      "ms": 232,
+      "ms": 267,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 5,
-      "ms": 319,
+      "ms": 235,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 7,
-      "ms": 213,
+      "ms": 276,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 7,
-      "ms": 243,
+      "ms": 226,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 5,
-      "ms": 281,
+      "items": 4,
+      "ms": 287,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 11,
-      "ms": 255,
+      "items": 10,
+      "ms": 220,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 12,
-      "ms": 272,
+      "ms": 233,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 278,
+      "ms": 166,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 8,
-      "ms": 209,
+      "items": 7,
+      "ms": 238,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 160,
+      "ms": 157,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 205,
+      "ms": 219,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 4,
-      "ms": 166,
+      "items": 5,
+      "ms": 236,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 5,
-      "ms": 220,
+      "items": 6,
+      "ms": 186,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 232,
+      "ms": 224,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 10,
-      "ms": 457,
+      "items": 8,
+      "ms": 228,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 1,
-      "ms": 237,
+      "items": 4,
+      "ms": 218,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 141
+      "ms": 195
     },
     {
       "feed": "vitaminek",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "ms": 165
     },
     {
       "feed": "360i",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "ms": 161
     },
     {
       "feed": "centennial",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "ms": 219
     }
   ],
   "rejected_sample": [
     {
-      "title": "5 Burning VisionQuest Questions Marvel Fans Have After The Finale",
+      "title": "Explained: From AI chatbots to social media, new child safety laws that parents need to kn",
+      "why": "A state-by-state regulation roundup with no person, bond or attachment in it."
+    },
+    {
+      "title": "AI toys build detailed profiles of children and store long-term memories of users, report ",
       "why": "older than the recency gate"
     },
     {
-      "title": "2026 Moments That Made Iowa Fans Go \"Bah, Humbug!\"",
-      "why": "section out of range"
+      "title": "BookTok to book talks: Literature festivals to look forward to in 2027",
+      "why": "A festival listing is a travel guide, not a story of attachment."
     },
     {
-      "title": "Insider Makes Big Falcons Prediction That Will Anger Fans",
-      "why": "Straight NFL prediction and draft-position analysis; fan frustration is a reaction, not a one-sided attachment story."
+      "title": "ESPN reporter's stalker gets 2 1/2 years in prison",
+      "why": "older than the recency gate"
     },
     {
-      "title": "IShowSpeed Meets Hearts2Hearts' Indonesian K-Pop Star Carmen During South Korea Stream",
-      "why": "celebrity meetup news, no one-sided attachment"
+      "title": "MrBeast’s 1 Billion-View Video Made $3.7 Million",
+      "why": "A revenue and sponsor-ROI breakdown of a video, not a story about one-sided attachment."
     },
     {
-      "title": "IShowSpeed Is Shocked After K-Pop Star Minnie Reveals She Can Speak Chinese During South K",
-      "why": "Celebrity livestream surprise, no one-sided attachment."
-    },
-    {
-      "title": "Canadian Indie Producers Pick YouTube Over TV Networks",
-      "why": "Industry business-model shift; no one-sided attachment."
-    },
-    {
-      "title": "Jake Paul Knocked Out by Doumbé, Then Called Out by KSI",
-      "why": "A fight-promotion business story; the fans are the market, not the subject of attachment."
+      "title": "Musinsa and Zigzag Cross 100 Billion Won in Creator Sales",
+      "why": "A trade story about affiliate sales totals and commission plumbing, with no attachment in it."
     }
   ],
   "news_store_items": 600
