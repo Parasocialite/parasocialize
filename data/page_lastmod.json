@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-27T00:34:52.205885+00:00",
+ "updated": "2026-12-27T07:00:59.170595+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -38,8 +38,12 @@
    "hash": "1effabe441ef44b622ef0c328d187189d6828b7e7e1a6f8ee54266a87131ebd8",
    "lastmod": "2026-12-26"
   },
+  "brief/2026-12-27/index.html": {
+   "hash": "905f95f67e2569e6648a421fd6a77d2325ad327f30d3fd9f530ec8e2ef8045a7",
+   "lastmod": "2026-12-27"
+  },
   "brief/index.html": {
-   "hash": "7429bac1d341f2400de158db4c0f2f742d4762c7898dd49f06c2fe8e07bfb730",
+   "hash": "916e9c2ee35b0261f346c440e76af4977cb58e770c5d44f16a02246a22e72eac",
    "lastmod": "2026-12-27"
   },
   "citations/index.html": {
@@ -59,7 +63,7 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "3c8c8680338dbc3d78b5c4b34eaa0d89ed1d54f57515374dbe7deb72faaec015",
+   "hash": "84f1a4f1ba2bff72c29144dadd8c3847f4de72067acd90b0640f7ed7d41e63a4",
    "lastmod": "2026-12-27"
   },
   "encyclopedia/ai-acts.html": {
@@ -83,8 +87,8 @@
    "lastmod": "2026-12-23"
   },
   "encyclopedia/alf.html": {
-   "hash": "3355575b039a3c0191d1b48b6ba8d70af4c9ad35cee5c6386e11053e22b88520",
-   "lastmod": "2026-12-21"
+   "hash": "34cdd53960cc0f3b02d3cab7a59f800f519f42bda24abbfc311515e276ced5ec",
+   "lastmod": "2026-12-27"
   },
   "encyclopedia/american-gothic.html": {
    "hash": "4dd3608ed423321d5dc0e16b082e632823c750fd62ac5121d4466a8ab7580ba2",
@@ -135,8 +139,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/blues-clues.html": {
-   "hash": "8ec66a9358012d81c29d46d352857e2a1202172c7393686a1cfc7f848ce89355",
-   "lastmod": "2026-12-23"
+   "hash": "6672557d61f5778eeb07cdc1dd6cb135114d94b1d87ef10a9f080a5a30f9c3b1",
+   "lastmod": "2026-12-27"
   },
   "encyclopedia/boybands.html": {
    "hash": "6986b2c3bbaccdf67f9fa6b01c34d177b11b974510674d268a29a46b8d957f43",
@@ -787,8 +791,8 @@
    "lastmod": "2026-12-25"
   },
   "encyclopedia/stadium-residency.html": {
-   "hash": "200ddfb6190fc9fc1abc570ce3babce919d4c26412d7d5016b8870c11e7ac0bc",
-   "lastmod": "2026-12-20"
+   "hash": "97100797034ab1823542eadaa7455464bf2960dea763a0e89d3f1d749af4a0cd",
+   "lastmod": "2026-12-27"
   },
   "encyclopedia/stalker-law.html": {
    "hash": "e8250578b0479c558e1f944336a9888113abb38e8947aedc69b99c572a2e5842",
@@ -1143,7 +1147,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "9415bb36682179b420d615f95bc2797281c67d5afa840b5b13dd4c8863de3217",
+   "hash": "e4d947dabc8d28a082f1329254c436cd2cf5140c9c3d545ee910d6befe811d69",
    "lastmod": "2026-12-27"
   },
   "ledger/index.html": {
@@ -1579,7 +1583,7 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "5e8ac6db2239619cc4633815b9a2df8358d1173f8f8fdab7447643026b24a92c",
+   "hash": "8ba8384246874d3a0028d74411f33f5e3302d3c49b9fa2f3dca8e4b899bd4012",
    "lastmod": "2026-12-27"
   },
   "top8/archive/2026-10-19/index.html": {
@@ -1927,8 +1931,8 @@
    "lastmod": "2026-12-27"
   },
   "topics/ai-companions/index.html": {
-   "hash": "5f2473633e5a800bb4464980d16111d53fb49c49eb3165706a86cb451e1016cd",
-   "lastmod": "2026-12-26"
+   "hash": "7b4963821e058ea19e0820106fccb42ae631a165f30ed247b186ba05276a07ec",
+   "lastmod": "2026-12-27"
   },
   "topics/character-ai/index.html": {
    "hash": "309f29b11e41231c19d7ca5cbee973cc9f75dffc7c3b5600aedaff1a39d5123b",
@@ -1939,8 +1943,8 @@
    "lastmod": "2026-12-25"
   },
   "topics/index.html": {
-   "hash": "89b2f76d2345d4c8302b4446b1db238b0a3f12ec4f83a8eb9e36161447172e7b",
-   "lastmod": "2026-12-26"
+   "hash": "65730f567b7c13e66e0a6e9e09c4f0407291d2c4e38d59bb8a8a208ca2a2faf5",
+   "lastmod": "2026-12-27"
   },
   "topics/k-pop-and-idols/index.html": {
    "hash": "f4e55a2b9bdc7723204998280a31fbcdadfc34a18297f73b90b8d33c0226dfce",

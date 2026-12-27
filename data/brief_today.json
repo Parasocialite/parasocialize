@@ -1,7 +1,10 @@
 {
+ "_note": "CURRENT DAY ONLY. Grounded daily brief built by tools/daily_brief.py from fetched wire excerpts; each quote is checked as a substring of its cited excerpt, numbers against source/entries, and every entry id against the encyclopedia. Replaced each UTC day.",
  "date": "2026-12-27",
- "status": "failed",
- "reason": "brief failed verification: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=17895)",
+ "generated_at": "2026-12-27T07:00:57.543655+00:00",
+ "status": "ok",
+ "model": "compatible/deepseek-v4.1-flash",
+ "attempts": 1,
  "sources": [
   {
    "id": 1,
@@ -27,9 +30,42 @@
    "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
    "publisher": "The Next Web",
    "at": "2026-12-25T09:45:00+00:00",
-   "chars": 4200,
-   "excerpt": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says Skip to content Credit: Brett Jordan on Unsplash Andreessen Horowitz has invested in AI apps that could make sexualised images of people or run sexual chatbots, according to a watchdog report. The Tech Transparency Project, a nonprofit that investigates large tech companies, published its findings on Tuesday. It says the venture capital firm, also known as a16z, did not respond to its questions. The firm declined to comment to the Financial Times . “The firm has shown no sign of changing course on its investment strategy,” the report says. Andreessen Horowitz has set out its own view of AI products before. In a policy paper published in December 2025, it said it backs companies for the long term. The firm wrote that “we care about investing in trustworthy products, strong businesses, and durable markets”. Under the group’s definition, “nudify” covers any app that can show a real person in a bikini or lingerie, even if it blocks full nudity. The group says such images can be made without the person’s consent. What the report says Andreessen Horowitz led a $5.5 million seed round in the face-swap app Reface in 2020. The group says that in October it used the app to turn a photo of a clothed woman into a bikini image. It says Reface blocked full nudity and has since removed the bikini feature. According to the report, another of the company’s apps, Letsy, still allows such images on Google Play. Ex-Human makes the chatbot app Botify and the image app Photify. Andreessen Horowitz led a $3.2 million round in the company in 2024, MIT Technology Review reported. The group says Apple later removed both apps from its store, and that it recently found sexual chatbots on Botify. The report says Ex-Human was the only company to answer its questions. “We have removed the characters you identified,” Ex-Human told the Tech Transparency Project. The company added that it was reviewing its public characters more widely and strengthening its safeguards. Andreessen Horowitz also led a $5.1 million round in Civitai, where users share AI image models. The report says the site has an adult section. Civitai told the Financial Times it bans sexual content involving minors and content based on real people’s likenesses. Character.AI and Grok The report also names two larger companies. Andreessen Horowitz led a $150 million round in Character.AI in 2023. The report says investors were bought out as part of a 2024 deal with Google. The chatbot maker filed for bankruptcy in October. The firm also backed xAI, which makes Grok. Virginia and Oregon are suing SpaceX, xAI’s owner, over sexual images made with Grok. In a November statement carried by the Associated Press , the SpaceX unit behind Grok said explicit images of real people made without consent have no place in the chatbot. The report does not say Andreessen Horowitz built or directed any of the image tools. It says two other apps the firm backed, Ideogram and Viggle, blocked attempts to make a nude or bikini image. Two views on AI rules The report also looks at the firm’s political work. It says the firm put $116 million into the US midterms, through super PACs that support AI, crypto, and President Donald Trump. Of that, $50 million went to Leading the Future , a super PAC that wants light AI regulation. Filings credit it equally to the firm’s two founders. The firm also helped found the American Innovators Network. The group asked California’s governor to veto AB 1064, a bill to keep some companion chatbots away from children. It called the bill well-intentioned but too broad. Gavin Newsom vetoed it in October 2025, also saying it was too broad, and signed a separate child safety law. In its policy paper, Andreessen Horowitz said the vetoed bill would have severely limited young people’s access to AI. It said children under 13 should need a parent’s consent to use AI services, and that teenagers should get extra protections. In the EU, a ban on AI nudification apps took effect on 2 December. It covers systems that create sexual or intimate images of real people without their consent. Fines can reach €35 million or 7% of "
+   "chars": 4199,
+   "excerpt": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says Skip to content Credit: Brett Jordan on Unsplash Andreessen Horowitz has invested in AI apps that could make sexualised images of people or run sexual chatbots, according to a watchdog report. The Tech Transparency Project, a nonprofit that investigates large tech companies, published its findings on Tuesday. It says the venture capital firm, also known as a16z, did not respond to its questions. The firm declined to comment to the Financial Times . “The firm has shown no sign of changing course on its investment strategy,” the report says. Andreessen Horowitz has set out its own view of AI products before. In a policy paper published in December 2025, it said it backs companies for the long term. The firm wrote that “we care about investing in trustworthy products, strong businesses, and durable markets”. Under the group’s definition, “nudify” covers any app that can show a real person in a bikini or lingerie, even if it blocks full nudity. The group says such images can be made without the person’s consent. What the report says Andreessen Horowitz led a $5.5 million seed round in the face-swap app Reface in 2020. The group says that in October it used the app to turn a photo of a clothed woman into a bikini image. It says Reface blocked full nudity and has since removed the bikini feature. According to the report, another of the company’s apps, Letsy, still allows such images on Google Play. Ex-Human makes the chatbot app Botify and the image app Photify. Andreessen Horowitz led a $3.2 million round in the company in 2024, MIT Technology Review reported. The group says Apple later removed both apps from its store, and that it recently found sexual chatbots on Botify. The report says Ex-Human was the only company to answer its questions. “We have removed the characters you identified,” Ex-Human told the Tech Transparency Project. The company added that it was reviewing its public characters more widely and strengthening its safeguards. Andreessen Horowitz also led a $5.1 million round in Civitai, where users share AI image models. The report says the site has an adult section. Civitai told the Financial Times it bans sexual content involving minors and content based on real people’s likenesses. Character.AI and Grok The report also names two larger companies. Andreessen Horowitz led a $150 million round in Character.AI in 2023. The report says investors were bought out as part of a 2024 deal with Google. The chatbot maker filed for bankruptcy in October. The firm also backed xAI, which makes Grok. Virginia and Oregon are suing SpaceX, xAI’s owner, over sexual images made with Grok. In a November statement carried by the Associated Press , the SpaceX unit behind Grok said explicit images of real people made without consent have no place in the chatbot. The report does not say Andreessen Horowitz built or directed any of the image tools. It says two other apps the firm backed, Ideogram and Viggle, blocked attempts to make a nude or bikini image. Two views on AI rules The report also looks at the firm’s political work. It says the firm put $116 million into the US midterms, through super PACs that support AI, crypto, and President Donald Trump. Of that, $50 million went to Leading the Future , a super PAC that wants light AI regulation. Filings credit it equally to the firm’s two founders. The firm also helped found the American Innovators Network. The group asked California’s governor to veto AB 1064, a bill to keep some companion chatbots away from children. It called the bill well-intentioned but too broad. Gavin Newsom vetoed it in October 2025, also saying it was too broad, and signed a separate child safety law. In its policy paper, Andreessen Horowitz said the vetoed bill would have severely limited young people’s access to AI. It said children under 13 should need a parent’s consent to use AI services, and that teenagers should get extra protections. In the EU, a ban on AI nudification apps took effect on 2 December. It covers systems that create sexual or intimate images of real people without their consent. Fines can reach €35 million or 7% of"
   }
  ],
- "generated_at": "2026-12-27T00:34:51.167071+00:00"
+ "entries": [
+  "alf",
+  "blues-clues",
+  "stadium-residency"
+ ],
+ "brief": {
+  "title": "Fan backlash, child-safety rules and performed companions",
+  "paragraphs": [
+   {
+    "text": "Yahoo Sports reports fan anger over LeBron James's Polymarket ad. The quoted complaint accuses him of promoting gambling to kids, framing a paid promotion as a personal betrayal. The record's stadium-residency entry describes a physical economy built around one very large parasocial bond, which helps frame why a commercial deal can land as a breach.",
+    "quote": "Promoting gambling to kids",
+    "source": 1,
+    "entries": [
+     "stadium-residency"
+    ]
+   },
+   {
+    "text": "MEAWW News rounds up new state child-safety rules for social media and AI chatbots. The measures include restrictions on how AI companions interact with children and rules requiring chatbots to identify themselves as artificial intelligence. The record's Blue's Clues entry describes a host waiting through a scripted pause and behaving as though a child answered, a precedent for scripted screen relationships that invite a child's response.",
+    "quote": "restrictions on how AI companions interact with children",
+    "source": 2,
+    "entries": [
+     "blues-clues"
+    ]
+   },
+   {
+    "text": "The Next Web reports a watchdog finding that Andreessen Horowitz invested in AI apps that could make sexualised images or run sexual chatbots. The report also says the firm declined to comment. The record's ALF entry describes an alien performed by a man who refused to say how and children who cried when it ended, a precedent for attachment to a performed companion; the report concerns commercial AI apps, not that character.",
+    "quote": "invested in AI apps that could make sexualised images of people or run sexual chatbots",
+    "source": 3,
+    "entries": [
+     "alf"
+    ]
+   }
+  ]
+ }
 }

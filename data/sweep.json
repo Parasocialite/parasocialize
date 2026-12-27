@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-27T00:32:51.094390+00:00",
-  "duration_s": 56.7,
+  "last_run": "2026-12-27T07:00:18.078272+00:00",
+  "duration_s": 16.7,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 142,
-  "fresh": 10,
+  "candidates": 150,
+  "fresh": 3,
   "drafted": 0,
   "filed_raw": 0,
   "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 5,
-  "rejected": 10,
+  "articles_fetched": 2,
+  "rejected": 3,
   "awaiting_signoff": 21,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
@@ -20,175 +20,175 @@
       "feed": "bing:general",
       "ok": true,
       "items": 10,
-      "ms": 338,
+      "ms": 384,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 184,
+      "ms": 260,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 9,
-      "ms": 258,
+      "items": 5,
+      "ms": 300,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 2,
-      "ms": 235,
+      "items": 7,
+      "ms": 252,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 9,
-      "ms": 209,
+      "items": 10,
+      "ms": 230,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 7,
-      "ms": 264,
+      "ms": 260,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 8,
-      "ms": 220,
+      "items": 7,
+      "ms": 270,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 6,
-      "ms": 243,
+      "items": 7,
+      "ms": 268,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 0,
-      "ms": 88,
+      "items": 8,
+      "ms": 231,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 5,
-      "ms": 219,
+      "ms": 269,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 7,
-      "ms": 298,
+      "items": 6,
+      "ms": 282,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 7,
-      "ms": 214,
+      "ms": 264,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 6,
-      "ms": 275,
+      "items": 5,
+      "ms": 354,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 304,
+      "items": 10,
+      "ms": 259,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 12,
-      "ms": 207,
+      "ms": 245,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 177,
+      "ms": 250,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 9,
-      "ms": 174,
+      "items": 8,
+      "ms": 216,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 4,
-      "ms": 219,
+      "items": 0,
+      "ms": 191,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 204,
+      "ms": 298,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 4,
-      "ms": 239,
+      "items": 5,
+      "ms": 257,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 3,
-      "ms": 241,
+      "items": 6,
+      "ms": 246,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 178,
+      "ms": 239,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 8,
-      "ms": 267,
+      "ms": 242,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 253,
+      "ms": 230,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 189
+      "ms": 186
     },
     {
       "feed": "vitaminek",
@@ -208,44 +208,16 @@
   ],
   "rejected_sample": [
     {
-      "title": "5 Great 2026 Anime You Can Only Watch on Netflix",
-      "why": "streaming recommendation listicle, not an attachment story"
+      "title": "‘Doesn’t Mean It Will Work,’ ‘Still Won’t Stop Him’ — NFL Fans React to 2-Time Super Bowl ",
+      "why": "Sports fans disagreeing with a pundit's coverage tip is ordinary commentary, not one-sided attachment"
     },
     {
-      "title": "“We All Know the NFL Is Now the WWE”: Fans React as Xavier McKinney Bites His Tongue on Of",
-      "why": "officiating controversy and fan reaction, no sustained one-sided attachment"
+      "title": "BTS and K-pop fuel America's CD comeback as Gen Z rediscovers physical music",
+      "why": "CD sales trend piece, not an attachment story"
     },
     {
-      "title": "LeBron James torched by NBA fans for newest ad",
-      "why": "law out of range"
-    },
-    {
-      "title": "A look back at Colorado’s biggest sports moments of 2026",
-      "why": "year-in-review sports recap, no one-sided attachment"
-    },
-    {
-      "title": "YA Authors Talk #BookTok: Boon or Burden?",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Beaver Falls High School teacher charged, accused of sending sexual text messages to stude",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Upstate NY middle school band teacher busted with trove of child porn, accused of secretly",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Waukegan High students complain about teacher to school board: ‘These tactics lower studen",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "YesJulz Shuts Down LeBron James Rumors Again",
-      "why": "celebrity rumor denial, not a story about one-sided attachment; 'parasocial' is used as an insult, not a subject"
-    },
-    {
-      "title": "Mercado Libre Opens Instagram Tagging to LATAM Creators",
-      "why": "Affiliate commerce integration, not a one-sided attachment story"
+      "title": "AI Regulatory Update: New Automated Decision-Making Technology and AI Chatbot Standards Co",
+      "why": "A compliance deadline for AI regulations, not a story of attachment"
     }
   ],
   "news_store_items": 600

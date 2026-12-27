@@ -464,8 +464,8 @@
   },
   {
    "date": "2026-12-27",
-   "status": "failed",
-   "generated_at": "2026-12-27T00:34:51.167071+00:00",
+   "status": "ok",
+   "generated_at": "2026-12-27T07:00:57.543655+00:00",
    "sources": [
     {
      "id": 1,
@@ -489,11 +489,44 @@
      "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
      "publisher": "The Next Web",
      "at": "2026-12-25T09:45:00+00:00",
-     "chars": 4200
+     "chars": 4199
     }
    ],
-   "reason": "brief failed verification: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=17895)"
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Fan backlash, child-safety rules and performed companions",
+   "paragraphs": [
+    {
+     "text": "Yahoo Sports reports fan anger over LeBron James's Polymarket ad. The quoted complaint accuses him of promoting gambling to kids, framing a paid promotion as a personal betrayal. The record's stadium-residency entry describes a physical economy built around one very large parasocial bond, which helps frame why a commercial deal can land as a breach.",
+     "quote": "Promoting gambling to kids",
+     "source": 1,
+     "entries": [
+      "stadium-residency"
+     ]
+    },
+    {
+     "text": "MEAWW News rounds up new state child-safety rules for social media and AI chatbots. The measures include restrictions on how AI companions interact with children and rules requiring chatbots to identify themselves as artificial intelligence. The record's Blue's Clues entry describes a host waiting through a scripted pause and behaving as though a child answered, a precedent for scripted screen relationships that invite a child's response.",
+     "quote": "restrictions on how AI companions interact with children",
+     "source": 2,
+     "entries": [
+      "blues-clues"
+     ]
+    },
+    {
+     "text": "The Next Web reports a watchdog finding that Andreessen Horowitz invested in AI apps that could make sexualised images or run sexual chatbots. The report also says the firm declined to comment. The record's ALF entry describes an alien performed by a man who refused to say how and children who cried when it ended, a precedent for attachment to a performed companion; the report concerns commercial AI apps, not that character.",
+     "quote": "invested in AI apps that could make sexualised images of people or run sexual chatbots",
+     "source": 3,
+     "entries": [
+      "alf"
+     ]
+    }
+   ],
+   "entries": [
+    "alf",
+    "blues-clues",
+    "stadium-residency"
+   ]
   }
  ],
- "updated": "2026-12-27T00:34:51.167071+00:00"
+ "updated": "2026-12-27T07:00:57.543655+00:00"
 }
