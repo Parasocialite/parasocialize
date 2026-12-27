@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-27T14:23:41.437803+00:00",
-  "duration_s": 47.5,
+  "last_run": "2026-12-27T19:36:10.309733+00:00",
+  "duration_s": 35.0,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 143,
-  "fresh": 8,
+  "candidates": 137,
+  "fresh": 11,
   "drafted": 0,
   "filed_raw": 0,
   "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 4,
-  "rejected": 8,
+  "articles_fetched": 6,
+  "rejected": 11,
   "awaiting_signoff": 21,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 9,
-      "ms": 212,
+      "items": 6,
+      "ms": 240,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 275,
+      "ms": 221,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 6,
-      "ms": 311,
+      "items": 8,
+      "ms": 264,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 5,
-      "ms": 268,
+      "items": 3,
+      "ms": 239,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 9,
-      "ms": 212,
+      "ms": 217,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 6,
-      "ms": 196,
+      "items": 7,
+      "ms": 248,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 5,
-      "ms": 240,
+      "items": 0,
+      "ms": 231,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 249,
+      "ms": 224,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 8,
-      "ms": 237,
+      "items": 9,
+      "ms": 206,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 4,
-      "ms": 284,
+      "items": 5,
+      "ms": 239,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 5,
-      "ms": 225,
+      "items": 7,
+      "ms": 221,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 265,
+      "ms": 233,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 4,
-      "ms": 216,
+      "items": 5,
+      "ms": 291,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 10,
-      "ms": 241,
+      "items": 9,
+      "ms": 276,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 12,
-      "ms": 287,
+      "items": 10,
+      "ms": 231,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 3,
-      "ms": 179,
+      "items": 6,
+      "ms": 267,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 9,
-      "ms": 218,
+      "ms": 226,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 184,
+      "ms": 147,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 172,
+      "ms": 191,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 175,
+      "ms": 311,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 5,
-      "ms": 227,
+      "items": 6,
+      "ms": 193,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 177,
+      "ms": 247,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 8,
-      "ms": 230,
+      "items": 0,
+      "ms": 203,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 1,
-      "ms": 197,
+      "items": 4,
+      "ms": 196,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 120
+      "ms": 151
     },
     {
       "feed": "vitaminek",
@@ -208,36 +208,48 @@
   ],
   "rejected_sample": [
     {
-      "title": "Vishal Dadlani confirms exit as a judge from Indian Idol 17, asks aspiring singers to stop",
-      "why": "Judge-exit news; no supported one-sided attachment"
+      "title": "\"You Live for the Attention\": YesJulz Gets Called Out by Fans After Addressing LeBron Jame",
+      "why": "celebrity rumour cycle and fan pile-on, not a one-sided bond"
     },
     {
-      "title": "The New ‘Steel Ball Run’ Opening Saddles Anime Fans Up for the Glorious Return of JoJo Fri",
+      "title": "Was there something going on between LeBron James and YesJulz? The influencer lashes out a",
+      "why": "celebrity rumor and denial, not a story of one-sided attachment"
+    },
+    {
+      "title": "More than a decade later, the rumors have run rampant as social media exploded with its ow",
+      "why": "celebrity rumor coverage, not a story of one-sided attachment"
+    },
+    {
+      "title": "Meet The Family That Turned Soap Operas Into A $2 Billion Fortune",
       "why": "older than the recency gate"
     },
     {
-      "title": "NFL fans call out Adam Schefter for posting information shared from Packers star Zaire Fra",
-      "why": "Sports controversy over an agent statement and a disputed play; no one-sided attachment."
+      "title": "Everthine Brings Its Interactive 3D AI Companion to CES 2027",
+      "why": "Paid press release for a CES product demo, not a story of anyone's attachment"
     },
     {
-      "title": "Cardinals fans confidence in direction of franchise, and Carson Beck low heading into Sain",
-      "why": "Fan confidence poll about team performance, not a story of one-sided attachment."
-    },
-    {
-      "title": "Couch: As college sports changes again, MSU AD Dan Bartholomae says the Spartans are ready",
-      "why": "Fan passion is only backdrop to an athletics administration story"
-    },
-    {
-      "title": "From Viral Meme to K-pop Sensation: Which Idols Unexpectedly Took Over the Internet in 202",
-      "why": "Virality roundup about artists gaining reach, not one-sided attachment"
-    },
-    {
-      "title": "An AI-generated song won a K-pop music show. Idols and fans are livid.",
+      "title": "Researchers study the emotional bonds people form with AI companions",
       "why": "older than the recency gate"
     },
     {
-      "title": "BLACKPINK's Lisa Sparks Dating Rumors After Fans Spot Mystery Woman in BTS V's Christmas I",
-      "why": "Celebrity dating-rumor speculation, not a story about one-sided attachment."
+      "title": "Fans celebrate Buffalo sports Christmas weekend",
+      "why": "ordinary sports fandom celebrating local wins, with no one-sided attachment"
+    },
+    {
+      "title": "Livvy Dunne Sends Fans Into a Frenzy With Major Instagram Announcement",
+      "why": "Celebrity engagement news; fan excitement is not the story's subject."
+    },
+    {
+      "title": "A viral video shows xQc unveiling his custom virtual workspace designed to monitor and man",
+      "why": "Tech demo, no one-sided attachment."
+    },
+    {
+      "title": "Black Coffee Appears to Kick Jake Paul Out of DJ Booth",
+      "why": "celebrity dustup, no one-sided attachment"
+    },
+    {
+      "title": "3dDamien’s AI Couple Reaches 1 Million TikTok Followers",
+      "why": "Creator-economy business story about IP ownership, copycats and a meme coin — the text never shows anyone's attachment, "
     }
   ],
   "news_store_items": 600
