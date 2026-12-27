@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-27T19:36:10.309733+00:00",
-  "duration_s": 35.0,
+  "last_run": "2026-12-27T23:41:07.063739+00:00",
+  "duration_s": 29.0,
   "feeds_total": 28,
-  "feeds_ok": 25,
-  "candidates": 137,
+  "feeds_ok": 28,
+  "candidates": 215,
   "fresh": 11,
   "drafted": 0,
   "filed_raw": 0,
@@ -11,7 +11,7 @@
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 6,
+  "articles_fetched": 7,
   "rejected": 11,
   "awaiting_signoff": 21,
   "model": "compatible/deepseek-v4.1-flash",
@@ -19,237 +19,240 @@
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 6,
-      "ms": 240,
+      "items": 10,
+      "ms": 196,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 221,
+      "ms": 214,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 8,
-      "ms": 264,
+      "items": 9,
+      "ms": 251,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 3,
-      "ms": 239,
+      "items": 4,
+      "ms": 202,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 9,
-      "ms": 217,
+      "items": 4,
+      "ms": 224,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 7,
-      "ms": 248,
+      "items": 6,
+      "ms": 256,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
-      "items": 0,
-      "ms": 231,
+      "items": 8,
+      "ms": 280,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 224,
+      "ms": 227,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 9,
-      "ms": 206,
+      "items": 8,
+      "ms": 213,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 5,
-      "ms": 239,
+      "items": 7,
+      "ms": 240,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 7,
-      "ms": 221,
+      "items": 6,
+      "ms": 241,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 233,
+      "ms": 255,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 5,
-      "ms": 291,
+      "items": 4,
+      "ms": 255,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 276,
+      "items": 8,
+      "ms": 245,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 10,
-      "ms": 231,
+      "items": 12,
+      "ms": 216,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
-      "items": 6,
-      "ms": 267,
+      "items": 3,
+      "ms": 187,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 9,
-      "ms": 226,
+      "items": 8,
+      "ms": 203,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 0,
-      "ms": 147,
+      "items": 2,
+      "ms": 242,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 191,
+      "ms": 175,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 4,
-      "ms": 311,
+      "items": 5,
+      "ms": 201,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 6,
-      "ms": 193,
+      "ms": 231,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 1,
-      "ms": 247,
+      "items": 0,
+      "ms": 192,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
-      "items": 0,
-      "ms": 203,
+      "items": 10,
+      "ms": 302,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 4,
-      "ms": 196,
+      "items": 5,
+      "ms": 241,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 151
+      "ms": 194
     },
     {
       "feed": "vitaminek",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "ms": 219
     },
     {
       "feed": "360i",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "ms": 175
     },
     {
       "feed": "centennial",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 20,
+      "ms": 57
     }
   ],
   "rejected_sample": [
     {
-      "title": "\"You Live for the Attention\": YesJulz Gets Called Out by Fans After Addressing LeBron Jame",
-      "why": "celebrity rumour cycle and fan pile-on, not a one-sided bond"
-    },
-    {
-      "title": "Was there something going on between LeBron James and YesJulz? The influencer lashes out a",
-      "why": "celebrity rumor and denial, not a story of one-sided attachment"
-    },
-    {
-      "title": "More than a decade later, the rumors have run rampant as social media exploded with its ow",
-      "why": "celebrity rumor coverage, not a story of one-sided attachment"
-    },
-    {
-      "title": "Meet The Family That Turned Soap Operas Into A $2 Billion Fortune",
+      "title": "'American Idol' Fans Are “Forever Bitter” Over “Ridiculous” Top 7 Vote Ahead of Season Fin",
       "why": "older than the recency gate"
+    },
+    {
+      "title": "'It's Scary', Lily Collins' 'Extreme Thinness' In Emily In Paris Season Finale Sparks Heal",
+      "why": "Body-image and health concern commentary, not one-sided attachment"
+    },
+    {
+      "title": "Hulu’s Hit Sci-Fi Series With Over 13 Billion Minutes Watched Officially Ends in 2027",
+      "why": "final-season ratings news, not an attachment story"
+    },
+    {
+      "title": "5 Biggest Anime Returning to Netflix in 2027, Ranked",
+      "why": "a streaming release slate, not a story of attachment"
     },
     {
       "title": "Everthine Brings Its Interactive 3D AI Companion to CES 2027",
-      "why": "Paid press release for a CES product demo, not a story of anyone's attachment"
+      "why": "previously binned: Paid press release for a CES product demo, not a story of anyone's attachment"
     },
     {
-      "title": "Researchers study the emotional bonds people form with AI companions",
+      "title": "Many Students Are Disengaged From Learning. What Can Schools Do?",
       "why": "older than the recency gate"
     },
     {
-      "title": "Fans celebrate Buffalo sports Christmas weekend",
-      "why": "ordinary sports fandom celebrating local wins, with no one-sided attachment"
+      "title": "A+ Teacher helps students build integrity and confidence",
+      "why": "Local teacher recognition profile; praise from students is not one-sided attachment"
     },
     {
-      "title": "Livvy Dunne Sends Fans Into a Frenzy With Major Instagram Announcement",
-      "why": "Celebrity engagement news; fan excitement is not the story's subject."
+      "title": "YouTube Demonetization Wave Hits AI-Assisted Creators",
+      "why": "Platform monetization policy dispute; no attachment figure."
     },
     {
-      "title": "A viral video shows xQc unveiling his custom virtual workspace designed to monitor and man",
-      "why": "Tech demo, no one-sided attachment."
+      "title": "Mid-Tier Influencers Are Doing More Brand Deals for Less",
+      "why": "creator pay squeeze, not one-sided attachment"
     },
     {
-      "title": "Black Coffee Appears to Kick Jake Paul Out of DJ Booth",
-      "why": "celebrity dustup, no one-sided attachment"
+      "title": "Les K-dramas et émissions coréennes les plus attendus de 2027",
+      "why": "A streaming release calendar, not a story about attachment"
     },
     {
-      "title": "3dDamien’s AI Couple Reaches 1 Million TikTok Followers",
-      "why": "Creator-economy business story about IP ownership, copycats and a meme coin — the text never shows anyone's attachment, "
+      "title": "The most anticipated K-dramas and Korean shows of 2027",
+      "why": "Preview list; no attachment story."
     }
   ],
   "news_store_items": 600
