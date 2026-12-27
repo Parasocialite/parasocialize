@@ -4095,6 +4095,123 @@
      "track": "2 stories · 17 entries · 34 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-27",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "sarah-bernhardt",
+     "title": "The Divine Sarah",
+     "why": "Filed persona/idol, on the shelf's test: \"Did they make the thing, and is there a version of them that exists whether or not anyone is watching?\" Bernhardt made the performances, but the attachment documented in the entry is to the Divine Sarah.",
+     "href": "encyclopedia/sarah-bernhardt.html",
+     "meta": "Stage / Film · 1891",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 35 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "vtuber",
+     "title": "The virtual creator",
+     "why": "A performer with an animated persona, a persistent character, and an industry model where the audience pays for the character's recognition. The played role again, but the persistent-character half is what makes it distinct from Pee-wee.",
+     "href": "encyclopedia/vtuber.html",
+     "meta": "Unscripted television · 2016",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 35 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "alf",
+     "title": "So many people want to believe he's real",
+     "why": "A non-human with a mind of his own living in a kitchen.",
+     "href": "encyclopedia/alf.html",
+     "meta": "Scripted television · 1986–1990",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 35 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "neanderthal-burial",
+     "title": "The dead kept in the cave",
+     "why": "The dead treated as somewhere you go rather than something you leave. Placed under the ancestor shelf rather than the myth shelf because nobody wrote the myth down: there is a pit, a scoop, stones, and a repeated return - the address is in the archaeology.",
+     "href": "encyclopedia/neanderthal-burial.html",
+     "meta": "History · 70000 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 35 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "akb48-handshake",
+     "title": "Ten seconds and a handshake, with a CD",
+     "why": "A commercial entity is on the other end: the group and its management sell a CD whose ticket buys a timed handshake, and the same purchase buys votes in the election that decides who appears on the next single.",
+     "href": "encyclopedia/akb48-handshake.html",
+     "meta": "Music · 2005",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 35 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "radio-serials",
+     "title": "Radio and the soap",
+     "why": "Broadcast drama on a fixed daily slot, written for an audience with nowhere else to be at that hour. The slot is the technology, and it is the same one the cliffhanger entry describes from the other end.",
+     "href": "encyclopedia/radio-serials.html",
+     "meta": "Radio · 1930",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 35 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-neighbour",
+     "title": "The neighbour",
+     "why": "Someone whose kitchen light you can see, whose bin day you know, whose life you have tracked for years without ever having asked. Proximity without duty, which makes it the purest local case on the site.",
+     "href": "encyclopedia/the-neighbour.html",
+     "meta": "History · 1950",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 35 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "stalker-law",
+     "title": "The stalker statute",
+     "why": "Anti-stalking legislation in several jurisdictions, defining unwanted repeated contact as a criminal offence. The category's boundary written into statute, and the fact that it took legislation says what the rest of the site argues.",
+     "href": "encyclopedia/stalker-law.html",
+     "meta": "History · 1990",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 35,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 35 daily cases"
+    }
+   }
   }
  ]
 }

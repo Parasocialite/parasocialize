@@ -461,7 +461,39 @@
     "quarterly-audit",
     "the-truman-show"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "status": "failed",
+   "generated_at": "2026-12-27T00:34:51.167071+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "LeBron James torched by NBA fans for newest ad",
+     "url": "https://sports.yahoo.com/betting/articles/lebron-james-torched-nba-fans-234221968.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-26T15:41:00+00:00",
+     "chars": 2634
+    },
+    {
+     "id": 2,
+     "title": "Explained: From AI chatbots to social media, new child safety laws that parents need to know",
+     "url": "https://news.meaww.com/explained-from-ai-chatbots-to-social-media-new-child-safety-laws-that-parents-need-to-know",
+     "publisher": "MEAWW News",
+     "at": "2026-12-26T11:00:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 3,
+     "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
+     "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
+     "publisher": "The Next Web",
+     "at": "2026-12-25T09:45:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "reason": "brief failed verification: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=17895)"
   }
  ],
- "updated": "2026-12-26T02:53:51.155537+00:00"
+ "updated": "2026-12-27T00:34:51.167071+00:00"
 }

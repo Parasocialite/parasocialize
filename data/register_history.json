@@ -369,6 +369,10 @@
   {
    "date": "2026-12-26",
    "register": "encounter"
+  },
+  {
+   "date": "2026-12-27",
+   "register": "harm"
   }
  ]
 }

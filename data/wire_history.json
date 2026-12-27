@@ -416,6 +416,35 @@
      "group": "Fans & fandom"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "title": "LeBron James torched by NBA fans for newest ad",
+     "url": "https://sports.yahoo.com/betting/articles/lebron-james-torched-nba-fans-234221968.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-26T15:41:00+00:00",
+     "query": "sports fans",
+     "group": "Sport & crowds"
+    },
+    {
+     "title": "Explained: From AI chatbots to social media, new child safety laws that parents need to know",
+     "url": "https://news.meaww.com/explained-from-ai-chatbots-to-social-media-new-child-safety-laws-that-parents-need-to-know",
+     "publisher": "MEAWW News",
+     "at": "2026-12-26T11:00:00+00:00",
+     "query": "",
+     "group": "AI & companions"
+    },
+    {
+     "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
+     "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
+     "publisher": "The Next Web",
+     "at": "2026-12-25T09:45:00+00:00",
+     "query": "AI companion",
+     "group": "AI & companions"
+    }
+   ]
   }
  ]
 }
