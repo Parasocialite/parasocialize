@@ -36,6 +36,10 @@
   {
    "date": "2026-12-27",
    "practice": "write-tomorrows-question"
+  },
+  {
+   "date": "2026-12-28",
+   "practice": "visibility-is-not-access"
   }
  ]
 }

@@ -4212,6 +4212,129 @@
      "track": "2 stories · 17 entries · 35 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-28",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "queen-for-a-day",
+     "title": "Registered by the applause meter",
+     "why": "Filed persona/presenter, and that shelf's own definition names the case: \"The one who addresses you directly, by name, in second person.",
+     "href": "encyclopedia/queen-for-a-day.html",
+     "meta": "Radio · 1945",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 36 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "the-truman-show",
+     "title": "The audience is the last wall",
+     "why": "Truman Burbank is a fictional figure available to millions of viewers, and the film is about an audience that knows him without his knowing it; the audience fills in an interior for a man whose life is scripted around him.",
+     "href": "encyclopedia/the-truman-show.html",
+     "meta": "Film · 1998",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 36 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "the-beaver",
+     "title": "But the beaver resists",
+     "why": "A tool that acquired a name, a history and a tone, which is the shelf's definition almost line by line: a puppet found in the trash becomes The Beaver, a credited character, a treatment story and a product line, and gets addressed as a person long before anybody designed it to be.",
+     "href": "encyclopedia/the-beaver.html",
+     "meta": "Film · 2011",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 36 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "the-generation-you-belong-to",
+     "title": "A cohort nobody in it has met",
+     "why": "The object is an absence met by negation - a cohort held by what its members are not - rather than a figure who can be petitioned, which separates it cleanly from myth-deity.",
+     "href": "encyclopedia/the-generation-you-belong-to.html",
+     "meta": "History · 1965",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 36 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "the-archivist",
+     "title": "The archivist",
+     "why": "Keeps the record after the fandom has moved on - episode guides, transcripts, timelines, a wiki nobody else will maintain. The unpaid infrastructure of an attachment, and the clearest case of the fandom as institution.",
+     "href": "encyclopedia/the-archivist.html",
+     "meta": "Technology / History",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 36 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "tv-cliffhanger-season",
+     "title": "The season finale",
+     "why": "Stories resolve on a fixed date, the wait is publicised in advance, and the audience is given a date to be in the same place at the same time. The finale as a scheduled collective event.",
+     "href": "encyclopedia/tv-cliffhanger-season.html",
+     "meta": "Scripted television · 1980",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 36,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "'It's Scary', Lily Collins' 'Extreme Thinness' In Emily In Paris Season Finale Sparks Health Concern",
+       "url": "https://www.bollywoodshaadis.com/articles/scary-lily-collins-extreme-thinness-emily-in-paris-season-finale-sparks-health-concern-88028",
+       "publisher": "BollywoodShaadis"
+      }
+     ],
+     "track": "2 stories · 21 entries · 36 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "guru-disciple",
+     "title": "Think of nothing but the guru",
+     "why": "Filed officer/senior, on the shelf's test: \"Do they hold a role, or do they hold standing?\" and its second half, \"If they hold only standing, the relationship runs on age, seniority or reputation.",
+     "href": "encyclopedia/guru-disciple.html",
+     "meta": "Theology · 1650",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 36 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "swatting",
+     "title": "Swatting",
+     "why": "A false emergency report sent to a real address to provoke an armed police response, because of a grievance about a streamer. Armed enforcement summoned by an attachment, which is the worst version of the register.",
+     "href": "encyclopedia/swatting.html",
+     "meta": "Games · 2013",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 36,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 36 daily cases"
+    }
+   }
   }
  ]
 }

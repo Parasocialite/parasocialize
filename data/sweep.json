@@ -1,258 +1,251 @@
 {
-  "last_run": "2026-12-27T23:41:07.063739+00:00",
-  "duration_s": 29.0,
+  "last_run": "2026-12-28T05:57:24.005190+00:00",
+  "duration_s": 67.2,
   "feeds_total": 28,
-  "feeds_ok": 28,
-  "candidates": 215,
-  "fresh": 11,
-  "drafted": 0,
+  "feeds_ok": 25,
+  "candidates": 161,
+  "fresh": 12,
+  "drafted": 2,
   "filed_raw": 0,
-  "queued": 0,
+  "queued": 2,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 7,
-  "rejected": 11,
-  "awaiting_signoff": 21,
+  "articles_fetched": 10,
+  "rejected": 10,
+  "awaiting_signoff": 23,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
       "items": 10,
-      "ms": 196,
+      "ms": 232,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 7,
-      "ms": 214,
+      "items": 6,
+      "ms": 195,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 9,
-      "ms": 251,
+      "items": 7,
+      "ms": 221,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 4,
-      "ms": 202,
+      "items": 6,
+      "ms": 224,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 4,
-      "ms": 224,
+      "items": 10,
+      "ms": 205,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 6,
-      "ms": 256,
+      "items": 7,
+      "ms": 229,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 8,
-      "ms": 280,
+      "ms": 264,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 227,
+      "ms": 216,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 8,
-      "ms": 213,
+      "items": 9,
+      "ms": 202,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 7,
-      "ms": 240,
+      "items": 9,
+      "ms": 212,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 6,
-      "ms": 241,
+      "items": 8,
+      "ms": 228,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 255,
+      "ms": 222,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 4,
-      "ms": 255,
+      "items": 7,
+      "ms": 254,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 245,
+      "items": 9,
+      "ms": 274,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 12,
-      "ms": 216,
+      "items": 11,
+      "ms": 212,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 187,
+      "ms": 176,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 8,
-      "ms": 203,
+      "ms": 161,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
-      "items": 2,
-      "ms": 242,
+      "items": 0,
+      "ms": 174,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 175,
+      "ms": 189,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 5,
-      "ms": 201,
+      "ms": 189,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 6,
-      "ms": 231,
+      "ms": 208,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 0,
-      "ms": 192,
+      "items": 2,
+      "ms": 231,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 302,
+      "ms": 217,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
-      "items": 5,
-      "ms": 241,
+      "items": 1,
+      "ms": 159,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 194
+      "ms": 391
     },
     {
       "feed": "vitaminek",
-      "ok": true,
-      "items": 20,
-      "ms": 219
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "360i",
-      "ok": true,
-      "items": 20,
-      "ms": 175
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "feed": "centennial",
-      "ok": true,
-      "items": 20,
-      "ms": 57
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "rejected_sample": [
     {
-      "title": "'American Idol' Fans Are “Forever Bitter” Over “Ridiculous” Top 7 Vote Ahead of Season Fin",
+      "title": "AI Anime Just Proved the \"AI Bros\" Half Right. The Missing Half Is Goku",
+      "why": "Industry cost-and-hype analysis; attachment to Goku is cited only as borrowed IP, not as anyone's one-sided bond"
+    },
+    {
+      "title": "5 Perfect 10/10 Anime of 2026 That Didn’t Confirm Season 2",
+      "why": "a recommendation listicle about unconfirmed anime renewals, no attachment story"
+    },
+    {
+      "title": "Apple is restricting a fast-growing category of apps. Here’s what users need to know",
       "why": "older than the recency gate"
     },
     {
-      "title": "'It's Scary', Lily Collins' 'Extreme Thinness' In Emily In Paris Season Finale Sparks Heal",
-      "why": "Body-image and health concern commentary, not one-sided attachment"
+      "title": "‘Insecure,’ ‘What Does This Even Mean?’ — NBA Fans Push Back As Business Mogul Patrick Bet",
+      "why": "A hot take and fan backlash, not a story of one-sided attachment."
     },
     {
-      "title": "Hulu’s Hit Sci-Fi Series With Over 13 Billion Minutes Watched Officially Ends in 2027",
-      "why": "final-season ratings news, not an attachment story"
+      "title": "Unforgettable or Underwhelming? K-pop Stages That Had Everyone Talking in 2026",
+      "why": "A performance-review roundup about vocal and choreography debates, not a one-sided bond with anyone"
     },
     {
-      "title": "5 Biggest Anime Returning to Netflix in 2027, Ranked",
-      "why": "a streaming release slate, not a story of attachment"
+      "title": "BIGBANG draws 485,000 fans on four-dome tour in Japan",
+      "why": "a tour attendance milestone, not a story of one-sided attachment"
     },
     {
-      "title": "Everthine Brings Its Interactive 3D AI Companion to CES 2027",
-      "why": "previously binned: Paid press release for a CES product demo, not a story of anyone's attachment"
+      "title": "ILLIT's Moka Returns From Hiatus... Full Five-Member Performance Before 40,000 Fans in Jap",
+      "why": "straight concert recap, no attachment story"
     },
     {
-      "title": "Many Students Are Disengaged From Learning. What Can Schools Do?",
-      "why": "older than the recency gate"
+      "title": "'Home Alone 2' fans sound alarm after 4 cast members die in 2026",
+      "why": "law out of range"
     },
     {
-      "title": "A+ Teacher helps students build integrity and confidence",
-      "why": "Local teacher recognition profile; praise from students is not one-sided attachment"
+      "title": "Frank Ocean Goes Creator First and Gains 1 Million Followers",
+      "why": "Creator-economy distribution story about follower counts, not one-sided attachment."
     },
     {
-      "title": "YouTube Demonetization Wave Hits AI-Assisted Creators",
-      "why": "Platform monetization policy dispute; no attachment figure."
-    },
-    {
-      "title": "Mid-Tier Influencers Are Doing More Brand Deals for Less",
-      "why": "creator pay squeeze, not one-sided attachment"
-    },
-    {
-      "title": "Les K-dramas et émissions coréennes les plus attendus de 2027",
-      "why": "A streaming release calendar, not a story about attachment"
-    },
-    {
-      "title": "The most anticipated K-dramas and Korean shows of 2027",
-      "why": "Preview list; no attachment story."
+      "title": "Brie DElia’s Holiday Inbox Shows a Split Creator Market",
+      "why": "creator income economics, no audience attachment"
     }
   ],
   "news_store_items": 600
