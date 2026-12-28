@@ -521,5 +521,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section world, law 1. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-b7fcf081",
+    "state": "awaiting",
+    "headline": "Kate Beckinsale Returns To Instagram Three Months After Cryptic ‘I Give Up’ Message As She Opens Up About Grief: ‘I Won’t Have The Capacity For Joy That I Used To Have’",
+    "one_line": "Fans read ‘I give up’ as a note to them; mostly it was a note to the grief.",
+    "take": "Three months of silence after ‘I give up’ put a lot of strangers on edge, and I don't think that's silly. When someone lets you watch her grief through a gridded window you start to feel owed an ending, even though the loss was never yours. What I noticed here is that the people who actually reached her were the ones who walked up in person and matched her loss with their own — the audience got closer by stepping off the feed, not deeper into it.",
+    "section": "grief",
+    "law": 4,
+    "shelf": "athp",
+    "conf": 0.61,
+    "domain": "yahoo.com",
+    "feed": "Yahoo",
+    "source_title": "Kate Beckinsale Returns To Instagram Three Months After Cryptic ‘I Give Up’ Message As She Opens Up About Grief: ‘I Won’t Have The Capacity For Joy That I Used To Have’",
+    "publisher": "Yahoo",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/kate-beckinsale-returns-instagram-three-110000952.html",
+    "at": "2026-12-28T02:59:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Kate Beckinsale Returns To Instagram Three Months After Cryptic ‘I Give Up’ Message As She Opens Up About Grief: ‘I Won’t Have The Capacity For Joy That I Used To Have’ Advertisement Advertisement Return to Homepage Entertainment: See 16 Netflix Shows Canceled in 2026 Denosh Bennett dies New Year's Eve specials JonBenét Ramsey series Frank Ocean's Christmas track 'Crime Town USA' 'Harry Potter' reviews 'Bridgerton' Season 5 Darren Star on Wallace Shawn Mafia tourism crackdown Kate Beckinsale Returns To Instagram Three Months After Cryptic ‘I Give Up’ Message As She Opens Up About Grief: ‘I Won",
+    "created": "2026-12-28T16:15:43.262157+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section grief, law 4. Shelf evidence: athp. 0 independent domain(s) this run."
   }
 ]

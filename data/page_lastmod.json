@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-28T05:59:22.913336+00:00",
+ "updated": "2026-12-28T16:18:02.809028+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -42,8 +42,12 @@
    "hash": "905f95f67e2569e6648a421fd6a77d2325ad327f30d3fd9f530ec8e2ef8045a7",
    "lastmod": "2026-12-27"
   },
+  "brief/2026-12-28/index.html": {
+   "hash": "ae2785b031d8f443ee5f935b3d3df3a7946c9690d44e209183cf6857ed84cc9f",
+   "lastmod": "2026-12-28"
+  },
   "brief/index.html": {
-   "hash": "b95558f1ef8e5db07038bee0045b4faef5299ad8e2a53a41ba76835fc06aed38",
+   "hash": "8347d59d9c7f65801633d4a2e760594d82210d8476753a0e9d1c772d1871df3c",
    "lastmod": "2026-12-28"
   },
   "citations/index.html": {
@@ -63,7 +67,7 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "b29b11d08bd366838da12f2bedbc383c88645453530ac9b7255699403932bb19",
+   "hash": "51b77b53cfb173bcae17341af9bcaa8fd56ca9e166e884ac47b4153aba823050",
    "lastmod": "2026-12-28"
   },
   "encyclopedia/ai-acts.html": {
@@ -295,8 +299,8 @@
    "lastmod": "2026-12-23"
   },
   "encyclopedia/edgic.html": {
-   "hash": "20306c44c6f8fa2a3be8c4c25339d737a1746bfe8ccbc698e2d50aa27f8e85c2",
-   "lastmod": "2026-12-23"
+   "hash": "fd5cfa77bfc031fa826944e75c1175c3480d96f17645bbe63046d632f2e28c9b",
+   "lastmod": "2026-12-28"
   },
   "encyclopedia/edwin-drood.html": {
    "hash": "64620ed577d3846b4ea81e4cb4ce588ca9d15e0bc6b960cecaf764c100b3983f",
@@ -639,8 +643,8 @@
    "lastmod": "2026-12-23"
   },
   "encyclopedia/parasocial-problem.html": {
-   "hash": "4debfaeda4658bea0564d70c6ddc3c11f5ad9bbee20b6c2ef84ebacb834ee0dd",
-   "lastmod": "2026-12-23"
+   "hash": "ba010e3317b33bf50b58c1f8072c89038b99131b1f16039c29f84a0cd879f0c3",
+   "lastmod": "2026-12-28"
   },
   "encyclopedia/peak-tv.html": {
    "hash": "4f4bd0f2518acec31b9121f620ce3e164e39c7be1816eccf61e2572fb518bd19",
@@ -903,8 +907,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/the-confessional-booth.html": {
-   "hash": "68d40782bcb90da59c829192b082f8b273162b872da759d1fb0f8a6ad36c00f4",
-   "lastmod": "2026-12-23"
+   "hash": "93de60cfdab5320e35e4b101dac18ea8cea4c7ffe6652cfe78ff380a116fc7ac",
+   "lastmod": "2026-12-28"
   },
   "encyclopedia/the-deaf-beloved.html": {
    "hash": "7a2877093cb9ff47daf9a0660a84e6508a7ddeaf033f3471df6774839a3edd4d",
@@ -1035,8 +1039,8 @@
    "lastmod": "2026-12-23"
   },
   "encyclopedia/the-truman-show.html": {
-   "hash": "3aa37e8746c7d1d75cbbbdf7e5d7d57114b570a7fc09c1dcf27e3d10984950b8",
-   "lastmod": "2026-12-26"
+   "hash": "28b7eea5906e9a7e9985e22dbec1f343116645abcb21cacb92e83a5857a49bd4",
+   "lastmod": "2026-12-28"
   },
   "encyclopedia/the-two-mothers.html": {
    "hash": "2cae11f71d2f4804460f943c5f45d08d1a1f97d42f51bcf9cecf6874634656af",
@@ -1147,7 +1151,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "2b4957cfe5851dc076242111e81faf696daa3e4388d9779c2e9c5f31c868c6f5",
+   "hash": "0d5016157ec49b3b4aa68afbca6027d63ac57e24ff30d81b34533afce3c42079",
    "lastmod": "2026-12-28"
   },
   "ledger/index.html": {
@@ -1583,7 +1587,7 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "55ce95d3a5b14ede51acd3b1855bd1a3ac37cfe7dd8e2399db7ba39aa4440ca6",
+   "hash": "09e584155a91f6c8e4415ce5fe25db205dbfb37c1b25b235841215c645f8b461",
    "lastmod": "2026-12-28"
   },
   "top8/archive/2026-10-19/index.html": {
@@ -1971,15 +1975,15 @@
    "lastmod": "2026-12-20"
   },
   "ways/character/index.html": {
-   "hash": "413ec04cab64c491f7af9e967d9a77ef1303966d4d6dd29c1d07a46d5ba847c9",
+   "hash": "a90d68c4a8a1392d8c9c365c4e831426df098fc3aec565b77f364c6b4c893741",
    "lastmod": "2026-12-28"
   },
   "ways/companion/index.html": {
-   "hash": "0afd56e4886c955e6c6a138b112f38061e250e05e1ce50a494c8163fcfa18e45",
+   "hash": "c95a65c31a8664a6acf1852031e3908472cdf845a5810834f5d9221d791e7d44",
    "lastmod": "2026-12-28"
   },
   "ways/cosmology/index.html": {
-   "hash": "51a799f7a4292a7f0927e263e835a17a9d76786902cd84815a0d4258411870a3",
+   "hash": "37dab3f60a8ed0d70487da2ddbb24b4e4f03d373b124cee0be7ea4cf083329b3",
    "lastmod": "2026-12-28"
   },
   "ways/divine/index.html": {
@@ -1987,7 +1991,7 @@
    "lastmod": "2026-12-28"
   },
   "ways/institution/index.html": {
-   "hash": "ab05783ef8947988aabf2ef2234c6072a0f14b0106e30bc26855705eaa1eb219",
+   "hash": "e225a5f5d7946f46f2e87ff9dddb8673c7857629143a9a0207501b6769aa7882",
    "lastmod": "2026-12-28"
   },
   "ways/officer/index.html": {
@@ -1995,7 +1999,7 @@
    "lastmod": "2026-12-28"
   },
   "ways/persona/index.html": {
-   "hash": "af4b654c7426276fcfba6f1bed04119a9f667156403e74a6665479a7aa24d0ef",
+   "hash": "3f761f40f4071b6b2a86df3052c1884b56d14e2ab1e7d76792ac35ae99071be6",
    "lastmod": "2026-12-28"
   },
   "ways/predator/index.html": {

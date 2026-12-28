@@ -1,194 +1,194 @@
 {
-  "last_run": "2026-12-28T05:57:24.005190+00:00",
-  "duration_s": 67.2,
+  "last_run": "2026-12-28T16:15:43.262157+00:00",
+  "duration_s": 75.1,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 161,
-  "fresh": 12,
-  "drafted": 2,
+  "candidates": 153,
+  "fresh": 15,
+  "drafted": 1,
   "filed_raw": 0,
-  "queued": 2,
+  "queued": 1,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 10,
-  "rejected": 10,
-  "awaiting_signoff": 23,
+  "articles_fetched": 6,
+  "rejected": 14,
+  "awaiting_signoff": 24,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
-      "items": 10,
-      "ms": 232,
+      "items": 8,
+      "ms": 221,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
-      "items": 6,
-      "ms": 195,
+      "items": 8,
+      "ms": 206,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
-      "items": 7,
-      "ms": 221,
+      "items": 8,
+      "ms": 244,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 6,
-      "ms": 224,
+      "items": 3,
+      "ms": 196,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 10,
-      "ms": 205,
+      "ms": 213,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 7,
-      "ms": 229,
+      "items": 6,
+      "ms": 218,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 8,
-      "ms": 264,
+      "ms": 306,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
       "items": 8,
-      "ms": 216,
+      "ms": 218,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 9,
-      "ms": 202,
+      "items": 8,
+      "ms": 236,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 9,
-      "ms": 212,
+      "items": 6,
+      "ms": 320,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 8,
-      "ms": 228,
+      "items": 6,
+      "ms": 293,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
-      "items": 8,
-      "ms": 222,
+      "items": 7,
+      "ms": 369,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 7,
-      "ms": 254,
+      "items": 5,
+      "ms": 291,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 274,
+      "items": 11,
+      "ms": 236,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 11,
-      "ms": 212,
+      "items": 12,
+      "ms": 205,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 176,
+      "ms": 206,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 8,
-      "ms": 161,
+      "items": 9,
+      "ms": 211,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 174,
+      "ms": 194,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 189,
+      "ms": 226,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 5,
-      "ms": 189,
+      "ms": 206,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 6,
-      "ms": 208,
+      "items": 5,
+      "ms": 204,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 2,
-      "ms": 231,
+      "items": 1,
+      "ms": 200,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 217,
+      "ms": 256,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 159,
+      "ms": 221,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 391
+      "ms": 72
     },
     {
       "feed": "vitaminek",
@@ -208,44 +208,52 @@
   ],
   "rejected_sample": [
     {
-      "title": "AI Anime Just Proved the \"AI Bros\" Half Right. The Missing Half Is Goku",
-      "why": "Industry cost-and-hype analysis; attachment to Goku is cited only as borrowed IP, not as anyone's one-sided bond"
+      "title": "YesJulz Calls Out ‘Parasocial Losers’ After LeBron James Affair Rumors Resurface",
+      "why": "section out of range"
     },
     {
-      "title": "5 Perfect 10/10 Anime of 2026 That Didn’t Confirm Season 2",
-      "why": "a recommendation listicle about unconfirmed anime renewals, no attachment story"
+      "title": "‘No longer reality’: Experts reveal dark side of TV fame",
+      "why": "online harassment of TV contestants, not one-sided attachment"
     },
     {
-      "title": "Apple is restricting a fast-growing category of apps. Here’s what users need to know",
+      "title": "‘American Idol’ Winner Took “The Best Song Taylor Swift Has Ever Written” and Turned It In",
       "why": "older than the recency gate"
     },
     {
-      "title": "‘Insecure,’ ‘What Does This Even Mean?’ — NBA Fans Push Back As Business Mogul Patrick Bet",
-      "why": "A hot take and fan backlash, not a story of one-sided attachment."
+      "title": "Pokimane Says Her Mom Loves IShowSpeed More Than Her, Jokes About Being Compared To Stream",
+      "why": "celebrity family anecdote, not a genuine attachment story"
     },
     {
-      "title": "Unforgettable or Underwhelming? K-pop Stages That Had Everyone Talking in 2026",
-      "why": "A performance-review roundup about vocal and choreography debates, not a one-sided bond with anyone"
-    },
-    {
-      "title": "BIGBANG draws 485,000 fans on four-dome tour in Japan",
-      "why": "a tour attendance milestone, not a story of one-sided attachment"
-    },
-    {
-      "title": "ILLIT's Moka Returns From Hiatus... Full Five-Member Performance Before 40,000 Fans in Jap",
-      "why": "straight concert recap, no attachment story"
-    },
-    {
-      "title": "'Home Alone 2' fans sound alarm after 4 cast members die in 2026",
+      "title": "\"Why didn't she visit her family for Christmas though?\": Fans react to Valkyrae's \"Friendm",
       "why": "law out of range"
     },
     {
-      "title": "Frank Ocean Goes Creator First and Gains 1 Million Followers",
-      "why": "Creator-economy distribution story about follower counts, not one-sided attachment."
+      "title": "Sneako Reveals Why He Still Has No Wife Despite Being Rich and Famous as Fans Question His",
+      "why": "Dating commentary and streamer controversy, not one-sided attachment"
     },
     {
-      "title": "Brie DElia’s Holiday Inbox Shows a Split Creator Market",
-      "why": "creator income economics, no audience attachment"
+      "title": "Soap Opera Magazine Announces Nominees for the First Annual Maggie Awards – Fans Will Deci",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Character.ai Receives Court Approval for Sales to Smirks and Pangs and Disney",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "10 Underrated K-Pop Songs That Could Be Next ‘Reverse Run’ Hit",
+      "why": "A music listicle about chart reversals and underrated songs, not a story of one-sided attachment."
+    },
+    {
+      "title": "Kate Beckinsale Reflects on Grief After Losing Both Parents in Holiday Message",
+      "why": "celebrity grief update; fans' comments are not the subject"
+    },
+    {
+      "title": "Dr. Samantha Ellis’s Prequel Launches at Ulta Beauty",
+      "why": "Retail launch and creator-brand business news, not one-sided attachment."
+    },
+    {
+      "title": "US Strikes Cuba, YouTube Viewers Choose Creators Over NBC",
+      "why": "Concurrent viewer-count news, not a story of attachment"
     }
   ],
   "news_store_items": 600

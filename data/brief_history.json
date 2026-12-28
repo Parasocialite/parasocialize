@@ -529,8 +529,8 @@
   },
   {
    "date": "2026-12-28",
-   "status": "failed",
-   "generated_at": "2026-12-28T05:59:21.895911+00:00",
+   "status": "ok",
+   "generated_at": "2026-12-28T16:18:01.086491+00:00",
    "sources": [
     {
      "id": 1,
@@ -538,7 +538,7 @@
      "url": "https://sports.yahoo.com/nfl/articles/fire-mccarthy-pittsburgh-steelers-fans-003500991.html",
      "publisher": "Yahoo Sports",
      "at": "2026-12-27T16:00:00+00:00",
-     "chars": 3269
+     "chars": 3213
     },
     {
      "id": 2,
@@ -547,18 +547,52 @@
      "publisher": "ComicBook.com",
      "at": "2026-12-27T14:54:00+00:00",
      "chars": 4200
-    },
-    {
-     "id": 3,
-     "title": "Everthine Brings Its Interactive 3D AI Companion to CES 2027",
-     "url": "https://finance.yahoo.com/technology/ai/articles/everthine-brings-interactive-3d-ai-170000052.html",
-     "publisher": "Yahoo Finance",
-     "at": "2026-12-27T09:00:00+00:00",
-     "chars": 3411
     }
    ],
-   "reason": "brief failed verification: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=19083)"
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 2,
+   "title": "Steelers fans, anime endings, and the public verdict",
+   "paragraphs": [
+    {
+     "text": "The Steelers excerpt reports Howard was benched after the Panthers held Pittsburgh scoreless and he threw four interceptions. The record's parasocial-problem entry describes viewers investigating participants' personal lives after a reality format and a global sporting event. Today's fan reaction is a public verdict on a coach and quarterbacks, a narrower version of that viewing habit.",
+     "quote": "Howard threw four interceptions",
+     "source": 1,
+     "entries": [
+      "parasocial-problem"
+     ]
+    },
+    {
+     "text": "Fans in the excerpt question why Mike McCarthy delayed switching to Drew Allar, and one calls the wait too long. The record's edgic entry describes grading every contestant's screen presence week by week with a category, tone and visibility score. The parallel is a public, week-by-week verdict on performance, not a claim that football and reality editing use the same method.",
+     "quote": "McCarthy waited too long to put Allar in",
+     "source": 1,
+     "entries": [
+      "edgic"
+     ]
+    },
+    {
+     "text": "One fan in the excerpt writes that the Drew Allar era has begun, while others attack the coach's decision-making. The record's the-confessional-booth entry describes a person alone in a room speaking to a camera about what everyone just saw. Fan comments are not confessionals, but both are public speech addressed to an audience after a shared televised event.",
+     "quote": "The Drew Allar era has begun",
+     "source": 1,
+     "entries": [
+      "the-confessional-booth"
+     ]
+    },
+    {
+     "text": "The anime list describes a series whose first season ends on a fairly satisfying note but has yet to confirm a second season. The record's the-truman-show entry describes an audience that watched a man grow up and changes the channel when he walks out. Both concern what an audience does when a screen relationship reaches an ending, without equating a delayed renewal with a man leaving a set.",
+     "quote": "it has yet to confirm a second season",
+     "source": 2,
+     "entries": [
+      "the-truman-show"
+     ]
+    }
+   ],
+   "entries": [
+    "edgic",
+    "parasocial-problem",
+    "the-confessional-booth",
+    "the-truman-show"
+   ]
   }
  ],
- "updated": "2026-12-28T05:59:21.895911+00:00"
+ "updated": "2026-12-28T16:18:01.086491+00:00"
 }
