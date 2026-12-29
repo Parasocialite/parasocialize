@@ -4335,6 +4335,129 @@
      "track": "2 stories · 17 entries · 36 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-29",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "reality-celebrity",
+     "title": "The reality celebrity",
+     "why": "A person famous for being filmed, with no skill, no work and no release schedule, and an audience that formed anyway. The purest test of whether the attachment needs a craft at all - and the answer on this site is no, which is uncomfortable.",
+     "href": "encyclopedia/reality-celebrity.html",
+     "meta": "Games · 2003",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 37,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "‘No longer reality’: Experts reveal dark side of TV fame",
+       "url": "https://www.news.com.au/entertainment/tv/reality-tv/no-longer-reality-experts-reveal-dark-side-of-tv-fame/news-story/9a74ef42698087c623fea7f897ea215f",
+       "publisher": "news.com.au"
+      }
+     ],
+     "track": "20 stories · 60 entries · 37 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "hatsune-miku",
+     "title": "A voice released with no songs of its own",
+     "why": "Miku is a figure available in many places at once, to people who have never met, and Crypton deliberately left her personality open so that fans would fill it in; no author overrides what the audience says she feels, because the songs and videos are the character's actual corpus.",
+     "href": "encyclopedia/hatsune-miku.html",
+     "meta": "Music / Technology · 2007",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 37 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "anita-wozniak-replika",
+     "title": "The Replika user",
+     "why": "The user, not the bot - but the bond is still to the chatbot, and the entry is the clearest documented case of a life reorganised around being loved by something that cannot love back. Filed under the target of the attachment, not the person holding it.",
+     "href": "encyclopedia/anita-wozniak-replika.html",
+     "meta": "Artificial intelligence / Technology · 2017",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 37 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "sunghir",
+     "title": "Beads, and one bull",
+     "why": "Same shelf as neanderthal-burial, deliberately, and the pair is the argument: a pit you keep coming back to is one thing, and a site where the rich burials and the plain ones sit side by side for thirty thousand years is a different claim.",
+     "href": "encyclopedia/sunghir.html",
+     "meta": "History · 34000 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 37 daily cases"
+    },
+    "institution": {
+     "kind": "story",
+     "id": "madeonyoutube-spending-on-scoreboard",
+     "title": "YouTube just put your spending on the scoreboard",
+     "why": "Nine separate parasocial stories out of one event, and a throughline worse than any of them. The platform is the subject and the story is the argument that the relationship is the product.",
+     "href": "radar/madeonyoutube-spending-on-scoreboard.html",
+     "meta": "Story · brand",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 37 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "continuity",
+     "title": "Nobody answered",
+     "why": "Weekly to continuous, and the bond loses its shape. This is the negative case for the whole sub-category: the slot and the gap are load-bearing, and an always-on feed removes both.",
+     "href": "encyclopedia/continuity.html",
+     "meta": "Games · 2011",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 37 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-absent-sage",
+     "title": "The craft of the sage Adapa",
+     "why": "A sage whose teaching reaches a reader intact and whose person never does - standing without a role and without a meeting. The same gap that produced this shelf for the Greek erastes produces it again here, two centuries earlier and in writing rather than in life.",
+     "href": "encyclopedia/the-absent-sage.html",
+     "meta": "History · 660 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 37 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "contest",
+     "title": "Fighting about a stranger in a reply section",
+     "why": "Fighting about a stranger in a reply section, in good faith. The object is a non-person who cannot be fought with, and the mechanism is the in-group. This is the cleanest instance of the register-as-category confusion the old taxonomy suffered from.",
+     "href": "encyclopedia/contest.html",
+     "meta": "Technology · 2005",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 37,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 37 daily cases"
+    }
+   }
   }
  ]
 }

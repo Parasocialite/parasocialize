@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-28T16:18:02.809028+00:00",
+ "updated": "2026-12-29T00:59:07.182278+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -47,8 +47,8 @@
    "lastmod": "2026-12-28"
   },
   "brief/index.html": {
-   "hash": "8347d59d9c7f65801633d4a2e760594d82210d8476753a0e9d1c772d1871df3c",
-   "lastmod": "2026-12-28"
+   "hash": "a74e744edb71763b621f979ab6cd759699f3a23f394c97cb76b2343ca8375a44",
+   "lastmod": "2026-12-29"
   },
   "citations/index.html": {
    "hash": "ee22002966d9aa1f32fae82524cf487ce2bd04000152db257aa2b64006247a64",
@@ -67,8 +67,8 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "51b77b53cfb173bcae17341af9bcaa8fd56ca9e166e884ac47b4153aba823050",
-   "lastmod": "2026-12-28"
+   "hash": "6648359488024da5fa0895d1cc0a196f1b49954e5935b124cb5f59a4d20cd985",
+   "lastmod": "2026-12-29"
   },
   "encyclopedia/ai-acts.html": {
    "hash": "80f5325f9819e0b3f9c9af9bf9c2dd3f148e43b25c41bc72af4a97cd11e953d3",
@@ -1151,8 +1151,8 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "0d5016157ec49b3b4aa68afbca6027d63ac57e24ff30d81b34533afce3c42079",
-   "lastmod": "2026-12-28"
+   "hash": "c4464923f3883bbf08f1dbda59b31645a1d398bb98f42b0279d8a0c194d821fd",
+   "lastmod": "2026-12-29"
   },
   "ledger/index.html": {
    "hash": "85f12a00d5961c30ddfd16c8127e17fe55ff6480a8db0d3448010dd6cc29d154",
@@ -1511,8 +1511,8 @@
    "lastmod": "2026-12-20"
   },
   "sections/index.html": {
-   "hash": "703da65acb80b888ae4a627189d357bef05b5ccd6fec2f3eb9876c55d92b65d6",
-   "lastmod": "2026-12-28"
+   "hash": "bafb4ca702a4b8accd6809b06d0b9437009bc616a7224b2cc4a452901471ce62",
+   "lastmod": "2026-12-29"
   },
   "series/index.html": {
    "hash": "ecd993586e159fac34cc947e82ea166532893785b59d1aae54d151358b2c4ff7",
@@ -1523,12 +1523,12 @@
    "lastmod": "2026-12-20"
   },
   "taxonomy/index.html": {
-   "hash": "e140c131ff4614b36b77635c5af2229f20898f8277ae52f82fae70e64a5834a1",
-   "lastmod": "2026-12-28"
+   "hash": "5d2575f58b17d951a0fbdaf83e583cb7b9726dc617d12236e81d96291cb361d0",
+   "lastmod": "2026-12-29"
   },
   "taxonomy/record/index.html": {
-   "hash": "7ae27d16652e399ce4383a1162e5e72d4b5aa20cdab4eb7a26806d35a9cbd7ec",
-   "lastmod": "2026-12-28"
+   "hash": "8be89583e31eca98c856a47c806c63eb85fbac0c2a0fd57e6cceb3c18826c869",
+   "lastmod": "2026-12-29"
   },
   "timeline/brand/index.html": {
    "hash": "874ec08f0fb9672bba6d2e724bb1386020b691e307605eeb99a5f1fe2aebbceb",
@@ -1587,8 +1587,8 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "09e584155a91f6c8e4415ce5fe25db205dbfb37c1b25b235841215c645f8b461",
-   "lastmod": "2026-12-28"
+   "hash": "57d735f64b6f29c96201e255f3ccd81e71b7c972eb1e93d68218058ae11db783",
+   "lastmod": "2026-12-29"
   },
   "top8/archive/2026-10-19/index.html": {
    "hash": "a9bed9da0404a2bbd7a95f375b00b929a71eefd1129e410c0d6f1188d213d6f7",
@@ -1779,12 +1779,16 @@
    "lastmod": "2026-12-28"
   },
   "top8/archive/2026-12-28/index.html": {
-   "hash": "b8da9368acafa0fa7e5c0a039b84d8669eab557b9d53c099b41dee8a8bcaa6d7",
-   "lastmod": "2026-12-28"
+   "hash": "85f79e6e4a608f68c8515bff1a12d1851e97109ba23787a517be68877b5bcd70",
+   "lastmod": "2026-12-29"
+  },
+  "top8/archive/2026-12-29/index.html": {
+   "hash": "d3dcba72f4c2baef35f926a7f8664fd52213f3141bcdde52ea814be713564634",
+   "lastmod": "2026-12-29"
   },
   "top8/archive/index.html": {
-   "hash": "c26daef497fbbb25abc321b0a42ba63bc0403c0eaf567c15b8be5fc97234bfcc",
-   "lastmod": "2026-12-28"
+   "hash": "71cf595fc7d9ea26d562e979cb67dcf8e7c1eb97004b3c9401424dddc395904d",
+   "lastmod": "2026-12-29"
   },
   "top8/archive/top8-2026-10-31-sport-faith/index.html": {
    "hash": "818aab431816900041cd5633976f7c77a2e7dc5942e46a3e338b588070a76f37",
@@ -1926,6 +1930,10 @@
    "hash": "c2ae3b26a74fc44e84fc17b85561e6731badad38bc49d705cec3bc90db497e2c",
    "lastmod": "2026-12-28"
   },
+  "top8/archive/top8-2026-12-28-reality-tv/index.html": {
+   "hash": "ba50d842a8af72be73e10323b61f96dbc33de0b3195de9468f2817469efd60c9",
+   "lastmod": "2026-12-29"
+  },
   "top8/archive/top8-cartoons-90s/index.html": {
    "hash": "dfb6ce8f843512dfcb8263e5178fbece8f739caf7e1ef7b0291223bef0d0ff07",
    "lastmod": "2026-12-20"
@@ -1935,12 +1943,12 @@
    "lastmod": "2026-12-20"
   },
   "top8/index.html": {
-   "hash": "7df2a2bac7ac2cdf7348a1ebabaea8268af58c2c76049265b29275e0a7d74c01",
-   "lastmod": "2026-12-28"
+   "hash": "d381678ed5e7a4acede28e5fefdb5aeb6fbfe0ee023e79b6cb35141c66f7e498",
+   "lastmod": "2026-12-29"
   },
   "top8/record/index.html": {
-   "hash": "3f5eb0121dc5a370bd4da168598ee24724acbb40ee6196b690a584f93cedca55",
-   "lastmod": "2026-12-28"
+   "hash": "dd27d4a0d4002c2fd296c96a4c38c0f4e6a02a09ee87231679c7c81f171b7e35",
+   "lastmod": "2026-12-29"
   },
   "topics/ai-companions/index.html": {
    "hash": "7b4963821e058ea19e0820106fccb42ae631a165f30ed247b186ba05276a07ec",
@@ -1975,36 +1983,36 @@
    "lastmod": "2026-12-20"
   },
   "ways/character/index.html": {
-   "hash": "a90d68c4a8a1392d8c9c365c4e831426df098fc3aec565b77f364c6b4c893741",
-   "lastmod": "2026-12-28"
+   "hash": "c55e8c149138b105801d1ede0de4bd40e51498da77ead06d638c570b1d229f30",
+   "lastmod": "2026-12-29"
   },
   "ways/companion/index.html": {
-   "hash": "c95a65c31a8664a6acf1852031e3908472cdf845a5810834f5d9221d791e7d44",
-   "lastmod": "2026-12-28"
+   "hash": "4a6ecdf9f8fceac06d900353a957bcdf37e891ff925b01510a279353cf121fa3",
+   "lastmod": "2026-12-29"
   },
   "ways/cosmology/index.html": {
-   "hash": "37dab3f60a8ed0d70487da2ddbb24b4e4f03d373b124cee0be7ea4cf083329b3",
-   "lastmod": "2026-12-28"
+   "hash": "86f1bfce4697c134eee5f3e68fbfe691a140d737e61a303ba17a75abb535ee3a",
+   "lastmod": "2026-12-29"
   },
   "ways/divine/index.html": {
-   "hash": "968bb62119d020332bbe740a88f9a018e7a56a800125fdeb0f2f84e49d0a7f9d",
-   "lastmod": "2026-12-28"
+   "hash": "b37f04cf25221a79eab5f8e4546ece6dce6cc25be698273f8dd8e9ac3f01c909",
+   "lastmod": "2026-12-29"
   },
   "ways/institution/index.html": {
-   "hash": "e225a5f5d7946f46f2e87ff9dddb8673c7857629143a9a0207501b6769aa7882",
-   "lastmod": "2026-12-28"
+   "hash": "262c8f42c37bfdaaf4ba04160fe0c8b99ea8206c568647de6c5ddc156a236bfe",
+   "lastmod": "2026-12-29"
   },
   "ways/officer/index.html": {
-   "hash": "9d98e058289438a351899989b831db981171d1dbc0407cc76722b70ede6e6dc7",
-   "lastmod": "2026-12-28"
+   "hash": "d3d1db81b2510df1396daea1d89b0f67474f6c3d02fafdabc473674cae4d545f",
+   "lastmod": "2026-12-29"
   },
   "ways/persona/index.html": {
-   "hash": "3f761f40f4071b6b2a86df3052c1884b56d14e2ab1e7d76792ac35ae99071be6",
-   "lastmod": "2026-12-28"
+   "hash": "01415429461119563a75cdaae842d45b7c4cb0390ae6d37aae12a6910f54c375",
+   "lastmod": "2026-12-29"
   },
   "ways/predator/index.html": {
-   "hash": "d9ebb4c094f328ce67a648596a2a8832b2830c0f4cf3a0219b9a5d4309055129",
-   "lastmod": "2026-12-28"
+   "hash": "cd4556c14c184b756548f2ab08c933be6e0936c3df5e979185940d258fa4931d",
+   "lastmod": "2026-12-29"
   }
  }
 }

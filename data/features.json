@@ -4723,6 +4723,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-29-streaming",
+   "title": "Top 8: The Reply That Feels Real",
+   "home_title": "The Reply That Feels Real",
+   "home_hook": "A host says your name. The wall looks like a window.",
+   "dek": "The first medium where the reply is fast enough to feel reciprocal. Ranked by how much of the warmth was a product decision.",
+   "kicker": "Daily edition · 29 DEC 2026 · Streaming",
+   "image": null,
+   "law": 5,
+   "standfirst": "A streamer can answer a message in seconds, which is more than most television ever managed. The eight below are the record of what that speed does: the subscription, the shout-out, the moderation queue, the parasocial bond sold as a monthly tier.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "The one who writes back",
+     "show": "Literature / Technology",
+     "what": "The person who answers a canon in the register it was written in, and posts it where the original audience can find it.",
+     "why": "The only configuration in which the one-sidedness becomes two-sided without either party noticing that it has stopped being a parasocial bond. Fanfic is the largest sustained creative movement in the history of a medium, and nobody in it is the original audience's intended recipient.",
+     "law": 5,
+     "entry": "the-fanfic-writer",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Gamergate",
+     "show": "Technology · 2014",
+     "what": "Coordinated harassment of women in games, disguised as a debate about whether harassment should be allowed.",
+     "why": "The case study for how a parasocial grievance gets weaponised: people who felt strongly about a hobby organised against individuals who had done nothing personal to them. The counter is to ask who benefits from the fight, not what the disagreement is about.",
+     "law": 5,
+     "entry": "gamergate",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The archivist",
+     "show": "Technology / History",
+     "what": "The person who keeps the record after the fandom has moved on: episode guides, transcripts, timelines, screencaps, a wiki nobody else will maintain.",
+     "why": "Maintains the infrastructure the whole parasocial culture stands on and is almost never credited, because the credit goes to the object of the bond rather than to the person preserving it.",
+     "law": 5,
+     "entry": "the-archivist",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "Webcasting",
+     "show": "Unscripted television · 1997",
+     "what": "Streaming video over a network, at first unbroadcast and unproduced, from a bedroom or a desk.",
+     "why": "The medium that removed the gatekeeper before it removed the schedule. Everything a creator economy is today existed in this form first, badly, and was not interesting to anybody.",
+     "law": 5,
+     "entry": "webcasting",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The assistant arrives",
+     "show": "Technology / Games · 2011",
+     "what": "A voice assistant on every phone, addressing the user by name, knowing the user's calendar, and present in the home.",
+     "why": "The crossover entry point. The assistant is not a celebrity and is not a friend, but it is a presence that knows you, and the relationship forms anyway and is categorised as neither friendship nor tool use.",
+     "law": 5,
+     "entry": "siri",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Second Life",
+     "show": "Technology / Games · 2003",
+     "what": "A persistent virtual world with avatars, economies, and relationships between people who never met.",
+     "why": "Parasocial attachment with a body and a social graph, and the first virtual environment where the loneliness was addressed directly rather than incidentally. It also produced the first convention-attendance problem in a space with no physical convention.",
+     "law": 5,
+     "entry": "second-life",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Live chat, two-way",
+     "show": "Technology · 2015",
+     "what": "A live stream with a visible comment feed, where the creator can read the room while the room watches itself. The first mass parasocial environment where the one-sided bond visibly, continuously, acknowledges you.",
+     "why": "It solved a problem nobody had been able to solve: making the one-sided bond feel reciprocal without the labour of a real relationship. A creator glancing at your comment costs them nothing and lands like recognition. It is also the exact mechanism monetised two years later by the gifting economy.",
+     "law": 5,
+     "entry": "live-commentary",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Justin.tv becomes Twitch",
+     "show": "Unscripted television · 2011",
+     "what": "Streaming gets a category, a vocabulary, a schedule, and a professional class of people who stream full time.",
+     "why": "The first platform to treat a live one-sided relationship as a category worth designing for deliberately rather than tolerating incidentally.",
+     "law": 5,
+     "entry": "twitch-launch",
+     "stage": "featured"
+    }
+   ],
+   "theme": "streaming",
+   "released": "2026-12-29",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Parasyte Creator Officially Returns With New Historical Anime on Prime Video in 2 Weeks",
+     "url": "https://fandomwire.com/historie-prime-video-release-parasyte-creator/",
+     "publisher": "FandomWire",
+     "at": "2026-12-28T07:45:00+00:00"
+    },
+    {
+     "title": "\"You Live for the Attention\": YesJulz Gets Called Out by Fans After Addressing LeBron James Rumors Again",
+     "url": "https://sports.ndtv.com/us/nba/you-live-for-the-attention-yesjulz-gets-called-out-by-fans-after-addressing-lebron-james-rumors-again-12518679",
+     "publisher": "NDTV Sports",
+     "at": "2026-12-27T10:11:00+00:00"
+    },
+    {
+     "title": "Pokimane returns to Twitch after deleting all social media apps, surprises fans in traditional Moroccan jellaba",
+     "url": "https://timesofindia.indiatimes.com/world/us-streamers/pokimane-returns-to-twitch-after-deleting-all-social-media-apps-surprises-fans-in-traditional-moroccan-jellaba/articleshow/137070398.cms",
+     "publisher": "The Times of India",
+     "at": "2026-12-26T11:40:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
