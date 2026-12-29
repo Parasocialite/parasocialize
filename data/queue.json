@@ -590,5 +590,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section world, law 1. Shelf evidence: old-school. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-62cd66e4",
+    "state": "awaiting",
+    "headline": "Fans only just realise iconic Sky Sports show no longer called Gillette Soccer Saturday in shock name change from TODAY",
+    "one_line": "A sponsor swap after thirty years shows how much of a Saturday ritual lives in its name.",
+    "take": "I still call the newsagent by its old owner's name, so I understand the Soccer Saturday shock. Thirty years of Gillette made the sponsor part of the furniture; Whoop is just the new logo on a chair everyone already sits in. The grief is less about a fitness band than about a Saturday ritual changing its clothes.",
+    "section": "world",
+    "law": 4,
+    "shelf": "old-school",
+    "conf": 0.58,
+    "domain": "thesun.co.uk",
+    "feed": "The Sun",
+    "source_title": "Fans only just realise iconic Sky Sports show no longer called Gillette Soccer Saturday in shock name change from TODAY",
+    "publisher": "The Sun",
+    "url": "https://www.thesun.co.uk/sport/41507189/fans-shocked-soccer-saturday-new-name/",
+    "at": "2026-12-26T04:34:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Fans only just realise iconic Sky Sports show no longer called Gillette Soccer Saturday in shock name change from TODAY Comment now Next FOOTBALL fans have been left shocked after seeing the NEW name of Sky Sports’ Soccer Saturday show. After years of being known as “Gillette Soccer Saturday”, wearable fitness band brand Whoop have taken over. 3 Sky Sports’ iconic Soccer Saturday programme has switched names Source: Sky Sports 3 After thirty years of sponsorship by Gillette, fitness brand Whoop have taken over Source: Sky Sports Advertisement BUY WHOOP HERE And it’s set to be a busy day on Who",
+    "created": "2026-12-29T16:27:31.786161+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section world, law 4. Shelf evidence: old-school. 0 independent domain(s) this run."
   }
 ]
