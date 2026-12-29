@@ -595,8 +595,8 @@
   },
   {
    "date": "2026-12-29",
-   "status": "failed",
-   "generated_at": "2026-12-29T00:59:06.013258+00:00",
+   "status": "ok",
+   "generated_at": "2026-12-29T08:06:54.505701+00:00",
    "sources": [
     {
      "id": 1,
@@ -623,8 +623,43 @@
      "chars": 3723
     }
    ],
-   "reason": "brief failed verification: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=19643)"
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Blunt fan addresses, chatbot disclosures, and an unresolved finale",
+   "paragraphs": [
+    {
+     "text": "Mike LaFleur told Cardinals fans that there is nothing he can say to the fan base right now, after a loss in which the results had not come. The record's confessional entry describes a person alone in a room speaking to camera about what everyone just saw. LaFleur's blunt message is a public address after a shared defeat, echoing that convention.",
+     "quote": "There's nothing I can say to a fan base right now",
+     "source": 1,
+     "entries": [
+      "the-confessional-booth"
+     ]
+    },
+    {
+     "text": "New state laws will require companion chatbots to tell users they are not talking to a human, with reminders and extra protections for minors. The record's assistant arrives describes an earlier personal system that addresses the user by name and is present in the home. The chatbot rule makes the nonhuman status explicit; the assistant record shows a familiar, personalized system already in the home.",
+     "quote": "companion chatbots in Colorado, Connecticut, Oregon, Rhode Island and Washington to tell users they are not talking to a human",
+     "source": 2,
+     "entries": [
+      "siri"
+     ]
+    },
+    {
+     "text": "Sydney Sweeney's guest role in the Pretty Little Liars finale left Willa and Addison in a cliffhanger that the franchise never resolved, and fans wondered whether a follow-up could be in the cards. That unresolved gap is the kind of opening the fanfic writer answers in the canon's own register. The archivist also keeps such records after the fandom moves on, preserving what the spin-off ignored.",
+     "quote": "the franchise never elaborated on what happened to these characters",
+     "source": 3,
+     "entries": [
+      "the-fanfic-writer",
+      "the-archivist"
+     ]
+    }
+   ],
+   "entries": [
+    "siri",
+    "the-archivist",
+    "the-confessional-booth",
+    "the-fanfic-writer"
+   ]
   }
  ],
- "updated": "2026-12-29T00:59:06.013258+00:00"
+ "updated": "2026-12-29T08:06:54.505701+00:00"
 }

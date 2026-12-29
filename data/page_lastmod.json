@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-29T00:59:07.182278+00:00",
+ "updated": "2026-12-29T08:06:56.005660+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -46,8 +46,12 @@
    "hash": "ae2785b031d8f443ee5f935b3d3df3a7946c9690d44e209183cf6857ed84cc9f",
    "lastmod": "2026-12-28"
   },
+  "brief/2026-12-29/index.html": {
+   "hash": "645e99c991d35a4ac65a7382fcef177fecc84b403f1d53877574ca906d42ad27",
+   "lastmod": "2026-12-29"
+  },
   "brief/index.html": {
-   "hash": "a74e744edb71763b621f979ab6cd759699f3a23f394c97cb76b2343ca8375a44",
+   "hash": "fd0e9dd23dcd93d526929192ddb9a088bccd8814fb227bd23b294349beb823d4",
    "lastmod": "2026-12-29"
   },
   "citations/index.html": {
@@ -67,7 +71,7 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "6648359488024da5fa0895d1cc0a196f1b49954e5935b124cb5f59a4d20cd985",
+   "hash": "5fa1e22dbc3d10fa04951e2b45ca12ce2efdd8ea8c7b9ec862c4cdbeb6569372",
    "lastmod": "2026-12-29"
   },
   "encyclopedia/ai-acts.html": {
@@ -779,8 +783,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/siri.html": {
-   "hash": "1a449e59ba7ec5f74c507e9d3c20f15226430848b9151b7c6a5fdb9ea3e778f0",
-   "lastmod": "2026-12-20"
+   "hash": "fb49d1db5237a136b64cf07cd809b8161cc5b3509beef094fe51d4f630cab7f7",
+   "lastmod": "2026-12-29"
   },
   "encyclopedia/soap-finale-study.html": {
    "hash": "5d12bf3586a5e66debb2f6b470267b0383ffc900b1caf677e4c97e31761bdb41",
@@ -855,8 +859,8 @@
    "lastmod": "2026-12-23"
   },
   "encyclopedia/the-archivist.html": {
-   "hash": "4c01fac5f03b2f6bd84e0d7d7f18896754938065e376a65cfd9d654a0ca3f38e",
-   "lastmod": "2026-12-20"
+   "hash": "dce815c1de6bc9b4dbc8cd919b1834221b05c18f12a00fd977bea663cd0f6a93",
+   "lastmod": "2026-12-29"
   },
   "encyclopedia/the-aten-that-was-removed.html": {
    "hash": "a015cbabb6355b57d98c64376d7604d8087f5ed85d13729c3059397a05234761",
@@ -907,8 +911,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/the-confessional-booth.html": {
-   "hash": "93de60cfdab5320e35e4b101dac18ea8cea4c7ffe6652cfe78ff380a116fc7ac",
-   "lastmod": "2026-12-28"
+   "hash": "c7e6ad10aa5262e5acec08764757301a380abbf803ecbe39639b0afd04b269f6",
+   "lastmod": "2026-12-29"
   },
   "encyclopedia/the-deaf-beloved.html": {
    "hash": "7a2877093cb9ff47daf9a0660a84e6508a7ddeaf033f3471df6774839a3edd4d",
@@ -931,8 +935,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/the-fanfic-writer.html": {
-   "hash": "adcfb862b0cdc9fed65c42e28a6b629b9c1032c0e9ad7671d90a547b5bf59148",
-   "lastmod": "2026-12-23"
+   "hash": "8c14ec3918004a48e5d549b81a7f87812a3d532b715d23399cf15256fe8fb586",
+   "lastmod": "2026-12-29"
   },
   "encyclopedia/the-figure-you-buy.html": {
    "hash": "3124812c15aa601caacfd5567cfcf1b291c91759088fe913d2bd62360fad188d",
@@ -1151,7 +1155,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "c4464923f3883bbf08f1dbda59b31645a1d398bb98f42b0279d8a0c194d821fd",
+   "hash": "a17576171386ee20b89911d5c27a41d8c1a6d9ea512a739c4ac55b19829f1e37",
    "lastmod": "2026-12-29"
   },
   "ledger/index.html": {
@@ -1587,7 +1591,7 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "57d735f64b6f29c96201e255f3ccd81e71b7c972eb1e93d68218058ae11db783",
+   "hash": "e123ca93a124e4863ec2fe95d38edbfc02b517c33d0e10a3050023ce303052c0",
    "lastmod": "2026-12-29"
   },
   "top8/archive/2026-10-19/index.html": {
@@ -1951,8 +1955,8 @@
    "lastmod": "2026-12-29"
   },
   "topics/ai-companions/index.html": {
-   "hash": "7b4963821e058ea19e0820106fccb42ae631a165f30ed247b186ba05276a07ec",
-   "lastmod": "2026-12-27"
+   "hash": "e393ddef59282b918f117036dfab4e213059d072329b60f8dc5bd617f507bba6",
+   "lastmod": "2026-12-29"
   },
   "topics/character-ai/index.html": {
    "hash": "309f29b11e41231c19d7ca5cbee973cc9f75dffc7c3b5600aedaff1a39d5123b",
@@ -1963,8 +1967,8 @@
    "lastmod": "2026-12-25"
   },
   "topics/index.html": {
-   "hash": "65730f567b7c13e66e0a6e9e09c4f0407291d2c4e38d59bb8a8a208ca2a2faf5",
-   "lastmod": "2026-12-27"
+   "hash": "756bf827416cf5b5acade47c8f17107b21c680eb32a8c7c29f94ca6faa84f5aa",
+   "lastmod": "2026-12-29"
   },
   "topics/k-pop-and-idols/index.html": {
    "hash": "f4e55a2b9bdc7723204998280a31fbcdadfc34a18297f73b90b8d33c0226dfce",
