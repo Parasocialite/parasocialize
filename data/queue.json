@@ -613,5 +613,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section world, law 4. Shelf evidence: old-school. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-92bcb909",
+    "state": "awaiting",
+    "headline": "Psychologist shares risks of complete isolation as streamer StableRonaldo vows to spend 72 hours locked in all-white room",
+    "one_line": "A streamer locks himself in a white room to escape being watched; the audience still gets a window.",
+    "take": "I keep thinking about the camera as the only other presence in that room: he performs solitude for a crowd that can watch but not answer. Michael Stevens already showed what happens when a lens becomes your stand-in for company, and the streamer's own words about not feeling human are the part I'd put on the card.",
+    "section": "creator",
+    "law": 1,
+    "shelf": "michael",
+    "conf": 0.68,
+    "domain": "ladbible.com",
+    "feed": "LADbible",
+    "source_title": "Psychologist shares risks of complete isolation as streamer StableRonaldo vows to spend 72 hours locked in all-white room",
+    "publisher": "LADbible",
+    "url": "https://www.ladbible.com/entertainment/celebrity/streamer-isolation-stableronaldo-twitch-white-room-493553-20261229",
+    "at": "2026-12-29T12:52:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Psychologist shares risks of complete isolation as streamer StableRonaldo vows to spend 72 hours locked in all-white room Home > Entertainment > Celebrity Published 20:52 29 Dec 2026 GMT Psychologist shares risks of complete isolation as streamer StableRonaldo vows to spend 72 hours locked in all-white room StableRonaldo has agreed to film his time in complete isolation with no access to the outside world and a strict set of rules James Holt Follow us on Google Discover While many people are with family and friends our out celebrating bringing in the new year, one popular streamer has opted fo",
+    "created": "2026-12-29T22:40:01.955221+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section creator, law 1. Shelf evidence: michael. 0 independent domain(s) this run."
   }
 ]
