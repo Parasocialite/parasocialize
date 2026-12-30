@@ -4842,6 +4842,125 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-30-the-platform-years",
+   "title": "Top 8: The Platform Years",
+   "home_title": "The Platform Years",
+   "home_hook": "The feed made every tie countable and every count a reason to return.",
+   "dek": "The record since 2010: feeds, accounts, followers and recommendation systems. The far end is a product that notices you.",
+   "kicker": "Daily edition · 30 DEC 2026 · The Platform",
+   "image": null,
+   "law": 5,
+   "standfirst": "Since 2010 the one-sided tie has mostly run through a platform: an account, a feed, an algorithm and a counter. The eight below are concrete entries dated 2010 or later, where the system between reader and figure is as visible as the figure. They are ranked by how clearly the entry shows the arrangement.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Fandom wars",
+     "show": "Games · 2012",
+     "what": "Organised conflict between fanbases, with brigading, ratioing and coalition behaviour, conducted with the grammar of war.",
+     "why": "Fan organisations developed the same apparatus as states: recruitment, propaganda, alliance, denial. And the participants believe they are defending art.",
+     "law": 5,
+     "entry": "fandom-wars",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Nobody answered",
+     "show": "Games · 2011",
+     "what": "The schedule goes from weekly to continuous and the bond loses its shape. A serial gives you a slot and a cliffhanger; an always-on feed has no slot and no gap to miss anybody in.",
+     "why": "The rhythm was doing work nobody had measured. What replaced it is a permanent low-grade availability, which is a different emotional object: not a person who is more present, but one who is never finished, so there is no gap and therefore nothing to miss anybody in.",
+     "law": 5,
+     "entry": "continuity",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The year of the lawsuits",
+     "show": "History · 2024",
+     "what": "A wave of cases against companion and social platforms, with the design itself named as the cause.",
+     "why": "The first time a design decision - making attachment work on purpose - was treated as the actionable wrong, rather than the behaviour of a user being treated as it. The shift in who is the defendant is the whole history of this lane in miniature.",
+     "law": 5,
+     "entry": "the-litigation-year",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The ensemble farewell",
+     "show": "Film · 2019",
+     "what": "A film that functioned as a funeral for eleven characters and was marketed as a collective event.",
+     "why": "Grief as a product with a marketing budget. The eleventh film in a series was sold on the deaths it contained, and the audience bought tickets to be sad in a cinema with other people, which is the whole apparatus working as designed.",
+     "law": 5,
+     "entry": "avengers-endgame",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "Kobe Bryant",
+     "show": "Sport · 2020",
+     "what": "Public mourning for an athlete that drew on the athlete's own stated bond with a young fan.",
+     "why": "The clearest documented case of a parasocial bond being reciprocated deliberately for decades and then cashed in publicly after death. The fans were not being had; they were being shown the receipt.",
+     "law": 5,
+     "entry": "kobe",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Swatting",
+     "show": "Games · 2013",
+     "what": "Sending a false emergency report to a real address to provoke an armed police response, because of a grievance about a streamer.",
+     "why": "The final boundary. A parasocial grievance aimed at a public figure lands on an innocent third party with a weapon, and no amount of the bond being sincere changes the outcome for the person who is shot.",
+     "law": 5,
+     "entry": "swatting",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "The K-pop intimacy economy",
+     "show": "Games · 2016",
+     "what": "Idol apps, paid messaging, fan-owned content, fan-voted releases, anniversary features, and a fandom documented and researched as a business model.",
+     "why": "The first time the parasocial bond was not just monetised but studied, by both the industry and academics, and openly discussed by the fans themselves. Fans who know they are inside a mechanism are still inside it.",
+     "law": 5,
+     "entry": "kpop-parasocial-industry",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "The stadium",
+     "show": "Games · 2016",
+     "what": "A game event causes a physical stampede at a real stadium because players arrived to capture it in person.",
+     "why": "A parasocial bond with software producing a crowd in a physical space, and the first time the parasocial frame had to explain a mass-casualty event rather than a feeling. Everyone in that stadium was a genuine participant, which is the difficulty.",
+     "law": 5,
+     "entry": "pokemon-go-incident",
+     "stage": "featured"
+    }
+   ],
+   "theme": "the-platform-years",
+   "released": "2026-12-30",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Chinese AI companion app barred by Apple scores US$1 bil value",
+     "url": "https://www.theedgesingapore.com/news/artificial-intelligence/chinese-ai-companion-app-barred-apple-scores-us1-bil-value",
+     "publisher": "The Edge Singapore",
+     "at": "2026-12-29T08:40:00+00:00"
+    },
+    {
+     "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+     "publisher": "Bloomberg",
+     "at": "2026-12-28T17:26:00+00:00"
+    },
+    {
+     "title": "Parasyte Creator Officially Returns With New Historical Anime on Prime Video in 2 Weeks",
+     "url": "https://fandomwire.com/historie-prime-video-release-parasyte-creator/",
+     "publisher": "FandomWire",
+     "at": "2026-12-28T07:45:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [
