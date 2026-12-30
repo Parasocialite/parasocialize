@@ -659,5 +659,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section companion, law 5. Shelf evidence: us. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-f88e86c8",
+    "state": "awaiting",
+    "headline": "Umera Ahmed dedicates 'Dar-e-Nijaat' finale to fans in India and Bangladesh",
+    "one_line": "Fans in Delhi and Dhaka booked cafés to watch a finale together, cutouts and all.",
+    "take": "I keep a soft spot for the café screening: a room of people who chose to be in the same place for something none of them own. The cardboard cutouts are doing public work, and the writer's dedication just names the tie out loud. That's the part I'd put on the shelf before the controversy.",
+    "section": "character",
+    "law": 6,
+    "shelf": "athp",
+    "conf": 0.78,
+    "domain": "tribune.com.pk",
+    "feed": "The Express Tribune",
+    "source_title": "Umera Ahmed dedicates 'Dar-e-Nijaat' finale to fans in India and Bangladesh",
+    "publisher": "The Express Tribune",
+    "url": "https://tribune.com.pk/story/2648115/umera-ahmed-dedicates-dar-e-nijaat-finale-to-fans-in-india-and-bangladesh",
+    "at": "2026-12-30T06:16:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Umera Ahmed dedicates 'Dar-e-Nijaat' finale to fans in India and Bangladesh Home Life & Style Umera Ahmed dedicates 'Dar-e-Nijaat' finale to fans in India and Bangladesh Writer celebrates the cross-border love for the Pakistani drama as fans organise screenings across the region Life And Style Desk December 30, 2026 3 min read facebook twitter whatsup linkded email PHOTO: IMDb Writer Umera Ahmed has dedicated the final episode of her hit drama Dar-e-Nijaat to its global audience, particularly viewers in India and Bangladesh, acknowledging the overwhelming response the Pakistani serial has rece",
+    "created": "2026-12-30T23:27:46.003362+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section character, law 6. Shelf evidence: athp. 0 independent domain(s) this run."
   }
 ]
