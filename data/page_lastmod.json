@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2026-12-30T03:27:20.607287+00:00",
+ "updated": "2026-12-30T11:46:17.465588+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -50,8 +50,12 @@
    "hash": "645e99c991d35a4ac65a7382fcef177fecc84b403f1d53877574ca906d42ad27",
    "lastmod": "2026-12-29"
   },
+  "brief/2026-12-30/index.html": {
+   "hash": "027e9e5e1a802118198a70594cd69b8b60b350cff2b9a554aaa3db70e427b04f",
+   "lastmod": "2026-12-30"
+  },
   "brief/index.html": {
-   "hash": "05cdd560bf8ca37b512805040b15a393f8c6a917f83bcc3a2aa2930600092ca2",
+   "hash": "e38511602c7f0d44e5b514dfedda83861de3b24c1ba101051467092ef5c75f46",
    "lastmod": "2026-12-30"
   },
   "citations/index.html": {
@@ -71,7 +75,7 @@
    "lastmod": "2026-12-23"
   },
   "desk/index.html": {
-   "hash": "c3fe86452bba733729a10be4ddd6e1a3b1f28b8ef1adff8bd7beffd87107d6f7",
+   "hash": "7b229d7099af6c74bbbe73a8b2f4d5e648e1192e996d6b6cd9ca86b1b3001c45",
    "lastmod": "2026-12-30"
   },
   "encyclopedia/ai-acts.html": {
@@ -239,8 +243,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/continuity.html": {
-   "hash": "649173c93f0a724891411f16e3eaf782dcf10853d71da7fcd124ee9ab19e5144",
-   "lastmod": "2026-12-20"
+   "hash": "87c6714e46a29f9c46d4cbb6a621095864aa61d09689786205459d2a424fa6c4",
+   "lastmod": "2026-12-30"
   },
   "encyclopedia/creator-on-tv.html": {
    "hash": "4536ce44f412c8ca70c116b479ba1a79304d116196549c162ed3f2791283497b",
@@ -351,8 +355,8 @@
    "lastmod": "2026-12-23"
   },
   "encyclopedia/fandom-wars.html": {
-   "hash": "c566852e769066c72448414d46b18b70e445d67a7cc7fd35e2cb1fe714425174",
-   "lastmod": "2026-12-20"
+   "hash": "8d6e92baad871fe778784e194c891b594c681ba9f9ed18cea4a6ee2ba4cde188",
+   "lastmod": "2026-12-30"
   },
   "encyclopedia/fight-club.html": {
    "hash": "df97d2f1c905617f7647ee1d8dcfd8d33cada0359a82c06f5fef0a0029284539",
@@ -483,8 +487,8 @@
    "lastmod": "2026-12-20"
   },
   "encyclopedia/kpop-parasocial-industry.html": {
-   "hash": "1173c0c14946fdaccf3f20e866142e8150e7cc0aef34a8691d527a675c5d5eca",
-   "lastmod": "2026-12-23"
+   "hash": "b53a52beafc35180298f7345e1d56d27a9858492a5c926467cf66f39263164e9",
+   "lastmod": "2026-12-30"
   },
   "encyclopedia/krapp-last-tape.html": {
    "hash": "1bd125d854ef4d275941c705b070743ddb1b962a796cb78e2cfcdfefc8d44def",
@@ -1155,7 +1159,7 @@
    "lastmod": "2026-12-20"
   },
   "index.html": {
-   "hash": "819d3352d6010865955a146c9f77e28e4dff2a508dc7051dae5801dd4845094a",
+   "hash": "0c05406a90582782f770b831c5122dff3f3b93c2594da98f40adc282fec1de94",
    "lastmod": "2026-12-30"
   },
   "ledger/index.html": {
@@ -1591,7 +1595,7 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "a8ec5bbc8e1e93893ab3b3925277cdfea5350a9d660fc90f97b286a9c3dd0b0c",
+   "hash": "3469f02165cbaa90ffac9ea2fe7b36478b15702b325576b1901b0d9ce423c9c0",
    "lastmod": "2026-12-30"
   },
   "top8/archive/2026-10-19/index.html": {
@@ -1975,20 +1979,20 @@
    "lastmod": "2026-12-25"
   },
   "topics/index.html": {
-   "hash": "756bf827416cf5b5acade47c8f17107b21c680eb32a8c7c29f94ca6faa84f5aa",
-   "lastmod": "2026-12-29"
+   "hash": "c1733f7fe80f744fdf9077c5819c337e2005809d72ea57266d19fd70d2f9a303",
+   "lastmod": "2026-12-30"
   },
   "topics/k-pop-and-idols/index.html": {
-   "hash": "f4e55a2b9bdc7723204998280a31fbcdadfc34a18297f73b90b8d33c0226dfce",
-   "lastmod": "2026-12-23"
+   "hash": "c142c499656d2970b22488b7e07139909672a891da1bbbc3d80ab298fc96b36f",
+   "lastmod": "2026-12-30"
   },
   "topics/parasocial-grief/index.html": {
    "hash": "536574c7aca8e95b60c8bbb7c265fd764861c2921bc74b8060dfa5f5e4db568b",
    "lastmod": "2026-12-26"
   },
   "topics/soaps-and-serials/index.html": {
-   "hash": "73107e2fb757e47e1e53d56fb7ff33c8e2a0fe3f917764eb1d0e8df3193e6a17",
-   "lastmod": "2026-12-26"
+   "hash": "c6debfd47ff5f02a380b4ea54e7c4308ffb5ada02fd921760546a7738a7b6cdc",
+   "lastmod": "2026-12-30"
   },
   "v1-oxalpha-backup.html": {
    "hash": "7d42fb97916492c239bf98801027800cf610ccfe22f9b355dfac7c20091baf83",

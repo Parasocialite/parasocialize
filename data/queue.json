@@ -636,5 +636,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section creator, law 1. Shelf evidence: michael. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-81a57567",
+    "state": "awaiting",
+    "headline": "Millions turn to AI chatbots for mental health support, but are they safe?",
+    "one_line": "A machine that listens all night sells comfort by the month and keeps nothing.",
+    "take": "People keep telling me it's sad to lean on a chatbot, and I keep thinking about the video store counter: someone who just needs a voice at two in the morning will take the one that's open. What I'd want printed on the receipt is the fine print, because the closeness is real on one side and metered on the other. The article asks whether the chatbot is safe; I'd also ask who's holding the dream when the dream is a subscription.",
+    "section": "companion",
+    "law": 5,
+    "shelf": "us",
+    "conf": 0.72,
+    "domain": "thehindubusinessline.com",
+    "feed": "The Hindu BusinessLine",
+    "source_title": "Millions turn to AI chatbots for mental health support, but are they safe?",
+    "publisher": "The Hindu BusinessLine",
+    "url": "https://www.thehindubusinessline.com/news/variety/millions-turn-to-ai-chatbots-for-mental-health-support-but-are-they-safe/article71871320.ece",
+    "at": "2026-12-29T14:12:00+00:00",
+    "fetched": true,
+    "source_excerpt": "ChatGPT and AI chatbots for mental health: Benefits, risks and limits of AI therapy - The HinduBusinessLine SENSEX 82,238.72 + 56.74 NIFTY 25,269.60 -5.25 CRUDEOIL 7,309.00 -124.00 GOLD 124,127.00 + 437.00 SILVER 148,239.00 + 916.00 SENSEX 82,238.72 + 56.74 NIFTY 25,269.60 -5.25 NIFTY 25,269.60 -5.25 CRUDEOIL 7,309.00 -124.00 CRUDEOIL 7,309.00 -124.00 GOLD 124,127.00 + 437.00 1 Updates Important Stories ‘The year India delivered’: Modi lists 2026 milestones in 17-slide Instagram post Gold faces biggest annual decline since 2013, down over 17% this year Twitter India to get unutilised ITC refun",
+    "created": "2026-12-30T11:44:54.583253+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section companion, law 5. Shelf evidence: us. 0 independent domain(s) this run."
   }
 ]

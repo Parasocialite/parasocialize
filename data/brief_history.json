@@ -662,8 +662,8 @@
   },
   {
    "date": "2026-12-30",
-   "status": "failed",
-   "generated_at": "2026-12-30T03:27:18.860350+00:00",
+   "status": "ok",
+   "generated_at": "2026-12-30T11:46:16.235216+00:00",
    "sources": [
     {
      "id": 1,
@@ -671,7 +671,7 @@
      "url": "https://pagesix.com/2026/12/29/celebrity-news/rachael-ray-shares-teary-video-message-about-life-and-family-sparking-emotional-outpouring-from-fans/",
      "publisher": "Page Six",
      "at": "2026-12-29T13:50:00+00:00",
-     "chars": 4068
+     "chars": 4042
     },
     {
      "id": 2,
@@ -679,11 +679,44 @@
      "url": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-taunts-michigan-fans-184224805.html",
      "publisher": "Yahoo Sports",
      "at": "2026-12-29T10:42:00+00:00",
-     "chars": 2778
+     "chars": 2793
     }
    ],
-   "reason": "brief failed verification: model returned no JSON object (finish=length, content_chars=0, reasoning_chars=19157)"
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 2,
+   "title": "Tears, comments, and taunts in the feed",
+   "paragraphs": [
+    {
+     "text": "Rachael Ray’s Instagram clip drew emotional comments from followers who said she had inspired them. That fan-to-celebrity address is a simple form of the fan-facing intimacy the record catalogues in the K-pop entry, though the excerpt describes comments rather than paid messaging.",
+     "quote": "many of her followers seemed moved by her words, writing that she was the one who had inspired them",
+     "source": 1,
+     "entries": [
+      "kpop-parasocial-industry"
+     ]
+    },
+    {
+     "text": "The same Instagram clip and its comment section sit in an always-on feed rather than a scheduled slot. That condition matches the continuity entry’s contrast between a serial’s gap and a feed where there is no slot to miss. A commenter praised Ray for inspiring many to try new recipes and ingredients.",
+     "quote": "You have inspired so many to try new recipes and ingredients, too! Your shows, your smile. Thank you for including us!",
+     "source": 1,
+     "entries": [
+      "continuity"
+     ]
+    },
+    {
+     "text": "Jeremiah Smith’s exchange with Dave Portnoy turned a blowout result and a draft decision into direct fan taunting. The record’s fandom-wars entry describes conflict between fanbases conducted with the grammar of war; this excerpt shows a player and a prominent fan trading barbs.",
+     "quote": "Portnoy was trolling Smith and Ohio State over the star wide receiver's 2027 NFL Draft decision on social media.",
+     "source": 2,
+     "entries": [
+      "fandom-wars"
+     ]
+    }
+   ],
+   "entries": [
+    "continuity",
+    "fandom-wars",
+    "kpop-parasocial-industry"
+   ]
   }
  ],
- "updated": "2026-12-30T03:27:18.860350+00:00"
+ "updated": "2026-12-30T11:46:16.235216+00:00"
 }
