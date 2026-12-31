@@ -682,5 +682,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section character, law 6. Shelf evidence: athp. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-33618b67",
+    "state": "awaiting",
+    "headline": "‘Mayor of Kingstown’ Fans Have a New Reason to Worry About the Show’s Final Season",
+    "one_line": "Fans count episodes like a lifeline; a shorter final season feels like a door closing early.",
+    "take": "I used to watch people return tapes of shows they weren't ready to let go of. Eight episodes instead of ten is the kind of small betrayal that makes a fictional town feel realer than it should.",
+    "section": "character",
+    "law": 4,
+    "shelf": "athp",
+    "conf": 0.85,
+    "domain": "yahoo.com",
+    "feed": "Yahoo",
+    "source_title": "‘Mayor of Kingstown’ Fans Have a New Reason to Worry About the Show’s Final Season",
+    "publisher": "Yahoo",
+    "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/mayor-kingstown-fans-reason-worry-031453970.html",
+    "at": "2026-12-30T16:00:00+00:00",
+    "fetched": true,
+    "source_excerpt": "‘Mayor of Kingstown’ Fans Have a New Reason to Worry About the Show’s Final Season Advertisement Advertisement Return to Homepage Entertainment: Pedro Pascal claps back at haters 17 best NYE movies Today's teens on 'Mean Girls' TV shows calling it quits New Year's Eve specials Scott Eastwood on his father New era for 'Dracula' and 'Frankenstein' Eastwood's ex shares last photo 'Harry Potter' recasts Ginny 2026's pop culture moments ‘Mayor of Kingstown’ Fans Have a New Reason to Worry About the Show’s Final Season Mayor of Kingstown is preparing to say goodbye, but fans may not be getting quite",
+    "created": "2026-12-31T07:51:50.155928+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section character, law 4. Shelf evidence: athp. 0 independent domain(s) this run."
   }
 ]
