@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-31T07:51:50.155928+00:00",
-  "duration_s": 45.3,
+  "last_run": "2026-12-31T16:15:54.713969+00:00",
+  "duration_s": 46.6,
   "feeds_total": 28,
   "feeds_ok": 25,
   "candidates": 152,
-  "fresh": 12,
-  "drafted": 1,
+  "fresh": 10,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 1,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 8,
-  "rejected": 11,
+  "articles_fetched": 5,
+  "rejected": 10,
   "awaiting_signoff": 31,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
@@ -20,175 +20,175 @@
       "feed": "bing:general",
       "ok": true,
       "items": 9,
-      "ms": 176,
+      "ms": 303,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 221,
+      "ms": 255,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 8,
-      "ms": 158,
+      "ms": 424,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 3,
-      "ms": 236,
+      "items": 7,
+      "ms": 298,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 8,
-      "ms": 214,
+      "ms": 319,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
-      "items": 6,
-      "ms": 175,
+      "items": 7,
+      "ms": 338,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 6,
-      "ms": 249,
+      "ms": 262,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 9,
-      "ms": 179,
+      "items": 8,
+      "ms": 263,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
-      "items": 9,
-      "ms": 207,
+      "items": 8,
+      "ms": 241,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 5,
-      "ms": 182,
+      "items": 6,
+      "ms": 319,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 9,
-      "ms": 196,
+      "items": 6,
+      "ms": 307,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
-      "items": 7,
-      "ms": 271,
+      "items": 8,
+      "ms": 276,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 6,
-      "ms": 219,
+      "items": 5,
+      "ms": 376,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 195,
+      "items": 8,
+      "ms": 331,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 10,
-      "ms": 175,
+      "items": 11,
+      "ms": 287,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 189,
+      "ms": 218,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 7,
-      "ms": 140,
+      "items": 8,
+      "ms": 226,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 194,
+      "ms": 239,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 141,
+      "ms": 260,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 4,
-      "ms": 153,
+      "items": 5,
+      "ms": 246,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 4,
-      "ms": 184,
+      "items": 5,
+      "ms": 253,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 2,
-      "ms": 148,
+      "ms": 296,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 175,
+      "ms": 257,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 221,
+      "ms": 331,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 179
+      "ms": 529
     },
     {
       "feed": "vitaminek",
@@ -208,48 +208,44 @@
   ],
   "rejected_sample": [
     {
-      "title": "Japan Has Already Officially Crowned Its Top Anime Series of Winter 2027",
-      "why": "A survey ranking of anticipated anime, not a story of attachment"
+      "title": "Black Clover Meets One Punch Man in Netflix’s Fantasy Anime Officially Returning Next Week",
+      "why": "release-date news with no attachment story"
     },
     {
-      "title": "Fernando Lovo Issues Letter to Colorado Fans Before New Year",
-      "why": "Athletic department letter about contracts, transfers and legislation, not attachment"
-    },
-    {
-      "title": "“Commanders Are Winning the Division Now”: Fans React as Giants Receive Devastating J.J. M",
-      "why": "sports injury news with a fan reaction, not one-sided attachment"
-    },
-    {
-      "title": "BTS world tour draws 4.83 mln fans across 77 sold-out shows this year",
-      "why": "Tour attendance figures, no attachment described"
-    },
-    {
-      "title": "The Most Acclaimed K-Pop Albums Of 2026: BTS, NMIXX, Taemin & More",
-      "why": "A year-end critical scoreboard, not a story about anyone's attachment"
-    },
-    {
-      "title": "The Most Acclaimed K-Pop Songs Of 2026: KiiiKiii, BTS, CORTIS, Hearts2Hearts & More",
-      "why": "previously binned: a critics' list, not a story of attachment"
-    },
-    {
-      "title": "Samantha Ruth Prabhu recalls the day her father died: Why she continued smiling for fans d",
+      "title": "6 Anime Deaths That Turned Fans Into Haters",
       "why": "older than the recency gate"
     },
     {
-      "title": "Why Fifth-Gen Girl Groups Defined the Best K-Pop Songs of 2026",
-      "why": "A year-end K-pop singles listicle; criticism of tracks and chart strategy, with no reader, fan or devotee attachment in "
+      "title": "Soap opera star exits iconic series after two seasons",
+      "why": "older than the recency gate"
     },
     {
-      "title": "Clint Eastwood’s death certificate reveals new details",
-      "why": "death certificate details, no one-sided attachment"
+      "title": "From AI companions to smart home robots: Devices that could shape 2027",
+      "why": "gadget roundup, no attachment story"
     },
     {
-      "title": "Clint Eastwood’s Death Certificate Offers New Details on Beloved Star’s Final Resting Plac",
-      "why": "death certificate news, not one-sided attachment"
+      "title": "‘Got Ratingsmogged by Josh Allen,’ ‘Impossible To Compete’ — Sports Fans React As NFL Domi",
+      "why": "ratings debate, not one-sided attachment"
     },
     {
-      "title": "Smartphone Data Track Rising AI Chatbot Use Among Adolescents",
+      "title": "DC sports stories that captivated fans in 2026",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Opinion | ‘Chains of Love’: how stan culture turned a credit dispute into a fan war",
+      "why": "law out of range"
+    },
+    {
+      "title": "xQc Built a Game Studio Where Every Worker Is AI",
       "why": "section out of range"
+    },
+    {
+      "title": "Asmongold Puts Up $100,000 for a Better Game Than Concord",
+      "why": "creator contest announcement, not a story about one-sided attachment"
+    },
+    {
+      "title": "Snap Will Pay Up to $500M and Limit Teens to 90 Minutes",
+      "why": "Platform settlement and product-policy news, not a story of one-sided attachment; it also runs on the site's own magazin"
     }
   ],
   "news_store_items": 600
