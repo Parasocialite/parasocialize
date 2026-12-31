@@ -4961,6 +4961,119 @@
    ],
    "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
    "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
+  },
+  {
+   "slug": "top8-2026-12-31-fandom",
+   "title": "Top 8: The Crowd That Knows Your Name",
+   "home_title": "The Crowd That Knows",
+   "home_hook": "A fandom is a machine for making a stranger feel known.",
+   "dek": "The fandom is the bond with other fans as much as with the figure. Ranked by how much of the relationship is between the people in the room.",
+   "kicker": "Daily edition · 31 DEC 2026 · Fandom",
+   "image": null,
+   "law": 1,
+   "standfirst": "A fandom is a machine for producing intimacy at scale: it writes the wiki, buys the merchandise, defends the figure against the figure's own choices and turns a private feeling into a public identity. The eight below are the mechanism at its warmest and its most frightening.",
+   "frame_note": "The eight are drawn from entries already in the record; each links to its own page and that page's sources. {blank} of the {total} have no photograph, so their entries carry text only. The absence is part of the record.",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Binding",
+     "show": "Theology / Literature · 1438",
+     "what": "Performing a self until the self holds, where it can be witnessed. Margery Kempe in white clothes in a world where widows wore black, weeping loudly in public for years, having decided she was going to be a specific kind of person.",
+     "why": "The founding document. It has three ingredients - a public, a performance, and witnesses who disapprove - and every parasocial dynamic since has those three. The neighbours thought she was unwell. The only thing that has changed is what the audience thinks about the person who is unwell.",
+     "law": 1,
+     "entry": "binding-is-public",
+     "stage": "featured"
+    },
+    {
+     "rank": 2,
+     "name": "Radio and the soap",
+     "show": "Radio · 1930",
+     "what": "Broadcast drama on a fixed daily slot, written for an audience with nowhere else to be at that hour.",
+     "why": "The audience and the medium are the same thing. A radio serial is a routine, and the routine is the relationship.",
+     "law": 1,
+     "entry": "radio-serials",
+     "stage": "featured"
+    },
+    {
+     "rank": 3,
+     "name": "The season finale",
+     "show": "Scripted television · 1980",
+     "what": "Stories resolve on a fixed date, the wait is publicised in advance, and the audience is given a date to be in the same place at the same time.",
+     "why": "The modern ritual version of the serial. A year-long shared countdown, with the entire audience aimed at one moment, is the parasocial equivalent of a religious festival and functions identically.",
+     "law": 1,
+     "entry": "tv-cliffhanger-season",
+     "stage": "featured"
+    },
+    {
+     "rank": 4,
+     "name": "The anime import boom",
+     "show": "Scripted television / Comics · 1998",
+     "what": "Japanese animation and comics reach a large Western audience through dedicated channels, and a transnational fandom forms around them.",
+     "why": "Fandom stops being national and starts being organised around translation, release schedules and convention circuits. The parasocial bond acquires logistics, which is how you can tell it is real.",
+     "law": 1,
+     "entry": "anime-import",
+     "stage": "featured"
+    },
+    {
+     "rank": 5,
+     "name": "The wall exists to keep you out",
+     "show": "Film / Literature · 1758",
+     "what": "Diderot invented the wall in 1758 for the purpose of stopping the audience noticing. Every breach since - a wink, a clap, a lecture - is that convention failing on purpose, and it is the only time the far side admits you are there.",
+     "why": "The convention is an engineering specification for invisibility, and this entire site is about what happens on the far side of it. Diderot put it exactly where it belongs in 1758: actors and writers should \"imagine a huge wall across the front of the stage, separating you from the audience, and behave exactly as if the curtain had never risen\".",
+     "law": 1,
+     "entry": "the-fourth-wall",
+     "stage": "featured"
+    },
+    {
+     "rank": 6,
+     "name": "Somebody always wrote back",
+     "show": "Literature · 1930–1984",
+     "what": "Fifty-four years of letters to a fictional detective, answered by an office that had chosen not to have a face.",
+     "why": "The archive is the evidence here, not a metaphor.",
+     "law": 1,
+     "entry": "nancy-drew",
+     "stage": "featured"
+    },
+    {
+     "rank": 7,
+     "name": "Virtue rewarded",
+     "show": "Literature · 1740",
+     "what": "The novel that turned its readers into a correspondent. Pamela Andrews writes home about her master's pursuit, and the reader takes the seat of the parents - receiving every letter, sending none.",
+     "why": "The form is a correspondence the reader reads from the far end of. Richardson was a printer who took a commission in 1739 to compile a volume of model \"familiar letters\" for people too unskilled to write their own, and the germ of Pamela was a short run of letters from a servant daughter asking her father's advice about her master's advances.",
+     "law": 1,
+     "entry": "pamela",
+     "stage": "featured"
+    },
+    {
+     "rank": 8,
+     "name": "Shipping",
+     "show": "Games · 1990",
+     "what": "Fans insisting two characters should be together, and treating the show as withholding rather than as finished.",
+     "why": "The clearest example of a parasocial bond that runs in the opposite direction to the intended one. The audience is not consuming the story, it is running a parallel production about two people who do not exist and are not allowed to.",
+     "law": 1,
+     "entry": "shipping",
+     "stage": "featured"
+    }
+   ],
+   "theme": "fandom",
+   "released": "2026-12-31",
+   "generated_by": "tools/editor.py",
+   "news": [
+    {
+     "title": "Writer Umera Ahmed dedicates Dar-e-Nijaat's finale to its global audience, especially fans from India and Bangladesh",
+     "url": "https://images.dawn.com/news/1196348",
+     "publisher": "Images - Dawn",
+     "at": "2026-12-30T00:45:00+00:00"
+    },
+    {
+     "title": "Former Manchester City Defender Issues Warning to Celebrity Fans Over Buying Etihad Stadium Club From Sheikh Mansour",
+     "url": "https://sports.yahoo.com/soccer/articles/former-manchester-city-defender-issues-120000095.html",
+     "publisher": "Yahoo Sports",
+     "at": "2026-12-29T04:00:00+00:00"
+    }
+   ],
+   "stage_doc": "A list is released whole, one per UTC day. The list dated today is the show; every earlier list is archived at /top8/archive/ and is never shown again.",
+   "pool_note": "Generated from the encyclopedia by tools/editor.py. The eight are ranked by relevance to the theme and the day, then by a stable tie-break; the numeral on the page is the position in this list."
   }
  ],
  "figures": [

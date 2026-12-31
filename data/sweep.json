@@ -1,18 +1,18 @@
 {
-  "last_run": "2026-12-30T23:27:46.003362+00:00",
-  "duration_s": 46.9,
+  "last_run": "2026-12-31T00:58:44.206622+00:00",
+  "duration_s": 19.1,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 154,
-  "fresh": 17,
-  "drafted": 1,
+  "candidates": 155,
+  "fresh": 4,
+  "drafted": 0,
   "filed_raw": 0,
-  "queued": 1,
+  "queued": 0,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 11,
-  "rejected": 16,
+  "articles_fetched": 3,
+  "rejected": 4,
   "awaiting_signoff": 30,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
@@ -20,175 +20,175 @@
       "feed": "bing:general",
       "ok": true,
       "items": 9,
-      "ms": 224,
+      "ms": 257,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 209,
+      "ms": 212,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 8,
-      "ms": 237,
+      "ms": 239,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 5,
-      "ms": 328,
+      "items": 6,
+      "ms": 354,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 8,
-      "ms": 262,
+      "ms": 232,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 6,
-      "ms": 228,
+      "ms": 237,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 7,
-      "ms": 260,
+      "ms": 281,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 9,
-      "ms": 391,
+      "items": 8,
+      "ms": 223,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
       "items": 10,
-      "ms": 273,
+      "ms": 210,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
-      "items": 7,
-      "ms": 257,
+      "items": 6,
+      "ms": 218,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
       "items": 6,
-      "ms": 250,
+      "ms": 208,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 237,
+      "ms": 181,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 6,
-      "ms": 247,
+      "items": 7,
+      "ms": 216,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 272,
+      "items": 9,
+      "ms": 309,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 12,
-      "ms": 235,
+      "ms": 196,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 302,
+      "ms": 189,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 9,
-      "ms": 203,
+      "ms": 137,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 152,
+      "ms": 104,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 294,
+      "ms": 153,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 4,
-      "ms": 217,
+      "ms": 166,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
       "items": 4,
-      "ms": 221,
+      "ms": 168,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 1,
-      "ms": 199,
+      "ms": 127,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 213,
+      "ms": 168,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 285,
+      "ms": 156,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 141
+      "ms": 105
     },
     {
       "feed": "vitaminek",
@@ -208,52 +208,20 @@
   ],
   "rejected_sample": [
     {
-      "title": "‘American Idol’ Fans, We Just Got Big News About the Show’s Future",
-      "why": "older than the recency gate"
+      "title": "Contact Any Celebrity Announces The 25 Most Wanted Celebrities of 2026",
+      "why": "Press release for a celebrity contact database, not a story of attachment"
     },
     {
-      "title": "\"That's a solid nap\": Internet reacts as Twitch streamer StableRonaldo begins challenge to",
-      "why": "A streamer stunt with reaction coverage, not a story of one-sided attachment."
+      "title": "5 Great 2026 Anime You Haven’t Watched Yet",
+      "why": "A listicle recommending underrated anime; no attachment, bond, or loss described"
     },
     {
-      "title": "Jackson Olson Slams ‘DWTS’ Finale for ‘Crazy’ Edit as Fans Leap to Defend Baseball Player",
-      "why": "older than the recency gate"
+      "title": "‘Bizarre,’ ‘Classic ESPN Narrative Manipulation’ — Fox Sports Analyst, Fans Call Out MVP G",
+      "why": "A sports-broadcast graphic dispute, not one-sided attachment."
     },
     {
-      "title": "7 Best Shonen Anime That Dominated 2026",
-      "why": "Ranked anime listicle, a review roundup with no attachment story"
-    },
-    {
-      "title": "12 Best Anime For Western Fans",
-      "why": "recommendation listicle, no attachment story"
-    },
-    {
-      "title": "Screen Awards 2026: Best Anime Movies",
-      "why": "award nominee list, no attachment story"
-    },
-    {
-      "title": "Anime fans, assemble: Bandai Namco opening ‘Gundam Base’ retail experience south of Seattl",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
-      "why": "Ballot-stuffing rivalry prank, not one-sided attachment"
-    },
-    {
-      "title": "Caleb Williams calls Lions fans 'smart' for voting Bears' QB to Pro Bowl for cap reasons",
-      "why": "strategic Pro Bowl voting, not one-sided attachment"
-    },
-    {
-      "title": "The Most Acclaimed K-Pop Songs Of 2026: KiiiKiii, BTS, CORTIS, Hearts2Hearts & More",
-      "why": "a critics' list, not a story of attachment"
-    },
-    {
-      "title": "100 Best K-Pop Songs of 2026: BTS, BLACKPINK, KiiiKiii, CORTIS and the Biggest Hits Everyo",
-      "why": "A year-end song ranking, not a story about one-sided attachment"
-    },
-    {
-      "title": "Cleo Abram Asks If Top YouTubers Are Now the Gatekeepers",
-      "why": "Creator-economy news about platform gatekeeping and AI impersonation, not one-sided attachment."
+      "title": "Jynxzi Is One Stream Away From a Two Year Streak",
+      "why": "section out of range"
     }
   ],
   "news_store_items": 600

@@ -604,6 +604,59 @@
      "group": "AI & companions"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "title": "Why Fifth-Gen Girl Groups Defined the Best K-Pop Songs of 2026",
+     "url": "https://www.weareresonate.com/2026/12/best-k-pop-songs-of-2026/",
+     "publisher": "Resonate",
+     "at": "2026-12-30T16:00:00+00:00",
+     "query": "K-pop fandom",
+     "group": "Fans & fandom"
+    },
+    {
+     "title": "Why Lions fans are voting for Bears QB Caleb Williams for the Pro Bowl",
+     "url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+     "publisher": "ESPN",
+     "at": "2026-12-30T13:48:00+00:00",
+     "query": "sports fans",
+     "group": "Sport & crowds"
+    },
+    {
+     "title": "Clint Eastwood’s death certificate reveals new details",
+     "url": "https://ew.com/clint-eastwood-death-certificate-reveals-new-details-12431528",
+     "publisher": "Entertainment Weekly",
+     "at": "2026-12-30T13:30:00+00:00",
+     "query": "celebrity death",
+     "group": "Mourning & memory"
+    },
+    {
+     "title": "Smartphone Data Track Rising AI Chatbot Use Among Adolescents",
+     "url": "https://bioengineer.org/smartphone-data-track-rising-ai-chatbot-use-among-adolescents/",
+     "publisher": "BIOENGINEER",
+     "at": "2026-12-30T06:51:00+00:00",
+     "query": "chatbot companion",
+     "group": "AI & companions"
+    },
+    {
+     "title": "Umera Ahmed dedicates 'Dar-e-Nijaat' finale to fans in India and Bangladesh",
+     "url": "https://tribune.com.pk/story/2648115/umera-ahmed-dedicates-dar-e-nijaat-finale-to-fans-in-india-and-bangladesh",
+     "publisher": "The Express Tribune",
+     "at": "2026-12-30T06:16:00+00:00",
+     "query": "",
+     "group": "Reality & TV"
+    },
+    {
+     "title": "Millions turn to AI chatbots for mental health support, but are they safe?",
+     "url": "https://www.thehindubusinessline.com/news/variety/millions-turn-to-ai-chatbots-for-mental-health-support-but-are-they-safe/article71871320.ece",
+     "publisher": "The Hindu BusinessLine",
+     "at": "2026-12-29T14:12:00+00:00",
+     "query": "",
+     "group": "AI & companions"
+    }
+   ]
   }
  ]
 }

@@ -4575,6 +4575,123 @@
      "track": "2 stories · 17 entries · 38 daily cases"
     }
    }
+  },
+  {
+   "date": "2026-12-31",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "boybands",
+     "title": "The boy band",
+     "why": "Assembled for a market, with fan clubs, fan voting and fan-financed releases. A manufactured persona is still a persona, and this is the case where the manufacturing is documented rather than inferred.",
+     "href": "encyclopedia/boybands.html",
+     "meta": "Music · 1997",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 39 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "eminem-stan",
+     "title": "The reply arrived after the bridge",
+     "why": "The entry is filed on the named figure of the song: Stan is a character built in letters and a tape, heard by millions who never met him, and the word 'stan' took his name into the language.",
+     "href": "encyclopedia/eminem-stan.html",
+     "meta": "Music · 2000",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 39 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "the-team-built-to-answer-a-rival",
+     "title": "A team built to answer a competitor",
+     "why": "A set of characters whose behaviour was specified against a measurement of the audience rather than invented and then found, which is the social-agent case - a far side calibrated to what the person on this side already wants.",
+     "href": "encyclopedia/the-team-built-to-answer-a-rival.html",
+     "meta": "Comics · 1961",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 39 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "binding-is-public",
+     "title": "Binding",
+     "why": "Kempe again. The mechanism is described FROM her case, so it belongs with the addressed divine rather than as a general mechanism about performance.",
+     "href": "encyclopedia/binding-is-public.html",
+     "meta": "Theology / Literature · 1438",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 39 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "fan-club",
+     "title": "The fan club",
+     "why": "A formal organisation with membership, dues, an elected president, a newsletter and rules. Not something that happened to fans - a structure somebody built for them, which fans then ran themselves.",
+     "href": "encyclopedia/fan-club.html",
+     "meta": "Literature · 1950",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 39 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "war-of-the-worlds",
+     "title": "Nine to twelve million heard it",
+     "why": "Filed cosmology/scheduling - \"a repeated slot that becomes a container for the tie\" - because what this entry argues is a property of the hour rather than of the script.",
+     "href": "encyclopedia/war-of-the-worlds.html",
+     "meta": "Radio · 1938",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 39 daily cases"
+    },
+    "officer": {
+     "kind": "story",
+     "id": "hugh-jackman-divorce",
+     "title": "A 27-year marriage ends and the coverage is about what the public felt",
+     "why": "A 27-year marriage ends and the coverage is about what the public felt, with readers asked to be honest about it. A person known as a neighbour rather than as a performer, which is why this is the local officer case and not the idol one.",
+     "href": "radar/hugh-jackman-divorce.html",
+     "meta": "Story · crossover",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 39 daily cases"
+    },
+    "predator": {
+     "kind": "story",
+     "id": "sasaeng-jungkook-conviction",
+     "title": "A fan was convicted of stalking Jungkook. Twenty-two visits. One hundred and thirty-three doorbell rings",
+     "why": "Twenty-two visits and a hundred and thirty-three doorbell rings, ending in a conviction. The line between the anniversary counter and this doorbell, and it is not blurry for the person on the other side of it.",
+     "href": "radar/sasaeng-jungkook-conviction.html",
+     "meta": "Story · danger",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 39,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 39 daily cases"
+    }
+   }
   }
  ]
 }

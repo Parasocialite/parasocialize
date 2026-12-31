@@ -716,7 +716,64 @@
     "fandom-wars",
     "kpop-parasocial-industry"
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "status": "ok",
+   "generated_at": "2026-12-31T00:59:46.440788+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "Why Fifth-Gen Girl Groups Defined the Best K-Pop Songs of 2026",
+     "url": "https://www.weareresonate.com/2026/12/best-k-pop-songs-of-2026/",
+     "publisher": "Resonate",
+     "at": "2026-12-30T16:00:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 2,
+     "title": "Smartphone Data Track Rising AI Chatbot Use Among Adolescents",
+     "url": "https://bioengineer.org/smartphone-data-track-rising-ai-chatbot-use-among-adolescents/",
+     "publisher": "BIOENGINEER",
+     "at": "2026-12-30T06:51:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 2,
+   "title": "Clip attention and faceless mediation",
+   "paragraphs": [
+    {
+     "text": "The K-pop year-end piece centers Hearts2Hearts and a hook that spread through short clips. The record's note on cheap uploads and audiences attaching to individuals offers a broader frame for clip-driven visibility, though this excerpt names TikTok rather than YouTube. The link is contextual: both describe attention gathering around performers through circulating media, without claiming the record explains this song.",
+     "quote": "It racked up hundreds of thousands of clips on TikTok",
+     "source": 1,
+     "entries": [
+      "youtube-launch"
+     ]
+    },
+    {
+     "text": "The same piece says rookie girl groups led the charge while veterans returned. The record's note on performing a self in public, where it can be witnessed, is a distant parallel to that visible rookie presence. It does not claim these performers are doing what Margery Kempe did; it only supplies a frame for public self-presentation.",
+     "quote": "Girl groups in the early stages of their careers led that charge",
+     "source": 1,
+     "entries": [
+      "binding-is-public"
+     ]
+    },
+    {
+     "text": "The study reports a rise in detected chatbot-app use among adolescents across study waves. The record's note on letters to a fictional detective answered by an office with no face is a historical analogue for faceless mediation, not a claim that chatbots are that office. The excerpt also says the authors classified apps as companion/social, educational, or general-purpose.",
+     "quote": "Detected use of artificial intelligence chatbot apps rose from 2.6% of adolescents in study year 4",
+     "source": 2,
+     "entries": [
+      "nancy-drew"
+     ]
+    }
+   ],
+   "entries": [
+    "binding-is-public",
+    "nancy-drew",
+    "youtube-launch"
+   ]
   }
  ],
- "updated": "2026-12-30T11:46:16.235216+00:00"
+ "updated": "2026-12-31T00:59:46.440788+00:00"
 }

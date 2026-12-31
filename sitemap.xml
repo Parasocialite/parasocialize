@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.parasocialize.com/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.parasocialize.com/sections/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.parasocialize.com/</loc><lastmod>2026-12-31</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.parasocialize.com/sections/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.parasocialize.com/history/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.parasocialize.com/top8/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.parasocialize.com/top8/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.parasocialize.com/moments/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.parasocialize.com/figures/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.parasocialize.com/shelf/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.parasocialize.com/tip/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/atlas/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/quiz/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.parasocialize.com/top8/archive/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.parasocialize.com/top8/record/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.parasocialize.com/top8/archive/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.parasocialize.com/top8/record/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/top8-cartoons-90s/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/top8-manufactured-replies/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/top8-2026-10-31-sport-faith/</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
@@ -51,6 +51,7 @@
   <url><loc>https://www.parasocialize.com/top8/archive/top8-2026-12-27-the-persona-shelf/</loc><lastmod>2026-12-28</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/top8-2026-12-28-reality-tv/</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/top8-2026-12-29-streaming/</loc><lastmod>2026-12-30</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.parasocialize.com/top8/archive/top8-2026-12-30-the-platform-years/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/2026-10-19/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/2026-10-20/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/2026-10-21/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
@@ -100,8 +101,9 @@
   <url><loc>https://www.parasocialize.com/top8/archive/2026-12-27/</loc><lastmod>2026-12-28</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/2026-12-28/</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/top8/archive/2026-12-29/</loc><lastmod>2026-12-30</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.parasocialize.com/top8/archive/2026-12-30/</loc><lastmod>2026-12-30</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.parasocialize.com/taxonomy/record/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.parasocialize.com/top8/archive/2026-12-30/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.parasocialize.com/top8/archive/2026-12-31/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://www.parasocialize.com/taxonomy/record/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.parasocialize.com/credits/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/citations/</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.parasocialize.com/exceptions/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -110,8 +112,9 @@
   <url><loc>https://www.parasocialize.com/series/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.parasocialize.com/literature/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.parasocialize.com/commons/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.parasocialize.com/today/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.parasocialize.com/brief/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/today/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.parasocialize.com/brief/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/brief/2026-12-31/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/brief/2026-12-30/</loc><lastmod>2026-12-30</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/brief/2026-12-29/</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/brief/2026-12-28/</loc><lastmod>2026-12-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -123,12 +126,12 @@
   <url><loc>https://www.parasocialize.com/brief/2026-12-22/</loc><lastmod>2026-12-22</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/brief/2026-12-21/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/brief/2026-12-20/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.parasocialize.com/topics/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/topics/ai-companions/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.parasocialize.com/topics/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/topics/ai-companions/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.parasocialize.com/topics/character-ai/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.parasocialize.com/topics/parasocial-grief/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.parasocialize.com/topics/k-pop-and-idols/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.parasocialize.com/topics/creator-economy/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.parasocialize.com/topics/k-pop-and-idols/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.parasocialize.com/topics/creator-economy/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.parasocialize.com/topics/soaps-and-serials/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.parasocialize.com/literature/literature-the-first-pass/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://www.parasocialize.com/literature/a-literary-journey-through-parasocial-interaction/</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
@@ -176,17 +179,17 @@
   <url><loc>https://www.parasocialize.com/timeline/grief/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.parasocialize.com/section/danger/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.parasocialize.com/timeline/danger/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/persona/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/character/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/companion/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/divine/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/institution/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/cosmology/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/officer/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.parasocialize.com/ways/predator/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/persona/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/character/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/companion/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/divine/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/institution/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/cosmology/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/officer/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.parasocialize.com/ways/predator/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.parasocialize.com/timeline/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.parasocialize.com/taxonomy/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.parasocialize.com/taxonomy/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/ai-acts.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/ai-companion.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/aimee-semple-mcpherson.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -202,7 +205,7 @@
   <url><loc>https://www.parasocialize.com/encyclopedia/beatlesmania.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/betty-crocker.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/bieber-effect.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.parasocialize.com/encyclopedia/binding-is-public.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.parasocialize.com/encyclopedia/binding-is-public.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/blues-clues.html</loc><lastmod>2026-12-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/boybands.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/cancelling.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -301,7 +304,7 @@
   <url><loc>https://www.parasocialize.com/encyclopedia/mourn-a-person-you-met.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/mystical-union.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/myth-and-ritual.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.parasocialize.com/encyclopedia/nancy-drew.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.parasocialize.com/encyclopedia/nancy-drew.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/neanderthal-burial.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/neighbours-finale.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/nick-drake.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -413,7 +416,7 @@
   <url><loc>https://www.parasocialize.com/encyclopedia/werther.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/who-holds-the-dream.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/will-and-want.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.parasocialize.com/encyclopedia/youtube-launch.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.parasocialize.com/encyclopedia/youtube-launch.html</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/the-answered-machine.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/the-transfer-window.html</loc><lastmod>2026-12-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.parasocialize.com/encyclopedia/the-nicene-creed.html</loc><lastmod>2026-12-23</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
