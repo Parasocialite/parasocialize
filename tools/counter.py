@@ -373,16 +373,21 @@ def feed_date(s):
         return s[:10]
 
 
-def recent(iso, days):
+def recent(iso, days, today=None):
     """Archive dumps are not news. Only ask the model about things that could
-    plausibly still be news - this is the single biggest cost control here."""
+    plausibly still be news - this is the single biggest cost control here.
+
+    `today` is injectable so tests pin the clock instead of expiring once the
+    wall calendar moves past a hard-coded fixture.
+    """
     if not iso:
         return True  # unknown date: let the model judge
     try:
         d = datetime.datetime.fromisoformat(iso[:10]).date()
     except Exception:
         return True
-    return (datetime.date.today() - d).days <= days
+    today = today or datetime.date.today()
+    return (today - d).days <= days
 
 
 # -------------------------------------------------------------------- RANKER

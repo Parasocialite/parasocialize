@@ -231,10 +231,18 @@ def test_dates():
         fail(f"RFC 822 feed date parsed wrong: {counter.feed_date(rfc)!r}")
     if counter.feed_date(iso) != "2026-12-19":
         fail(f"ISO feed date parsed wrong: {counter.feed_date(iso)!r}")
-    if counter.recent("2026-12-19", 6) is not True:
+    # Relative to an injected anchor so this test cannot expire when the wall
+    # calendar passes 2026-12-19 (it did: the daily workflow failed from
+    # 2026-12-28 through 2026-12-31 with "recent rejected a six-day-old date").
+    anchor = datetime.date(2026, 12, 23)
+    if counter.recent("2026-12-19", 6, today=anchor) is not True:
         fail("recent rejected a six-day-old date")
-    if counter.recent("2024-01-01", 6) is not False:
+    if counter.recent("2026-12-16", 6, today=anchor) is not False:
+        fail("recent accepted a seven-day-old date")
+    if counter.recent("2024-01-01", 6, today=anchor) is not False:
         fail("recent accepted a years-old date")
+    if counter.recent(datetime.date.today().isoformat(), 6) is not True:
+        fail("recent rejected today's date")
 
 
 def main():
