@@ -135,6 +135,15 @@ def main() -> int:
         if "js/vitality" not in read(page):
             bad.append(f"{p.name}: archive day page does not load the vitality script")
 
+    # --- the removed cover caption stays removed -------------------------
+    # Feedback 1 Jan 2027: "8 MOMENTS · LEFT TO RIGHT, IN TIME" was unclear
+    # and unnecessary. No deployed page may reintroduce the visible label.
+    for p in sorted(DIST.rglob("*.html")):
+        t = read(p)
+        if "MOMENTS &middot; LEFT TO RIGHT" in t or 'class="viz-cover-label"' in t:
+            bad.append(f"{p.relative_to(DIST).as_posix()}: removed "
+                       f"'8 MOMENTS · LEFT TO RIGHT' cover label is back")
+
     # --- ways ribbon -----------------------------------------------------
     tax = json.loads((ROOT / "data" / "taxonomy.json").read_text(encoding="utf-8"))
     for cat in tax.get("attachment") or []:

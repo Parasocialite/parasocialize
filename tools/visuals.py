@@ -302,9 +302,6 @@ def edition_cover(entries, slug="", date_key="", w=1200, h=220):
                   f'stroke="{acc}" stroke-opacity=".16" stroke-width="1"/>')
         nd.append('</g>')
         g.append("".join(nd))
-    g.append(f'<text x="40" y="{h - 16}" class="viz-cover-label">'
-             f'{len(entries)} MOMENTS &middot; '
-             f'{"LEFT TO RIGHT, IN TIME" if timed else "LEFT TO RIGHT, BY RANK"}</text>')
     g.append('</svg>')
     return "".join(g)
 

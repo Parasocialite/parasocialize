@@ -2644,8 +2644,6 @@ dialog.nominate::backdrop{background:rgba(8,5,4,.76);
 .t8-cover{margin:0 0 22px;border:1px solid var(--line);border-radius:12px;
   overflow:hidden;background:var(--bg2)}
 .t8-cover-page{margin:26px 0 0}
-.viz-cover-label{font-family:var(--label);font-size:11px;letter-spacing:.16em;
-  fill:var(--dim)}
 .t8card-rank{position:relative;display:grid;place-items:center;width:54px;height:54px;
   border-radius:10px;overflow:hidden;font-family:var(--serif);font-weight:900;
   font-size:1.55rem;line-height:1;color:var(--paper);letter-spacing:-.04em;
