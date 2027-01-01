@@ -404,7 +404,7 @@
   }
  ],
  "sweep_age_days": 0,
- "queue_awaiting": 32,
+ "queue_awaiting": 33,
  "newest_story": "2026-12-20",
  "newest_story_age_days": 12,
  "weekly_review": {
@@ -537,7 +537,7 @@
    "rank": 16,
    "score": 50,
    "kind": "queue",
-   "target": "32 drafts awaiting signoff",
+   "target": "33 drafts awaiting signoff",
    "why": "Nothing reaches the shelf without a person signing it.",
    "command": "python tools/sign_draft.py <id> ... --apply  # then build_cards.py"
   }
