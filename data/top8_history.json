@@ -777,6 +777,21 @@
     "pamela",
     "shipping"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "list": "top8-2027-01-01-the-answering-machines",
+   "theme": "the-answering-machines",
+   "items": [
+    "shrlu",
+    "eliza",
+    "twitch-500m",
+    "twitch-subs",
+    "contest",
+    "digital-bereavement",
+    "the-mourning-merch",
+    "forum-culture"
+   ]
   }
  ]
 }

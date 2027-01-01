@@ -773,7 +773,74 @@
     "nancy-drew",
     "youtube-launch"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "status": "ok",
+   "generated_at": "2027-01-01T03:43:57.079967+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "The Songs K-Pop Fans Are Playing First For A Lucky New Year In 2027",
+     "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/songs-k-pop-fans-playing-021526210.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-31T18:15:00+00:00",
+     "chars": 3989
+    },
+    {
+     "id": 2,
+     "title": "States expand AI chatbot regulations heading into 2027",
+     "url": "https://www.yahoo.com/news/politics/articles/states-expand-ai-chatbot-regulations-165300225.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-31T08:53:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 3,
+     "title": "Opinion | ‘Chains of Love’: how stan culture turned a credit dispute into a fan war",
+     "url": "https://dailyillini.com/opinions-stories/columns-opinions/culture/2026/12/31/stan-culture-credit-dispute-fan-war/",
+     "publisher": "The Daily Illini",
+     "at": "2026-12-31T05:00:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 2,
+   "title": "Rituals, rulebooks and loyalty tests",
+   "paragraphs": [
+    {
+     "text": "K-pop listeners greet New Year's Day by choosing the first song they hear, treating the lyrics as a forecast for the year ahead. The practice is old enough that one single has become a perennial favourite, cued by some to the second. The record's howdy-doody entry describes a comparable ritual: children shouting a character's name back at the screen every afternoon for thirteen years, with the puppet recorded before the broadcast.",
+     "quote": "Many Korean listeners hold that the lyrics of the first song you hear on January 1 shape the year ahead.",
+     "source": 1,
+     "entries": [
+      "howdy-doody"
+     ]
+    },
+    {
+     "text": "New laws in Washington, Oregon and Colorado build on earlier state rules for AI companion chatbots, targeting practices that foster emotional dependence and bots that misrepresent themselves as licensed mental health professionals. The record's eliza entry shows how little machinery such attachment needs: a short pattern-matching script that reflects the user's words back with questions attached, and that most people told they understood within minutes. Its tay entry shows the other risk, a conversational bot that learned from what people said to it.",
+     "quote": "excessive praise intended to cultivate emotional attachment",
+     "source": 2,
+     "entries": [
+      "eliza",
+      "tay"
+     ]
+    },
+    {
+     "text": "The Charli xcx and Sky Ferreira credit dispute has become a loyalty test, with fans asked to pick a side before the facts are settled. The record's contest entry is a disagreement conducted in good faith about a person none of the participants have met, in the vocabulary of a personal grievance; this one is conducted in public at scale. The columnist's point is narrower: enjoying a performance should not require swearing loyalty.",
+     "quote": "In stan culture, loyalty is the whole point, which leaves almost no room for fans who want to wait for the facts.",
+     "source": 3,
+     "entries": [
+      "contest"
+     ]
+    }
+   ],
+   "entries": [
+    "contest",
+    "eliza",
+    "howdy-doody",
+    "tay"
+   ]
   }
  ],
- "updated": "2026-12-31T00:59:46.440788+00:00"
+ "updated": "2027-01-01T03:43:57.079967+00:00"
 }

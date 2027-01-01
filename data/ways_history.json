@@ -4692,6 +4692,129 @@
      "track": "2 stories · 17 entries · 39 daily cases"
     }
    }
+  },
+  {
+   "date": "2027-01-01",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "vera-lynn",
+     "title": "A letter in words and music",
+     "why": "The work was finished before the audience arrived - the song was recorded on 28 September 1939, and the forces who spent the war with it heard it in places she would never see, which is the shelf's distance in its literal form.",
+     "href": "encyclopedia/vera-lynn.html",
+     "meta": "Music / Radio · 1941",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 40,
+     "wire_count": 1,
+     "wires": [
+      {
+       "title": "Fernando Lovo Issues Letter to Colorado Fans Before New Year",
+       "url": "https://sports.yahoo.com/college-football/articles/fernando-lovo-issues-letter-colorado-162300736.html",
+       "publisher": "Yahoo Sports"
+      }
+     ],
+     "track": "20 stories · 60 entries · 40 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "the-character-you-invented",
+     "title": "The one you made, who you then miss",
+     "why": "The audience knows it made the figure - it authored it - and the attachment persists regardless, which is the finding rather than a problem.",
+     "href": "encyclopedia/the-character-you-invented.html",
+     "meta": "Games · 1994",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 40 daily cases"
+    },
+    "companion": {
+     "kind": "story",
+     "id": "elliq-tabletop-companion-study",
+     "title": "The robot that remembers your pills",
+     "why": "ElliQ is built to initiate conversation, remind older adults about appointments and medications, and help them stay in touch with family: its purpose is the relationship, not an inert object or a task, so it fits companion-chatbot rather than anthropomorphised-tool.",
+     "href": "radar/elliq-tabletop-companion-study.html",
+     "meta": "Story · companion",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 40 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "gobekli-tepe",
+     "title": "Eleven thousand years of pillars",
+     "why": "Provisional, and deliberately so. The pillars are anthropomorphic and the UNESCO nomination reads them as 'ancestors, perhaps even incipient deities', but nobody has settled it and other readings make them protective or totemic figures.",
+     "href": "encyclopedia/gobekli-tepe.html",
+     "meta": "History · 9500 BC–8200 BC",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 40 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "first-fans",
+     "title": "The first fans",
+     "why": "The first documented fan clubs, organised around sheet music and radio rather than film. Following became joining - the moment an attachment acquires a membership card, which is the institutional turn.",
+     "href": "encyclopedia/first-fans.html",
+     "meta": "History · 1924",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 40 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "death-in-family",
+     "title": "Robin died by 72 votes",
+     "why": "Filed cosmology/canon, on the shelf's test: \"Would the attachment survive losing everybody in it?\" The world here is the DC franchise, which outlasts every participant: the poll decided not a plot point but the permanent standing of a character inside a canon that predates and outlives the voters.",
+     "href": "encyclopedia/death-in-family.html",
+     "meta": "Comics · 1988",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 40 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-local-anchor",
+     "title": "The local news anchor",
+     "why": "One person on your own television, in your own town, for twenty years, who is leaving and everybody is upset. Proximity, not charisma, and the clearest case of the attachment accruing from duration.",
+     "href": "encyclopedia/the-local-anchor.html",
+     "meta": "Unscripted television · 1950",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 40 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fan-injury",
+     "title": "The crowd injury",
+     "why": "Fans injured or killed attempting to get closer to a performer, in volume, repeatedly, for years. Not one person harming one other: a crowd, and the attachment as the mechanism.",
+     "href": "encyclopedia/fan-injury.html",
+     "meta": "Music · 2005",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 40,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 40 daily cases"
+    }
+   }
   }
  ]
 }

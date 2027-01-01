@@ -389,6 +389,10 @@
   {
    "date": "2026-12-31",
    "register": "bond"
+  },
+  {
+   "date": "2027-01-01",
+   "register": "cog"
   }
  ]
 }
