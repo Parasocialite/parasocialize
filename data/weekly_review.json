@@ -1,24 +1,24 @@
 {
  "_note": "Weekly measurement and planner feedback written by tools/weekly_review.py. Repository metrics are measured aggregates; analytics is Cloudflare Web Analytics RUM (cookieless aggregate counts) only when configured, otherwise an honest skipped/failed status. No cookies, user ids or search queries are collected here. Recommendations are evidence-backed work items, not published claims.",
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "window": {
-  "start": "2026-12-25",
-  "end": "2026-12-31"
+  "start": "2026-12-26",
+  "end": "2027-01-01"
  },
  "metrics": {
   "brief": {
    "ok_days": 7,
    "recorded_days": 7,
    "failed_or_skipped_days": 0,
-   "latest_ok_date": "2026-12-31",
-   "latest_title": "Clip attention and faceless mediation"
+   "latest_ok_date": "2027-01-01",
+   "latest_title": "Rituals, rulebooks and loyalty tests"
   },
   "stories": {
    "total": 51,
    "filed_in_window": 0,
    "by_section_in_window": {},
    "newest": "2026-12-20",
-   "newest_age_days": 11
+   "newest_age_days": 12
   },
   "entries": {
    "total": 266,
@@ -32,10 +32,10 @@
    "needs_source": 46
   },
   "queue": {
-   "live": 31,
-   "awaiting": 28,
+   "live": 32,
+   "awaiting": 29,
    "raw_awaiting_lens": 3,
-   "oldest_draft_age_days": 11
+   "oldest_draft_age_days": 12
   },
   "research": {
    "status": "draft",
@@ -49,12 +49,12 @@
    "missing_locators": 99
   },
   "sweep": {
-   "last_run": "2026-12-31T07:51:50.155928+00:00",
+   "last_run": "2027-01-01T03:42:36.814857+00:00",
    "age_days": 0,
-   "fresh": 12,
-   "drafted": 1,
+   "fresh": 10,
+   "drafted": 0,
    "filed_raw": 0,
-   "rejected": 11,
+   "rejected": 10,
    "news_store_items": 600
   },
   "commons": {
@@ -66,8 +66,8 @@
   "status": "ok",
   "source": "cloudflare-web-analytics-rum",
   "period": {
-   "start": "2026-12-25",
-   "end": "2026-12-31"
+   "start": "2026-12-26",
+   "end": "2027-01-01"
   },
   "pageviews": 0,
   "visits": 0,
@@ -116,15 +116,15 @@
   {
    "score": 58.0,
    "kind": "feedback",
-   "target": "31 queued draft(s) awaiting sign-off",
+   "target": "32 queued draft(s) awaiting sign-off",
    "why": "Nothing reaches the story shelf without a person signing it; the live queue holds undecided drafts.",
    "command": "python tools/sign_draft.py <id> --section ... --apply",
    "evidence": {
     "queue": {
-     "live": 31,
-     "awaiting": 28,
+     "live": 32,
+     "awaiting": 29,
      "raw_awaiting_lens": 3,
-     "oldest_draft_age_days": 11
+     "oldest_draft_age_days": 12
     }
    }
   }
