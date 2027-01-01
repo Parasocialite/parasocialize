@@ -534,6 +534,43 @@ shape; sorted by year alone the block is just a list. */
 .band-head .kicker{margin:0 0 5px}
 .band-head h2{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;
   letter-spacing:-.03em;line-height:1.02;margin:0;color:var(--paper)}
+.band-lede{margin:8px 0 0;max-width:68ch;font-size:.93rem;line-height:1.55;
+  color:var(--dim)}
+.way-share{margin:0 0 20px;padding:16px 18px;border:1px solid var(--line);
+  border-radius:12px;background:var(--bg2)}
+.way-share-cap{display:flex;flex-direction:column;gap:4px;margin:0 0 14px}
+.way-share-cap b{font-family:var(--label);font-size:.62rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--hot2)}
+.way-share-cap span{font-size:.86rem;line-height:1.5;color:var(--dim)}
+.way-share-body{display:grid;grid-template-columns:200px minmax(0,1fr);
+  gap:24px;align-items:center}
+.way-share-donut-wrap{position:relative;width:200px;max-width:100%;margin:0 auto}
+.way-share-donut{display:block;width:100%;height:auto}
+.way-share-center{position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.way-share-center b{font-family:var(--serif);font-size:2.05rem;line-height:1;
+  color:var(--paper)}
+.way-share-center span{font-family:var(--label);font-size:.48rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--dim);margin-top:3px}
+.way-share-legend{list-style:none;margin:0;padding:0;display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 34px}
+.way-share-legend li{display:grid;grid-template-columns:10px auto auto;
+  justify-content:start;gap:3px 8px;align-items:center;min-width:0;
+  padding-bottom:9px;border-bottom:1px solid var(--line)}
+.way-share-sw{width:10px;height:10px;border-radius:2px;display:block}
+.way-share-legend a{font-family:var(--label);font-size:.62rem;letter-spacing:.1em;
+  color:var(--paper);text-decoration:none;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis}
+.way-share-legend a:hover{color:var(--hot)}
+.way-share-legend b{font-weight:700;color:var(--hot2);
+  font-variant-numeric:tabular-nums;font-size:.82rem;justify-self:start;
+  margin-left:4px}
+.way-share-n{grid-column:2 / -1;font-size:.7rem;line-height:1.35;color:var(--dim)}
+@media(max-width:760px){
+  .way-share-body{grid-template-columns:minmax(0,1fr);gap:16px}
+  .way-share-donut-wrap{width:180px}
+}
+@media(max-width:520px){.way-share-legend{grid-template-columns:minmax(0,1fr)}}
 .band-link{font-family:var(--label);font-size:.6rem;letter-spacing:.13em;
   text-transform:uppercase;color:var(--hot);text-decoration:none;
   border-bottom:1px solid color-mix(in srgb,var(--hot) 40%,transparent);

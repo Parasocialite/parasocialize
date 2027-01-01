@@ -61,6 +61,46 @@ def main():
         failures.append(f"front-page tiles are {sorted(got)}, expected "
                         f"{sorted(a['id'] for a in cats)}")
 
+    # The clearer header and the donut chart: every count must come from the
+    # placement files, and every slice's way link/legend count must be present.
+    if "Eight kinds of other end." not in index:
+        failures.append("front page missing the clearer eight-ways heading")
+    chart = re.search(r'<figure class="way-share".*?</figure>', index, re.S)
+    if not chart:
+        failures.append("front page missing the way-share ratio chart")
+    else:
+        cb = chart.group(0)
+        if "Where the parasocial is found" not in cb:
+            failures.append("ratio chart missing its heading")
+        total_e, total_s = len(pla), len(spl)
+        if f"{total_e} encyclopedia entries and {total_s} stories" not in cb:
+            failures.append("ratio chart caption does not match the placement totals")
+        for a in cats:
+            cid = a["id"]
+            e = sum(1 for v in pla.values() if v.get("cat") == cid)
+            s = sum(1 for v in spl.values() if v.get("cat") == cid)
+            n = e + s
+            pct = 100.0 * n / max(1, total_e + total_s)
+            if f"ways/{cid}/index.html" not in cb:
+                failures.append(f"ratio chart legend has no link for {cid}")
+            if f"<b>{pct:.1f}%</b>" not in cb:
+                failures.append(f"ratio chart percentage wrong for {cid}")
+            if f"{n} placements &middot; {e} " not in cb:
+                failures.append(f"ratio chart count wrong for {cid}")
+    tax_file = DIST / "taxonomy" / "index.html"
+    if not tax_file.exists():
+        failures.append("taxonomy page missing (ratio chart expected)")
+    else:
+        tax_page = read(tax_file)
+        tchart = re.search(r'<figure class="way-share".*?</figure>', tax_page, re.S)
+        if not tchart:
+            failures.append("taxonomy page missing the way-share ratio chart")
+        elif "Where the parasocial is found" not in tchart.group(0):
+            failures.append("taxonomy ratio chart missing its heading")
+        for a in cats:
+            if f"../ways/{a['id']}/index.html" not in (tchart.group(0) if tchart else ""):
+                failures.append(f"taxonomy ratio chart legend has no link for {a['id']}")
+
     sitemap = read(DIST / "sitemap.xml")
     for a in cats:
         cid = a["id"]

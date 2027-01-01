@@ -2038,6 +2038,74 @@ def build_aisle(data, feat=None, manifest=None):
 </body></html>"""
 
 
+# ---------------------------------------------------------- the eight ways
+def way_share_figure(tax, entry_counts, story_counts, root_=""):
+    """Donut + labelled legend: where the record is filed across the eight ways.
+
+    Every count is read from taxonomy_placements.json / story_placements.json
+    at build time, never typed. The visible labels, counts, percentages and
+    screen-reader summary all describe the same numbers, so the chart can be
+    read without guessing what a slice means.
+    """
+    cats = tax.get("attachment") or []
+    items, total_e, total_s = [], 0, 0
+    for a in cats:
+        cid = str(a.get("id") or "")
+        if not cid:
+            continue
+        e = int(entry_counts.get(cid, 0) or 0)
+        s = int(story_counts.get(cid, 0) or 0)
+        items.append({"id": cid, "sign": str(a.get("sign") or cid.upper()),
+                      "e": e, "s": s, "n": e + s})
+        total_e += e
+        total_s += s
+    total = total_e + total_s
+    if not items or not total:
+        return ""
+    segs, legend, aria = [], [], []
+    cumulative = 0.0
+    for it in items:
+        cid, sign = it["id"], it["sign"]
+        e, s, n = it["e"], it["s"], it["n"]
+        pct = 100.0 * n / total
+        col = way_colour(cid)
+        dash = max(0.0, pct - 0.7)
+        segs.append(
+            f'<circle cx="100" cy="100" r="68" fill="none" stroke="{esc(col)}" '
+            f'stroke-width="26" pathLength="100" '
+            f'stroke-dasharray="{dash:.2f} {100 - dash:.2f}" '
+            f'stroke-dashoffset="{-cumulative:.2f}" '
+            f'transform="rotate(-90 100 100)">'
+            f'<title>{esc(sign)}: {n} placements ({pct:.1f}%)</title></circle>')
+        cumulative += pct
+        aria.append(f"{sign} {n} ({pct:.1f}%)")
+        e_txt = f"{e} {'entry' if e == 1 else 'entries'}"
+        s_txt = f"{s} {'story' if s == 1 else 'stories'}"
+        legend.append(
+            f'<li><span class="way-share-sw" style="background:{esc(col)}"></span>'
+            f'<a href="{root_}ways/{esc(cid)}/index.html">{esc(sign)}</a>'
+            f'<b>{pct:.1f}%</b>'
+            f'<span class="way-share-n">{n} placements &middot; {e_txt} '
+            f'&middot; {s_txt}</span></li>')
+    return f"""<figure class="way-share" aria-labelledby="way-share-cap">
+  <figcaption id="way-share-cap" class="way-share-cap">
+    <b>Where the parasocial is found</b>
+    <span>{total} placements across the eight ways: {total_e} encyclopedia entries and {total_s} stories.</span>
+  </figcaption>
+  <div class="way-share-body">
+    <div class="way-share-donut-wrap">
+      <svg class="way-share-donut" viewBox="0 0 200 200" role="img"
+           aria-label="Donut chart of where the record is filed across the eight ways: {esc('; '.join(aria))}">
+        <circle cx="100" cy="100" r="68" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="26"></circle>
+        {''.join(segs)}
+      </svg>
+      <div class="way-share-center" aria-hidden="true"><b>{total}</b><span>placements</span></div>
+    </div>
+    <ul class="way-share-legend">{''.join(legend)}</ul>
+  </div>
+</figure>"""
+
+
 # ------------------------------------------------------------------ front page
 # ---- curation ------------------------------------------------------------
 # Both numbers are measured rather than picked. The corpus's median card age
@@ -2919,8 +2987,9 @@ def build_today(data, manifest):
 <section class="section today-ways-sec" aria-labelledby="today-ways-h">
   <div class="band-head">
     <div>
-      <p class="kicker">Eight ways it shows up &middot; Today's picks</p>
-      <h2 id="today-ways-h">One tie on each shelf.</h2>
+      <p class="kicker">The eight ways &middot; Today's picks</p>
+      <h2 id="today-ways-h">One pick for each kind of other end.</h2>
+      <p class="band-lede">Today's editor chose one story or entry for each of the eight ways it shows up.</p>
     </div>
     <a class="band-link" href="../taxonomy/index.html">All eight, defined &rarr;</a>
   </div>
@@ -2957,7 +3026,10 @@ def build_front(data, feat=None, manifest=None, hist=None):
     spl = story_placements()
     pla = json.loads((ROOT / "data" / "taxonomy_placements.json")
                      .read_text(encoding="utf-8"))["assignments"]
-    cat_entries = Counter(v.get("cat") for v in pla.values())
+    cat_entries = Counter(v.get("cat") for v in pla.values() if v.get("cat"))
+    cat_stories = Counter(v.get("cat") for v in spl.values()
+                          if isinstance(v, dict) and v.get("cat"))
+    way_share = way_share_figure(tax, cat_entries, cat_stories, "")
 
     # ---- the rotating top 8 column. Which list is on show is today's pick
     # in the daily rotation (show_list): the live lists take turns, one per
@@ -3378,11 +3450,13 @@ def build_front(data, feat=None, manifest=None, hist=None):
 <section class="section hub-band" id="hub">
   <div class="band-head">
     <div>
-      <p class="kicker">One way in to each</p>
-      <h2>Eight ways it shows up.</h2>
+      <p class="kicker">The classification &middot; Eight ways it shows up</p>
+      <h2>Eight kinds of other end.</h2>
+      <p class="band-lede">Every parasocial tie is defined by who or what is on the far side of it. This record files each entry and story on one of these eight ways &mdash; from a performer who is paid to be there to a system that answers back. Pick a way to see what is filed there.</p>
     </div>
     <a class="band-link" href="taxonomy/index.html">All eight, defined &rarr;</a>
   </div>
+  {way_share}
   <div class="hubs">{''.join(tiles)}</div>
 </section>
 
@@ -6022,6 +6096,7 @@ def build_taxonomy(enc, data):
 
 <section class="section" style="padding-top:0">
   <p class="kicker">Attachment · who or what is on the other end · {n_cat}</p>
+  {way_share_figure(tax, cat_n, story_n, r)}
   {''.join(blocks)}
 </section>
 

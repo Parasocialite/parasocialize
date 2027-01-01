@@ -1,6 +1,6 @@
 {
  "_note": "Content-hash lastmod ledger for sitemap.xml, written by tools/discovery.py during build_cards.py. A page keeps its old lastmod while its bytes (ignoring relative 'Nd ago' labels) are unchanged; it moves to the build date only when it changes.",
- "updated": "2027-01-01T10:49:19.031468+00:00",
+ "updated": "2027-01-01T12:27:07.206723+00:00",
  "pages": {
   "404.html": {
    "hash": "f68804f706f4e957e55d63abc63ff05e60e06e9dd8a3991d3ae8ac4a11346e83",
@@ -1167,7 +1167,7 @@
    "lastmod": "2027-01-01"
   },
   "index.html": {
-   "hash": "7cfb929ebe8590280844d676a178f794ea584b937a1f12d1da296a3f8c88a449",
+   "hash": "abbe49b2434b8b818a68d594fcdf532e6a7be2837a1a18caf4f73406411c84c1",
    "lastmod": "2027-01-01"
   },
   "ledger/index.html": {
@@ -1539,7 +1539,7 @@
    "lastmod": "2026-12-20"
   },
   "taxonomy/index.html": {
-   "hash": "c516114736b598a4cfcb258fe6cf1ddb966cacab3d819d6612339189926257a3",
+   "hash": "120a2b2cbd262a563722cd528122a89bc7c80f64bcf3509ee285d29122a22167",
    "lastmod": "2027-01-01"
   },
   "taxonomy/record/index.html": {
@@ -1603,7 +1603,7 @@
    "lastmod": "2026-12-20"
   },
   "today/index.html": {
-   "hash": "e2910005214157db1d587fb4bd7900b07804540267ebdde5f66f94cb9bec1668",
+   "hash": "62a5cf382ebe95becd59d9f8f58992a85a0c6f8c4d1f5d97f7faa2f784c5017b",
    "lastmod": "2027-01-01"
   },
   "top8/archive/2026-10-19/index.html": {
@@ -2023,15 +2023,15 @@
    "lastmod": "2026-12-20"
   },
   "ways/character/index.html": {
-   "hash": "bb9848ed4dd428fb6ee98aed236c3ad9402c9de2c49f53a9d253f3370cd981e0",
+   "hash": "81c7450e400cc4b53ace606a54fb30984915b99b97656e6e074ca1fe18f8de44",
    "lastmod": "2027-01-01"
   },
   "ways/companion/index.html": {
-   "hash": "d921855179c38030149b5fd89b120f3482d044e9623a18c18ffe4baf73beb671",
+   "hash": "e198ded1ca3ab26214214ca13b3ec163734d808257637d782e3131bdf9cde003",
    "lastmod": "2027-01-01"
   },
   "ways/cosmology/index.html": {
-   "hash": "0581fbf63a732decac1279a4f219aab8dda19cfd67f55ea5e4aeca8c6d9828d8",
+   "hash": "e0c0de03db7a943f37acfbd16379102e3b2382b622c5bb50c6f7ba307ec298d3",
    "lastmod": "2027-01-01"
   },
   "ways/divine/index.html": {
@@ -2039,7 +2039,7 @@
    "lastmod": "2027-01-01"
   },
   "ways/institution/index.html": {
-   "hash": "e847ba132ffb1ec0b9ff113390b606c36dcc81d0235d971e1f35c310c3c250ba",
+   "hash": "f36e61079fde4790a2513bec2d746ed071be66df56720110d13533940ec6e4f1",
    "lastmod": "2027-01-01"
   },
   "ways/officer/index.html": {
@@ -2047,7 +2047,7 @@
    "lastmod": "2027-01-01"
   },
   "ways/persona/index.html": {
-   "hash": "6237e8db68c8efd8198a8dd7d9fed1efb03a4485e17ea22706ac7bd16a1f094a",
+   "hash": "eef7a2fe6e4f6748674c47b2c92ea2d6ac9b5a21c3eed9f0fb964174f82d1973",
    "lastmod": "2027-01-01"
   },
   "ways/predator/index.html": {
