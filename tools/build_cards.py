@@ -17,7 +17,7 @@ from collections import Counter
 import discovery as disc
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-from visuals import (moment_mark, edition_cover, figure_sigil, way_field,
+from visuals import (moment_mark, figure_sigil, way_field,
                      day_stripe, way_mark, way_colour)
 ENC_BY_ID = {}
 SHOP = ROOT / "data" / "shop.json"
@@ -648,13 +648,10 @@ def build_card(c, sections, laws, shelf, data, manifest=None):
     due = ("No due date - kept deliberately" if c.get("state") == "OVERDUE"
            else (f"Due back {fmt_date(c['due'])}" if c.get("due") else "Kept on the shelf"))
 
-    # The card face carries no credit, so this is where attribution for a story's
-    # own photograph is discharged: same picture, at size, captioned with what is
-    # actually in the frame, linked to wherever it came from. A story with no
-    # photograph of its own borrows its section's, and says so by being marked.
-    # A story's own photograph that depicts real people is still evidence for
-    # this report, so it stays here in the subdued archival treatment; the card
-    # face and index cards displace it.
+    # Image captions and credits were removed from reading pages (Jan 2027);
+    # every image's frame description, author, licence and source live once on
+    # /credits/. A story's own photograph still appears at the top of the story
+    # page, and a person-depicting one stays in the subdued archival treatment.
     own = img_for(manifest, c.get("slug"), d, allow_person=True)
     article_photo = ""
     if own:
@@ -664,11 +661,6 @@ def build_card(c, sections, laws, shelf, data, manifest=None):
         sec = f"aisle-{c.get('section')}"
         if img_for(manifest, sec, d):
             article_photo = fig(manifest, sec, d, "article-photo borrowed")
-    if article_photo and not own:
-        article_photo = article_photo.replace(
-            "<figcaption>",
-            "<figcaption><b>This is the section photograph, not a picture of this "
-            "story.</b> ", 1)
 
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
@@ -1142,7 +1134,11 @@ def build_citations(data, enc):
   of the atlas points at each entry. The <a href="{r}ledger/index.html"
   style="color:var(--hot)">open ledger</a> is the same data stated as an editorial
   standard &mdash; what the two words mean, what counts as read, and what is
-  deliberately not counted as a deficit.</p></div>
+  deliberately not counted as a deficit.</p>
+  <p style="margin-top:14px">Every image credit &mdash; photographer, licence,
+  frame description and source page &mdash; lives once on the <a
+  href="{r}credits/index.html" style="color:var(--hot)">image credits page</a>.
+  Reading pages show the image alone so captions do not break the flow.</p></div>
 
   <p class="kicker" style="margin-top:38px">{len(done)} SOURCED</p>
   <table class="cit">
@@ -2999,7 +2995,6 @@ def build_front(data, feat=None, manifest=None, hist=None):
         _span = t8_year_span(_raw)
         _home_title = L.get("home_title") or L.get("title") or "The Top 8"
         _home_hook = (L.get("home_hook") or deck(L.get("dek"), 30)).strip()
-        _cover = edition_cover(L["entries"], L.get("slug"), L.get("released") or "")
         rows = []
         # In the order the rotation window handed over, which is pool order.
         # This used to re-sort by the stored `rank`, which had two costs: a
@@ -3116,7 +3111,6 @@ def build_front(data, feat=None, manifest=None, hist=None):
     <h2 id="t8front-title">{esc(_home_title)}</h2>
     <p class="t8front-hook">{esc(_home_hook)}</p>
   </div>
-  <div class="t8-cover">{_cover}</div>
   <div class="t8cards">{''.join(rows)}</div>
   <div class="t8front-foot">
     <a class="btn btn-solid t8front-cta" href="top8/index.html">View Full Top 8 Analysis &amp; Archive History &rarr;</a>
@@ -3287,12 +3281,8 @@ def build_front(data, feat=None, manifest=None, hist=None):
             _pf = img_for(manifest, _pse["id"], 0)
             if _pf:
                 _part = (f'<img class="psotd-artimg" src="{esc(_pf["path"])}" '
-                         f'alt="" loading="lazy">')
-                _pcap = (f'{esc(_pf.get("caption", ""))} &middot; '
-                         f'<a href="{esc(_pf.get("page", "#"))}" target="_blank" '
-                         f'rel="noopener nofollow">{esc(_pf.get("credit", ""))}</a>')
-                _part_html = (f'<figure class="psotd-art">{_part}'
-                              f'<figcaption>{_pcap}</figcaption></figure>')
+                         f'alt="{esc(_pf.get("caption", ""))}" loading="lazy">')
+                _part_html = f'<figure class="psotd-art">{_part}</figure>'
             else:
                 _akey = affil_key(_pse, _psotd)
                 _part = (f'<img class="psotd-artimg psotd-sigil-img" '
@@ -3475,11 +3465,12 @@ def img_aisle(manifest, aisle_id, depth=1):
 
 
 def fig(manifest, slug, depth=1, cls="", wide=False, allow_person=False):
-    """A figure: the image, and an honest credit line.
+    """A figure: the image alone (attribution lives once on /credits/).
 
     A record marked as depicting real people is allowed only where the caller
     passes allow_person=True, and is then classed `subdued` so the stylesheet
-    shrinks and mutes it into archival evidence.
+    shrinks and mutes it into archival evidence. The caption remains the
+    image's alt text for assistive technology, never visible page copy.
     """
     f = img_for(manifest, slug, depth, allow_person=allow_person)
     if not f:
@@ -3487,10 +3478,8 @@ def fig(manifest, slug, depth=1, cls="", wide=False, allow_person=False):
     if f.get("depiction") == "person":
         cls = f"{cls} subdued".strip()
     return (f'<figure class="fig {esc(cls)}">'
-            f'<img src="{esc(f["path"])}" alt="{esc(f["caption"])}" loading="lazy">'
-            f'<figcaption>{esc(f["caption"])} · '
-            f'<a href="{esc(f["page"])}" target="_blank" rel="noopener nofollow noopener">'
-            f'{esc(f["credit"])}</a></figcaption></figure>')
+            f'<img src="{esc(f["path"])}" alt="{esc(f["caption"])}" '
+            f'loading="lazy"></figure>')
 
 
 def wordmark(size="nav", label=True):
@@ -3972,10 +3961,8 @@ def t8_entry(en, i, laws, manifest, depth, one_law, anchor=""):
     # are illustrated.
     f = img_for(manifest, en.get("image") or en.get("entry"), depth)
     if f:
-        im = (f'<figure class="t8-fig"><img src="{esc(f["path"])}" alt="" loading="lazy">'
-              f'<figcaption>{esc(f["caption"])} &middot; '
-              f'<a href="{esc(f["page"])}" target="_blank" rel="noopener nofollow">'
-              f'{esc(f["credit"])}</a></figcaption></figure>')
+        im = (f'<figure class="t8-fig"><img src="{esc(f["path"])}" '
+              f'alt="{esc(f["caption"])}" loading="lazy"></figure>')
     else:
         im = ""
     _id = f' id="{esc(anchor)}"' if anchor else ""
@@ -4066,7 +4053,6 @@ def build_top8(data, feat, manifest):
     items = "".join(t8_entry(en, i, laws, manifest, 1, one_law,
                              anchor=t8_anchor(L, en))
                     for i, en in enumerate(L["entries"], 1))
-    cover = edition_cover(L["entries"], L.get("slug"), L.get("released") or "")
 
     shared_law = t8_shared_law(one_law, laws)
     frame_note = t8_frame_note(L, L["entries"], manifest)
@@ -4119,7 +4105,6 @@ def build_top8(data, feat, manifest):
   one list a day. The number is today's rank, not a score, and every title
   links to the entry it came from.</p>
   <div class="note" style="margin-top:26px"><p>{esc(L['standfirst'])}</p></div>
-  <div class="t8-cover t8-cover-page">{cover}</div>
   {news_html}
   <p style="margin-top:30px;max-width:62ch"><a class="btn btn-solid" href="../quiz/index.html">Which of these are you?</a>
   <span style="font-size:.92rem;color:var(--dim)">&nbsp;Eight questions, and the answers are people in the
@@ -4746,8 +4731,6 @@ def build_top8_day_pages(data, manifest):
 </li>""")
 
         cite_text = (f"{title}. Parasocialize, {pretty}. {canon}")
-        cover = edition_cover([{"entry": x} for x in rec["items"]],
-                              rec.get("list") or "", iso)
         nav = []
         if prev_day:
             nav.append(f'<a class="t8d-nav" href="../{prev_day}/index.html">&larr; '
@@ -4782,7 +4765,6 @@ def build_top8_day_pages(data, manifest):
   <h1 class="t8d-h1">{esc(title)}</h1>
   <p class="t8d-lede">The eight that ran that day, frozen as published. Later
   builds do not revise a day.</p>
-  <div class="t8-cover t8-cover-page">{cover}</div>
   <div class="t8d-navrow">{''.join(nav)}
     <a class="t8d-nav" href="../../index.html">Every day &rarr;</a></div>
 </section>
@@ -4993,10 +4975,7 @@ def build_history(data, hist, manifest):
         fig = ""
         if f:
             fig = (f'<figure class="fig h-fig"><img src="{esc(f["path"])}" '
-                   f'alt="{esc(f["caption"])}" loading="lazy">'
-                   f'<figcaption>{esc(f["caption"])} · '
-                   f'<a href="{esc(f["page"])}" target="_blank" rel="noopener">'
-                   f'{esc(f["credit"])}</a></figcaption></figure>')
+                   f'alt="{esc(f["caption"])}" loading="lazy"></figure>')
         cite = (f'<p class="h-cite">This module is law {esc(m.get("law"))} · '
                 f'<a href="#law-{esc(m.get("law"))}">'
                 f'{esc(laws.get(m.get("law"), {}).get("title", ""))}</a></p>'
@@ -5125,7 +5104,6 @@ def build_moments(data, feat, manifest):
       <span class="moment-dom">{esc(m['domain'].upper())}</span></p>
     <h3>{esc(m['title'])}</h3>
     <p class="moment-what">{esc(m['what'])}</p>
-    {f'<p class="moment-credit">Image: <a href="{esc(f["page"])}" target="_blank" rel="noopener">{esc(f["credit"])}</a></p>' if f else ''}
   </div>
 </article>""")
     return f"""<!DOCTYPE html>
@@ -6957,26 +6935,13 @@ def entry_hero(ent, manifest, depth=1):
         src = esc(photo.get("path", ""))
         cap = next((i.get("caption") for i in manifest.get("items", [])
                     if i.get("slug") == slug and i.get("caption")), "")
-        source = next((i.get("src") for i in manifest.get("items", [])
-                       if i.get("slug") == slug), None)
-        by = ""
-        if isinstance(source, dict) and source.get("author"):
-            label = (f'{source.get("author", "")}'
-                     + (f' · {source.get("licence", "")}'
-                        if source.get("licence") else ""))
-            page = source.get("page", "#")
-            if page and page != "#":
-                by = (f'<span class="ent-by"><a href="{esc(page)}" target="_blank" '
-                      f'rel="noopener nofollow">{esc(label)}</a></span>')
-            else:
-                by = f'<span class="ent-by">{esc(label)}</span>'
         alt = cap or ent["title"]
         hero_cls = ("ent-hero subdued" if photo.get("depiction") == "person"
                     else "ent-hero")
+        # Frame descriptions/credits are not printed on reading pages; they
+        # are listed once on /credits/. The caption stays as alt text only.
         return (f'<figure class="{hero_cls}"><img src="{src}" alt="{esc(alt)}" '
-                f'loading="lazy" decoding="async">'
-                + (f'<figcaption>{esc(cap)} {by}</figcaption>' if cap else "")
-                + "</figure>")
+                f'loading="lazy" decoding="async"></figure>')
     plate = f"img/plate/{esc(slug)}.svg"
     return (f'<figure class="ent-hero plate"><img src="{root(depth)}{plate}" '
             f'alt="A title plate for {esc(ent["title"])}." '

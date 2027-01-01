@@ -57,16 +57,10 @@ def main() -> int:
         bad.append("dist/index.html missing")
     else:
         t = read(front)
-        if count_class(t, "viz-cover") < 1:
-            bad.append("front page has no edition cover")
         if count_class(t, "viz-mark") != 8:
             bad.append(f"front page has {count_class(t, 'viz-mark')} moment marks, expected 8")
-        if count_class(t, "t8-cover") < 1:
-            bad.append("front page has no cover container")
         if not (count_class(t, "psotd-sigil") or count_class(t, "psotd-artimg")):
             bad.append("front page figure has neither a sigil field nor an image")
-        if count_class(t, "viz-node") != 8:
-            bad.append(f"front page cover has {count_class(t, 'viz-node')} interactive nodes, expected 8")
         if "js/vitality" not in t:
             bad.append("front page does not load the vitality script")
         try:
@@ -88,14 +82,10 @@ def main() -> int:
         bad.append("dist/top8/index.html missing")
     else:
         t = read(top)
-        if count_class(t, "viz-cover") < 1:
-            bad.append("/top8/ has no edition cover")
         if count_class(t, "viz-mark") != 8:
             bad.append(f"/top8/ has {count_class(t, 'viz-mark')} moment marks, expected 8")
         if count_class(t, "t8-rank") != 8:
             bad.append(f"/top8/ has {count_class(t, 't8-rank')} rank tiles, expected 8")
-        if count_class(t, "viz-node") != 8:
-            bad.append(f"/top8/ cover has {count_class(t, 'viz-node')} interactive nodes, expected 8")
         if "js/vitality" not in t:
             bad.append("/top8/ does not load the vitality script")
 
@@ -130,19 +120,26 @@ def main() -> int:
         if not page.is_file():
             bad.append(f"{p.name}: missing index.html")
             continue
-        if count_class(read(page), "viz-cover") < 1:
-            bad.append(f"{p.name}: archive day page has no cover")
         if "js/vitality" not in read(page):
             bad.append(f"{p.name}: archive day page does not load the vitality script")
 
-    # --- the removed cover caption stays removed -------------------------
-    # Feedback 1 Jan 2027: "8 MOMENTS · LEFT TO RIGHT, IN TIME" was unclear
-    # and unnecessary. No deployed page may reintroduce the visible label.
+    # --- removed visual/attribution text stays removed ------------------
+    # 1 Jan 2027 feedback: the unexplained edition-cover band beneath
+    # "A voice that answers..." was removed; 1 Jan 2027 feedback: image
+    # captions/credits must not appear on reading pages (only /credits/).
     for p in sorted(DIST.rglob("*.html")):
+        rel = p.relative_to(DIST).as_posix()
         t = read(p)
-        if "MOMENTS &middot; LEFT TO RIGHT" in t or 'class="viz-cover-label"' in t:
-            bad.append(f"{p.relative_to(DIST).as_posix()}: removed "
-                       f"'8 MOMENTS · LEFT TO RIGHT' cover label is back")
+        if ('class="viz-cover"' in t or 'class="t8-cover' in t
+                or "MOMENTS &middot; LEFT TO RIGHT" in t
+                or 'class="viz-cover-label"' in t):
+            bad.append(f"{rel}: removed edition cover visual is back")
+        if rel != "credits/index.html":
+            if ('<figcaption>' in t or 'class="ent-by"' in t
+                    or 'class="moment-credit"' in t
+                    or "Generated on this site · Author-owned" in t
+                    or "Image: <a" in t):
+                bad.append(f"{rel}: removed image caption/attribution text is back")
 
     # --- ways ribbon -----------------------------------------------------
     tax = json.loads((ROOT / "data" / "taxonomy.json").read_text(encoding="utf-8"))
@@ -239,14 +236,6 @@ def main() -> int:
                            f"subdued article figure")
 
     # --- the functions themselves ---------------------------------------
-    e = [{"entry": "replika"}, {"entry": "tay"}]
-    c1 = visuals.edition_cover(e, "probe", "2026-12-19")
-    c2 = visuals.edition_cover(e, "probe", "2026-12-19")
-    c3 = visuals.edition_cover(e, "probe", "2026-12-20")
-    if not c1 or c1 != c2:
-        bad.append("edition_cover is not deterministic for the same date")
-    if c1 == c3:
-        bad.append("edition_cover does not change with the date")
     m1 = visuals.moment_mark({"entry": "replika", "name": "Replika"}, 1)
     m2 = visuals.moment_mark({"entry": "tay", "name": "Tay"}, 1)
     if not m1 or m1 == m2:
@@ -262,8 +251,8 @@ def main() -> int:
         for b in bad:
             print(f"  FAIL {b}")
         return 1
-    print(f"verify_visuals: green - cover, 8 marks per list, {day_count} day stripes, "
-          f"{day_count} archive covers, 8 way ribbons; functions deterministic and variable")
+    print(f"verify_visuals: green - edition covers removed, 8 marks per list, "
+          f"{day_count} day stripes, 8 way ribbons; functions deterministic and variable")
     return 0
 
 

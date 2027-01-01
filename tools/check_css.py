@@ -171,8 +171,6 @@ JS_BUILT = {
 # so the rule looks orphaned. It is not dead, and deleting it would leave the
 # next real photograph uncaptioned. The entry says what condition has to be true.
 CONDITIONAL = {
-    ".psotd-art figcaption": "emitted only when the figure has a real photograph",
-    ".psotd-art figcaption a": "the credit link inside that photograph caption",
     ".psotd-sigil .viz-sigil": "rendered only when the figure has no photograph and uses its affiliation field",
     ".viz-sigil .viz-orbit": "rendered only when the day's figure uses the affiliation sigil",
     ".way-field svg": "rendered only when a way pick has no photograph and uses its affiliation field",
