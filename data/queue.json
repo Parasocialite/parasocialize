@@ -728,5 +728,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section companion, law 6. Shelf evidence: insight-company. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-cdafeb41",
+    "state": "awaiting",
+    "headline": "Washington law requires AI chatbots to remind kids hourly that they’re not human",
+    "one_line": "Washington now makes AI companions tell minors hourly they are machines.",
+    "take": "I used to work in a video store where the clerks were obviously human; now the law has to remind kids that the chatbot isn't. The attachment was never the problem — the pretending was. A machine that admits it's a machine is still a machine, but at least the kid gets to decide what to do with that.",
+    "section": "companion",
+    "law": 5,
+    "shelf": "us",
+    "conf": 0.65,
+    "domain": "cryptobriefing.com",
+    "feed": "Crypto Briefing",
+    "source_title": "Washington law requires AI chatbots to remind kids hourly that they’re not human",
+    "publisher": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/washington-law-ai-chatbots-kids-not-human/",
+    "at": "2027-01-01T06:14:00+00:00",
+    "fetched": true,
+    "source_excerpt": "Washington law requires AI chatbots to remind kids hourly that they're not human Skip to content Fear & Greed 19 Extreme Fear Crypto market $1.85T −2.1% 24h breadth 67 up 181 down Bitcoin $49,416 −3.1% Ethereum $1,618 −1.6% Solana $61 −2.8% XRP $0.750 −1.2% BNB $464 −2% Top gainers BICO $0.0092 +33.8% FARTCOIN $0.074 +16.6% BANANA $4.63 +12.3% Top losers M $0.308 −22.2% SENT $0.025 −9.6% STRK $0.076 −8.8% Stocks NVDA $135 −1.3% TSLA $390 +0.6% AAPL $337 −0.8% MSFT $457 −1.1% COIN $94 +1.2% Fear & Greed 19 Extreme Fear Crypto market $1.85T −2.1% 24h breadth 67 up 181 down Bitcoin $49,416 −3.1% ",
+    "created": "2027-01-01T20:47:04.715642+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section companion, law 5. Shelf evidence: us. 0 independent domain(s) this run."
   }
 ]
