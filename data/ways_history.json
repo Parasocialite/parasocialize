@@ -4815,6 +4815,123 @@
      "track": "2 stories · 17 entries · 40 daily cases"
     }
    }
+  },
+  {
+   "date": "2027-01-02",
+   "picks": {
+    "persona": {
+     "kind": "entry",
+     "id": "mary-pickford",
+     "title": "Known to more people than any other woman in history",
+     "why": "Filed persona/idol, which is the shelf built for this case: \"Musicians, film stars, athletes...",
+     "href": "encyclopedia/mary-pickford.html",
+     "meta": "Film · 1914",
+     "story_count": 20,
+     "entry_count": 60,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "20 stories · 60 entries · 41 daily cases"
+    },
+    "character": {
+     "kind": "entry",
+     "id": "sherlock-final-problem",
+     "title": "The readers who cancelled The Strand",
+     "why": "Holmes is a figure available to unlimited readers at once, none of whom met him, and the entry is about what happened when the author tried to end him: the audience's reaction proved it held part of the character.",
+     "href": "encyclopedia/sherlock-final-problem.html",
+     "meta": "Literature · 1893",
+     "story_count": 6,
+     "entry_count": 49,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "6 stories · 49 entries · 41 daily cases"
+    },
+    "companion": {
+     "kind": "entry",
+     "id": "the-shadow",
+     "title": "A magazine that did not exist",
+     "why": "A voice with a name attached, assembled by a publisher and an advertising agency. made rather than mirrored because the listener did not supply the figure; this is the same structure as howdy-doody, which is why they are related.",
+     "href": "encyclopedia/the-shadow.html",
+     "meta": "Radio · 1930",
+     "story_count": 10,
+     "entry_count": 35,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 35 entries · 41 daily cases"
+    },
+    "divine": {
+     "kind": "entry",
+     "id": "roman-imagines",
+     "title": "The wax masks in the hall",
+     "why": "A wax likeness of a specific dead relative, kept in the house and never able to answer. Same shelf as neanderthal-burial, and that is deliberate: burying a relative you intend to keep within reach and casting one are the same act at 70,000 years' remove.",
+     "href": "encyclopedia/roman-imagines.html",
+     "meta": "History · 250 BC–550",
+     "story_count": 0,
+     "entry_count": 15,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "0 stories · 15 entries · 41 daily cases"
+    },
+    "institution": {
+     "kind": "entry",
+     "id": "the-fanfic-writer",
+     "title": "The one who writes back",
+     "why": "Answers a canon in the register it was written in, and posts it where the original audience can find it. The reciprocal edge as a practice, produced by the fandom rather than by the platform - which is why it belongs to the institution rather than to the character.",
+     "href": "encyclopedia/the-fanfic-writer.html",
+     "meta": "Literature / Technology",
+     "story_count": 10,
+     "entry_count": 52,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "10 stories · 52 entries · 41 daily cases"
+    },
+    "cosmology": {
+     "kind": "entry",
+     "id": "neighbours-finale",
+     "title": "The finale that moved the schedule",
+     "why": "A soap opera ends after decades and national broadcast schedules are rearranged around it. The clearest documented case that the slot can matter more than the thing in it.",
+     "href": "encyclopedia/neighbours-finale.html",
+     "meta": "Scripted television · 2023",
+     "story_count": 2,
+     "entry_count": 21,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 21 entries · 41 daily cases"
+    },
+    "officer": {
+     "kind": "entry",
+     "id": "the-deaf-beloved",
+     "title": "Shag-eared and deaf",
+     "why": "The shelf this entry opened. The erastes holds no office and runs no institution: his authority is personal, age-based and wholly unaccountable, which is why the tie is unprotected. Filed under officer/teacher it would have looked tidier and been false, because a teacher has duties and he has none.",
+     "href": "encyclopedia/the-deaf-beloved.html",
+     "meta": "Literature · 370 BC",
+     "story_count": 1,
+     "entry_count": 17,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "1 stories · 17 entries · 41 daily cases"
+    },
+    "predator": {
+     "kind": "entry",
+     "id": "fandom-wars",
+     "title": "Fandom wars",
+     "why": "Organised conflict between fanbases with brigading, ratioing and coalition behaviour, conducted with the grammar of war. Two attachments turned on each other, which is the only new thing the contest register does.",
+     "href": "encyclopedia/fandom-wars.html",
+     "meta": "Games · 2012",
+     "story_count": 2,
+     "entry_count": 17,
+     "days_recorded": 41,
+     "wire_count": 0,
+     "wires": [],
+     "track": "2 stories · 17 entries · 41 daily cases"
+    }
+   }
   }
  ]
 }

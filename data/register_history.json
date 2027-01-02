@@ -393,6 +393,10 @@
   {
    "date": "2027-01-01",
    "register": "cog"
+  },
+  {
+   "date": "2027-01-02",
+   "register": "contest"
   }
  ]
 }

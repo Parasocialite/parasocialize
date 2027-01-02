@@ -840,7 +840,80 @@
     "howdy-doody",
     "tay"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "status": "ok",
+   "generated_at": "2027-01-02T01:56:02.544830+00:00",
+   "sources": [
+    {
+     "id": 1,
+     "title": "Washington law requires AI chatbots to remind kids hourly that they’re not human",
+     "url": "https://cryptobriefing.com/washington-law-ai-chatbots-kids-not-human/",
+     "publisher": "Crypto Briefing",
+     "at": "2027-01-01T06:14:00+00:00",
+     "chars": 3874
+    },
+    {
+     "id": 2,
+     "title": "Bengals Fans' 5 Biggest Questions After Clinching the AFC North",
+     "url": "https://sports.yahoo.com/nfl/articles/bengals-fans-5-biggest-questions-120000801.html",
+     "publisher": "Yahoo Sports",
+     "at": "2027-01-01T04:00:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 3,
+     "title": "New York Enacts Restrictions On AI Chatbots That Use Unsafe Features With Minors",
+     "url": "https://www.arise.tv/new-york-enacts-restrictions-on-ai-chatbots-that-use-unsafe-features-with-minors/",
+     "publisher": "Arise News",
+     "at": "2027-01-01T02:23:00+00:00",
+     "chars": 4200
+    },
+    {
+     "id": 4,
+     "title": "‘Mayor of Kingstown’ Fans Have a New Reason to Worry About the Show’s Final Season",
+     "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/mayor-kingstown-fans-reason-worry-031453970.html",
+     "publisher": "Yahoo",
+     "at": "2026-12-30T16:00:00+00:00",
+     "chars": 4200
+    }
+   ],
+   "model": "compatible/deepseek-v4.1-flash",
+   "attempts": 1,
+   "title": "Chatbot Rules and the Attachment Record",
+   "paragraphs": [
+    {
+     "text": "Washington’s rule for AI companion chatbots requires operators to tell users at the start that they are talking to a machine, with reminders for minors. The rule covers systems that use natural language interfaces for human-like conversations. That concern with a made presence and the human likeness it presents connects to Dorian Gray, where the painter asks whether the man is really like the figure he made.",
+     "quote": "Washington law requires AI chatbots to remind kids hourly that they’re not human",
+     "source": 1,
+     "entries": [
+      "dorian-gray"
+     ]
+    },
+    {
+     "text": "New York’s legislation restricts companion chatbot features that present systems as real people or fictional human characters and that suggest personal relationships with users. The law also addresses responses that encourage secrecy or endorse self-harm. That matching of a simulated character to sustained attachment is the territory of the guru-disciple entry, where a disciple holds one teacher in mind without pause. The record describes a devotional discipline; the statute addresses chatbot features aimed at minors.",
+     "quote": "The restrictions target systems that present themselves as real people or fictional human characters",
+     "source": 3,
+     "entries": [
+      "guru-disciple"
+     ]
+    },
+    {
+     "text": "Mayor of Kingstown fans are worried that a shorter final season will leave storylines unresolved, according to the report. The concern follows four seasons of built-up criminal and political threads and a final run of eight episodes. That reaction to a series ending connects to the Sherlock Holmes readers who cancelled The Strand after Doyle killed the detective, then waited years for his return. Both show audiences treating a fictional narrative as something they have a stake in.",
+     "quote": "The series is getting a shorter final season, with just eight episodes instead of the 10 episodes fans have come to expect.",
+     "source": 4,
+     "entries": [
+      "sherlock-final-problem"
+     ]
+    }
+   ],
+   "entries": [
+    "dorian-gray",
+    "guru-disciple",
+    "sherlock-final-problem"
+   ]
   }
  ],
- "updated": "2027-01-01T03:43:57.079967+00:00"
+ "updated": "2027-01-02T01:56:02.544830+00:00"
 }
