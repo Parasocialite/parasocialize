@@ -1,8 +1,8 @@
 {
  "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
- "updated": "2027-01-02T15:00:52+00:00",
- "cycle": 4,
- "last_run": "2027-01-02T15:00:52+00:00",
+ "updated": "2027-01-02T15:14:22+00:00",
+ "cycle": 5,
+ "last_run": "2027-01-02T15:14:22+00:00",
  "last_status": "rejected",
  "last_reason": "editorial review rejected the drafted entry",
  "last_build": null,
@@ -10,14 +10,14 @@
   "date": "2027-01-02",
   "drafted": 0,
   "built": 0,
-  "reviewed": 8,
-  "attempts": 0
+  "reviewed": 11,
+  "attempts": 3
  },
  "counts": {
   "drafted": 1,
   "built": 0,
-  "rejected": 8,
-  "reviewed": 8,
+  "rejected": 11,
+  "reviewed": 11,
   "human_signed": 0
  },
  "attempted": [
@@ -111,6 +111,45 @@
    "status": "drafted",
    "at": "2027-01-02T15:04:27+00:00",
    "query": "Trekkie"
+  },
+  {
+   "key": "q:sherlock holmes",
+   "status": "query_found",
+   "at": "2027-01-02T15:14:23+00:00",
+   "query": "Sherlock Holmes",
+   "title": "Sherlock Holmes"
+  },
+  {
+   "key": "t:sherlock holmes",
+   "status": "drafted",
+   "at": "2027-01-02T15:15:17+00:00",
+   "query": "Sherlock Holmes"
+  },
+  {
+   "key": "q:the doctor",
+   "status": "query_found",
+   "at": "2027-01-02T15:15:25+00:00",
+   "query": "The Doctor",
+   "title": "The Doctor"
+  },
+  {
+   "key": "t:the doctor",
+   "status": "drafted",
+   "at": "2027-01-02T15:16:03+00:00",
+   "query": "The Doctor"
+  },
+  {
+   "key": "q:garfield",
+   "status": "query_found",
+   "at": "2027-01-02T15:16:08+00:00",
+   "query": "Garfield",
+   "title": "Garfield"
+  },
+  {
+   "key": "t:garfield",
+   "status": "drafted",
+   "at": "2027-01-02T15:17:00+00:00",
+   "query": "Garfield"
   }
  ],
  "history": [
@@ -268,6 +307,63 @@
    "action": "rejected",
    "id": "trekkie",
    "topic": "Trekkie"
+  },
+  {
+   "at": "2027-01-02T15:15:24+00:00",
+   "action": "reviewed",
+   "id": "sherlock-holmes",
+   "decision": "reject",
+   "notes": "The provided quotes establish only that Holmes is a fictional detective and that fans mourned his 1893 death; they do not support the draft's key shelf-test claims of multi-place availability, audience-filled interiority, or that no author can override what the audience says they feel. Because the draft's written-character case depends on unsupported claims about adaptations, societies, biographie"
+  },
+  {
+   "at": "2027-01-02T15:15:24+00:00",
+   "action": "rejected",
+   "id": "sherlock-holmes",
+   "notes": "The provided quotes establish only that Holmes is a fictional detective and that fans mourned his 1893 death; they do not support the draft's key shelf-test claims of multi-place availability, audience-filled interiority, or that no author can override what the audience says they feel. Because the draft's written-character case depends on unsupported claims about adaptations, societies, biographies, and statues, it does not clearly meet the chosen shelf test."
+  },
+  {
+   "at": "2027-01-02T15:15:24+00:00",
+   "action": "rejected",
+   "id": "sherlock-holmes",
+   "topic": "Sherlock Holmes"
+  },
+  {
+   "at": "2027-01-02T15:16:07+00:00",
+   "action": "reviewed",
+   "id": "fourteen-faces-one-name",
+   "decision": "reject",
+   "notes": "The shelf test requires that both the actor and the character carry weight with the audience and that the weight differs, but the draft itself concedes the sources 'do not report how audiences feel about each performer' and calls the affective half 'undocumented here.' Regeneration continuity plus fan clubs, conventions and fanzines show a durable fandom around a programme, not the split attachmen"
+  },
+  {
+   "at": "2027-01-02T15:16:07+00:00",
+   "action": "rejected",
+   "id": "fourteen-faces-one-name",
+   "notes": "The shelf test requires that both the actor and the character carry weight with the audience and that the weight differs, but the draft itself concedes the sources 'do not report how audiences feel about each performer' and calls the affective half 'undocumented here.' Regeneration continuity plus fan clubs, conventions and fanzines show a durable fandom around a programme, not the split attachment between a legible performer and a played role, so the entry only gestures at the category."
+  },
+  {
+   "at": "2027-01-02T15:16:07+00:00",
+   "action": "rejected",
+   "id": "fourteen-faces-one-name",
+   "topic": "The Doctor"
+  },
+  {
+   "at": "2027-01-02T15:17:05+00:00",
+   "action": "reviewed",
+   "id": "garfield",
+   "decision": "reject",
+   "notes": "The sole source quote supports only the availability half of the test (syndication in roughly 2,580 newspapers); it does not support the draft's claims about Garfield's interiority, audience-fill-in, or that no author can override what the audience feels. Without support for that second, distinguishing half of the written-character test, the draft does not clearly meet the shelf test."
+  },
+  {
+   "at": "2027-01-02T15:17:05+00:00",
+   "action": "rejected",
+   "id": "garfield",
+   "notes": "The sole source quote supports only the availability half of the test (syndication in roughly 2,580 newspapers); it does not support the draft's claims about Garfield's interiority, audience-fill-in, or that no author can override what the audience feels. Without support for that second, distinguishing half of the written-character test, the draft does not clearly meet the shelf test."
+  },
+  {
+   "at": "2027-01-02T15:17:05+00:00",
+   "action": "rejected",
+   "id": "garfield",
+   "topic": "Garfield"
   }
  ]
 }
