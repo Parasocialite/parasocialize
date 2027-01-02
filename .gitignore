@@ -36,3 +36,4 @@ research-cache/visual-agent/
 # Source text fetched while researching new entries; scratch evidence on the
 # machine, not deploy or repository content.
 research-cache/web/
+research-cache/wp_candidates/
