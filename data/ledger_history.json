@@ -36,6 +36,18 @@
     "status_needs_source": 46,
     "thesis": 17
    }
+  },
+  {
+   "date": "2027-01-02",
+   "figures": {
+    "entries": 273,
+    "records": 614,
+    "openable": 515,
+    "no_locator": 99,
+    "verified_entries": 84,
+    "status_needs_source": 46,
+    "thesis": 13
+   }
   }
  ]
 }

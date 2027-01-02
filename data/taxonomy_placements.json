@@ -1379,6 +1379,41 @@
    "cat": "cosmology",
    "sub": "canon",
    "why": "The Archers satisfies the canon test because the excerpt describes a persistent fictional world—Ambridge in Borsetshire—with village institutions and a family farm passed down from Dan to Phil and then to Phil and Jill's children, rather than a single character who carries the attachment. The entry is not a fictional-protagonist case, since the stable object is the village and its generational arrangements, and it is not a played-role case, since the excerpt does not identify an actor behind a character. It also differs from a neighbour such as scheduling: the excerpt gives the long broadcast span but does not describe a recurring slot doing the work."
+  },
+  "curse-of-the-bambino": {
+   "cat": "institution",
+   "sub": "sports-body",
+   "why": "Filed institution/sports-body. The test is whether the attachment survives a transfer: the curse outlived Babe Ruth, every later roster and 86 years, and the grievance was felt by a city toward the Red Sox as a club and its ownership rather than toward a player. Ruth supplied the name and the pretext; the team was the object. Not persona/idol, which is the finished body of work around a person (babe-ruth covers that); not cosmology/myth-system, because this is a named team's institutional history and a baseball narrative with a proprietor, not a corpus carried by a community with no author. The curse was a story Red Sox fans told about their club, and the club is the object."
+  },
+  "calvin-and-hobbes": {
+   "cat": "character",
+   "sub": "fictional-protagonist",
+   "why": "Filed character/fictional-protagonist. The test is whether the figure is available in more than one place at the same time to people who have never met, and whether no author can override what the audience says they feel. Calvin and Hobbes ran in more than 2,000 newspapers at its peak, reaching readers who never met, and Hobbes is a sentient being to Calvin and to readers while every other character sees a regular toy; the audience supplies that interior, and Watterson ended the strip without licensing or continuing it to replace their reading. Not character/played-role: there is no actor or costume; not character/mascot: Hobbes can answer Calvin and has a written interior rather than being an inert logo-person. The competing reading, cosmology/canon (the strip as a world), loses because the attachment is to two named written characters and their relation, not to a world that outlasts them."
+  },
+  "san-diego-chicken": {
+   "cat": "character",
+   "sub": "played-role",
+   "why": "Filed character/played-role. The test asks whether you can name the actor and the character, and whether the audience feels something different about each. Both names carry weight here - Ted Giannoulas and The Chicken - and in 1979 fans who knew Giannoulas was not in the outfit booed the replacement off the field. That rejection separates the entry from character/mascot: the suit is a mascot-shaped surface, but the crowd would not treat it as detachable from the performer inside. Not character/fictional-protagonist, because there is no fixed text or written interior; the character exists only in performance. Contestable: a mascot is usually specified entirely by others, and the Chicken's costume is such a surface; the fit wins because the entry turns on the audience's refusal to accept a new body in the same role."
+  },
+  "sleep-no-more": {
+   "cat": "cosmology",
+   "sub": "canon",
+   "why": "Filed cosmology/canon. The canon test asks whether the attachment would survive losing everybody in it: Sleep No More is a five-floor world and a repeating cycle of three loops in which the characters reset every hour and the cast changes, while the McKittrick Hotel remains the object visitors explore and return to. The audience follows different characters and rooms, reads letters in the set, and produces derivative works about the show, story, characters and cast; the world outlasts each resident. Not cosmology/scheduling: the loops are the content and the clock, not a broadcast slot the audience turns up for; not character/played-role: the entry is not about the split between actor and character; not character/fictional-protagonist: the attachment is to a place with rules rather than to one figure. Contestable: one could file it under scheduling because the three one-hour loops reset on a clock; canon wins because the reset is a property of the hotel-world the audience returns to, and that world is what the fan works describe."
+  },
+  "julian-of-norwich": {
+   "cat": "divine",
+   "sub": "christ",
+   "why": "Filed divine/christ. The test asks whether the relationship is expressed by being addressed rather than watched, and whether the other end is understood to hear. Julian's visions of the Passion, her sealed cell, her life of prayer and her counsel to visitors are all addressed to Christ, whom she understood to answer and to love; the writing records a bond she could not break and a God she says is nearer to us than our own soul. Not divine/saint-ancestor, because the relationship is with Christ rather than a dead saint petitioned for aid; not divine/abstract-absolute, because she addresses a person with a life and passion rather than an absence or a doctrine; not persona/idol, because she is not watching a performer but speaking to a hearer. She sits beside Margery Kempe on the same shelf."
+  },
+  "spiritual-exercises": {
+   "cat": "divine",
+   "sub": "christ",
+   "why": "Filed divine/christ. The test asks whether the relationship is expressed by being addressed rather than watched, and whether the other end is understood to hear. The Exercises are prayers and meditations directed to God and Jesus, a script for speaking and listening in a retreat; Ignatius tells the exercitant to imagine Gospel scenes with the senses and to speak to a Lord understood to answer and guide, and the stated goal is a commitment to follow Jesus whatever the cost. Not cosmology/faith-as-structure, because the object is a person addressed in prayer rather than a set of propositions held in the abstract; not divine/abstract-absolute, because the retreat has scenes, a passion and a life; not a study or mechanism, because it is a devotional work. Companion to Margery Kempe's addressed bond, two centuries later and under a director's rule."
+  },
+  "little-mermaid-statue": {
+   "cat": "character",
+   "sub": "mascot",
+   "why": "Filed character/mascot. The test asks whether the figure has an interior anybody could get wrong or is specified entirely by others, and whether it can author its own behaviour. The Little Mermaid is a bronze whose form was fixed by Eriksen and modelled on Eline Eriksen; she cannot act, speak or refuse, and the public supplies her meanings by dressing, painting and blowing her off her base. She is named and social, so not companion/object (an unnamed thing); she is not a written character in this entry, because the object is the bronze city icon, not Andersen's textual protagonist; she is not a played-role, because there is no performer inside. Contestable: the story gives the character an interior, and some readers will file the entry under fictional-protagonist; mascot wins because the attachment described here is to the statue's public surface, not to the tale's inner life."
   }
  }
 }
