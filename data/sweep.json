@@ -1,194 +1,194 @@
 {
-  "last_run": "2027-01-02T01:54:58.902992+00:00",
-  "duration_s": 38.0,
+  "last_run": "2027-01-02T08:59:12.860948+00:00",
+  "duration_s": 85.5,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 153,
-  "fresh": 9,
-  "drafted": 0,
+  "candidates": 158,
+  "fresh": 14,
+  "drafted": 2,
   "filed_raw": 0,
-  "queued": 0,
+  "queued": 2,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
-  "articles_fetched": 6,
-  "rejected": 9,
-  "awaiting_signoff": 33,
+  "articles_fetched": 7,
+  "rejected": 12,
+  "awaiting_signoff": 35,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
       "items": 9,
-      "ms": 207,
+      "ms": 300,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 156,
+      "ms": 277,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 8,
-      "ms": 167,
+      "ms": 256,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 4,
-      "ms": 170,
+      "items": 5,
+      "ms": 263,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
-      "items": 9,
-      "ms": 167,
+      "items": 10,
+      "ms": 348,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 8,
-      "ms": 205,
+      "ms": 254,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 6,
-      "ms": 220,
+      "ms": 258,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 7,
-      "ms": 199,
+      "items": 8,
+      "ms": 284,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
       "items": 8,
-      "ms": 273,
+      "ms": 258,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 9,
-      "ms": 219,
+      "ms": 274,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 8,
-      "ms": 259,
+      "items": 6,
+      "ms": 314,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 206,
+      "ms": 286,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
       "items": 5,
-      "ms": 225,
+      "ms": 329,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 9,
-      "ms": 222,
+      "items": 8,
+      "ms": 270,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
-      "items": 9,
-      "ms": 178,
+      "items": 11,
+      "ms": 270,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 131,
+      "ms": 252,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
-      "items": 8,
-      "ms": 194,
+      "items": 9,
+      "ms": 242,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 152,
+      "ms": 202,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 172,
+      "ms": 455,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
-      "items": 5,
-      "ms": 184,
+      "items": 6,
+      "ms": 291,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 4,
-      "ms": 178,
+      "items": 5,
+      "ms": 233,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
-      "items": 1,
-      "ms": 216,
+      "items": 2,
+      "ms": 233,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 283,
+      "ms": 307,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 202,
+      "ms": 319,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 210
+      "ms": 203
     },
     {
       "feed": "vitaminek",
@@ -208,40 +208,52 @@
   ],
   "rejected_sample": [
     {
-      "title": "5 Darkest Anime to Watch on Crunchyroll in 2027, Ranked",
-      "why": "a ranked streaming recommendation list, not a story about attachment"
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "title": "Here's How 'American Idol' Fans Are Reacting to the Season 21 Premiere Date",
       "why": "older than the recency gate"
     },
     {
-      "title": "Bengals Fans' 5 Biggest Questions After Clinching the AFC North",
-      "why": "Sports tactics and fan gripes, not a story of one-sided attachment"
+      "title": "IShowSpeed Surprises Fans By Speaking Indonesian Ahead Of His Return To Indonesia",
+      "why": "law out of range"
     },
     {
-      "title": "Will Prowse Must Face Lawsuit Over Battle Born Reviews",
-      "why": "A lawsuit and affiliate-income ruling, not a story of one-sided attachment"
+      "title": "\"Bro Hit Us With 2008 Borat\"- TheBurntPeanut Promises To Donate All His 2027 Earnings, But",
+      "why": "law out of range"
     },
     {
-      "title": "Judge Pauses California Teen Feed Ban Until January 22",
-      "why": "Platform policy litigation; no attachment story"
+      "title": "“This stream gave me life”: Fans are praising underrated Twitch streamer ijustlovepuzzles ",
+      "why": "older than the recency gate"
     },
     {
-      "title": "Jynxzi Ends 730-Day Streak at Chess With Hikaru Nakamura",
-      "why": "section out of range"
+      "title": "Best Anime Main Characters of 2026: Screen Awards Nominees",
+      "why": "It is an awards listicle about anime character writing, not a story of one-sided attachment."
     },
     {
-      "title": "Ryan Trahan Will Quit YouTube After a $10M Charity Push",
-      "why": "section out of range"
+      "title": "8 Most Unwatchable 2000s Anime That Aired on Cartoon Network",
+      "why": "Media listicle about unwatchable anime; no one-sided attachment story."
     },
     {
-      "title": "Chat Replay: The Week Creators Became the Gate",
-      "why": "Creator-economy news roundup about platform leverage, not one-sided attachment."
+      "title": "Arizona Sports 2026 awards: Hosts and fans vote for best players, moments of the year",
+      "why": "An awards recap with vote tallies, not a story about attachment"
     },
     {
-      "title": "What Arkansas Fans Should Be Most Excited About in 2027",
-      "why": "previously binned: Season preview listicle; enthusiasm for a team is not the same as a story about one-sided attachment."
+      "title": "2026 in sports included rain, speed and championships",
+      "why": "A local sports year-in-review roundup with no reader or fan attachment in it."
+    },
+    {
+      "title": "TikTok Transforms Publishing: BookTok's Influence At The L.A. Times Festival Of Books",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Eminem Details Addiction, Fatherhood and Impact of ‘Stan’ Culture in New Documentary: Reve",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "Eminem Doc Director Examines Rapper’s Impact on ‘Stan’ Culture, How He Avoided Casting ‘Ob",
+      "why": "older than the recency gate"
+    },
+    {
+      "title": "UAE Missile Alerts Hit Hours Before Ye’s Abu Dhabi Show",
+      "why": "Breaking missile-alert news around a concert, no attachment story"
     }
   ],
   "news_store_items": 600
