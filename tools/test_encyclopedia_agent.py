@@ -275,8 +275,10 @@ def test_auto_review_rejects():
         if loadj(ag.QUEUE)["drafts"]:
             fail("rejected draft should not remain active")
         st = loadj(ag.STATE)
-        if st["counts"]["rejected"] != 1 or st["counts"]["built"] != 0:
+        if st["counts"]["rejected"] < 1 or st["counts"]["built"] != 0:
             fail(f"reject counts wrong: {st['counts']}")
+        if st["last_status"] != "rejected":
+            fail(f"all-rejected cycle should say rejected, got {st['last_status']}")
         if len(loadj(ag.ENC)["entries"]) != 273:
             fail("rejected draft was applied")
         if ag.parse_review({"decision": "reject", "notes": "not this shelf"})["decision"] != "reject":

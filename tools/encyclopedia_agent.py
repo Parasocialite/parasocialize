@@ -785,9 +785,9 @@ def run_cycle(dry_run=False, topic="", auto_sign=None, today=None,
             existing_ids = {e.get("id") for e in enc_data.get("entries") or []}
 
     drafted_now = 0
+    rejected_here = 0
     reason = ""
     status = "built" if built else "idle"
-    rejected_before = int(state["counts"].get("rejected", 0))
     c = db.model_config()
     model_ok = bool(c.get("key")) and not c.get("dry") and c.get("provider") not in ("none", "")
     drafted_today = int(state["daily"].get("drafted", 0))
@@ -841,6 +841,7 @@ def run_cycle(dry_run=False, topic="", auto_sign=None, today=None,
                               id=eid)
                     reason = f"duplicate entry id {eid!r}"
                     continue
+                existing_ids.add(eid)
                 draft = {
                     "id": eid, "topic": topic_obj["title"],
                     "wiki_title": topic_obj["title"],
@@ -853,33 +854,45 @@ def run_cycle(dry_run=False, topic="", auto_sign=None, today=None,
                          "chars": s["chars"]} for s in src],
                     "evidence": result["evidence"], "review": None,
                 }
+                if autosign:
+                    # Review immediately so a rejected shelf-fit costs one
+                    # attempt, not the whole cycle: continue with the next topic
+                    # until budget or attempt limits are reached.
+                    tmpq = {"drafts": [draft]}
+                    review_pending(tmpq, state, tax, ask=ask, today=day)
+                    after = tmpq.get("drafts") or []
+                    if not after:
+                        rejected_here += 1
+                        reason = "editorial review rejected the drafted entry"
+                        log_event(state, "rejected", id=eid,
+                                  topic=topic_obj["title"])
+                        continue
+                    draft = after[0]
                 queue.setdefault("drafts", []).append(draft)
-                existing_ids.add(eid)
                 drafted_now += 1
                 state["counts"]["drafted"] = int(state["counts"].get("drafted", 0)) + 1
                 state["daily"]["drafted"] = int(state["daily"].get("drafted", 0)) + 1
                 log_event(state, "drafted", id=eid, topic=topic_obj["title"],
-                          shelf=entry.get("shelf"), medium=entry.get("medium"))
+                          shelf=entry.get("shelf"), medium=entry.get("medium"),
+                          status=draft.get("status"))
                 print(f"  drafted {eid}: {entry.get('title')} "
                       f"[{entry.get('shelf')}]")
-            if drafted_now:
-                if autosign and active_drafts(queue):
-                    review_pending(queue, state, tax, ask=ask, today=day)
-                    built += apply_signed(queue, state, today=day)
-                if built:
-                    status = "built"
-                elif int(state["counts"].get("rejected", 0)) > rejected_before:
-                    status = "rejected"
-                    reason = reason or "editorial review rejected the drafted entry"
-                else:
-                    status = "drafted"
-            elif built:
+            if autosign:
+                built += apply_signed(queue, state, today=day)
+            if built:
                 status = "built"
+            elif drafted_now:
+                status = "drafted"
+            elif rejected_here:
+                status = "rejected"
+                reason = reason or "editorial review rejected all attempted drafts"
             elif not reason:
                 reason = "no candidate drafted"
                 status = "idle"
-            elif not status or status == "idle":
-                status = "failed" if reason.startswith(("draft failed", "no uncovered")) else "idle"
+            elif reason.startswith(("draft failed", "no uncovered")):
+                status = "failed"
+            else:
+                status = "idle"
 
     state["cycle"] = int(state.get("cycle", 0) or 0) + 1
     state["last_run"] = iso
