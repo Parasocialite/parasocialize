@@ -1,194 +1,194 @@
 {
-  "last_run": "2027-01-02T08:59:12.860948+00:00",
-  "duration_s": 85.5,
+  "last_run": "2027-01-02T16:07:58.002105+00:00",
+  "duration_s": 39.8,
   "feeds_total": 28,
   "feeds_ok": 25,
-  "candidates": 158,
-  "fresh": 14,
-  "drafted": 2,
+  "candidates": 151,
+  "fresh": 8,
+  "drafted": 1,
   "filed_raw": 0,
-  "queued": 2,
+  "queued": 1,
   "archived": 0,
   "evicted": 0,
   "dropped_drafts": 0,
   "articles_fetched": 7,
-  "rejected": 12,
-  "awaiting_signoff": 35,
+  "rejected": 7,
+  "awaiting_signoff": 36,
   "model": "compatible/deepseek-v4.1-flash",
   "telemetry": [
     {
       "feed": "bing:general",
       "ok": true,
       "items": 9,
-      "ms": 300,
+      "ms": 305,
       "query": "parasocial"
     },
     {
       "feed": "bing:general:2",
       "ok": true,
       "items": 7,
-      "ms": 277,
+      "ms": 201,
       "query": "parasocial relationship"
     },
     {
       "feed": "bing:idol",
       "ok": true,
       "items": 8,
-      "ms": 256,
+      "ms": 215,
       "query": "idol fans"
     },
     {
       "feed": "bing:idol:2",
       "ok": true,
-      "items": 5,
-      "ms": 263,
+      "items": 6,
+      "ms": 241,
       "query": "celebrity fans"
     },
     {
       "feed": "bing:creator",
       "ok": true,
       "items": 10,
-      "ms": 348,
+      "ms": 300,
       "query": "streamer fans"
     },
     {
       "feed": "bing:creator:2",
       "ok": true,
       "items": 8,
-      "ms": 254,
+      "ms": 227,
       "query": "Twitch streamer fans"
     },
     {
       "feed": "bing:character",
       "ok": true,
       "items": 6,
-      "ms": 258,
+      "ms": 312,
       "query": "series finale fans"
     },
     {
       "feed": "bing:character:2",
       "ok": true,
-      "items": 8,
-      "ms": 284,
+      "items": 5,
+      "ms": 259,
       "query": "anime fans"
     },
     {
       "feed": "bing:character:3",
       "ok": true,
       "items": 8,
-      "ms": 258,
+      "ms": 209,
       "query": "soap opera fans"
     },
     {
       "feed": "bing:companion",
       "ok": true,
       "items": 9,
-      "ms": 274,
+      "ms": 235,
       "query": "AI companion users"
     },
     {
       "feed": "bing:companion:2",
       "ok": true,
-      "items": 6,
-      "ms": 314,
+      "items": 7,
+      "ms": 230,
       "query": "Replika users"
     },
     {
       "feed": "bing:companion:3",
       "ok": true,
       "items": 8,
-      "ms": 286,
+      "ms": 251,
       "query": "Character.AI users"
     },
     {
       "feed": "bing:world",
       "ok": true,
-      "items": 5,
-      "ms": 329,
+      "items": 0,
+      "ms": 155,
       "query": "sports fans"
     },
     {
       "feed": "bing:world:2",
       "ok": true,
-      "items": 8,
-      "ms": 270,
+      "items": 9,
+      "ms": 241,
       "query": "K-pop fans"
     },
     {
       "feed": "bing:brand",
       "ok": true,
       "items": 11,
-      "ms": 270,
+      "ms": 251,
       "query": "virtual influencer"
     },
     {
       "feed": "bing:brand:2",
       "ok": true,
       "items": 3,
-      "ms": 252,
+      "ms": 211,
       "query": "brand loyalty program fans obsession customers"
     },
     {
       "feed": "bing:crossover",
       "ok": true,
       "items": 9,
-      "ms": 242,
+      "ms": 193,
       "query": "booktok"
     },
     {
       "feed": "bing:crossover:2",
       "ok": true,
       "items": 0,
-      "ms": 202,
+      "ms": 175,
       "query": "teacher students parasocial attachment school"
     },
     {
       "feed": "bing:contest",
       "ok": true,
       "items": 1,
-      "ms": 455,
+      "ms": 186,
       "query": "fandom backlash"
     },
     {
       "feed": "bing:contest:2",
       "ok": true,
       "items": 6,
-      "ms": 291,
+      "ms": 197,
       "query": "stan culture"
     },
     {
       "feed": "bing:grief",
       "ok": true,
-      "items": 5,
-      "ms": 233,
+      "items": 4,
+      "ms": 184,
       "query": "grief fans"
     },
     {
       "feed": "bing:grief:2",
       "ok": true,
       "items": 2,
-      "ms": 233,
+      "ms": 266,
       "query": "celebrity death fans"
     },
     {
       "feed": "bing:danger",
       "ok": true,
       "items": 10,
-      "ms": 307,
+      "ms": 301,
       "query": "sasaeng fans"
     },
     {
       "feed": "bing:danger:2",
       "ok": true,
       "items": 1,
-      "ms": 319,
+      "ms": 163,
       "query": "celebrity stalker"
     },
     {
       "feed": "parasocial-mag",
       "ok": true,
       "items": 10,
-      "ms": 203
+      "ms": 111
     },
     {
       "feed": "vitaminek",
@@ -208,52 +208,32 @@
   ],
   "rejected_sample": [
     {
-      "title": "Here's How 'American Idol' Fans Are Reacting to the Season 21 Premiere Date",
-      "why": "older than the recency gate"
+      "title": "Gladiators fans say same thing as 'hardest working' celebrity crowned champ",
+      "why": "A game-show recap and mild fan banter about a presenter's busy schedule, not a story of one-sided attachment."
     },
     {
-      "title": "IShowSpeed Surprises Fans By Speaking Indonesian Ahead Of His Return To Indonesia",
+      "title": "Dar-e-Nijaat Finale takes Bangladesh by Storm as Fans turn Dhaka Screenings into Grand Far",
       "why": "law out of range"
     },
     {
-      "title": "\"Bro Hit Us With 2008 Borat\"- TheBurntPeanut Promises To Donate All His 2027 Earnings, But",
-      "why": "law out of range"
-    },
-    {
-      "title": "“This stream gave me life”: Fans are praising underrated Twitch streamer ijustlovepuzzles ",
+      "title": "One Piece and Jujutsu Kaisen Artist Threatens to Quit Anime if Fans Keep Using AI to Anima",
       "why": "older than the recency gate"
     },
     {
-      "title": "Best Anime Main Characters of 2026: Screen Awards Nominees",
-      "why": "It is an awards listicle about anime character writing, not a story of one-sided attachment."
+      "title": "JYP Entertainment Turns 30: How Park Jin-young Took K-pop Global With Wonder Girls, TWICE ",
+      "why": "Company anniversary profile; fandom is background, not the story."
     },
     {
-      "title": "8 Most Unwatchable 2000s Anime That Aired on Cartoon Network",
-      "why": "Media listicle about unwatchable anime; no one-sided attachment story."
+      "title": "Kai Cenat’s Mom Must Beat an Elden Ring Boss to Free Him",
+      "why": "section out of range"
     },
     {
-      "title": "Arizona Sports 2026 awards: Hosts and fans vote for best players, moments of the year",
-      "why": "An awards recap with vote tallies, not a story about attachment"
+      "title": "PewDiePie Releases Free AI, Says OpenAI Keeps Banning Him",
+      "why": "A creator tool release and platform-ban story, not one-sided attachment"
     },
     {
-      "title": "2026 in sports included rain, speed and championships",
-      "why": "A local sports year-in-review roundup with no reader or fan attachment in it."
-    },
-    {
-      "title": "TikTok Transforms Publishing: BookTok's Influence At The L.A. Times Festival Of Books",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Eminem Details Addiction, Fatherhood and Impact of ‘Stan’ Culture in New Documentary: Reve",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "Eminem Doc Director Examines Rapper’s Impact on ‘Stan’ Culture, How He Avoided Casting ‘Ob",
-      "why": "older than the recency gate"
-    },
-    {
-      "title": "UAE Missile Alerts Hit Hours Before Ye’s Abu Dhabi Show",
-      "why": "Breaking missile-alert news around a concert, no attachment story"
+      "title": "Ye’s Sold-Out Abu Dhabi Show Called Off Hours Before Start",
+      "why": "Concert cancellation news, no attachment story"
     }
   ],
   "news_store_items": 600

@@ -797,5 +797,28 @@
     "score": 60.0,
     "independent_domains": 0,
     "why": "Section world, law 1. Shelf evidence: athp. 0 independent domain(s) this run."
+  },
+  {
+    "id": "d-10360ee0",
+    "state": "awaiting",
+    "headline": "10 canceled TV shows fans tried to save — and whether they succeeded",
+    "one_line": "Fans who make noise in public are the only reason some shows got an ending.",
+    "take": "I spent years watching people do this in public: hashtags, petitions, a rented banner over a studio in Santa Monica. What gets me is how ordinary it is — you love a thing, it's taken away, so you make yourself visible until someone with money answers. Brooklyn Nine-Nine came back in a day and others got nothing, which tells you the binding was never really about the show's fate; it was about refusing to be a quiet customer.",
+    "section": "character",
+    "law": 1,
+    "shelf": "athp",
+    "conf": 0.72,
+    "domain": "yahoo.com",
+    "feed": "Yahoo",
+    "source_title": "10 canceled TV shows fans tried to save — and whether they succeeded",
+    "publisher": "Yahoo",
+    "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/10-canceled-tv-shows-fans-133000973.html",
+    "at": "2027-01-02T05:30:00+00:00",
+    "fetched": true,
+    "source_excerpt": "10 canceled TV shows fans tried to save — and whether they succeeded Advertisement Advertisement Return to Homepage Entertainment: Downey Jr. on how 'Avengers' helped him heal 'McLovin' joins Hilary Duff's band on NYE 2027 Rose Parade New movies this weekend Best and worst movies of 2026 Taylor Swift TV surprise Kiefer Sutherland assault charges Alicia Keys to host Grammys Kids rate 'Harry Potter' Andy Cohen gets engaged Andy Samberg on 'Brooklyn Nine-Nine'; Charlie Cox on 'Daredevil'; Emily Bader on 'Lady Jane Grey' Credit: Eddy Chen/NBCU Photo Bank/NBCUniversal via Getty; Giovanni Rufino/MAR",
+    "created": "2027-01-02T16:07:58.002105+00:00",
+    "score": 60.0,
+    "independent_domains": 0,
+    "why": "Section character, law 1. Shelf evidence: athp. 0 independent domain(s) this run."
   }
 ]
