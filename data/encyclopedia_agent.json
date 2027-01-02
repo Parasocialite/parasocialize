@@ -1,0 +1,31 @@
+{
+ "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
+ "updated": "2027-01-02T14:28:43+00:00",
+ "cycle": 1,
+ "last_run": "2027-01-02T14:28:43+00:00",
+ "last_status": "skipped",
+ "last_reason": "no model key configured",
+ "last_build": null,
+ "daily": {
+  "date": "2027-01-02",
+  "drafted": 0,
+  "built": 0,
+  "reviewed": 0,
+  "attempts": 0
+ },
+ "counts": {
+  "drafted": 0,
+  "built": 0,
+  "rejected": 0,
+  "reviewed": 0,
+  "human_signed": 0
+ },
+ "attempted": [],
+ "history": [
+  {
+   "at": "2027-01-02T14:28:43+00:00",
+   "action": "legacy_migrated",
+   "count": 1
+  }
+ ]
+}

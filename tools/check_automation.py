@@ -154,6 +154,81 @@ def main() -> int:
         except Exception as ex:
             bad.append(f"research_queue.json could not be validated: {str(ex)[:120]}")
 
+    # Record agent queue: active drafts must be structurally valid; signed
+    # drafts must pass signed expand.validate; awaiting drafts must only pass
+    # the signed probe (they are honest unsigned work). Warnings never fail the
+    # build; malformed files do.
+    agent_state = load("encyclopedia_agent.json", {})
+    agent_queue = load("encyclopedia_queue.json", {})
+    try:
+        import expand
+        if agent_state and not isinstance(agent_state, dict):
+            bad.append("encyclopedia_agent.json is not an object")
+        if agent_queue and not isinstance(agent_queue, dict):
+            bad.append("encyclopedia_queue.json is not an object")
+        adrafts = agent_queue.get("drafts") if isinstance(agent_queue, dict) else []
+        if adrafts is None:
+            adrafts = []
+        if not isinstance(adrafts, list):
+            bad.append("encyclopedia_queue.json drafts must be a list")
+            adrafts = []
+        aids = [str(d.get("id")) for d in adrafts if isinstance(d, dict)]
+        if len(aids) != len(set(aids)):
+            bad.append("encyclopedia_queue.json has duplicate draft ids")
+        if agent_state:
+            aurg = agent_state.get("last_run")
+            if aurg:
+                try:
+                    import datetime as _dt
+                    _when = _dt.datetime.fromisoformat(str(aurg).replace("Z", "+00:00"))
+                    if _when.tzinfo is None:
+                        _when = _when.replace(tzinfo=_dt.timezone.utc)
+                    _age = (_dt.datetime.now(_dt.timezone.utc) - _when).days
+                    if _age > 3:
+                        warn.append(f"encyclopedia_agent.json last run was {_age} days ago")
+                except ValueError:
+                    bad.append("encyclopedia_agent.json last_run is not ISO time")
+        awaiting_ids, signed_ids = [], []
+        enc_doc = load("encyclopedia.json", {"entries": []})
+        tax_doc = load("taxonomy.json", {})
+        have = {e.get("id") for e in enc_doc.get("entries") or []}
+        for d in adrafts:
+            if not isinstance(d, dict):
+                bad.append("encyclopedia_queue.json draft is not an object")
+                continue
+            did = d.get("id")
+            status = d.get("status")
+            ent = d.get("entry")
+            if not did or not isinstance(ent, dict):
+                bad.append(f"encyclopedia_queue.json draft {did!r} has no id/entry")
+                continue
+            if did in have:
+                bad.append(f"encyclopedia_queue.json draft {did!r} is already in encyclopedia.json")
+            if status not in ("awaiting_signoff", "signed"):
+                bad.append(f"encyclopedia_queue.json draft {did!r} has unknown status {status!r}")
+                continue
+            if status == "signed":
+                if not ent.get("fits_verified"):
+                    bad.append(f"encyclopedia_queue.json signed draft {did!r} lacks fits_verified")
+                probs = expand.validate({"entries": [ent]}, enc_doc, tax_doc)
+                for p in probs:
+                    bad.append(f"encyclopedia_queue.json signed draft {did!r}: {p}")
+                signed_ids.append(did)
+            else:
+                probe = dict(ent, fits_verified=True)
+                probs = expand.validate({"entries": [probe]}, enc_doc, tax_doc)
+                for p in probs:
+                    bad.append(f"encyclopedia_queue.json awaiting draft {did!r}: {p}")
+                awaiting_ids.append(did)
+        if awaiting_ids:
+            warn.append(f"record agent queue has {len(awaiting_ids)} draft(s) awaiting sign-off: "
+                        f"{', '.join(awaiting_ids[:4])}")
+        if signed_ids:
+            warn.append(f"record agent queue has {len(signed_ids)} signed draft(s) ready to build: "
+                        f"{', '.join(signed_ids[:4])}")
+    except Exception as ex:
+        bad.append(f"encyclopedia_agent.json/encyclopedia_queue.json could not be validated: {str(ex)[:120]}")
+
     # Locator queue: agent proposals must point at a still-missing source record
     # and carry a DOI/Open Library URL; pending proposals are surfaced.
     lq = load("locator_queue.json", {})

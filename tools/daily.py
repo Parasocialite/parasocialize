@@ -220,6 +220,28 @@ def check() -> int:
         warn.append("the sweeper last ran "
                     f"{'never' if age is None else str(age) + ' days ago'}; "
                     "the material pipeline is asleep")
+    try:
+        _ag = json.loads((ROOT / "data" / "encyclopedia_agent.json")
+                         .read_text(encoding="utf-8"))
+        _last = _ag.get("last_run")
+        if not _last:
+            warn.append("the encyclopedia record agent has not recorded a run")
+        else:
+            _when = datetime.datetime.fromisoformat(
+                str(_last).replace("Z", "+00:00"))
+            if _when.tzinfo is None:
+                _when = _when.replace(tzinfo=datetime.timezone.utc)
+            _age_h = (datetime.datetime.now(datetime.timezone.utc)
+                      - _when).total_seconds() / 3600
+            if _age_h > 30:
+                warn.append("the encyclopedia record agent last ran "
+                            f"{_age_h:.0f}h ago")
+            _st = str(_ag.get("last_status") or "")
+            if _st in ("skipped", "failed"):
+                warn.append(f"the encyclopedia record agent last ended {_st}: "
+                            f"{_ag.get('last_reason') or ''}")
+    except (OSError, ValueError):
+        warn.append("the encyclopedia record agent state is missing or unreadable")
 
     for w in warn:
         print(f"  warn {w}")
@@ -266,9 +288,12 @@ def main() -> int:
     # The grounded daily brief reads the day's wire (after editor) and writes
     # data/brief_today.json; with no model key it records an honest skip.
     run("brief", ["daily_brief.py"])
-    # One researched candidate entry goes to data/research_queue.json; it
-    # never enters encyclopedia.json here. Promotion is the human expand.py step.
-    run("research", ["research_agent.py"])
+    # The record agent keeps the encyclopedia growing: it absorbs legacy
+    # research drafts, builds signed ones through expand.py, reviews new ones
+    # and tops up the queue from the planner's gaps. It never invents a source
+    # and lands entries verified:false / retrievable; the normal build below
+    # renders and deploys whatever it built.
+    run("record agent", ["encyclopedia_agent.py"])
     # Propose locators for sources with no URL from Crossref/Open Library
     # metadata. Writes data/locator_queue.json only; human accepts proposals.
     run("locators", ["locator_agent.py", "--limit", "30"])

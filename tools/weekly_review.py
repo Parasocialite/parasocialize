@@ -277,7 +277,18 @@ def collect_metrics(today, analytics=None):
     research = load(DATA / "research_queue.json", {})
     rent = research.get("entries") or []
     have = {e.get("id") for e in entries}
-    research_pending = sum(1 for e in rent if e.get("id") not in have)
+    research_legacy_pending = sum(1 for e in rent if e.get("id") not in have)
+    agent_state = load(DATA / "encyclopedia_agent.json", {})
+    pipeline = load(DATA / "encyclopedia_queue.json", {})
+    adrafts = [d for d in (pipeline.get("drafts") or []) if isinstance(d, dict)]
+    active_agent = [d for d in adrafts if d.get("id") not in have
+                    and d.get("status") in ("awaiting_signoff", "signed")]
+    awaiting_agent = sum(1 for d in active_agent if d.get("status") == "awaiting_signoff")
+    signed_agent = sum(1 for d in active_agent if d.get("status") == "signed")
+    research_pending = research_legacy_pending + len(active_agent)
+    research_topic = (agent_state.get("last_topic")
+                      or (active_agent[0].get("topic") if active_agent else "")
+                      or research.get("topic") or "")
     locator = load(DATA / "locator_queue.json", {})
     loc_acc = locator.get("accepted") or []
     loc_acc_week = sum(
@@ -320,9 +331,13 @@ def collect_metrics(today, analytics=None):
             "oldest_draft_age_days": max(q_ages) if q_ages else None,
         },
         "research": {
-            "status": research.get("status") or "",
-            "topic": research.get("topic") or "",
+            "status": agent_state.get("last_status") or research.get("status") or "",
+            "topic": research_topic,
             "pending_drafts": research_pending,
+            "awaiting_signoff": awaiting_agent,
+            "signed_ready": signed_agent,
+            "agent_last_run": agent_state.get("last_run") or "",
+            "agent_last_reason": agent_state.get("last_reason") or "",
         },
         "locator": {
             "accepted_total": len(loc_acc),
@@ -383,10 +398,20 @@ def make_recommendations(metrics, entries=None, cards=None):
             {"verified": e.get("verified"), "unverified": e.get("unverified")})
     r = metrics.get("research") or {}
     if r.get("pending_drafts"):
+        cmd = ("python tools/encyclopedia_agent.py --list"
+               if r.get("awaiting_signoff") else
+               "python tools/encyclopedia_agent.py --status")
         add(76, "research draft awaiting review",
-            f"A drafted entry ({r.get('topic') or 'topic'}) is waiting for a "
-            "person to read the shelf test and sign fits_verified.",
-            "python tools/expand.py --check data/research_queue.json",
+            f"{r.get('pending_drafts')} drafted entry/entries "
+            f"({r.get('topic') or 'topic'}) are waiting for review or "
+            "sign-off before they enter the record.",
+            cmd,
+            {"research": r})
+    if r.get("agent_last_run") and r.get("status") in ("skipped", "failed"):
+        add(79, "encyclopedia record agent needs attention",
+            f"The record agent last ended {r.get('status')}: "
+            f"{r.get('agent_last_reason') or 'no reason recorded'}.",
+            "python tools/encyclopedia_agent.py --status",
             {"research": r})
     q = metrics.get("queue") or {}
     if (q.get("awaiting") or 0) + (q.get("raw_awaiting_lens") or 0) > 0:

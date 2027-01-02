@@ -1,0 +1,81 @@
+{
+ "_note": "Active drafts for the encyclopedia record agent. `awaiting_signoff` waits for an editorial review or a person; `signed` has fits_verified true and will be built by the next cycle. Written by tools/encyclopedia_agent.py.",
+ "updated": "2027-01-02T14:28:43+00:00",
+ "drafts": [
+  {
+   "id": "lisztomania-film",
+   "topic": "Lisztomania (film)",
+   "wiki_title": "Lisztomania (film)",
+   "query": "",
+   "why": "A documented 1840s mass fan frenzy around Franz Liszt, useful as an early celebrity-parasocial case and for the thin stage/performance medium.",
+   "generated": "2026-12-21",
+   "generated_at": "2026-12-21T05:34:05.079772+00:00",
+   "origin": "legacy research_queue.json",
+   "status": "awaiting_signoff",
+   "entry": {
+    "id": "lisztomania-film",
+    "title": "The Composer as Pop Star: Lisztomania on Film",
+    "year": 1975,
+    "kind": "work",
+    "medium": [
+     "film"
+    ],
+    "provenance": "sourced",
+    "shelf": "historic-as-character",
+    "fits": "This entry satisfies the historic-as-character shelf because it treats the film as a posthumous role imposed on a real composer: the 1975 film depicts Franz Liszt as the first classical pop star and tells his life through surrealistic episodes blending fact, fantasy and anachronism, including a Superman comic and a Frankenstein-Hitler. It is not a neutral person entry, since the historical Liszt is encountered through a performed screen character played by Roger Daltrey. It is not a myth-figure entry, because Liszt was a historical person rather than a figure carried by retelling without a canonical version.",
+    "fits_verified": false,
+    "summary": "Lisztomania is a 1975 British surreal biographical musical comedy film written and directed by Ken Russell about Franz Liszt, with Roger Daltrey as Liszt and a screenplay derived in part from Marie d'Agoult's Nélida (1848). It frames the flamboyant composer as the first classical pop star, tying the film to the documented mass fan response named Lisztomania.",
+    "significance": "**Lisztomania is a 1975 British surreal biographical musical comedy that turns the 19th-century composer Franz Liszt into a celebrity spectacle.** Written and directed by Ken Russell, the film is about Franz Liszt and derives its screenplay in part from Nélida (1848), Marie d'Agoult's book about her affair with Liszt. It casts Roger Daltrey of the Who as Liszt and depicts the flamboyant composer as the first classical pop star. The film was released the same year as Tommy, which also starred Daltrey and was also directed by Russell, making the rock-star casting and the composer-biopic frame part of the same production moment.\n\n**The soundtrack and cameos make the pop-star framing explicit by importing rock musicians into Liszt's world.** Rick Wakeman of Yes composed the soundtrack, which included synthesiser arrangements of works by Liszt and Richard Wagner, and Wakeman also appears as Thor, the Nordic god of thunder. Daltrey and Russell wrote the lyrics, and Daltrey provided vocals; among the other rock celebrities, Ringo Starr appears as the Pope. The film was first to use the new Dolby Stereo sound system.\n\n**The historical Lisztomania behind the title was a documented mass fan response, not merely a plot device.** The term was coined by Heinrich Heine to describe the massive public response to Liszt's virtuosic piano performances, where there were allegedly screaming women and audiences sometimes limited to standing room only. The frenzy first occurred in Berlin in 1841, and Heine used the term in a feuilleton written on 25 April 1844 discussing the 1844 Parisian concert season. Liszt arrived in Berlin around 25 December 1841, played his first recital there on 27 December 1841 at the Sing-Akademie zu Berlin, and the response later swept generally across all of Europe after 1842.\n\n**The documented fan behavior gives the one-sided attachment its concrete detail.** Admirers of Liszt would swarm over him and fight over his handkerchiefs and gloves; fans wore his portrait on brooches and cameos, women tried to get locks of his hair, and when he broke a piano string admirers tried to obtain it to make a bracelet. Some female admirers carried glass phials into which they poured his coffee dregs. One report describes a lady-in-waiting picking up a discarded cigar stump, having it encased in a locket surrounded with the monogram \"F.L.\" in diamonds, and going about her courtly duties unaware of the sickly odour it gave forth.\n\n**Heine's account and later commentary show that the term carried a medical charge in the 1840s.** Heine wrote that the acclaim was \"A veritable insanity, one unheard of in the annals of furore!\" Musicologist Dana Gooley argues that Heine's use of \"Lisztomania\" was not the same as \"Beatlemania\" for The Beatles, because \"mania\" was a much stronger term in the 1840s; Lisztomania was considered by some a genuine contagious medical condition and critics recommended measures to immunize the public. A Munich paper in 1843 called Liszt fever a contagion that breaks out in every city the artist visits, while suggesting it appeared only sporadically there.\n\n**The film's plot reproduces the hysterical audience response while mixing it with fantasy and anachronism.** At a concert, the crowd, consisting largely of young screaming girls, goes wild at Liszt's performance and storms the stage; Wagner is put off by Liszt's crowd-pleasing showmanship, which includes adding the melody of Chopsticks to his Rienzi variation. The film tells Liszt's life through surrealistic episodes blending fact, fantasy and anachronistic elements, including a Superman comic left by Wagner, a secret Nazi ritual, a Frankenstein-Hitler, and a spaceship. In this way the film dramatizes the same mass response that the historical record describes, while keeping the one-sided fan attachment visible as a spectacle rather than a private relationship.",
+    "sources": [
+     {
+      "citation": "Wikipedia. 'Lisztomania (film)'.",
+      "claim": "Lisztomania is a 1975 British surreal biographical musical comedy film written and directed by Ken Russell about Franz Liszt, with Roger Daltrey as Liszt and a screenplay derived in part from Marie d'Agoult's Nélida (1848).",
+      "status": "retrievable",
+      "url": "https://en.wikipedia.org/wiki/Lisztomania_(film)"
+     },
+     {
+      "citation": "Wikipedia. 'Lisztomania'.",
+      "claim": "Lisztomania was the intense fan frenzy directed toward Franz Liszt during his performances; it first occurred in Berlin in 1841, and Heinrich Heine coined the term in a feuilleton on 25 April 1844.",
+      "status": "retrievable",
+      "url": "https://en.wikipedia.org/wiki/Lisztomania"
+     }
+    ],
+    "relations": [
+     {
+      "type": "depicts",
+      "to": "lisztomania"
+     },
+     {
+      "type": "related",
+      "to": "beatlesmania"
+     }
+    ]
+   },
+   "sources_fetched": [
+    {
+     "id": 1,
+     "title": "Lisztomania (film)",
+     "url": "https://en.wikipedia.org/wiki/Lisztomania_(film)",
+     "chars": 12703
+    },
+    {
+     "id": 2,
+     "title": "Lisztomania",
+     "url": "https://en.wikipedia.org/wiki/Lisztomania",
+     "chars": 9502
+    }
+   ],
+   "evidence": [
+    {
+     "source": 1,
+     "quote": "Lisztomania is a 1975 British surreal biographical musical comedy film written and directed by Ken Russell about the 19th-century composer Franz Liszt."
+    },
+    {
+     "source": 2,
+     "quote": "Lisztomania or Liszt fever was the intense fan frenzy directed toward Hungarian composer Franz Liszt during his performances."
+    }
+   ],
+   "review": null
+  }
+ ]
+}
