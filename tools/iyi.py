@@ -37,8 +37,8 @@ AND FOUR BEHAVIOURS, keyed to the scene, which is what gives it an arc:
 
     hook     alert    pupils wide, bloom up, leaning in
     beats    idle     the default loop
-    pivot    react    a wink. this is the turn in the argument, and a wink is
-                      the closest a face with no mouth gets to saying "got it"
+    pivot    react    a wink. this is the turn in the argument, and the
+                      closest a small face gets to saying "got it"
     why      reflect  still, square to camera, one slow deliberate blink
 
 The pivot is the reason this module exists. A retention reset at the midpoint

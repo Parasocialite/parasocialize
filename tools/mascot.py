@@ -5,11 +5,11 @@ mascot.py - iYi.
 An eight lying on its side. Which is also infinity. Which is also two eyes.
 
 THE CHARACTER
-Two filled tangent lobes, overlapping in the middle, with a large warm pupil in
-each. That is the whole thing: no head, no limbs, no mouth on the default. The
-brief was a pair of cartoon eyes connected like a sideways eight, and every
-extra part has been tried and removed - limbs turn a face into a creature, and
-at 3cm on a shirt a creature is a mascot while a face is a logo.
+Two filled tangent lobes, overlapping in the middle, with a warm pupil in each
+and a small smile below. That is the whole thing: no head, no limbs. The brief
+was a pair of cartoon eyes connected like a sideways eight; the smile was added
+after reader feedback that the eyes alone read as a watcher rather than as a
+friendly clerk.
 
 WHY FILLED, NOT OUTLINED
 An outlined ring is a lens. A filled shape is an eye. This was the exact reason
@@ -52,6 +52,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # what makes the rig above animatable without touching coordinates.
 R = 25
 CY = 42
+MIDX = (40 + 84) / 2
 # Lobe centres. They used to sit 34 apart, which overlapped them by 18 units and
 # read as one wide blob with two eyes in it. That cost both readings at once: it
 # was not cute, because a fused pair of eyes is not a face, and it was not two
@@ -83,20 +84,14 @@ LX, RX = 40, 84
 # Sclera. Cool and luminous, not warm and fleshy. #ffffff at the light, falling
 # to a soft blue-grey at the shadowed edge - the same three-stop construction as
 # before, but on the other side of neutral, so it reads as wet and lit.
-SCLERA = ("#ffffff", "#dbe3ee")
+SCLERA = ("#ffffff", "#e4ebf4")
 # The dark rim of the eye. Every drawn eye has one and no lump of flesh does.
-# Cool near-black rather than warm brown, so the ring belongs to the eye.
-LIMBUS = "#141a24"
-# Iris. The warm accent, relocated. An amber ring around the pupil is where a
-# warm colour reads as somebody being there; the same warm on the sclera reads
-# as a body.
-# Amber, but a dark amber. The first attempt was #e08b1e / #8a4409, and the
-# size ladder showed what that costs: the iris is only IRIS_RIM units wide, so
-# a bright warm ring at 16px is four saturated pixels and the eye reads as
-# brown all over - the old warm problem returning one layer down. Deepened so
-# the warm survives as a ring at every size the site uses, and still reads as
-# iris rather than as pupil. Verified at 16/24/34/48/96px.
-IRIS = ("#d9a441", "#8a5a12")
+# Softer navy instead of near-black, and a thinner stroke: the ring still says
+# "eye" without turning the whole face into a hard stare.
+LIMBUS = "#2b3852"
+# Iris. A brighter honey ring around the pupil so the eyes read as warm and
+# curious rather than as dark voids. Deepened just enough to survive at 16px.
+IRIS = ("#f5c45c", "#b97f24")
 # How wide the iris ring is, in units. Constant rather than proportional, so a
 # bigger pupil eats the white instead of swallowing its own iris.
 IRIS_RIM = 3.2
@@ -112,7 +107,12 @@ PUPIL_R = 17.5
 # Base eyelid. Every eye has an upper lid; without one a circle is just a circle.
 LID_BASE = 4.4
 ACCENT = "#e0533f"
-INK = "#231009"
+INK = "#2b2433"
+# The mouth is a small warm line below the eyes. Two floating eyes on a dark
+# page read as a watcher; a smile makes the same two eyes read as a friendly
+# clerk. The colour is light enough to carry on the site's dark ground and warm
+# enough to match the brand without becoming a second hot accent.
+MOUTH = "#ffc38f"
 # The pupil is large on purpose. It used to be 12 against a 26 lobe, which left
 # a thick ring of body colour around it and read as clip-art. Cute eyes are
 # mostly pupil; the body is a rim, not a field. 17.5 against a 25 lobe fills it
@@ -155,17 +155,15 @@ def iris_grad(gid):
 
 
 def bloom_grad(gid):
-    """The halo, warmed.
+    """The halo, softened to warm lamp light instead of a red glow behind eyes.
 
-    It was near-white at .85, which over a dark ground read as a grey smudge
-    behind the head rather than as light coming off it. Warm and a little
-    weaker: the halo should suggest the body is giving off light, not that
-    something pale is sitting behind it.
+    A hot orange halo on a dark background read as something glowing in a
+    doorway. A pale gold halo makes the same head feel lit from the front.
     """
     return (f'<radialGradient id="{gid}" cx=".5" cy=".5" r=".5">'
-            f'<stop offset="0" stop-color="#ff8f5e" stop-opacity=".42"/>'
-            f'<stop offset=".55" stop-color="#ff5a1f" stop-opacity=".14"/>'
-            f'<stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/>'
+            f'<stop offset="0" stop-color="#ffd694" stop-opacity=".34"/>'
+            f'<stop offset=".55" stop-color="#ff9a5c" stop-opacity=".12"/>'
+            f'<stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/>'
             f'</radialGradient>')
 
 
@@ -210,7 +208,7 @@ GAZE_CSS = """@keyframes iyi-look{0%,18%{transform:translate(0,0)}
 BLINK_CSS = """@keyframes iyi-breathe{0%,100%{transform:scale(1)}
  50%{transform:scale(1.035)}}
 @keyframes iyi-blink{0%,90%,100%{transform:scaleY(1)}93%{transform:scaleY(.08)}}
-@keyframes iyi-bloom-pulse{0%,100%{opacity:.26}50%{opacity:.42}}
+@keyframes iyi-bloom-pulse{0%,100%{opacity:.18}50%{opacity:.30}}
 .iyi{animation:iyi-breathe 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-pupil{animation:iyi-blink 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-gaze{animation:iyi-look 15s ease-in-out infinite;animation-delay:var(--d,0s)}
@@ -219,6 +217,32 @@ BLINK_CSS = """@keyframes iyi-breathe{0%,100%{transform:scale(1)}
  .iyi,.iyi-pupil,.iyi-gaze,.iyi-bloom{animation:none}}"""
 
 MASCOT_CSS = RIG_CSS + "\n" + GAZE_CSS + "\n" + BLINK_CSS
+
+
+def mouth_svg(kind, ink=None, flat=False):
+    """A small warm smile below the eyes, shaped by mood.
+
+    The eyes alone read as a watcher on a dark page. A mouth turns the same
+    two lobes into a face that is addressing the reader - which is the job:
+    iYi is a clerk welcoming somebody in, not a camera.
+    """
+    stroke = (ink or INK) if flat else MOUTH
+    common = (f'stroke="{stroke}" stroke-width="5.2" stroke-linecap="round" '
+              f'fill="none"')
+    if kind == "frown":
+        return f'<path class="iyi-mouth" d="M51 89 Q62 79 73 89" {common}/>'
+    if kind == "flat":
+        return (f'<path class="iyi-mouth" d="M54 83 L70 83" '
+                f'stroke="{stroke}" stroke-width="4.6" stroke-linecap="round" '
+                f'fill="none" opacity=".8"/>')
+    if kind == "tiny":
+        return f'<path class="iyi-mouth" d="M55 82 Q62 88 69 82" {common}/>'
+    if kind == "o":
+        return (f'<ellipse class="iyi-mouth" cx="62" cy="84" rx="5.6" ry="7.4" '
+                f'stroke="{stroke}" stroke-width="4.4" fill="none"/>')
+    if kind == "grin":
+        return f'<path class="iyi-mouth" d="M48 76 Q62 94 76 76" {common}/>'
+    return f'<path class="iyi-mouth" d="M49 78 Q62 91 75 78" {common}/>'
 
 
 def star_d(cx, cy, r, waist=0.3):
@@ -333,8 +357,15 @@ def heart_d(cx, cy, s):
 
 
 # mood table. the whole expression vocabulary is lid depth, pupil offset, pupil
-# size, catchlight strength, and whether a pupil is a heart. every one of them is
-# a transform on a named group, which is why the rig animates without keyframes.
+# size, catchlight strength, mouth shape and whether a pupil is a heart. every
+# one of them is a transform on a named group, which is why the rig animates
+# without keyframes.
+#
+# A FRIENDLIER FACE. The eyes alone were doing all the work, so the default
+# read as a pair of watching eyes. A small warm smile gives the face a job
+# (greeting the reader), smaller pupils leave more white and iris visible, and
+# softer navy rims + a pale gold halo pull the whole character away from the
+# red-eyed stare it had before. The two sides remain unequal on purpose.
 #
 # WHO IYI IS. iYi is the conduit: the middle term in a connection that is not
 # reciprocated. Not the reader and not the idol - the channel between them. The
@@ -364,27 +395,28 @@ def heart_d(cx, cy, s):
 # wearing hearts by default stops reading as a mascot and starts reading as a
 # sticker, and it spends the one expression that carries meaning.
 MOODS = {
-    "watch":  dict(lid=(0.0, 3.5), pr=(12.5, 10.5), spark=(1.0, 0.62),
-                   pupils=((0, 1.5), (3, 3.5)),
+    "watch":  dict(lid=(0.0, 2.2), pr=(10.8, 9.4), spark=(1.0, 0.78),
+                   pupils=((0, 1.0), (1.6, 1.2)), mouth="smile",
                    note="the default. the two sides, unequal. one of them is you."),
-    "hollow": dict(lid=(15, 19), pupils=((0, 5), (3, 7)), pr=(9.5, 8), spark=(0.55, 0.0),
+    "hollow": dict(lid=(11, 14), pupils=((0, 4), (1.5, 4.5)), pr=(8.8, 7.8),
+                   spark=(0.65, 0.12), mouth="flat",
                    note="nobody is home. the joke of the whole site."),
-    "wink":   dict(lid=0.0, pupils=((0, 2), (3, 3)), pr=(12, 10),
-                   spark=(1.0, 0.55), shut="r",
-                   note="pull quotes."),
-    "sad":    dict(lid=(13, 17), pupils=((0, 4), (2, 6)), pr=(11, 9), spark=(0.85, 0.28),
+    "wink":   dict(lid=0.0, pupils=((0, 1.0), (1.5, 1.2)), pr=(10.8, 9.2),
+                   spark=(1.0, 0.72), shut="r", mouth="smile",
+                   note="showing off."),
+    "sad":    dict(lid=(9, 12), pupils=((0, 3.0), (1.5, 3.4)), pr=(9.8, 8.6),
+                   spark=(0.9, 0.5), mouth="frown",
                    note="grief. the obituary cards."),
-    "panic":  dict(lid=5,    pupils=((0, -4), (2, -5)), pr=(9, 7.5), spark=(1.0, 0.4),
-                   note="the sweep is late and the clock is red."),
-    "love":   dict(lid=0.0,  hearts=True, note="the club. ONLY for a romantic beat."),
-    "clerk":  dict(lid=4,    pupils=((0, 2), (2, 3)), pr=(12, 10), spark=(1.0, 0.5),
+    "panic":  dict(lid=4, pupils=((0, -2.2), (1.2, -2.2)), pr=(8.6, 7.6),
+                   spark=(1.0, 0.6), mouth="o",
+                   note="alarmed. the clock is red."),
+    "love":   dict(lid=0.0, hearts=True, mouth="grin",
+                   note="the club. ONLY for a romantic beat."),
+    "clerk":  dict(lid=2.6, pupils=((0, 1.2), (1.4, 1.4)), pr=(10.8, 9.4),
+                   spark=(1.0, 0.72), mouth="smile",
                    note="behind the counter. Enan's own tell."),
-    # "asleep" is eyes-closed, and the note has to be true as well as funny. It
-    # used to read "sweeping hourly, seven past" - a claim about the sweeper,
-    # rendered in the mood grid on a page whose footer says the site does not
-    # pretend about freshness, when the sweeper has never run once. The honest
-    # version is also the better joke: it is asleep because nothing is sweeping.
-    "asleep": dict(shut=True, note="asleep at the counter. the sweep has not run."),
+    "asleep": dict(shut=True, mouth="tiny",
+                   note="asleep at the counter. the sweep has not run."),
 }
 
 
@@ -459,8 +491,8 @@ def eyes_mkup(body, ink, clip_l, clip_r, m, pr_default=PUPIL_R, flat=False,
     lobe = (f'<g class="iyi-lobe"{lobe_mask}>'
             f'<circle cx="{{c}}" cy="{CY}" r="{R}" fill="{{body}}"/>'
             + ("" if flat else
-               f'<circle cx="{{c}}" cy="{CY}" r="{R - 1.5}" fill="none" '
-               f'stroke="{LIMBUS}" stroke-width="3" stroke-opacity=".92"/>')
+               f'<circle cx="{{c}}" cy="{CY}" r="{R - 1.4}" fill="none" '
+               f'stroke="{LIMBUS}" stroke-width="2.4" stroke-opacity=".76"/>')
             + '</g>')
     o = [lobe.format(c=LX, body=body), lobe.format(c=RX, body=body)]
     k = []
@@ -477,7 +509,7 @@ def eyes_mkup(body, ink, clip_l, clip_r, m, pr_default=PUPIL_R, flat=False,
     if not flat:
         for c, cp in ((LX, clip_l), (RX, clip_r)):
             o.append(f'<g class="iyi-lid"><g clip-path="url(#{cp})">'
-                     f'<path d="{lid_arc(c)}" stroke="{ink}" stroke-width="3" '
+                     f'<path d="{lid_arc(c)}" stroke="{ink}" stroke-width="2.5" '
                      f'stroke-linecap="round" fill="none"/></g></g>')
         for i, (c, cp) in enumerate(((LX, clip_l), (RX, clip_r))):
             d = per_num(m.get("lid"), i, 0)
@@ -582,9 +614,10 @@ def build(mood="watch", flat=None, ink=INK, grad=True):
 
     o.append('<g class="iyi">')
     if not flat:
-        o.append(f'<circle class="iyi-bloom" cx="{LX+6}" cy="{CY+4}" r="{R+9}" '
+        o.append(f'<circle class="iyi-bloom" cx="{MIDX}" cy="{CY+2}" r="{R+18}" '
                  f'fill="url(#{gid}h)"/>')
     o.append(eyes)
+    o.append(mouth_svg(m.get("mouth", "smile"), ink, flat=flat))
     o.append('</g>')
     return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 118" '
             'width="118" height="118" role="img" aria-label="iYi">'
@@ -611,7 +644,7 @@ def inline(mood="watch", size=34, cls="", ink=INK, grad=True):
     d = (zlib.crc32(gid.encode()) % 1700) / 1000
     cl, cr = gid + "l", gid + "r"
     eyes, _ = eyes_mkup(f"url(#{gid})" if grad else SCLERA[0], ink, cl, cr, m,
-                        pr_default=13,
+                        pr_default=10.8,
                         iris=(f"url(#{gid}i)" if grad else IRIS[0]))
 
     o = [f'<defs>{bloom_grad(gid + "h")}'
@@ -621,9 +654,10 @@ def inline(mood="watch", size=34, cls="", ink=INK, grad=True):
          f'<clipPath id="{cr}"><circle cx="{RX}" cy="{CY}" r="{R}"/></clipPath>'
          f'</defs>',
          f'<g class="iyi" style="--d:{d:.2f}s">',
-         f'<circle class="iyi-bloom" cx="{LX+6}" cy="{CY+4}" r="{R+9}" '
+         f'<circle class="iyi-bloom" cx="{MIDX}" cy="{CY+2}" r="{R+18}" '
          f'fill="url(#{gid}h)"/>',
          eyes,
+         mouth_svg(m.get("mouth", "smile"), ink, flat=False),
          '</g>']
 
     return (f'<svg class="mascot {cls}" viewBox="0 0 118 118" width="{size}" height="{size}" '

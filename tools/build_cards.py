@@ -158,6 +158,7 @@ FOOT = """<footer class="footer"><div class="foot-grid">
       <a href="{root}tip/index.html">Contact</a>
       <a href="{root}top8/archive/index.html">Archive</a>
       <a href="{root}commons/index.html">Commons</a>
+      <a href="{root}clerk/index.html">The clerk</a>
       <a href="{root}ledger/index.html">Ledger</a>
       <a href="{root}clips/index.html">Clips</a>
       <a href="{root}series/index.html">Series</a>
@@ -1541,6 +1542,44 @@ SECTION_MOOD = {
     "danger": "panic",
 }
 
+# What each face means, in plain words. Section and way pages print this beside
+# the clerk so a reader never has to guess why the mascot is staring at them.
+MOOD_LABEL = {
+    "watch": "paying attention",
+    "hollow": "nobody home",
+    "wink": "showing off",
+    "sad": "a little sad",
+    "panic": "alarmed",
+    "love": "affectionate",
+    "clerk": "behind the counter",
+    "asleep": "asleep",
+}
+
+MOOD_NOTE = {
+    "watch": "paying attention - the default, and most ways",
+    "hollow": "nobody home - characters, worlds, crossovers",
+    "wink": "showing off - idols and pull quotes",
+    "sad": "a little sad - grief",
+    "panic": "alarmed - danger and contests",
+    "clerk": "behind the counter - brands, institutions and the front desk",
+    "asleep": "asleep - the counter is quiet",
+    "love": "affectionate - kept for a romantic beat, never the default",
+}
+
+
+def iyi_react(mood, r):
+    """The clerk's reaction on a section or way page: a face, a name and a
+    mood in words. Without the label the eyes read as unexplained watchers."""
+    mood = mood if mood in MOOD_LABEL else "watch"
+    return (
+        f'<div class="sec-head-iyi">'
+        f'<a class="iyi-card" href="{r}clerk/index.html" '
+        f'title="Meet iYi, the clerk of the record">'
+        f'<span class="iyi-card-face">{mascot(88, "", mood=mood)}</span>'
+        f'<span class="iyi-card-k">iYi &middot; the clerk</span>'
+        f'<span class="iyi-card-m">{esc(MOOD_LABEL[mood])}</span>'
+        f'</a></div>')
+
 
 def build_section(a, data, manifest=None):
     r = root(2)
@@ -1584,7 +1623,7 @@ def build_section(a, data, manifest=None):
       <h1 style="color:{esc(col)}">{esc(a['sign'])}</h1>
       <p class="sec-lede">{esc(a['blurb'])} <em style="color:var(--dim)">{esc(a['note'])}</em></p>
     </div>
-    <div class="sec-head-iyi" title="iYi, in the expression this section is about">{mascot(104, "", SECTION_MOOD.get(a['id'], 'watch'))}</div>
+    {iyi_react(SECTION_MOOD.get(a['id'], 'watch'), r)}
   </div>
 
   {fig(manifest, f"aisle-{esc(a['id'])}", 2, "sec-mast")}
@@ -1920,7 +1959,7 @@ def build_way(a, tax, enc, data, manifest=None):
       <h1 style="color:{esc(col)}">{esc(a['sign'])}</h1>
       <p class="sec-lede">{esc(a['blurb'])} <em style="color:var(--dim)">{esc(a['note'])}</em></p>
     </div>
-    <div class="sec-head-iyi" title="iYi, in the expression this way is about">{mascot(104, "", WAY_MOOD.get(a['id'], 'watch'))}</div>
+    {iyi_react(WAY_MOOD.get(a['id'], 'watch'), r)}
   </div>
 
   <p class="countline"><a href="{r}taxonomy/index.html#tx-{esc(a['id'])}">The definition, the test and the boundary →</a></p>
@@ -3043,6 +3082,144 @@ def build_today(data, manifest):
 </body></html>"""
 
 
+CLERK_DOORS = [
+    ("encyclopedia/parasocial-interaction.html",
+     "What does &ldquo;parasocial&rdquo; mean?",
+     "The word, where it came from, and how the record uses it."),
+    ("today/index.html",
+     "Show me today&rsquo;s record",
+     "The day&rsquo;s brief, file, figure, Top 8 and picks in one place."),
+    ("quiz/index.html",
+     "Take the 8-question quiz",
+     "Eight questions; it ends on a person from the record."),
+    ("commons/index.html",
+     "Ask the clerk a question",
+     "Questions about a term, shelf or date go to the Commons."),
+]
+
+
+def clerk_counter(ed):
+    """The front-page clerk's counter: a friendly hello, a clear job and four
+    useful doors. Kept as one component so the front page and /clerk/ never
+    disagree about what the clerk is for."""
+    doors = "".join(
+        f'<a class="clerk-door" href="{href}"><b>{title}</b>'
+        f'<span>{desc}</span></a>'
+        for href, title, desc in CLERK_DOORS)
+    return f"""<section class="section clerk-note-sec" id="clerk">
+  <div class="clerk-note">
+    <div class="clerk-note-head">
+      <div class="clerk-note-face" role="img" aria-label="iYi, the clerk">{mascot(96, "", mood="clerk")}</div>
+      <div class="clerk-note-copy">
+        <p class="clerk-note-kick">iYi &middot; the clerk</p>
+        <h2 class="clerk-note-title">Need a way in? Ask the clerk.</h2>
+        <p class="clerk-note-line">{ed.get("clerk_line")}</p>
+      </div>
+      <a class="clerk-note-more" href="clerk/index.html">Open the counter &rarr;</a>
+    </div>
+    <nav class="clerk-doors" aria-label="Ask the clerk for a place to start">{doors}</nav>
+    <p class="clerk-note-small">iYi is a drawing, not a chatbot. No account, no tracking, no memory of you &mdash; just the record and a way in. <a href="ledger/index.html">The standard &rarr;</a></p>
+  </div>
+</section>"""
+
+
+def build_clerk(data, enc):
+    """The clerk's counter: what iYi is for, what it is not, and eight useful
+    ways into the record. A guide page with a job, not a mascot gallery."""
+    r = root(1)
+    n_ent = len(enc.get("entries") or [])
+    n_story = len(data.get("cards") or [])
+    doors = [
+        ("encyclopedia/parasocial-interaction.html",
+         "What does &ldquo;parasocial&rdquo; mean?",
+         "Start with the word itself and the 1956 television research it came from."),
+        ("today/index.html",
+         "Show me today&rsquo;s record",
+         "The daily brief, today&rsquo;s file, the figure, the Top 8 and one pick per way."),
+        ("encyclopedia/index.html",
+         f"Find a person, work or idea",
+         f"Search all {n_ent} encyclopedia entries by name, medium, era or shelf."),
+        ("sections/index.html",
+         "Start with a story",
+         f"Browse the {n_story} signed stories by section, newest first."),
+        ("quiz/index.html",
+         "Take the 8-question quiz",
+         "Eight questions about one-sided ties; the result is a person from the record."),
+        ("atlas/index.html",
+         "See how entries connect",
+         "An era-by-medium atlas, plus a graph of neighbours for every entry."),
+        ("taxonomy/index.html",
+         "Learn the eight ways",
+         "The classification: who or what is on the other end, with the test for each shelf."),
+        ("commons/index.html",
+         "Ask a question",
+         "Questions about a term, shelf or date go to the Commons, where a person answers."),
+    ]
+    grid = "".join(
+        f'<a class="clerk-door" href="{r}{href}"><b>{title}</b>'
+        f'<span>{desc}</span></a>'
+        for href, title, desc in doors)
+    moods = "".join(
+        f'<li><span class="clerk-mood-face">{mascot(64, "", mood=m)}</span>'
+        f'<span class="clerk-mood-txt"><b>{m}</b><span>{esc(MOOD_NOTE[m])}</span></span></li>'
+        for m in ("clerk", "watch", "wink", "hollow", "sad", "panic", "asleep", "love"))
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The clerk&rsquo;s counter - Parasocialize</title>
+<meta name="description" content="iYi is the clerk of Parasocialize: what the record is for, where to start, and what the clerk does and does not do.">
+{HEAD.format(site=SITE, path="/clerk/", otype="website",
+             title="The clerk's counter - Parasocialize",
+             desc="iYi is the clerk of Parasocialize: what the record is for, where to start, and what the clerk does and does not do.",
+             root=r)}
+</head>
+<body>
+<a class="skip" href="#doors">Skip to the doors</a>
+<div class="grain" aria-hidden="true"></div>
+{NAV.format(root=r, total=len(data["cards"]), mk=wordmark("nav"))}
+<main class="section clerk-page">
+  <div class="clerk-hero">
+    <div class="clerk-hero-copy">
+      <p class="kicker clerk-kicker">iYi &middot; the clerk of the record</p>
+      <h1>I keep the record.<br>You pick a door.</h1>
+      <p class="sec-lede">iYi is the clerk of Parasocialize: a drawing with a job, not a chatbot. This is a cited encyclopedia of one-sided attachment &mdash; the ties people form with performers, characters, systems, teams, gods and institutions that cannot answer back.</p>
+      <p class="sec-lede">The record holds {n_ent} encyclopedia entries and {n_story} signed stories. The clerk keeps the shelves, points to the sources, and helps you find the part you came for. No account, no cookies, no memory of you: the page is the same for every reader.</p>
+      <p class="clerk-hero-cta"><a class="btn btn-solid" href="#doors">Ask for a way in</a> <a class="btn btn-ghost" href="{r}ledger/index.html">How the record works</a></p>
+    </div>
+    <div class="clerk-hero-face">
+      {mascot(210, "", mood="clerk")}
+      <p class="clerk-hero-tag"><b>iYi</b> &middot; the clerk &middot; on duty</p>
+    </div>
+  </div>
+
+  <section id="doors">
+    <p class="kicker">Ask the clerk</p>
+    <h2 class="clerk-h2">What are you here for?</h2>
+    <div class="clerk-grid">{grid}</div>
+  </section>
+
+  <section class="clerk-how" id="how-it-works">
+    <p class="kicker">How the record works</p>
+    <h2 class="clerk-h2">Three things to know before you read.</h2>
+    <div class="clerk-rules">
+      <article><span class="clerk-num">01</span><h3>Every claim carries a source.</h3><p>Each entry lists where its claims came from. If a source has not been opened, or a record has no locator, the page says so instead of pretending otherwise. <a href="{r}ledger/index.html">Read the standard &rarr;</a></p></article>
+      <article><span class="clerk-num">02</span><h3>Every tie sits on a shelf.</h3><p>The classification names who or what is on the other end &mdash; persona, character, companion, divine, institution, cosmology, officer or predator &mdash; and each shelf has a test and a boundary. <a href="{r}taxonomy/index.html">Open the taxonomy &rarr;</a></p></article>
+      <article><span class="clerk-num">03</span><h3>Nothing here remembers you.</h3><p>No account, no cookies, no profile, no feed. The pages render the same for every reader, and the record only changes when a person signs a new card or checks a source. <a href="{r}commons/index.html">Questions go to the Commons &rarr;</a></p></article>
+    </div>
+  </section>
+
+  <section class="clerk-moods" id="face">
+    <p class="kicker">Why the face changes</p>
+    <h2 class="clerk-h2">iYi reacts to the shelf you are on.</h2>
+    <p class="sec-lede">The mark is two eyes on their side: a sideways eight, for infinity, with one side smaller and dimmer because a parasocial bond is not symmetrical. On sections and ways pages the clerk wears the expression the subject calls for &mdash; and the caption tells you what it means.</p>
+    <ul class="clerk-mood-list">{moods}</ul>
+    <p class="clerk-note-small">This is a drawing, not a camera. iYi has no feed, no cookies and no way to watch you. <a href="{r}credits/index.html">About the project &rarr;</a></p>
+  </section>
+</main>
+{FOOT.format(root=r, sweep=MESSY, motto='THE CLERK POINTS.<br>THE RECORD ANSWERS.')}
+</body></html>"""
+
+
 def build_front(data, feat=None, manifest=None, hist=None):
     sections, laws, shelf, cards = data["sections"], data["laws"], data["shelf"], data["cards"]
     feat = feat or {"lists": [], "moments": [], "figures": []}
@@ -3495,16 +3672,7 @@ def build_front(data, feat=None, manifest=None, hist=None):
   <div class="fdoors">{''.join(fcards)}</div>
 </section>"""}
 
-<section class="section clerk-note-sec">
-  <div class="clerk-note">
-    <div class="clerk-note-face" role="img" aria-label="iYi, the Parasocialize clerk">{mascot(52, "", mood="clerk")}</div>
-    <div class="clerk-note-copy">
-      <p class="clerk-note-kick">The clerk</p>
-      <p class="clerk-note-line">{ed.get("clerk_line")}</p>
-    </div>
-    <a class="clerk-note-more" href="ledger/index.html">The standard &rarr;</a>
-  </div>
-</section>
+{clerk_counter(ed)}
 
 </main>
 {FOOT.format(root="", sweep=MESSY, motto='BE KIND. REWIND.<br>THERE IS NO RETURN PATH HERE.')}
@@ -3627,10 +3795,9 @@ def front_copy_edition():
         return {"kicker": "iYi &middot; behind the counter",
 "line": ("Keeping you comfortably connected to the worldwide "
                          "one-sided web."),
-                 "clerk_line": ("<b>I keep the record.</b> Every claim here "
-                               "carries its source, and the ones nobody has "
-                               "opened say so. I do not remember you, and "
-                               "nothing here pretends to."),
+                 "clerk_line": ("<b>I keep the record and point the way in.</b> "
+                                "No account, no tracking, no memory of you - "
+                                "just sources, shelves and a few good doors."),
                  "door_stories": ("One a day, each one signed by a person. "
                                   "{total} so far."),
                  "door_encyclopedia": "{nent} entries, every claim cited."}
@@ -8446,6 +8613,7 @@ def build_sitemap(data, lastmods=None, brief_days=None, hub_slugs=None):
     urls.append((f"{SITE}/series/", "0.5", "monthly"))
     urls.append((f"{SITE}/literature/", "0.5", "monthly"))
     urls.append((f"{SITE}/commons/", "0.7", "daily"))
+    urls.append((f"{SITE}/clerk/", "0.8", "monthly"))
     urls.append((f"{SITE}/today/", "0.9", "daily"))
     urls.append((f"{SITE}/brief/", "0.8", "daily"))
     for _d in disc.ok_brief_days(brief_days):
@@ -9060,6 +9228,13 @@ def main():
     record_snapshot(_lm2 := ledger_metrics(_enc2))
     (ROOT / "ledger" / "feed.xml").write_text(
         build_ledger_feed(_lm2), encoding="utf-8")
+
+    # /clerk/ - the reader-facing purpose page for iYi: what the clerk is for,
+    # eight useful doors into the record, how the record works, and what the
+    # changing expression on section and way pages means.
+    (ROOT / "clerk").mkdir(exist_ok=True)
+    (ROOT / "clerk" / "index.html").write_text(
+        build_clerk(data, _enc2), encoding="utf-8")
 
     # /exceptions/ - the reciprocity axis counted, with the two ways the count
     # is probably wrong printed on the page. Reads taxonomy_placements.rec, the

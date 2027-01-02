@@ -68,7 +68,7 @@
       "copy": {
         "kicker": "Free to read · no account · no tracking",
         "line": "A relationship with somebody who cannot answer. Catalogued, cited, and counted.",
-        "clerk_line": "<b>I keep the record.</b> Every claim here carries its source, and the ones nobody has opened say so. I do not remember you, and nothing here pretends to.",
+        "clerk_line": "<b>I keep the record and point the way in.</b> No account, no tracking, no memory of you &mdash; just sources, shelves and a few good doors.",
         "door_stories": "Stories, one at a time. {total} so far.",
         "door_encyclopedia": "{nent} entries. Every claim carries its source."
       }

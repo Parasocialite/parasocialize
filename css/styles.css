@@ -261,26 +261,105 @@ img{max-width:100%;display:block}
 
 .iyiw-hero{font-size:clamp(4.2rem,17vw,10.5rem);display:flex;justify-content:center}
 .iyiw-hero .iyiw-r{opacity:.7;transform:scale(.8)}
-/* ---- the clerk's closing note ------------------------------------------
-The mascot used to be a third card in the masthead row, at 88px with a caption,
-which made a colophon compete with the two doors. It is now one quiet strip near
-the foot of the page: a 52px face, one sentence in the clerk's voice, and a link
-to the identity page. The mascot is a mark, not a headline. */
+/* ---- iYi, the clerk: counter, reaction cards and the /clerk/ page -------- */
 .clerk-note-sec{padding-top:8px;padding-bottom:8px}
-.clerk-note{display:flex;align-items:center;gap:16px;max-width:var(--w);
-  margin:0 auto;padding:16px 20px;border-top:1px solid var(--line2);
-  border-bottom:1px solid var(--line2);background:var(--bg2)}
-.clerk-note-face{flex:none;width:52px;height:52px;display:flex;
-  align-items:center;justify-content:center}
+.clerk-note{max-width:var(--w);margin:0 auto;padding:24px 26px 18px;
+  border:1px solid var(--line);border-radius:18px;
+  background:linear-gradient(150deg,var(--bg2),rgba(255,90,31,.07));
+  box-shadow:0 20px 50px rgba(0,0,0,.26)}
+.clerk-note-head{display:flex;align-items:center;gap:20px}
+.clerk-note-face{flex:none;width:96px;height:96px;display:flex;align-items:center;
+  justify-content:center;border-radius:16px;border:1px solid var(--line);
+  background:radial-gradient(80% 80% at 50% 40%,rgba(255,154,92,.16),rgba(29,21,18,.5))}
 .clerk-note-copy{min-width:0;flex:1}
-.clerk-note-kick{font-family:var(--label);font-size:.56rem;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--warm);margin:0 0 3px}
-.clerk-note-line{font-size:.88rem;line-height:1.45;color:var(--dim);margin:0;
+.clerk-note-kick{font-family:var(--label);font-size:.64rem;letter-spacing:.05em;
+  color:var(--warm);margin:0 0 5px}
+.clerk-note-title{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,1.9rem);
+  font-weight:900;letter-spacing:-.02em;line-height:1.08;margin:0 0 8px;color:var(--paper)}
+.clerk-note-line{font-size:.92rem;line-height:1.5;color:var(--dim);margin:0;
   max-width:72ch}
 .clerk-note-line b{color:var(--paper);font-weight:600}
-.clerk-note-more{font-family:var(--label);font-size:.56rem;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--hot);white-space:nowrap}
-.clerk-note-more:hover{color:var(--paper)}
+.clerk-note-more{font-family:var(--label);font-size:.58rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--hot);white-space:nowrap;flex:none;
+  border:1px solid rgba(255,90,31,.35);border-radius:999px;padding:10px 14px;
+  transition:.18s}
+.clerk-note-more:hover{color:#1b1410;background:var(--hot);border-color:var(--hot)}
+.clerk-doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+  margin-top:18px}
+.clerk-door{display:flex;flex-direction:column;gap:6px;padding:13px 14px;
+  border:1px solid var(--line);border-radius:12px;background:rgba(255,246,234,.03);
+  transition:border-color .16s,background .16s,transform .16s}
+.clerk-door:hover{border-color:var(--warm);background:rgba(255,90,31,.08);
+  transform:translateY(-2px)}
+.clerk-door b{font-family:var(--serif);font-size:.98rem;font-weight:700;
+  line-height:1.2;color:var(--paper)}
+.clerk-door span{font-size:.77rem;line-height:1.42;color:var(--dim)}
+.clerk-note-small{margin:14px 0 0;font-family:var(--label);font-size:.57rem;
+  letter-spacing:.08em;line-height:1.55;color:var(--dimmer)}
+.clerk-note-small a{color:var(--hot)}
+/* The reaction card on section and way pages: face, name and mood in words, so
+   it reads as a labelled reaction rather than unexplained watching eyes. */
+.sec-head-iyi{flex:none;margin-top:2px}
+.iyi-card{display:flex;flex-direction:column;align-items:center;gap:3px;
+  width:138px;padding:11px 10px 10px;border:1px solid var(--line);
+  border-radius:12px;background:var(--bg2);text-decoration:none;
+  transition:border-color .16s,background .16s,transform .16s}
+.iyi-card:hover{border-color:var(--warm);background:var(--bg3);transform:translateY(-2px)}
+.iyi-card-face{display:block;line-height:0}
+.iyi-card-k{font-family:var(--label);font-size:.6rem;letter-spacing:.03em;
+  color:var(--warm);line-height:1.25;text-align:center}
+.iyi-card-m{font-size:.76rem;line-height:1.25;color:var(--dim);text-align:center}
+/* /clerk/ page */
+.clerk-page{padding-top:44px}
+.clerk-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(230px,.65fr);
+  gap:34px;align-items:center}
+.clerk-hero-copy .sec-lede{margin-bottom:14px}
+.clerk-hero-copy h1{font-size:clamp(2.1rem,5.6vw,3.7rem);font-weight:900;
+  letter-spacing:-.03em;line-height:1.0;margin-bottom:18px}
+.clerk-hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.clerk-hero-face{display:flex;flex-direction:column;align-items:center;gap:12px;
+  padding:22px 20px 18px;border:1px solid var(--line);border-radius:20px;
+  background:radial-gradient(120% 120% at 50% 28%,rgba(255,154,92,.16),rgba(29,21,18,.55))}
+.clerk-hero-tag{font-family:var(--label);font-size:.66rem;letter-spacing:.04em;
+  color:var(--dim);text-align:center}
+.clerk-hero-tag b{color:var(--warm)}
+.kicker.clerk-kicker{text-transform:none;letter-spacing:.06em;font-size:.66rem}
+.clerk-page section{margin-top:52px}
+.clerk-h2{font-family:var(--serif);font-size:clamp(1.45rem,3vw,2.05rem);
+  font-weight:900;letter-spacing:-.02em;line-height:1.08;margin:0 0 18px;color:var(--paper)}
+.clerk-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.clerk-rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.clerk-rules article{padding:18px;border:1px solid var(--line);border-radius:14px;
+  background:var(--bg2)}
+.clerk-num{font-family:var(--label);font-size:.62rem;letter-spacing:.16em;color:var(--warm)}
+.clerk-rules h3{font-family:var(--serif);font-size:1.12rem;line-height:1.2;
+  margin:7px 0 8px;color:var(--paper)}
+.clerk-rules p{font-size:.86rem;line-height:1.5;color:var(--dim)}
+.clerk-rules a{color:var(--warm)}
+.clerk-mood-list{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;margin:20px 0 0}
+.clerk-mood-list li{display:flex;align-items:center;gap:11px;padding:11px 13px;
+  border:1px solid var(--line);border-radius:12px;background:var(--bg2);min-width:0}
+.clerk-mood-face{flex:none;line-height:0}
+.clerk-mood-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.clerk-mood-txt b{font-family:var(--label);font-size:.58rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--warm)}
+.clerk-mood-txt span{font-size:.75rem;line-height:1.35;color:var(--dim)}
+@media(max-width:980px){
+  .clerk-doors,.clerk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .clerk-rules{grid-template-columns:1fr}
+  .clerk-mood-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .clerk-note{padding:20px 18px 16px}
+  .clerk-note-head{flex-wrap:wrap;align-items:flex-start;gap:14px}
+  .clerk-note-face{width:72px;height:72px}
+  .clerk-note-more{margin-left:86px}
+  .clerk-doors{grid-template-columns:1fr}
+  .clerk-hero{grid-template-columns:1fr}
+  .clerk-hero-face{flex-direction:row;justify-content:center;padding:16px}
+  .clerk-mood-list{grid-template-columns:1fr}
+}
 /* ---- <code>: the author's machine keys, in the site's own label face -------
 The corpus marks classification values in backticks - `persona/idol`,
 `simulated`, `split_from` - and 468 of them, 412 on /taxonomy/, were reaching
@@ -320,10 +399,12 @@ code{font-family:var(--label);font-size:.88em;letter-spacing:0;
 .sec-head{display:block}
 .sec-head:has(.sec-head-txt){display:flex;align-items:flex-start;justify-content:space-between;gap:26px}
 .sec-head-txt{min-width:0;flex:1}
-.sec-head-iyi{flex:none;opacity:.9;margin-top:2px}
 @media (max-width:640px){
   .sec-head{gap:14px}
-  .sec-head-iyi svg{width:62px;height:62px}
+  .sec-head-iyi .mascot{width:62px;height:62px}
+  .iyi-card{width:112px;padding:8px 7px 7px}
+  .iyi-card-k{font-size:.5rem}
+  .iyi-card-m{font-size:.68rem}
 }
 
 

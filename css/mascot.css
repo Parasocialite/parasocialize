@@ -12,7 +12,7 @@
 @keyframes iyi-breathe{0%,100%{transform:scale(1)}
  50%{transform:scale(1.035)}}
 @keyframes iyi-blink{0%,90%,100%{transform:scaleY(1)}93%{transform:scaleY(.08)}}
-@keyframes iyi-bloom-pulse{0%,100%{opacity:.26}50%{opacity:.42}}
+@keyframes iyi-bloom-pulse{0%,100%{opacity:.18}50%{opacity:.30}}
 .iyi{animation:iyi-breathe 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-pupil{animation:iyi-blink 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-gaze{animation:iyi-look 15s ease-in-out infinite;animation-delay:var(--d,0s)}

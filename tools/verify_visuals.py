@@ -63,6 +63,16 @@ def main() -> int:
             bad.append("front page figure has neither a sigil field nor an image")
         if "js/vitality" not in t:
             bad.append("front page does not load the vitality script")
+        for needle, label in (
+            ('class="clerk-note"', "clerk counter panel"),
+            ("Need a way in? Ask the clerk.", "clerk counter heading"),
+            ('class="clerk-doors"', "clerk counter doors"),
+            ('href="clerk/index.html"', "link to the clerk page"),
+        ):
+            if needle not in t:
+                bad.append(f"front page is missing the {label}")
+        if count_class(t, "clerk-door") < 4:
+            bad.append("front-page clerk counter has fewer than 4 doors")
         try:
             _ed = json.loads((ROOT / "data" / "editorial_today.json")
                              .read_text(encoding="utf-8"))
@@ -140,6 +150,44 @@ def main() -> int:
                     or "Generated on this site · Author-owned" in t
                     or "Image: <a" in t):
                 bad.append(f"{rel}: removed image caption/attribution text is back")
+        # Every inline iYi must carry the friendly mouth. The old mouthless
+        # eyes read as watching; a regression to them should fail here.
+        if 'class="mascot' in t and 'class="iyi-mouth"' not in t:
+            bad.append(f"{rel}: mascot is missing the friendly mouth")
+
+    # --- the clerk: /clerk/ page and labelled reaction cards -------------
+    clerk = DIST / "clerk" / "index.html"
+    if not clerk.is_file():
+        bad.append("dist/clerk/index.html missing")
+    else:
+        ct = read(clerk)
+        for needle, label in (
+            ("I keep the record.", "clerk page heading"),
+            ("What are you here for?", "clerk page doors heading"),
+            ('class="clerk-grid"', "clerk page door grid"),
+            ('class="clerk-mood-list"', "clerk page mood legend"),
+            ("three things to know", "clerk page explanation heading"),
+            ("not a chatbot", "clerk page role clarification"),
+        ):
+            if needle.lower() not in ct.lower():
+                bad.append(f"/clerk/: missing {label}")
+        if count_class(ct, "clerk-door") < 8:
+            bad.append("/clerk/: fewer than 8 doors")
+        if count_class(ct, "clerk-mood-list") < 1:
+            bad.append("/clerk/: mood list missing")
+    for kind in ("section", "ways"):
+        for p in sorted((DIST / kind).glob("*/index.html")):
+            t = read(p)
+            rel = p.relative_to(DIST).as_posix()
+            if 'class="iyi-card"' not in t:
+                bad.append(f"{rel}: iYi reaction card missing")
+                continue
+            if "../../clerk/index.html" not in t:
+                bad.append(f"{rel}: iYi reaction card does not link to the clerk page")
+            if count_class(t, "iyi-card-k") != 1 or count_class(t, "iyi-card-m") != 1:
+                bad.append(f"{rel}: iYi reaction card is unlabelled")
+            if "iYi &middot; the clerk" not in t:
+                bad.append(f"{rel}: iYi reaction card lost its name")
 
     # --- ways ribbon -----------------------------------------------------
     tax = json.loads((ROOT / "data" / "taxonomy.json").read_text(encoding="utf-8"))
@@ -252,7 +300,8 @@ def main() -> int:
             print(f"  FAIL {b}")
         return 1
     print(f"verify_visuals: green - edition covers removed, 8 marks per list, "
-          f"{day_count} day stripes, 8 way ribbons; functions deterministic and variable")
+          f"{day_count} day stripes, 8 way ribbons, clerk counter + /clerk/ + labelled "
+          f"reaction cards; functions deterministic and variable")
     return 0
 
 

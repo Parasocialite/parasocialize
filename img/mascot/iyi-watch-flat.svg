@@ -8,10 +8,10 @@
 @keyframes iyi-breathe{0%,100%{transform:scale(1)}
  50%{transform:scale(1.035)}}
 @keyframes iyi-blink{0%,90%,100%{transform:scaleY(1)}93%{transform:scaleY(.08)}}
-@keyframes iyi-bloom-pulse{0%,100%{opacity:.26}50%{opacity:.42}}
+@keyframes iyi-bloom-pulse{0%,100%{opacity:.18}50%{opacity:.30}}
 .iyi{animation:iyi-breathe 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-pupil{animation:iyi-blink 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-gaze{animation:iyi-look 15s ease-in-out infinite;animation-delay:var(--d,0s)}
 .iyi-bloom{animation:iyi-bloom-pulse 5s ease-in-out infinite;animation-delay:var(--d,0s)}
 @media (prefers-reduced-motion:reduce){
- .iyi,.iyi-pupil,.iyi-gaze,.iyi-bloom{animation:none}}</style><defs><clipPath id="iyigwatchfcl"><circle cx="40" cy="42" r="25"/></clipPath><clipPath id="iyigwatchfcr"><circle cx="84" cy="42" r="25"/></clipPath><mask id="iyigwatchfm"><rect width="118" height="118" fill="#000"/><circle cx="40" cy="42" r="25" fill="#fff"/><circle cx="84" cy="42" r="25" fill="#fff"/><circle cx="40" cy="43.5" r="12.5" fill="#000"/><circle cx="87" cy="45.5" r="10.5" fill="#000"/></mask></defs><g class="iyi"><g class="iyi-lobe" mask="url(#iyigwatchfm)"><circle cx="40" cy="42" r="25" fill="#231009"/></g><g class="iyi-lobe" mask="url(#iyigwatchfm)"><circle cx="84" cy="42" r="25" fill="#231009"/></g></g></svg>
+ .iyi,.iyi-pupil,.iyi-gaze,.iyi-bloom{animation:none}}</style><defs><clipPath id="iyigwatchfcl"><circle cx="40" cy="42" r="25"/></clipPath><clipPath id="iyigwatchfcr"><circle cx="84" cy="42" r="25"/></clipPath><mask id="iyigwatchfm"><rect width="118" height="118" fill="#000"/><circle cx="40" cy="42" r="25" fill="#fff"/><circle cx="84" cy="42" r="25" fill="#fff"/><circle cx="40" cy="43.0" r="10.8" fill="#000"/><circle cx="85.6" cy="43.2" r="9.4" fill="#000"/></mask></defs><g class="iyi"><g class="iyi-lobe" mask="url(#iyigwatchfm)"><circle cx="40" cy="42" r="25" fill="#2b2433"/></g><g class="iyi-lobe" mask="url(#iyigwatchfm)"><circle cx="84" cy="42" r="25" fill="#2b2433"/></g><path class="iyi-mouth" d="M49 78 Q62 91 75 78" stroke="#2b2433" stroke-width="5.2" stroke-linecap="round" fill="none"/></g></svg>
