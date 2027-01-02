@@ -1,8 +1,8 @@
 {
  "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
- "updated": "2027-01-02T14:34:07+00:00",
- "cycle": 2,
- "last_run": "2027-01-02T14:34:07+00:00",
+ "updated": "2027-01-02T14:49:19+00:00",
+ "cycle": 3,
+ "last_run": "2027-01-02T14:49:19+00:00",
  "last_status": "rejected",
  "last_reason": "editorial review rejected the drafted entry",
  "last_build": null,
@@ -10,14 +10,14 @@
   "date": "2027-01-02",
   "drafted": 0,
   "built": 0,
-  "reviewed": 2,
-  "attempts": 1
+  "reviewed": 5,
+  "attempts": 4
  },
  "counts": {
   "drafted": 1,
   "built": 0,
-  "rejected": 2,
-  "reviewed": 2,
+  "rejected": 5,
+  "reviewed": 5,
   "human_signed": 0
  },
  "attempted": [
@@ -33,6 +33,45 @@
    "status": "drafted",
    "at": "2027-01-02T14:34:49+00:00",
    "query": "Stand Up Guys"
+  },
+  {
+   "key": "q:art forgery",
+   "status": "query_found",
+   "at": "2027-01-02T14:49:19+00:00",
+   "query": "art forgery",
+   "title": "Art forgery"
+  },
+  {
+   "key": "t:art forgery",
+   "status": "drafted",
+   "at": "2027-01-02T14:50:01+00:00",
+   "query": "Art forgery"
+  },
+  {
+   "key": "q:portrait obsession",
+   "status": "query_found",
+   "at": "2027-01-02T14:50:07+00:00",
+   "query": "portrait obsession",
+   "title": "Obsession (2025 film)"
+  },
+  {
+   "key": "t:obsession 2025 film",
+   "status": "drafted",
+   "at": "2027-01-02T14:50:49+00:00",
+   "query": "Obsession (2025 film)"
+  },
+  {
+   "key": "q:comic strip fandom",
+   "status": "query_found",
+   "at": "2027-01-02T14:50:53+00:00",
+   "query": "comic strip fandom",
+   "title": "Heathcliff (comic strip)"
+  },
+  {
+   "key": "t:heathcliff comic strip",
+   "status": "drafted",
+   "at": "2027-01-02T14:51:30+00:00",
+   "query": "Heathcliff (comic strip)"
   }
  ],
  "history": [
@@ -76,6 +115,63 @@
    "action": "rejected",
    "id": "stand-up-guys",
    "notes": "The played-role test requires a legible split between a named actor and a named character, with both carrying distinct weight; this draft names the veteran actors and prior roles like Michael Corleone but never names the characters they play in Stand Up Guys or shows a split between performer and current role. The supplied source quote only identifies the film and director, so it does not support the claimed reception-based split."
+  },
+  {
+   "at": "2027-01-02T14:50:06+00:00",
+   "action": "reviewed",
+   "id": "art-forgery",
+   "decision": "reject",
+   "notes": "The draft is about art forgery as fraud and provenance/attribution, not about attachment to a specific no-agency object; it never shows someone being sad to lose such an object while being rational about why. It therefore gestures at the object shelf through forged artworks but does not clearly meet the rational/unhappy object-attachment test."
+  },
+  {
+   "at": "2027-01-02T14:50:06+00:00",
+   "action": "rejected",
+   "id": "art-forgery",
+   "notes": "The draft is about art forgery as fraud and provenance/attribution, not about attachment to a specific no-agency object; it never shows someone being sad to lose such an object while being rational about why. It therefore gestures at the object shelf through forged artworks but does not clearly meet the rational/unhappy object-attachment test."
+  },
+  {
+   "at": "2027-01-02T14:50:06+00:00",
+   "action": "rejected",
+   "id": "art-forgery",
+   "topic": "Art forgery"
+  },
+  {
+   "at": "2027-01-02T14:50:53+00:00",
+   "action": "reviewed",
+   "id": "obsession-2025-film",
+   "decision": "reject",
+   "notes": "The draft does not meet the stalker shelf test: it is a fictional film about a magic wish imposing obsession, not a documented case of repeated in-person approach after the other end could not be asked. The source quote only supports the magic-toy premise and does not support the claimed surveillance, duct-taping, or killings."
+  },
+  {
+   "at": "2027-01-02T14:50:53+00:00",
+   "action": "rejected",
+   "id": "obsession-2025-film",
+   "notes": "The draft does not meet the stalker shelf test: it is a fictional film about a magic wish imposing obsession, not a documented case of repeated in-person approach after the other end could not be asked. The source quote only supports the magic-toy premise and does not support the claimed surveillance, duct-taping, or killings."
+  },
+  {
+   "at": "2027-01-02T14:50:53+00:00",
+   "action": "rejected",
+   "id": "obsession-2025-film",
+   "topic": "Obsession (2025 film)"
+  },
+  {
+   "at": "2027-01-02T14:51:37+00:00",
+   "action": "reviewed",
+   "id": "heathcliff-comic-strip",
+   "decision": "reject",
+   "notes": "The draft asserts syndication to over 1,000 newspapers and an internet fandom, but the supplied quotes only establish that Heathcliff is a 1973 comic strip and give Garfield chronology; they do not support the written-character test's key claim that audiences fill in an interior life no author can override. It also frames the entry primarily as a work/comic strip rather than clearly demonstrating "
+  },
+  {
+   "at": "2027-01-02T14:51:37+00:00",
+   "action": "rejected",
+   "id": "heathcliff-comic-strip",
+   "notes": "The draft asserts syndication to over 1,000 newspapers and an internet fandom, but the supplied quotes only establish that Heathcliff is a 1973 comic strip and give Garfield chronology; they do not support the written-character test's key claim that audiences fill in an interior life no author can override. It also frames the entry primarily as a work/comic strip rather than clearly demonstrating the character's uncorrectable audience attachment."
+  },
+  {
+   "at": "2027-01-02T14:51:37+00:00",
+   "action": "rejected",
+   "id": "heathcliff-comic-strip",
+   "topic": "Heathcliff (comic strip)"
   }
  ]
 }
