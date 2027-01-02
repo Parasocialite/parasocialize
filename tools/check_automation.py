@@ -73,6 +73,31 @@ def main() -> int:
         bad.append("data/shop.json still carries a duplicate queue list")
     if not isinstance(sweep.get("queued", 0), int) or sweep.get("queued", 0) < 0:
         bad.append("sweep.queued is not a non-negative integer")
+    # The shelf must point only at direct, verified places a work exists. A
+    # store search URL is not a product link: it can land on a different book
+    # or an empty result. Every door must have its own direct URL.
+    for work in shop.get("shelf") or []:
+        if not isinstance(work, dict):
+            bad.append("shelf item is not an object")
+            continue
+        wid = work.get("id")
+        href = str(work.get("href") or "")
+        if not href.startswith(("http://", "https://")):
+            bad.append(f"shelf work {wid!r} has no direct http(s) href")
+        doors = work.get("doors") or []
+        urls = work.get("door_urls") if isinstance(work.get("door_urls"), dict) else {}
+        if not isinstance(doors, list) or not doors:
+            bad.append(f"shelf work {wid!r} has no direct door")
+        for d in doors if isinstance(doors, list) else []:
+            u = str(urls.get(d) or "")
+            if not u.startswith(("http://", "https://")):
+                bad.append(f"shelf work {wid!r} door {d!r} has no direct door_urls entry")
+            if any(x in u.lower() for x in (
+                    "/search?", "search_query", "amazon.com/s?", "bookshop.org/search",
+                    "kobo.com/search", "books.apple.com/au/search",
+                    "podcasts.apple.com/au/search", "barnesandnoble.com/s/",
+                    "bandcamp.com/search")):
+                bad.append(f"shelf work {wid!r} door {d!r} points at a search URL, not the work")
     cards = shop.get("cards") or []
     slugs = [c.get("slug") for c in cards]
     if len(slugs) != len(set(slugs)):

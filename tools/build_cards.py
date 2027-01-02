@@ -8087,21 +8087,9 @@ def build_encyclopedia(enc, data, manifest=None):
 
 
 # ------------------------------------------------------------------ shelf
-DOORS = {
-    "amazon": 'https://www.amazon.com/s?k={q}&i=stripbooks',
-    "bookshop": 'https://bookshop.org/search?keywords={q}',
-    "kobo": 'https://www.kobo.com/search?query={q}',
-    "apple": 'https://books.apple.com/au/search?term={q}',
-    "barnes": 'https://www.barnesandnoble.com/s/{q}',
-    "spotify": 'https://open.spotify.com/search/{q}',
-    "applepod": 'https://podcasts.apple.com/au/search?term={q}',
-    "youtube": 'https://www.youtube.com/results?search_query={q}',
-    "bandcamp": 'https://bandcamp.com/search?q={q}',
-}
-DOOR_LABEL = {"amazon": "Amazon", "bookshop": "Bookshop.org", "kobo": "Kobo",
-              "apple": "Apple Books", "barnes": "Barnes & Noble", "spotify": "Spotify",
-              "applepod": "Apple Podcasts", "youtube": "YouTube", "bandcamp": "Bandcamp",
-              "lulu": "Lulu (direct)", "free": "Free to read"}
+DOOR_LABEL = {"amazon": "Amazon", "lulu": "Lulu (direct)",
+              "spotify": "Spotify", "youtube": "YouTube",
+              "free": "Free to read"}
 KIND_TITLE = {"novel": "Novels", "poetry": "Poetry", "essay": "Writing",
               "video": "Video", "podcast": "Podcasts", "album": "Albums"}
 
@@ -8164,8 +8152,8 @@ def build_shelf(data):
 <section class="section" id="s">
   <p class="kicker">{len(shelf)} works</p>
   <h1 style="font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);font-weight:900;letter-spacing:-.03em;margin:0 0 12px">Works</h1>
-  <p class="sec-lede" style="max-width:56ch">The novels, poetry, essays, albums, podcasts and videos I make, collected here rather than threaded through the stories.
-  {cited} of {len(shelf)} are cited by something on the site right now. More than one way to buy each.</p>
+  <p class="sec-lede" style="max-width:60ch">The novels, poetry, essays, albums, podcasts and videos I make, collected here rather than threaded through the stories.
+  {cited} of {len(shelf)} are cited by something on the site right now. Every link goes to the work itself.</p>
   {''.join(groups)}
   <p class="countline" style="margin-top:36px">The novels are how a lot of people find this site, and this site is
   why a lot of people read them. <a href="{r}index.html">Back to the ten sections →</a></p>
@@ -8176,14 +8164,18 @@ def build_shelf(data):
 
 
 def doors_for(sh):
+    """Only explicit, direct links from data: never synthesise a store search.
+
+    The shelf previously built search-result URLs for stores a work might not
+    be sold in. A work now lists a door only when its direct URL is recorded in
+    door_urls; a work with no verified direct URL gets no door.
+    """
     out = []
+    explicit = sh.get("door_urls") if isinstance(sh.get("door_urls"), dict) else {}
     for d in (sh.get("doors") or []):
-        if d in ("lulu", "free"):
-            out.append((d, sh["href"]))
-        else:
-            key = "applepod" if (d == "apple" and sh["kind"] == "podcast") else d
-            q = sh["title"]
-            out.append((d, DOORS.get(key, "#").format(q=urllib.parse.quote_plus(q))))
+        u = str(explicit.get(d) or "").strip()
+        if u.startswith(("http://", "https://")):
+            out.append((d, u))
     return out
 
 

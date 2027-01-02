@@ -155,6 +155,19 @@ def main() -> int:
         if 'class="mascot' in t and 'class="iyi-mouth"' not in t:
             bad.append(f"{rel}: mascot is missing the friendly mouth")
 
+    # --- the shelf never redirects a work to a guessed store search -------
+    shelf_page = DIST / "shelf" / "index.html"
+    if not shelf_page.is_file():
+        bad.append("dist/shelf/index.html missing")
+    else:
+        st = read(shelf_page)
+        for bad_url in ("amazon.com/s?", "bookshop.org/search", "kobo.com/search",
+                        "books.apple.com/au/search", "podcasts.apple.com/au/search",
+                        "barnesandnoble.com/s/", "bandcamp.com/search",
+                        "youtube.com/results?search_query", "open.spotify.com/search"):
+            if bad_url in st:
+                bad.append(f"/shelf/: guessed search link is back ({bad_url})")
+
     # --- the clerk: /clerk/ page and labelled reaction cards -------------
     clerk = DIST / "clerk" / "index.html"
     if not clerk.is_file():

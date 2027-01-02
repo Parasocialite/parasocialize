@@ -155,12 +155,11 @@
       "href": "https://www.amazon.com/dp/B01FCHZCOE",
       "img": "img/books/company-dreamer.jpg",
       "doors": [
-        "amazon",
-        "bookshop",
-        "kobo",
-        "apple",
-        "barnes"
-      ]
+        "amazon"
+      ],
+      "door_urls": {
+        "amazon": "https://www.amazon.com/dp/B01FCHZCOE"
+      }
     },
     {
       "id": "dreamarched",
@@ -170,12 +169,11 @@
       "href": "https://www.amazon.com/dp/B08VFRFQTG",
       "img": "img/books/dreamarched.jpg",
       "doors": [
-        "amazon",
-        "bookshop",
-        "kobo",
-        "apple",
-        "barnes"
-      ]
+        "amazon"
+      ],
+      "door_urls": {
+        "amazon": "https://www.amazon.com/dp/B08VFRFQTG"
+      }
     },
     {
       "id": "regulated-brightness",
@@ -185,9 +183,11 @@
       "href": "https://www.lulu.com/shop/enan-joe-heneghan/regulated-brightness-book-of-poems-lyricism-the-like/paperback/product-1rvd299d.html",
       "img": "img/books/regulated-brightness.jpg",
       "doors": [
-        "lulu",
-        "amazon"
-      ]
+        "lulu"
+      ],
+      "door_urls": {
+        "lulu": "https://www.lulu.com/shop/enan-joe-heneghan/regulated-brightness-book-of-poems-lyricism-the-like/paperback/product-1rvd299d.html"
+      }
     },
     {
       "id": "kempe",
@@ -198,7 +198,10 @@
       "img": null,
       "doors": [
         "free"
-      ]
+      ],
+      "door_urls": {
+        "free": "https://depaulenggrads.wordpress.com/spring-conference/spring-conference-archives/egsa-conference-2011/egsa-second-annual-conference-proceedings/table-of-contents/shell-game-with-shelf-life-the-binding-of-margery-kempe/"
+      }
     },
     {
       "id": "pennywise",
@@ -209,7 +212,10 @@
       "img": "https://i.ytimg.com/vi/m8bAX0oBFXM/hqdefault.jpg",
       "doors": [
         "youtube"
-      ]
+      ],
+      "door_urls": {
+        "youtube": "https://www.youtube.com/watch?v=m8bAX0oBFXM"
+      }
     },
     {
       "id": "michael",
@@ -220,7 +226,10 @@
       "img": null,
       "doors": [
         "youtube"
-      ]
+      ],
+      "door_urls": {
+        "youtube": "https://www.youtube.com/watch?v=aI-ACV4BVWU"
+      }
     },
     {
       "id": "insight-company",
@@ -231,7 +240,10 @@
       "img": "img/videos/insight-co.jpg",
       "doors": [
         "youtube"
-      ]
+      ],
+      "door_urls": {
+        "youtube": "https://www.youtube.com/playlist?list=PLlKXzJojs1fX0YDsXgx1zVcxGcaxMs90W"
+      }
     },
     {
       "id": "old-school",
@@ -242,7 +254,10 @@
       "img": "img/videos/old-school.jpg",
       "doors": [
         "youtube"
-      ]
+      ],
+      "door_urls": {
+        "youtube": "https://www.youtube.com/watch?v=-HpjkdaA3M4"
+      }
     },
     {
       "id": "pod",
@@ -252,10 +267,11 @@
       "href": "https://open.spotify.com/show/1gkpaC8cMvu026VVhXNz2n",
       "img": "img/podcasts/parasocialize.jpg",
       "doors": [
-        "spotify",
-        "applepod",
-        "youtube"
-      ]
+        "spotify"
+      ],
+      "door_urls": {
+        "spotify": "https://open.spotify.com/show/1gkpaC8cMvu026VVhXNz2n"
+      }
     },
     {
       "id": "athp",
@@ -265,10 +281,11 @@
       "href": "https://open.spotify.com/show/1GOVQk2MG7XLECig3Z3yJ0",
       "img": "img/podcasts/all-the-horrible-things.jpg",
       "doors": [
-        "spotify",
-        "applepod",
-        "youtube"
-      ]
+        "spotify"
+      ],
+      "door_urls": {
+        "spotify": "https://open.spotify.com/show/1GOVQk2MG7XLECig3Z3yJ0"
+      }
     },
     {
       "id": "us",
@@ -278,9 +295,11 @@
       "href": "https://www.youtube.com/playlist?list=PLhKTCMcOFvQjrBYJIro7TERfF27SHLEfj",
       "img": "img/covers/they_would_know_it_was_us.jpg",
       "doors": [
-        "youtube",
-        "bandcamp"
-      ]
+        "youtube"
+      ],
+      "door_urls": {
+        "youtube": "https://www.youtube.com/playlist?list=PLhKTCMcOFvQjrBYJIro7TERfF27SHLEfj"
+      }
     },
     {
       "id": "fallgate",
@@ -290,9 +309,11 @@
       "href": "https://www.youtube.com/playlist?list=PLhKTCMcOFvQjRXQhhkmQYYnnpIbMeQ7oT",
       "img": "img/covers/fallgate.jpg",
       "doors": [
-        "youtube",
-        "bandcamp"
-      ]
+        "youtube"
+      ],
+      "door_urls": {
+        "youtube": "https://www.youtube.com/playlist?list=PLhKTCMcOFvQjRXQhhkmQYYnnpIbMeQ7oT"
+      }
     }
   ],
   "cards": [
