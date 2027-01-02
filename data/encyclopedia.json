@@ -13884,6 +13884,46 @@
     }
    ],
    "verified": false
+  },
+  {
+   "id": "batman-cowl-outlives-wearers",
+   "title": "The Cowl That Outlives Its Wearers",
+   "year": 1939,
+   "kind": "work",
+   "medium": [
+    "comics"
+   ],
+   "provenance": "sourced",
+   "shelf": "fictional-protagonist",
+   "fits": "Batman satisfies the fictional-protagonist test because the excerpts show one named figure available in more than one place at the same time: DC published alternate versions and continuities, other characters used the Batman persona, and films and television recast him while keeping the name. The excerpts also show authorship is contested—Kane claimed sole credit while Finger substantially developed the concept, and DC later credited Finger—so the record does not present a single author whose version can simply override every other. It is not a played-role because the same character is listed across many performers, including Adam West, Michael Keaton, Val Kilmer, George Clooney, Christian Bale, Ben Affleck, Robert Pattinson and voice actor Kevin Conroy, and the excerpts do not say the attachment splits into separate actor and character bonds. Nor is it a mascot: the excerpts give Batman an origin story, a moral code and supporting characters, rather than describing an inert figure specified entirely by others.",
+   "fits_verified": true,
+   "summary": "Batman is a DC Comics superhero created by writer Bill Finger and artist Bob Kane, first appearing in Detective Comics #27 on March 30, 1939, and existing across comics, film, television and licensed media in many simultaneous versions.",
+   "significance": "**Batman is a written character available in several places at once because DC has published simultaneous versions of him.** The excerpts state that Batman is a superhero in American comic books published by DC Comics, created by writer Bill Finger and artist Bob Kane, and debuted in the 27th issue of Detective Comics on March 30, 1939. They also record that other characters used the Batman persona—Jean-Paul Valley / Azrael in the 1993–1994 \"Knightfall\" story arc, Dick Grayson from 2009 to 2011, and Jace Fox since 2021—and that DC published alternate versions including the incarnation in The Dark Knight Returns and its successors, the Flashpoint (2011) incarnation, and interpretations under Elseworlds. For a one-sided attachment, this is the structural condition the shelf is built around: the figure can be met by different readers in different continuities without any single meeting being the authoritative one.\n\n**The publication record shows a figure that survives changes of creators, tone and continuity.** Batman received a spin-off publication, Batman, in 1940; the excerpts say Kane and Finger introduced him as a ruthless vigilante who frequently killed or maimed criminals, but that he evolved into a just, tempered superhero with a stringent moral code prohibiting killing during the 1940s. The 1960s Batman television series used a camp aesthetic that remained associated with Batman for years after it ended, and various creators worked to return him to darker roots in the 1970s and 1980s, culminating with the 1986 miniseries The Dark Knight Returns by Frank Miller. DC has been considered Batman's flagship character since the 1990s, and the longest-running Batman comic, Detective Comics, is described as the longest-running comic book in the United States. The excerpts do not report audience feelings, but they document the persistence that makes an attachment to \"Batman\" different from an attachment to any one writer's run.\n\n**The same figure is licensed and adapted across media, so the object of attachment is not confined to a single text.** The excerpts describe Batman as one of the most commercially successful superheroes, the second best-selling comic book series in history with 460 million copies sold worldwide, with his likeness licensed in media and merchandise including toy lines such as Lego Batman and video games such as the Batman: Arkham series. They list live-action and animated television and films, with Adam West in the 1960s Batman television series; Michael Keaton, Val Kilmer, George Clooney, Christian Bale, Ben Affleck and Robert Pattinson in films; and Kevin Conroy among many actors providing Batman's voice in animation and video games. In September 2024, Batman was given a star on the Hollywood Walk of Fame, described as the first superhero to receive the honor. This is the multi-place availability the fictional-protagonist shelf asks about, not because the excerpts measure fans but because they show the same named figure distributed across many works.\n\n**Film history shows the character can be carried by different performers while the name remains the constant.** The excerpts state that Columbia Pictures supervised the first film adaptations with Batman (1943) and Batman and Robin (1949), which deviated significantly from the source material; 20th Century Fox released Batman (1966) as a theatrical spinoff to ABC's live-action TV program Batman (1966–1968), starring Adam West. Warner Bros. developed films directed by Tim Burton and Joel Schumacher, with Michael Keaton, Val Kilmer and George Clooney; then a trilogy starring Christian Bale—Batman Begins (2005), The Dark Knight (2008) and The Dark Knight Rises (2012)—and a DCEU reboot with Ben Affleck beginning with Batman v Superman: Dawn of Justice (2016). The Batman (2022) and The Brave and the Bold are said to revamp the established continuity with incarnations played by Robert Pattinson and another actor. The films are described as the tenth highest grossing film franchise of all time, grossing over $6.76 billion globally, while critical opinion varies between The Dark Knight and Batman & Robin (1997). These facts fit the \"not a played role\" side of the shelf better than they fit a single performer's persona: the excerpts list the actors, but they do not say the audience's bond belongs to any one of them.\n\n**Authorship itself is contested, which reinforces why the character is better treated as a written figure than as a controlled property.** The excerpts say Kane frequently claimed sole creation credit while Finger substantially developed the concept from a generic superhero into something more bat-like; in 2015, DC began to credit Finger as the co-creator following years of legal action by Finger's family. They also record that early adaptations changed the character—the 1943 serial added a Japanese villain, the 1949 serial had a diminished budget, and the 1966 projects were viewed as campy yet more faithful than the serials—and that The Batman (2022) and The Brave and the Bold will revamp live-action continuity. The excerpts do not document what audiences feel or say about these versions, so the entry should not invent a measurement of attachment; they do show multiple creators and continuities producing versions of the same named figure. That is enough to place Batman under fictional-protagonist rather than played-role: the record is organized around a character who can be re-authored, re-cast and re-continued while the name stays available.",
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Batman'.",
+     "claim": "Batman was created by Bill Finger and Bob Kane and debuted in Detective Comics #27 on March 30, 1939.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Batman"
+    },
+    {
+     "citation": "Wikipedia. 'Batman in film'.",
+     "claim": "The Batman films are described as the tenth highest grossing film franchise of all time, grossing over $6.76 billion globally.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Batman_in_film"
+    }
+   ],
+   "relations": [
+    {
+     "type": "related",
+     "to": "superman-comic"
+    },
+    {
+     "type": "related",
+     "to": "vertigo"
+    }
+   ],
+   "verified": false
   }
  ],
  "stories": {

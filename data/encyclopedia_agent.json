@@ -1,23 +1,23 @@
 {
  "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
- "updated": "2027-01-02T15:14:22+00:00",
- "cycle": 5,
- "last_run": "2027-01-02T15:14:22+00:00",
- "last_status": "rejected",
- "last_reason": "editorial review rejected the drafted entry",
- "last_build": null,
+ "updated": "2027-01-02T15:28:51+00:00",
+ "cycle": 6,
+ "last_run": "2027-01-02T15:28:51+00:00",
+ "last_status": "built",
+ "last_reason": "",
+ "last_build": "2027-01-02T15:29:33+00:00",
  "daily": {
   "date": "2027-01-02",
-  "drafted": 0,
-  "built": 0,
-  "reviewed": 11,
-  "attempts": 0
+  "drafted": 1,
+  "built": 1,
+  "reviewed": 12,
+  "attempts": 1
  },
  "counts": {
-  "drafted": 1,
-  "built": 0,
+  "drafted": 2,
+  "built": 1,
   "rejected": 11,
-  "reviewed": 11,
+  "reviewed": 12,
   "human_signed": 0
  },
  "attempted": [
@@ -150,6 +150,19 @@
    "status": "drafted",
    "at": "2027-01-02T15:17:00+00:00",
    "query": "Garfield"
+  },
+  {
+   "key": "q:batman",
+   "status": "query_found",
+   "at": "2027-01-02T15:28:52+00:00",
+   "query": "Batman",
+   "title": "Batman"
+  },
+  {
+   "key": "t:batman",
+   "status": "drafted",
+   "at": "2027-01-02T15:29:29+00:00",
+   "query": "Batman"
   }
  ],
  "history": [
@@ -364,6 +377,40 @@
    "action": "rejected",
    "id": "garfield",
    "topic": "Garfield"
+  },
+  {
+   "at": "2027-01-02T15:29:33+00:00",
+   "action": "reviewed",
+   "id": "batman-cowl-outlives-wearers",
+   "decision": "approve",
+   "notes": "The excerpts support the shelf test by showing Batman as the same named figure available simultaneously across comics, alternate continuities, other persona-bearers, films, television and licensed media, with no single creator able to control the character’s many versions. The draft also distinguishes him from a played role—performers change while the character persists—and from a mascot, since th"
+  },
+  {
+   "at": "2027-01-02T15:29:33+00:00",
+   "action": "editorial_signoff",
+   "id": "batman-cowl-outlives-wearers",
+   "shelf": "fictional-protagonist",
+   "notes": "The excerpts support the shelf test by showing Batman as the same named figure available simultaneously across comics, alternate continuities, other persona-bearers, films, television and licensed media, with no single creator able to control the character’s many versions. The draft also distinguishes him from a played role—performers change while the character persists—and from a mascot, since the excerpts give him an origin, moral code and supporting cast."
+  },
+  {
+   "at": "2027-01-02T15:29:33+00:00",
+   "action": "drafted",
+   "id": "batman-cowl-outlives-wearers",
+   "topic": "Batman",
+   "shelf": "fictional-protagonist",
+   "medium": [
+    "comics"
+   ],
+   "status": "signed"
+  },
+  {
+   "at": "2027-01-02T15:29:33+00:00",
+   "action": "built",
+   "id": "batman-cowl-outlives-wearers",
+   "topic": "Batman",
+   "title": "The Cowl That Outlives Its Wearers",
+   "shelf": "fictional-protagonist",
+   "signed_by": "record_agent_editorial_review"
   }
  ]
 }
