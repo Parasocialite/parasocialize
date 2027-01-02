@@ -1,31 +1,81 @@
 {
  "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
- "updated": "2027-01-02T14:28:43+00:00",
- "cycle": 1,
- "last_run": "2027-01-02T14:28:43+00:00",
- "last_status": "skipped",
- "last_reason": "no model key configured",
+ "updated": "2027-01-02T14:34:07+00:00",
+ "cycle": 2,
+ "last_run": "2027-01-02T14:34:07+00:00",
+ "last_status": "rejected",
+ "last_reason": "editorial review rejected the drafted entry",
  "last_build": null,
  "daily": {
   "date": "2027-01-02",
-  "drafted": 0,
+  "drafted": 1,
   "built": 0,
-  "reviewed": 0,
-  "attempts": 0
+  "reviewed": 2,
+  "attempts": 1
  },
  "counts": {
-  "drafted": 0,
+  "drafted": 1,
   "built": 0,
-  "rejected": 0,
-  "reviewed": 0,
+  "rejected": 2,
+  "reviewed": 2,
   "human_signed": 0
  },
- "attempted": [],
+ "attempted": [
+  {
+   "key": "q:stand up comedy fandom",
+   "status": "query_found",
+   "at": "2027-01-02T14:34:12+00:00",
+   "query": "stand-up comedy fandom",
+   "title": "Stand Up Guys"
+  },
+  {
+   "key": "t:stand up guys",
+   "status": "drafted",
+   "at": "2027-01-02T14:34:49+00:00",
+   "query": "Stand Up Guys"
+  }
+ ],
  "history": [
   {
    "at": "2027-01-02T14:28:43+00:00",
    "action": "legacy_migrated",
    "count": 1
+  },
+  {
+   "at": "2027-01-02T14:34:12+00:00",
+   "action": "reviewed",
+   "id": "lisztomania-film",
+   "decision": "reject",
+   "notes": "The draft is a film/work entry about Ken Russell's Lisztomania, not an entry for a real person flattened into a posthumous type; it therefore does not meet the historic-as-character test of encountering the person through a role imposed after death. Its detailed material on Liszt fan behavior gestures at one-sided attachment but does not make the historic Liszt, rather than the film, the shelf sub"
+  },
+  {
+   "at": "2027-01-02T14:34:12+00:00",
+   "action": "rejected",
+   "id": "lisztomania-film",
+   "notes": "The draft is a film/work entry about Ken Russell's Lisztomania, not an entry for a real person flattened into a posthumous type; it therefore does not meet the historic-as-character test of encountering the person through a role imposed after death. Its detailed material on Liszt fan behavior gestures at one-sided attachment but does not make the historic Liszt, rather than the film, the shelf subject."
+  },
+  {
+   "at": "2027-01-02T14:34:49+00:00",
+   "action": "drafted",
+   "id": "stand-up-guys",
+   "topic": "Stand Up Guys",
+   "shelf": "played-role",
+   "medium": [
+    "film"
+   ]
+  },
+  {
+   "at": "2027-01-02T14:34:52+00:00",
+   "action": "reviewed",
+   "id": "stand-up-guys",
+   "decision": "reject",
+   "notes": "The played-role test requires a legible split between a named actor and a named character, with both carrying distinct weight; this draft names the veteran actors and prior roles like Michael Corleone but never names the characters they play in Stand Up Guys or shows a split between performer and current role. The supplied source quote only identifies the film and director, so it does not support "
+  },
+  {
+   "at": "2027-01-02T14:34:52+00:00",
+   "action": "rejected",
+   "id": "stand-up-guys",
+   "notes": "The played-role test requires a legible split between a named actor and a named character, with both carrying distinct weight; this draft names the veteran actors and prior roles like Michael Corleone but never names the characters they play in Stand Up Guys or shows a split between performer and current role. The supplied source quote only identifies the film and director, so it does not support the claimed reception-based split."
   }
  ]
 }
