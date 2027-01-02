@@ -20,7 +20,7 @@ So this reads the deployed tree, not the source:
 A category that gains its first story changes the tile copy from entries to
 stories; a placement that moves must move on the page. Both are checked here.
 """
-import json, pathlib, re, sys
+import html, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
@@ -88,6 +88,7 @@ def main():
             if f"{n} placements &middot; {e} " not in cb:
                 failures.append(f"ratio chart count wrong for {cid}")
     tax_file = DIST / "taxonomy" / "index.html"
+    tchart = None
     if not tax_file.exists():
         failures.append("taxonomy page missing (ratio chart expected)")
     else:
@@ -100,6 +101,48 @@ def main():
         for a in cats:
             if f"../ways/{a['id']}/index.html" not in (tchart.group(0) if tchart else ""):
                 failures.append(f"taxonomy ratio chart legend has no link for {a['id']}")
+
+    # Concrete baseline examples inside the chart legend: every way must have
+    # one, it must be an encyclopedia entry actually filed on that way, and
+    # its linked title and gloss must render on both chart copies. Examples
+    # live in data/way_examples.json so they are checked, not hand-typed in
+    # the builder where they could drift from the record.
+    try:
+        examples = json.loads(read(ROOT / "data" / "way_examples.json"))
+        enc = {e["id"]: e for e in json.loads(
+            read(ROOT / "data" / "encyclopedia.json"))["entries"]}
+    except (OSError, ValueError) as exc:
+        examples, enc = {}, {}
+        failures.append(f"ratio chart examples unreadable: {exc}")
+    chart_front = chart.group(0) if chart else ""
+    chart_tax = tchart.group(0) if tchart else ""
+    for a in cats:
+        cid = a["id"]
+        ex = examples.get(cid) or {}
+        exid = str(ex.get("id") or "")
+        gloss = str(ex.get("gloss") or "").strip()
+        if not exid:
+            failures.append(f"ratio chart example missing for {cid}")
+            continue
+        if exid not in enc:
+            failures.append(f"ratio chart example {exid} for {cid} is not an encyclopedia entry")
+            continue
+        if (pla.get(exid) or {}).get("cat") != cid:
+            failures.append(f"ratio chart example {exid} is not filed on way {cid}")
+        if not gloss:
+            failures.append(f"ratio chart example {exid} for {cid} has no gloss")
+        title = html.escape(str(enc[exid].get("title") or exid), quote=True)
+        g = html.escape(gloss, quote=True)
+        for name, cb, link in (("front", chart_front, f"encyclopedia/{exid}.html"),
+                               ("taxonomy", chart_tax, f"../encyclopedia/{exid}.html")):
+            if not cb:
+                continue
+            if link not in cb:
+                failures.append(f"{name} ratio chart has no example link for {cid} ({link})")
+            if f">{title}</a>" not in cb:
+                failures.append(f"{name} ratio chart example title wrong for {cid}")
+            if g not in cb:
+                failures.append(f"{name} ratio chart example gloss missing for {cid}")
 
     sitemap = read(DIST / "sitemap.xml")
     for a in cats:

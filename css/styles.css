@@ -566,6 +566,16 @@ shape; sorted by year alone the block is just a list. */
   font-variant-numeric:tabular-nums;font-size:.82rem;justify-self:start;
   margin-left:4px}
 .way-share-n{grid-column:2 / -1;font-size:.7rem;line-height:1.35;color:var(--dim)}
+.way-share-eg{grid-column:2 / -1;font-size:.74rem;line-height:1.45;color:var(--dim);
+  margin-top:2px}
+.way-share-eg em{font-style:normal;font-family:var(--label);font-size:.5rem;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--hot2);margin-right:4px}
+.way-share-legend .way-share-eg a{font-family:inherit;font-size:inherit;
+  letter-spacing:0;color:var(--paper);text-decoration:underline;
+  text-decoration-color:var(--line);text-underline-offset:2px;
+  white-space:normal;overflow:visible;text-overflow:clip}
+.way-share-legend .way-share-eg a:hover{color:var(--hot);
+  text-decoration-color:var(--hot)}
 @media(max-width:760px){
   .way-share-body{grid-template-columns:minmax(0,1fr);gap:16px}
   .way-share-donut-wrap{width:180px}

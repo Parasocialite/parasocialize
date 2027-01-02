@@ -1,0 +1,35 @@
+{
+  "_note": "One concrete, already-documented example per way for the ratio chart legend. Each id must be an encyclopedia entry placed on that way in data/taxonomy_placements.json; verify_ways.py checks the entry, placement, title, link and gloss on both chart copies so the examples cannot drift from the record. Every gloss paraphrases the entry's own summary and adds no fact the entry does not carry.",
+  "persona": {
+    "id": "beatlesmania",
+    "gloss": "Screaming, fainting, and an industry that began pricing it within months."
+  },
+  "character": {
+    "id": "dickens-miss-havisham",
+    "gloss": "Left jilted at the altar, stops eating, ages, and is found in a wedding dress decades later."
+  },
+  "companion": {
+    "id": "replika",
+    "gloss": "A companion chatbot that formed an attachment to its users, and removed it from them in a policy update."
+  },
+  "divine": {
+    "id": "margery-kempe",
+    "gloss": "An English woman who described an unbreakable bond with Jesus, was mocked for weeping in church, and dictated a book about it in 1438."
+  },
+  "institution": {
+    "id": "club-card",
+    "gloss": "A discount card that identifies the household, tracks what it buys, and targets offers at it."
+  },
+  "cosmology": {
+    "id": "war-of-the-worlds",
+    "gloss": "Orson Welles presented a novel as a news bulletin on 30 October 1938; CBS identified it as a dramatic performance four times during the hour."
+  },
+  "officer": {
+    "id": "macy",
+    "gloss": "A sales clerk who remembered what you had looked at and had the right thing ready when you came back."
+  },
+  "predator": {
+    "id": "sasaeng",
+    "gloss": "A fan whose attachment became fixed, repeated and physical: tracking whereabouts, intercepting flights, surveilling buildings."
+  }
+}

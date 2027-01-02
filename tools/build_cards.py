@@ -2046,8 +2046,21 @@ def way_share_figure(tax, entry_counts, story_counts, root_=""):
     at build time, never typed. The visible labels, counts, percentages and
     screen-reader summary all describe the same numbers, so the chart can be
     read without guessing what a slice means.
+
+    Each legend row also carries one concrete example from
+    data/way_examples.json, resolved against encyclopedia.json and linked to
+    its entry. The example is a baseline for understanding the category, not
+    a decoration; verify_ways.py checks it is actually filed on that way.
     """
     cats = tax.get("attachment") or []
+    try:
+        examples = json.loads((ROOT / "data" / "way_examples.json")
+                              .read_text(encoding="utf-8"))
+        enc = {e["id"]: e for e in json.loads(
+            (ROOT / "data" / "encyclopedia.json")
+            .read_text(encoding="utf-8")).get("entries") or []}
+    except (OSError, ValueError):
+        examples, enc = {}, {}
     items, total_e, total_s = [], 0, 0
     for a in cats:
         cid = str(a.get("id") or "")
@@ -2081,12 +2094,25 @@ def way_share_figure(tax, entry_counts, story_counts, root_=""):
         aria.append(f"{sign} {n} ({pct:.1f}%)")
         e_txt = f"{e} {'entry' if e == 1 else 'entries'}"
         s_txt = f"{s} {'story' if s == 1 else 'stories'}"
+        ex = examples.get(cid) or {}
+        exid = str(ex.get("id") or "")
+        exentry = enc.get(exid) or {}
+        ex_html = ""
+        if exid and exentry:
+            ex_title = str(exentry.get("title") or exid)
+            ex_gloss = str(ex.get("gloss") or "")
+            ex_html = (
+                f'<span class="way-share-eg"><em>Example</em> '
+                f'<a href="{root_}encyclopedia/{esc(exid)}.html">'
+                f'{esc(ex_title)}</a>'
+                + (f' &mdash; {esc(ex_gloss)}' if ex_gloss else '')
+                + '</span>')
         legend.append(
             f'<li><span class="way-share-sw" style="background:{esc(col)}"></span>'
             f'<a href="{root_}ways/{esc(cid)}/index.html">{esc(sign)}</a>'
             f'<b>{pct:.1f}%</b>'
             f'<span class="way-share-n">{n} placements &middot; {e_txt} '
-            f'&middot; {s_txt}</span></li>')
+            f'&middot; {s_txt}</span>{ex_html}</li>')
     return f"""<figure class="way-share" aria-labelledby="way-share-cap">
   <figcaption id="way-share-cap" class="way-share-cap">
     <b>Where the parasocial is found</b>
