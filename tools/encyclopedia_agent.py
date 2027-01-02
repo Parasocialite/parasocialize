@@ -151,6 +151,66 @@ FALLBACK_QUERIES = [
     "virtual influencer", "AI companion", "sports mascot", "book signing",
 ]
 
+# High-confidence, substantial English Wikipedia subjects chosen because the
+# attachment is the subject, not a side effect. The queue tries these before
+# asking a model for topics, so a weak proposal cannot consume a cycle. Each
+# carries a suggested shelf and the reason; the reviewer still decides.
+CURATED_TOPICS = [
+    {"query": "Deadhead", "medium": "music", "shelf": "institution/fandom-body",
+     "why": ("A touring fan community with its own taping etiquette, ticket "
+             "rituals and shakedown economy around the Grateful Dead.")},
+    {"query": "Juggalo", "medium": "music", "shelf": "institution/fandom-body",
+     "why": ("A self-named fan family with its own annual Gathering and insider "
+             "rituals around Insane Clown Posse.")},
+    {"query": "Trekkie", "medium": "television_scripted",
+     "shelf": "institution/fandom-body",
+     "why": ("A fandom that organised clubs, conventions, zines and letter "
+             "campaigns around Star Trek.")},
+    {"query": "Doctor Who fandom", "medium": "television_scripted",
+     "shelf": "institution/fandom-body",
+     "why": ("A long-running organised fandom with conventions and its own "
+             "memory of missing episodes.")},
+    {"query": "Brony fandom", "medium": "television_scripted",
+     "shelf": "institution/fandom-body",
+     "why": ("An unexpected adult fandom that built conventions, charity drives "
+             "and its own vocabulary around a children's cartoon.")},
+    {"query": "Tolkien fandom", "medium": "literature",
+     "shelf": "institution/fandom-body",
+     "why": ("Readers who organised societies, studied invented languages and "
+             "kept a secondary world alive after the author's death.")},
+    {"query": "Sherlock Holmes fandom", "medium": "literature",
+     "shelf": "institution/fandom-body",
+     "why": ("The oldest modern literary fandom: societies, pastiche and "
+             "pilgrimage to Baker Street.")},
+    {"query": "Janeite", "medium": "literature",
+     "shelf": "institution/fandom-body",
+     "why": ("Jane Austen's readers organised societies and sequels around six "
+             "novels and a closed canon.")},
+    {"query": "Paul is dead", "medium": "music", "shelf": "cosmology/myth-system",
+     "why": ("A Beatles fan myth retold collectively for decades, with clues, "
+             "counter-clues and no single author.")},
+    {"query": "Elvis impersonator", "medium": "music",
+     "shelf": "character/played-role",
+     "why": ("A live performance of a dead star where the audience knowingly "
+             "watches the impersonator and the Elvis role at once.")},
+    {"query": "Takarazuka Revue", "medium": "stage",
+     "shelf": "character/played-role",
+     "why": ("An all-female musical theatre whose performers specialise in male "
+             "roles and whose fandom is part of the institution.")},
+    {"query": "Curse of the Billy Goat", "medium": "sport",
+     "shelf": "institution/sports-body",
+     "why": ("A Major League Baseball team's alleged curse, kept alive by fans "
+             "and rival taunts for generations.")},
+    {"query": "Terrible Towel", "medium": "sport",
+     "shelf": "companion/object",
+     "why": ("A piece of yellow cloth waved by Pittsburgh Steelers fans that "
+             "became an object of attachment and ritual.")},
+    {"query": "12th man (football)", "medium": "sport",
+     "shelf": "institution/fandom-body",
+     "why": ("Fans given a player's number and a role in the game's outcome: a "
+             "crowd turned into an institution.")},
+]
+
 REVIEW_SYSTEM = (
     "You are the editorial reviewer for Parasocialize, a source-honest "
     "encyclopedia of one-sided attachment. You will be given a drafted entry, "
@@ -462,7 +522,18 @@ def candidate_queries(entries, plan, state, cycle=0, topic_arg="",
         add(topic_arg, "Requested topic", "")
         return out
 
-    if propose_fn is not False:
+    # 1. Curated high-confidence topics first; each carries a suggested shelf.
+    curated_before = len(out)
+    for cur in CURATED_TOPICS:
+        why = str(cur.get("why") or "").strip()
+        shelf = str(cur.get("shelf") or "").strip()
+        if shelf:
+            why = f"{why} Suggested shelf: {shelf}."
+        add(cur.get("query") or "", why, str(cur.get("medium") or ""))
+
+    # 2. Only when the curated bank is exhausted (or all attempted), ask the
+    # model for gap proposals. This is cheaper and avoids weak first tries.
+    if len(out) == curated_before and propose_fn is not False:
         try:
             cands, _err = (propose_fn or ra.propose_topics)(entries, plan)
         except Exception:

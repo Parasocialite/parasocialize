@@ -83,7 +83,9 @@ class World:
         (self.tmp / "plan.json").write_text(
             json.dumps(PLAN, indent=1) + "\n", encoding="utf-8")
         self.old = (ag.ENC, ag.TAX, ag.QUEUE, ag.STATE, ag.LEGACY, ag.DATA,
-                    expand.ENC, expand.TAX, expand.PLACES)
+                    expand.ENC, expand.TAX, expand.PLACES, ag.CURATED_TOPICS)
+        self._curated = ag.CURATED_TOPICS
+        ag.CURATED_TOPICS = []
         import os
         self.old_env = {k: os.environ.get(k) for k in (
             "PARASOCIALIZE_KEY", "PARASOCIALIZE_PROVIDER",
@@ -107,7 +109,8 @@ class World:
 
     def __exit__(self, *exc):
         (ag.ENC, ag.TAX, ag.QUEUE, ag.STATE, ag.LEGACY, ag.DATA,
-         expand.ENC, expand.TAX, expand.PLACES) = self.old
+         expand.ENC, expand.TAX, expand.PLACES) = self.old[:9]
+        ag.CURATED_TOPICS = self.old[9]
         import os
         for k, v in self.old_env.items():
             if v is None:
