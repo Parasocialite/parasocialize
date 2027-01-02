@@ -169,6 +169,7 @@ def loadj(p):
 
 def test_pending_does_not_stall_and_cap():
     with tempfile.TemporaryDirectory() as tmp, World(tmp):
+        base = len(loadj(ag.ENC)["entries"])
         ask, calls = make_ask()
         kw = dict(today="2027-01-02", now_iso="2027-01-02T00:00:00+00:00",
                   ask=ask, propose_fn=propose, pick_topic_fn=pick,
@@ -198,7 +199,7 @@ def test_pending_does_not_stall_and_cap():
         st = loadj(ag.STATE)
         if st["daily"]["drafted"] != 2 or st["counts"]["drafted"] != 2:
             fail(f"daily drafted counts wrong: {st['daily']} {st['counts']}")
-        if len(loadj(ag.ENC)["entries"]) != 273:
+        if len(loadj(ag.ENC)["entries"]) != base:
             fail("unsigned drafts must not change encyclopedia.json")
 
 
@@ -237,6 +238,7 @@ def test_auto_review_approves_and_builds():
 
 def test_uncertain_waits_and_human_approve_builds():
     with tempfile.TemporaryDirectory() as tmp, World(tmp):
+        base = len(loadj(ag.ENC)["entries"])
         ask, calls = make_ask("uncertain")
         ag.run_cycle(today="2027-01-04", now_iso="2027-01-04T00:00:00+00:00",
                      ask=ask, propose_fn=propose, pick_topic_fn=pick,
@@ -247,7 +249,7 @@ def test_uncertain_waits_and_human_approve_builds():
             fail("uncertain review should leave the draft awaiting a human")
         if q["drafts"][0]["review"]["decision"] != "uncertain":
             fail("uncertain review not recorded")
-        if len(loadj(ag.ENC)["entries"]) != 273:
+        if len(loadj(ag.ENC)["entries"]) != base:
             fail("uncertain draft was applied")
         # a human signs it; the next cycle builds it even with auto-sign off
         if ag.cmd_approve("agent-test-1") != 0:
@@ -270,6 +272,7 @@ def test_uncertain_waits_and_human_approve_builds():
 
 def test_auto_review_rejects():
     with tempfile.TemporaryDirectory() as tmp, World(tmp):
+        base = len(loadj(ag.ENC)["entries"])
         ask, calls = make_ask("reject")
         ag.run_cycle(today="2027-01-05", now_iso="2027-01-05T00:00:00+00:00",
                      ask=ask, propose_fn=propose, pick_topic_fn=pick,
@@ -282,7 +285,7 @@ def test_auto_review_rejects():
             fail(f"reject counts wrong: {st['counts']}")
         if st["last_status"] != "rejected":
             fail(f"all-rejected cycle should say rejected, got {st['last_status']}")
-        if len(loadj(ag.ENC)["entries"]) != 273:
+        if len(loadj(ag.ENC)["entries"]) != base:
             fail("rejected draft was applied")
         if ag.parse_review({"decision": "reject", "notes": "not this shelf"})["decision"] != "reject":
             fail("parse_review lost a rejection")

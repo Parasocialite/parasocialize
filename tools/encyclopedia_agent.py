@@ -1044,6 +1044,7 @@ def run_cycle(dry_run=False, topic="", auto_sign=None, today=None,
                 built += apply_signed(queue, state, today=day)
             if built:
                 status = "built"
+                reason = ""
             elif drafted_now:
                 status = "drafted"
             elif rejected_here:
