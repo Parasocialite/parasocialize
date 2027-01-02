@@ -13924,6 +13924,47 @@
     }
    ],
    "verified": false
+  },
+  {
+   "id": "dracula-count-who-left-the-book",
+   "title": "The Count Who Left the Book",
+   "year": 1897,
+   "kind": "work",
+   "medium": [
+    "literature",
+    "film"
+   ],
+   "provenance": "sourced",
+   "shelf": "fictional-protagonist",
+   "fits": "Dracula satisfies the fictional-protagonist test because the Count is available in more than one place at once: Stoker's 1897 novel gives one version, while the excerpt records over 700 appearances across media and a 2025 film adaptation in which Caleb Landry Jones plays him. The second half of the test is also visible in the adaptations: Luc Besson's film calls the love and reincarnation story absent from Stoker's novel and rewrites Dracula's motive, yet the character's name and record persist. It is not a played-role entry because the figure named here is the Count who appears across over 700 versions, not one actor's performance; and it is not a mascot because the novel gives him agency, including his communication with Renfield and his attacks on Mina.",
+   "fits_verified": true,
+   "summary": "Dracula is Bram Stoker's 1897 Gothic horror novel and its Count, a Transylvanian nobleman who becomes a vampire and is hunted by Abraham Van Helsing's group. The character became the most portrayed literary character, with over 700 appearances across media, including a 2025 French film adaptation.",
+   "significance": "**Dracula begins as a written character with a fixed text and a narrative built from documents.** The excerpt says Dracula is an 1897 Gothic horror novel by Irish author Bram Stoker, related through letters, diary entries, and newspaper articles, with no single protagonist. It opens with English solicitor Jonathan Harker taking a business trip to stay at the castle of a Transylvanian nobleman, Count Dracula; Dracula reveals his true nature as a vampire, moves to England and plagues Whitby, and Harker joins a group led by Abraham Van Helsing who hunt and kill the Count. Stoker was already working on the novel by March 1890 and eventually produced over a hundred pages of notes drawing extensively from folklore and history, finding the name 'Dracula' in a history of Wallachia and Moldavia and selecting it because he thought it meant 'devil' in Romanian. This makes the Count a textual figure with a documented origin, not an anonymous legend.\n\n**The Count became available in many places at once because the novel's characters entered the public domain in the United States and were adapted repeatedly.** The excerpt states that in the mid-20th century publishers and film-makers realised Stoker incorrectly filed the novel's copyright in the United States, making its story and characters public domain there; consequently the novel has been adapted many times. It adds that Count Dracula has deeply influenced the popular conception of vampires and, with over 700 appearances across virtually all forms of media, was named by the Guinness Book of World Records the most portrayed literary character. That record is the concrete form of the fictional-protagonist test: the figure is available to people who have never met, in more than one place at the same time, and the name travels independently of any single book encounter.\n\n**Adaptations can supply a different interior and motive for Dracula without ceasing to be Dracula.** The 2025 English-language French Gothic romantic fantasy film Dracula, written and directed by Luc Besson and based on the 1897 novel, stars Caleb Landry Jones as Dracula alongside Christoph Waltz and Zoë Bleu; it was theatrically released in France on 30 July 2025 and in North America on 6 February 2026. Besson said his fascination was sparked not by the story of Dracula but by actor Caleb Landry Jones, with whom he had worked on Dogman; he described his approach as 'totally romantic' and said the love and reincarnation story is absent from Stoker's novel, where Dracula targets Mina in order to punish the men who opposed him. Besson claimed that when you take the original novel 'it's a real love story', wanted to make a tragic-romantic love story rather than a horror film, and admitted, 'I'm not a fan of horror films, nor of Dracula'. The film's plot opens in 1480 AD with Prince Vlad of Wallachia and Princess Elisabeta, turns Vlad into Dracula after her death, and has him search for her reincarnation over four centuries, discovering in 1889 that Jonathan Harker's fiancée Mina is the reincarnation he seeks. This is a direct case of an adaptation rewriting the character's motive while keeping his name.\n\n**The written character outruns any single performer, which separates it from a played role.** In the 2025 film Caleb Landry Jones is billed as Dracula, while the excerpt also lists Zoë Bleu as Elisabeta / Mina Murray and Christoph Waltz as the priest; the same Count is before that a character in Stoker's 1897 novel and, by the record cited above, appears over 700 appearances across media. The film received mixed critical reviews and positive reviews from audiences, and had grossed $42.5 million worldwide on a budget of $52 million, with financial support from the CNC. A mixed reception does not retire the character: the audience can hold a version of Dracula that no one actor owns, and Besson's stated indifference to horror and to Dracula is itself evidence that the figure can be approached through a different set of expectations. The fictional-protagonist shelf therefore fits better than played-role: the object is a written figure available across versions, not the actor who leaves the costume.",
+   "sources": [
+    {
+     "citation": "Wikipedia. 'Dracula'.",
+     "claim": "The novel is an 1897 Gothic horror by Irish author Bram Stoker, told through letters, diary entries and newspaper articles, and it has no single protagonist.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Dracula"
+    },
+    {
+     "citation": "Wikipedia. 'Dracula (2025 French film)'.",
+     "claim": "A 2025 English-language French film adaptation was written and directed by Luc Besson and stars Caleb Landry Jones as Dracula.",
+     "status": "retrievable",
+     "url": "https://en.wikipedia.org/wiki/Dracula_(2025_French_film)"
+    }
+   ],
+   "relations": [
+    {
+     "type": "related",
+     "to": "protagonist-parasocial"
+    },
+    {
+     "type": "related",
+     "to": "lugosi-burial"
+    }
+   ],
+   "verified": false
   }
  ],
  "stories": {

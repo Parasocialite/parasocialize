@@ -1,23 +1,23 @@
 {
  "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
- "updated": "2027-01-02T15:28:51+00:00",
- "cycle": 6,
- "last_run": "2027-01-02T15:28:51+00:00",
+ "updated": "2027-01-02T16:24:26+00:00",
+ "cycle": 7,
+ "last_run": "2027-01-02T16:24:26+00:00",
  "last_status": "built",
  "last_reason": "",
- "last_build": "2027-01-02T15:29:33+00:00",
+ "last_build": "2027-01-02T16:25:53+00:00",
  "daily": {
   "date": "2027-01-02",
-  "drafted": 1,
-  "built": 1,
-  "reviewed": 12,
-  "attempts": 1
+  "drafted": 2,
+  "built": 2,
+  "reviewed": 14,
+  "attempts": 3
  },
  "counts": {
-  "drafted": 2,
-  "built": 1,
-  "rejected": 11,
-  "reviewed": 12,
+  "drafted": 3,
+  "built": 2,
+  "rejected": 12,
+  "reviewed": 14,
   "human_signed": 0
  },
  "attempted": [
@@ -163,6 +163,32 @@
    "status": "drafted",
    "at": "2027-01-02T15:29:29+00:00",
    "query": "Batman"
+  },
+  {
+   "key": "q:winnie the pooh",
+   "status": "query_found",
+   "at": "2027-01-02T16:24:26+00:00",
+   "query": "Winnie-the-Pooh",
+   "title": "Winnie-the-Pooh"
+  },
+  {
+   "key": "t:winnie the pooh",
+   "status": "drafted",
+   "at": "2027-01-02T16:25:03+00:00",
+   "query": "Winnie-the-Pooh"
+  },
+  {
+   "key": "q:dracula",
+   "status": "query_found",
+   "at": "2027-01-02T16:25:07+00:00",
+   "query": "Dracula",
+   "title": "Dracula"
+  },
+  {
+   "key": "t:dracula",
+   "status": "drafted",
+   "at": "2027-01-02T16:25:49+00:00",
+   "query": "Dracula"
   }
  ],
  "history": [
@@ -409,6 +435,60 @@
    "id": "batman-cowl-outlives-wearers",
    "topic": "Batman",
    "title": "The Cowl That Outlives Its Wearers",
+   "shelf": "fictional-protagonist",
+   "signed_by": "record_agent_editorial_review"
+  },
+  {
+   "at": "2027-01-02T16:25:07+00:00",
+   "action": "reviewed",
+   "id": "winnie-the-pooh",
+   "decision": "reject",
+   "notes": "The excerpts support multi-place availability and named authorship, and the draft plausibly distinguishes Pooh from a played role or mascot. But the shelf test also requires that no author can override what the audience says they feel, and the draft expressly concedes that the excerpts do not document audience feeling or such override; that missing second half is what separates the written charact"
+  },
+  {
+   "at": "2027-01-02T16:25:07+00:00",
+   "action": "rejected",
+   "id": "winnie-the-pooh",
+   "notes": "The excerpts support multi-place availability and named authorship, and the draft plausibly distinguishes Pooh from a played role or mascot. But the shelf test also requires that no author can override what the audience says they feel, and the draft expressly concedes that the excerpts do not document audience feeling or such override; that missing second half is what separates the written character from a controlled property."
+  },
+  {
+   "at": "2027-01-02T16:25:07+00:00",
+   "action": "rejected",
+   "id": "winnie-the-pooh",
+   "topic": "Winnie-the-Pooh"
+  },
+  {
+   "at": "2027-01-02T16:25:53+00:00",
+   "action": "reviewed",
+   "id": "dracula-count-who-left-the-book",
+   "decision": "approve",
+   "notes": "The excerpts support Dracula as a written character available in many places at once—public-domain adaptations and over 700 media appearances—so the multiple-availability half of the shelf test is clearly met. The draft also distinguishes the Count from a played role or mascot by showing adaptations can rewrite his motive while the named character persists beyond any single actor or author."
+  },
+  {
+   "at": "2027-01-02T16:25:53+00:00",
+   "action": "editorial_signoff",
+   "id": "dracula-count-who-left-the-book",
+   "shelf": "fictional-protagonist",
+   "notes": "The excerpts support Dracula as a written character available in many places at once—public-domain adaptations and over 700 media appearances—so the multiple-availability half of the shelf test is clearly met. The draft also distinguishes the Count from a played role or mascot by showing adaptations can rewrite his motive while the named character persists beyond any single actor or author."
+  },
+  {
+   "at": "2027-01-02T16:25:53+00:00",
+   "action": "drafted",
+   "id": "dracula-count-who-left-the-book",
+   "topic": "Dracula",
+   "shelf": "fictional-protagonist",
+   "medium": [
+    "literature",
+    "film"
+   ],
+   "status": "signed"
+  },
+  {
+   "at": "2027-01-02T16:25:53+00:00",
+   "action": "built",
+   "id": "dracula-count-who-left-the-book",
+   "topic": "Dracula",
+   "title": "The Count Who Left the Book",
    "shelf": "fictional-protagonist",
    "signed_by": "record_agent_editorial_review"
   }

@@ -1419,6 +1419,11 @@
    "cat": "character",
    "sub": "fictional-protagonist",
    "why": "Batman satisfies the fictional-protagonist test because the excerpts show one named figure available in more than one place at the same time: DC published alternate versions and continuities, other characters used the Batman persona, and films and television recast him while keeping the name. The excerpts also show authorship is contested—Kane claimed sole credit while Finger substantially developed the concept, and DC later credited Finger—so the record does not present a single author whose version can simply override every other. It is not a played-role because the same character is listed across many performers, including Adam West, Michael Keaton, Val Kilmer, George Clooney, Christian Bale, Ben Affleck, Robert Pattinson and voice actor Kevin Conroy, and the excerpts do not say the attachment splits into separate actor and character bonds. Nor is it a mascot: the excerpts give Batman an origin story, a moral code and supporting characters, rather than describing an inert figure specified entirely by others."
+  },
+  "dracula-count-who-left-the-book": {
+   "cat": "character",
+   "sub": "fictional-protagonist",
+   "why": "Dracula satisfies the fictional-protagonist test because the Count is available in more than one place at once: Stoker's 1897 novel gives one version, while the excerpt records over 700 appearances across media and a 2025 film adaptation in which Caleb Landry Jones plays him. The second half of the test is also visible in the adaptations: Luc Besson's film calls the love and reincarnation story absent from Stoker's novel and rewrites Dracula's motive, yet the character's name and record persist. It is not a played-role entry because the figure named here is the Count who appears across over 700 versions, not one actor's performance; and it is not a mascot because the novel gives him agency, including his communication with Renfield and his attacks on Mina."
   }
  }
 }
