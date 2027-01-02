@@ -156,37 +156,99 @@ FALLBACK_QUERIES = [
 # asking a model for topics, so a weak proposal cannot consume a cycle. Each
 # carries a suggested shelf and the reason; the reviewer still decides.
 CURATED_TOPICS = [
-    {"query": "Deadhead", "medium": "music", "shelf": "institution/fandom-body",
-     "why": ("A touring fan community with its own taping etiquette, ticket "
-             "rituals and shakedown economy around the Grateful Dead.")},
-    {"query": "Juggalo", "medium": "music", "shelf": "institution/fandom-body",
-     "why": ("A self-named fan family with its own annual Gathering and insider "
-             "rituals around Insane Clown Posse.")},
-    {"query": "Trekkie", "medium": "television_scripted",
-     "shelf": "institution/fandom-body",
-     "why": ("A fandom that organised clubs, conventions, zines and letter "
-             "campaigns around Star Trek.")},
-    {"query": "Doctor Who fandom", "medium": "television_scripted",
-     "shelf": "institution/fandom-body",
-     "why": ("A long-running organised fandom with conventions and its own "
-             "memory of missing episodes.")},
-    {"query": "Brony fandom", "medium": "television_scripted",
-     "shelf": "institution/fandom-body",
-     "why": ("An unexpected adult fandom that built conventions, charity drives "
-             "and its own vocabulary around a children's cartoon.")},
-    {"query": "Tolkien fandom", "medium": "literature",
-     "shelf": "institution/fandom-body",
-     "why": ("Readers who organised societies, studied invented languages and "
-             "kept a secondary world alive after the author's death.")},
-    {"query": "Sherlock Holmes fandom", "medium": "literature",
-     "shelf": "institution/fandom-body",
-     "why": ("The oldest modern literary fandom: societies, pastiche and "
-             "pilgrimage to Baker Street.")},
-    {"query": "Janeite", "medium": "literature",
-     "shelf": "institution/fandom-body",
-     "why": ("Jane Austen's readers organised societies and sequels around six "
-             "novels and a closed canon.")},
-    {"query": "Paul is dead", "medium": "music", "shelf": "cosmology/myth-system",
+    {"query": "Sherlock Holmes", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written detective whose readers refused to let him die, and "
+             "whose fandom built societies, pastiche and pilgrimages to Baker "
+             "Street.")},
+    {"query": "The Doctor", "medium": "television_scripted",
+     "shelf": "character/played-role",
+     "why": ("A character who changes actor and body by regeneration while the "
+             "audience keeps the same bond; the clearest long-running played "
+             "role on television.")},
+    {"query": "Garfield", "medium": "comics",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A newspaper-strip cat read by hundreds of millions, with fan "
+             "edits, merchandise and a very long daily continuity.")},
+    {"query": "Batman", "medium": "comics",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A comic-book figure who outlives every actor, writer and "
+             "continuity, and is met in many versions at once.")},
+    {"query": "Winnie-the-Pooh", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written bear read to children for a century, with an enduring "
+             "illustrated and animated after-life.")},
+    {"query": "Dracula", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A character who escaped the novel into a century of adaptations, "
+             "impersonations and fan memory.")},
+    {"query": "Frankenstein's monster", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written creature who became a cultural figure independent of "
+             "the novel, with readers supplying the interior the text leaves "
+             "unfinished.")},
+    {"query": "Darth Vader", "medium": "film",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A film character whose mask, voice and backstory are carried by "
+             "a fandom across decades and generations of viewers.")},
+    {"query": "Elizabeth Bennet", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written heroine readers keep returning to, adapting and "
+             "arguing about two centuries after the novel.")},
+    {"query": "Jay Gatsby", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written self-invented figure who became a permanent object of "
+             "reader identification and cultural quotation.")},
+    {"query": "Atticus Finch", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A fictional lawyer whose readers made him a moral type; the "
+             "sequel forced an argument about who the character really was.")},
+    {"query": "Jane Eyre", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A first-person written character whose direct address to the "
+             "reader has kept readers answering for over a century.")},
+    {"query": "Holden Caulfield", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written narrator whom readers treat as a person to agree with, "
+             "protect or argue against.")},
+    {"query": "Hermione Granger", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written character whose readers grew up with her and treated "
+             "her as a person with an interior of her own.")},
+    {"query": "Gandalf", "medium": "literature",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written wizard who outlives the book and is met in a second "
+             "world readers keep carrying with them.")},
+    {"query": "Rocky Balboa", "medium": "film",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A film character whose training montage and museum steps became "
+             "a physical ritual for audiences.")},
+    {"query": "Indiana Jones", "medium": "film",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A film character built out of serials and carried by an audience "
+             "across decades of sequels, games and conventions.")},
+    {"query": "Homer Simpson", "medium": "television_scripted",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A television character with a fixed face and voice who became a "
+             "fixture in millions of homes for decades.")},
+    {"query": "SpongeBob SquarePants", "medium": "television_scripted",
+     "shelf": "character/fictional-protagonist",
+     "why": ("A written and animated character whose audience grew up with him "
+             "and kept quoting him into adulthood.")},
+    {"query": "Hello Kitty", "medium": "visual_art",
+     "shelf": "character/mascot",
+     "why": ("A figure with no mouth and no biography, specified entirely by "
+             "her designer and the audience's projections.")},
+    {"query": "James Bond", "medium": "film",
+     "shelf": "character/played-role",
+     "why": ("A role whose body changes actor while the audience keeps naming "
+             "both the performer and the character.")},
+    {"query": "Kermit the Frog", "medium": "television_scripted",
+     "shelf": "character/played-role",
+     "why": ("A puppet character performed by a visible-behind-the-scenes "
+             "actor; the audience holds the puppet and the performer apart.")},
+    {"query": "Paul is dead", "medium": "music",
+     "shelf": "cosmology/myth-system",
      "why": ("A Beatles fan myth retold collectively for decades, with clues, "
              "counter-clues and no single author.")},
     {"query": "Elvis impersonator", "medium": "music",
@@ -205,10 +267,10 @@ CURATED_TOPICS = [
      "shelf": "companion/object",
      "why": ("A piece of yellow cloth waved by Pittsburgh Steelers fans that "
              "became an object of attachment and ritual.")},
-    {"query": "12th man (football)", "medium": "sport",
-     "shelf": "institution/fandom-body",
-     "why": ("Fans given a player's number and a role in the game's outcome: a "
-             "crowd turned into an institution.")},
+    {"query": "Fever Pitch", "medium": "literature",
+     "shelf": "institution/sports-body",
+     "why": ("Nick Hornby's memoir of an Arsenal obsession, a book about a "
+             "supporter's bond to a club outlasting every player.")},
 ]
 
 REVIEW_SYSTEM = (
@@ -639,6 +701,13 @@ def draft_topic(topic, enc_data, tax, ask=None, related_fn=None,
     system, user = ra.build_draft_messages(
         kinds, atlas.MEDIA, tax, sorted(existing_ids), topic["title"],
         topic.get("why") or "planner gap", src)
+    if "Suggested shelf:" in str(topic.get("why") or ""):
+        user += ("\n\nEDITORIAL HINT: The WHY CHOSEN line names a suggested "
+                 "shelf from the topic bank. If the fetched sources support it, "
+                 "choose that shelf and make `fits` answer its test and its "
+                 "`not` with concrete evidence from the excerpts. If the "
+                 "sources support a different shelf better, choose the honest "
+                 "one instead.")
     errors, last_err = [], ""
     for attempt in range(2):
         prompt = user
