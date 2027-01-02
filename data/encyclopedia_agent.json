@@ -1,10 +1,10 @@
 {
  "_note": "Operational state and history for the encyclopedia record agent. Not editorial history: applied entries live in encyclopedia.json and rejected or failed attempts are logged here so the agent does not repeat them.",
- "updated": "2027-01-02T16:24:26+00:00",
- "cycle": 7,
- "last_run": "2027-01-02T16:24:26+00:00",
- "last_status": "built",
- "last_reason": "",
+ "updated": "2027-01-02T19:59:00+00:00",
+ "cycle": 8,
+ "last_run": "2027-01-02T19:59:00+00:00",
+ "last_status": "capped",
+ "last_reason": "daily cap reached (2/2)",
  "last_build": "2027-01-02T16:25:53+00:00",
  "daily": {
   "date": "2027-01-02",
